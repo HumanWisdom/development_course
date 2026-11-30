@@ -8,6 +8,7 @@ import { Platform } from '@angular/cdk/platform';
 // import { SocialAuthService, GoogleLoginProvider, FacebookLoginProvider } from 'angularx-social-login';
 import { Constant } from '../../../../../shared/services/constant';
 import { LogEventService } from '../../../../../shared/services/log-event.service';
+import { AnalyticsEvents } from '../../../../../shared/services/analytics-events';
 import { OnboardingService } from '../../../../../shared/services/onboarding.service';
 import { CommonService } from '../../../../../shared/services/common.service';
 
@@ -1931,6 +1932,7 @@ closeCookies() {
   }
 
   SubscribeToPremium() {
+    this.logeventservice.logNewEvent(AnalyticsEvents.TEEN_HOME_SUBSCRIBE_NOW);
     this.router.navigate(['/subscription/start-your-free-trial']);
   }
 
