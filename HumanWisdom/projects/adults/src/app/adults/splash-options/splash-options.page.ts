@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
+import { Meta } from '@angular/platform-browser';
 import { SharedService } from '../../../../../shared/services/shared.service';
 import { LogEventService } from '../../../../../shared/services/log-event.service';
 import { AnalyticsEvents } from '../../../../../shared/services/analytics-events';
@@ -11,9 +12,10 @@ import { AnalyticsEvents } from '../../../../../shared/services/analytics-events
 })
 export class SplashOptionsPage implements OnInit {
 
-  constructor(public router: Router, private logeventservice: LogEventService) { }
+  constructor(public router: Router, private logeventservice: LogEventService, private meta: Meta) { }
 
   ngOnInit() {
+    this.meta.updateTag({ name: 'robots', content: 'noindex, follow' });
     this.logeventservice.logEvent('view_welcome_screen');
     if (localStorage.getItem('first_open_tracked') !== 'T') {
       this.logeventservice.logNewEvent(AnalyticsEvents.FIRST_OPEN_SCREEN1);

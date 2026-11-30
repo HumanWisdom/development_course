@@ -16,6 +16,7 @@ $homeUrl = (hw_org_base() === '' ? '' : hw_org_base()) . '/';
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Your HappierMe journey starts here</title>
   <meta name="description" content="Choose the experience that's right for you. You can always change it later.">
+  <meta name="robots" content="noindex, follow">
   <link rel="icon" href="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/images/logo/logo_favicon_transparent.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
