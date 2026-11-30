@@ -51,7 +51,7 @@ a {
 }
 
 body:not(.page-work):not(.page-education):not(.page-teenagers):not(.page-healthcare):not(.page-newsletter) p:hover {
-  color: green;
+  /* color: green; */
   text-decoration: underline;
 }
 
