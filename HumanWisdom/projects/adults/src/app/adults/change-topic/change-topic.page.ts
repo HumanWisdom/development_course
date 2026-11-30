@@ -5,6 +5,7 @@ import { ActivatedRoute } from '@angular/router';
 import { filter } from 'rxjs/operators';
 import { NavigationStart, Router } from '@angular/router';
 import { LogEventService } from '../../../../../shared/services/log-event.service';
+import { AnalyticsEvents } from '../../../../../shared/services/analytics-events';
 import { NavigationService } from '../../../../../shared/services/navigation.service';
 import { SharedService } from '../../../../../shared/services/shared.service';
 import { Constant } from '../../../../../shared/services/constant';
@@ -139,6 +140,7 @@ export class ChangeTopicPage implements OnInit {
 
   update(id, name) {
     console.log("update")
+    this.logeventservice.logNewEvent(AnalyticsEvents.ADULT_CATEGORY_SCREEN5, { selected_option: name, option_id: id });
     this.service.AddUserPreference(this.selectedId).subscribe(res => {
       if (res) {
         this.logeventservice.logEvent('click_pick_topic_' +name);
@@ -166,6 +168,7 @@ export class ChangeTopicPage implements OnInit {
   }
 
   skip() {
+    this.logeventservice.logNewEvent(AnalyticsEvents.ADULT_CATEGORY_SCREEN5, { selected_option: 'i am not sure', option_id: 0 });
     localStorage.setItem('fromImNotSure', 'T');
     if (SharedService.isSubscriber()) {
       const program = SharedService.getprogramName();
