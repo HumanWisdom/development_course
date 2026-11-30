@@ -1288,7 +1288,7 @@
                         <div class="box">
                           <div class="row mt30px center_flex">
                             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p10">
-                              <h1 class="mtb0px fs_32px fw_600 lh_130p fc_834b66 ta_lc f_24px"> Sign up for our newsletter! </h1>
+                              <p class="mtb0px fs_32px fw_600 lh_130p fc_834b66 ta_lc f_24px"> Sign up for our newsletter! </p>
                             </div>
                           </div>
                         </div>
