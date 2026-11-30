@@ -29,16 +29,16 @@
     display: flex;">
     <div class="col-lg-8 col-md-8 col-sm-8 col-xs-8 col-8 d-flex fixed_w">
       <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12">
-        <h4 class="mt0px mb15px fs_15px fw_600 lh_150p fc_ffffff color_wh">
+        <p class="mt0px mb15px fs_15px fw_600 lh_150p fc_ffffff color_wh">
           About us
         </h4>
 
         <div class="row">
           <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0  dfooter_links">
             <a id="ourStory">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Our story
-              </h4>
+</p>
             </a>
 
             <!-- <a href="https://happierme.app/adults/hwp-project">
@@ -48,15 +48,15 @@
             </a> -->
 
             <a id="testimonialFooter" >
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Success stories
-              </h4>
+</p>
             </a>
 
             <a href="https://happierme.app/adults/blogs">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Blog
-              </h4>
+</p>
             </a>
 
             <a id ="partnershipfooter">
@@ -438,18 +438,18 @@
 
   <div class="row center_flex mt30px display_df_none">
     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  tcenter">
-      <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+      <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
         Copyright © 2024 HappierMe. All rights reserved
-      </h4>
+</p>
     </div>
   </div>
   <!-- /mobile -->
 
   <div class="row center_flex mt70px display_m_none">
     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  tcenter">
-      <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff  opacity-50">
+      <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff  opacity-50">
         Copyright © 2024 HappierMe. All rights reserved
-      </h4>
+</p>
     </div>
   </div>
 
