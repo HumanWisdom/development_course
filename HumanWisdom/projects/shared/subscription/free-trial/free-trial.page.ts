@@ -4,6 +4,8 @@ import { Component, OnInit, ViewChild } from '@angular/core';
 import { Router } from '@angular/router';
 import { ProgramType, SubscriptionType } from '../../models/program-model';
 import { OnboardingService } from '../../services/onboarding.service';
+import { LogEventService } from '../../services/log-event.service';
+import { AnalyticsEvents } from '../../services/analytics-events';
 @Component({
   selector: 'app-free-trial',
   templateUrl: './free-trial.page.html',
@@ -20,7 +22,10 @@ export class FreeTrialPage implements OnInit {
   btnText = 'Continue';
   
   constructor(
-    private router: Router,private onboardingService:OnboardingService){
+    private router: Router,
+    private onboardingService: OnboardingService,
+    private logeventservice: LogEventService
+  ){
     this.Monthly = Constant.MonthlyPlan;
     this.Annual = Constant.AnnualPlan;
     if (SharedService.ProgramId == ProgramType.Adults) {
@@ -32,6 +37,9 @@ export class FreeTrialPage implements OnInit {
   }
 
   ngOnInit() {
+    this.logeventservice.logNewEvent(
+      this.isAdults ? AnalyticsEvents.ADULT_SUCCESSFULLY_SUBSCRIBED : AnalyticsEvents.TEEN_SUCCESSFULLY_SUBSCRIBED
+    );
    
     let addtraction = localStorage.getItem('callAddtraction');
 

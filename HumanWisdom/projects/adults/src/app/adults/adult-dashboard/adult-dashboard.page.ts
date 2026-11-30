@@ -6,6 +6,7 @@ import { Router,ActivatedRoute } from '@angular/router';
 // import { FacebookLoginProvider, GoogleLoginProvider, SocialAuthService } from 'angularx-social-login';
 import { AdultsService } from '../adults.service';
 import { LogEventService } from '../../../../../shared/services/log-event.service';
+import { AnalyticsEvents } from '../../../../../shared/services/analytics-events';
 import { OnboardingService } from '../../../../../shared/services/onboarding.service';
 import { SharedService } from '../../../../../shared/services/shared.service';
 import { Constant } from '../../../../../shared/services/constant';
@@ -4205,6 +4206,7 @@ getAlertcloseEvent($event) {
   }
 
   SubscribeToPremium() {
+    this.logeventservice.logNewEvent(AnalyticsEvents.ADULT_HOME_SUBSCRIBE_NOW);
     this.router.navigate(['/subscription/start-your-free-trial']);
   }
 

@@ -3,6 +3,8 @@ import { CommonModule } from "@angular/common";
 import { ActivatedRoute, Router, RouterModule } from "@angular/router";
 import { SharedService } from "../../services/shared.service";
 import { OnboardingService } from "../../services/onboarding.service";
+import { LogEventService } from "../../services/log-event.service";
+import { AnalyticsEvents } from "../../services/analytics-events";
 
 @Component({
   selector: "app-signup-success",
@@ -39,7 +41,8 @@ export class SignupSuccessPage implements OnInit {
   constructor(
     private router: Router,
     private route: ActivatedRoute,
-    private onboardingService: OnboardingService
+    private onboardingService: OnboardingService,
+    private logEventService: LogEventService
   ) {}
 
   ngOnInit() {
@@ -93,6 +96,9 @@ export class SignupSuccessPage implements OnInit {
   }
 
   continueToTopic() {
+    this.logEventService.logNewEvent(
+      this.isAdults ? AnalyticsEvents.ADULT_CONTINUE_SCREEN4 : AnalyticsEvents.TEEN_CONTINUE_SCREEN4
+    );
     const program = SharedService.getprogramName();
     // Picking a topic needs a real session (the API rejects guests), so fall back to the
     // login page if the automatic login after verification did not complete
