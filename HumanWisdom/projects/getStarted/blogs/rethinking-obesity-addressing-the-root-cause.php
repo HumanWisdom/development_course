@@ -46,7 +46,7 @@
 
             <div class="row mt20px rmb80px">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*tgIQRsmGnAlDOWF6e6xc-Q.png" class="img-responsive" alt="Rethinking obesity: addressing the root cause">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/105.webp" class="img-responsive" alt="Mental health crisis in the hospitality industry">
               </div>
             </div>
 
@@ -98,6 +98,7 @@
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/MgsYk1SZh-w" title="Introduction to the HappierMe app" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
                 </div> -->
+                
                  <iframe id="youtubeIntro" loading="lazy" title="youtubeIntro"
             src="https://www.youtube.com/embed/MgsYk1SZh-w"
             class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
