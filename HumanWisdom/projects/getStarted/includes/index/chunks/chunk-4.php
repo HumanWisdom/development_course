@@ -78,14 +78,14 @@
       <!-- ===== FAQ ===== -->
       <!-- Desktop FAQ -->
       <div class="div-54 display_m_none index-lazy-section">
-        <div class="text-wrapper-21">Frequently asked questions</div>
+        <h2 class="text-wrapper-21">Frequently asked questions</h2>
         <div class="div-55">
           <div class="div-56">
-            <div class="about-happierme faq-tab faq-tab-active" onclick="switchFaq(this,'about_happierme')">ABOUT HAPPIERME</div>
-            <div class="text-wrapper-45 faq-tab" onclick="switchFaq(this,'how_can_the_app_help')">HOW CAN THE APP HELP?</div>
-            <div class="text-wrapper-45 faq-tab" onclick="switchFaq(this,'app_features')">APP FEATURES</div>
-            <div class="text-wrapper-45 faq-tab" onclick="switchFaq(this,'teenage_program')">TEENAGE PROGRAM</div>
-            <div class="text-wrapper-45 faq-tab" onclick="switchFaq(this,'support')">SUPPORT</div>
+            <h2 class="about-happierme faq-tab faq-tab-active" onclick="switchFaq(this,'about_happierme')">ABOUT HAPPIERME</h2>
+            <h2 class="text-wrapper-45 faq-tab" onclick="switchFaq(this,'how_can_the_app_help')">HOW CAN THE APP HELP?</h2>
+            <h2 class="text-wrapper-45 faq-tab" onclick="switchFaq(this,'app_features')">APP FEATURES</h2>
+            <h2 class="text-wrapper-45 faq-tab" onclick="switchFaq(this,'teenage_program')">TEENAGE PROGRAM</h2>
+            <h2 class="text-wrapper-45 faq-tab" onclick="switchFaq(this,'support')">SUPPORT</h2>
           </div>
             <div class="div-57">
             <!-- About -->
@@ -93,7 +93,7 @@
               <div class="div-58">
                 <div class="div-59">
                   <div class="div-60 faq-open">
-                    <div class="text-wrapper-46">What is HappierMe?</div>
+                    <h3 class="text-wrapper-46">What is HappierMe?</h3>
                     <span class="faq-toggle"><img class="faq-toggle-icon" src="https://d1tenzemoxuh75.cloudfront.net/website/faq-open.svg" alt="" /></span>
                   </div>
                   <p class="faq-body" style="display:block;">HappierMe is an app you can use on your desktop and phone. It can be downloaded from the Android or App store. Many users think it has been life changing. It is your guide to lead a happier and more successful life.</p>
@@ -165,7 +165,7 @@
               <div class="div-58">
                 <div class="div-59">
                   <div class="div-60">
-                    <div class="text-wrapper-46">I want to know more about your live events</div>
+                    <h3 class="text-wrapper-46">I want to know more about your live events</h3>
                     <span class="faq-toggle"><img class="faq-toggle-icon" src="https://d1tenzemoxuh75.cloudfront.net/website/faqclosed.svg" alt="" /></span>
                   </div>
                   <p class="faq-body">We host a live event every two weeks on different subjects and explore how self-awareness can help with that. There is usually an invited guest and an opportunity to contribute and ask questions. You can access our library of past events through the Events section.</p>
@@ -201,7 +201,7 @@
               <div class="div-58">
                 <div class="div-59">
                   <div class="div-60">
-                    <div class="text-wrapper-46">I want to know more about your teenage program</div>
+                    <h3 class="text-wrapper-46">I want to know more about your teenage program</h3>
                     <span class="faq-toggle"><img class="faq-toggle-icon" src="https://d1tenzemoxuh75.cloudfront.net/website/faqclosed.svg" alt="" /></span>
                   </div>
                   <p class="faq-body">Teenagers are under so much pressure and need support to manage their mental health, make sense of their emotions, and develop the soft skills to succeed in life. We have a completely separate app designed for teenagers which can be accessed through the main menu in the app.</p>
@@ -213,7 +213,7 @@
               <div class="div-58">
                 <div class="div-59">
                   <div class="div-60">
-                    <div class="text-wrapper-46">How can I contact the support team?</div>
+                    <h3 class="text-wrapper-46">How can I contact the support team?</h3>
                     <span class="faq-toggle"><img class="faq-toggle-icon" src="https://d1tenzemoxuh75.cloudfront.net/website/faqclosed.svg" alt="" /></span>
                   </div>
                   <p class="faq-body">Please email us: support@happierme.app</p>
@@ -243,7 +243,7 @@
       <!-- Mobile FAQ -->
       <div class="row center_flex prelative display_df_none index-lazy-section" style="margin-bottom: 40px;">
         <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0">
-          <div class="text-wrapper-21" style="margin-bottom: 20px;">Frequently asked questions</div>
+          <h2 class="text-wrapper-21" style="margin-bottom: 20px;">Frequently asked questions</h2>
           <div class="tab-content tc_faqs mobile">
             <div id="about_happierme_mobile" class="tab-pane fade in active">
               <h5 class="mt0px mb20px fs_15px fw_600 lh_150p fc_D7586B tt_uppercase mobile">About HappierMe</h5>
@@ -255,7 +255,7 @@
                     </h4>
                   </div>
                   <div id="cm11" class="panel-collapse collapse in">
-                    <div class="panel-body">HappierMe is an app that you can use on your desktop, and on your phone. It can be downloaded onto your phone from the Android or App store. Many users think it has been life changing for them. It is your guide to lead a happier and more successful life.</div>
+                    <h3 class="panel-body">HappierMe is an app that you can use on your desktop, and on your phone. It can be downloaded onto your phone from the Android or App store. Many users think it has been life changing for them. It is your guide to lead a happier and more successful life.</h3>
                   </div>
                 </div>
                 <div class="row"><div class="col-12"><hr class="hr_style_web_01"></div></div>
@@ -266,7 +266,7 @@
                     </h4>
                   </div>
                   <div id="cm12" class="panel-collapse collapse">
-                    <div class="panel-body">From the desktop or in the app you will have an option of starting a free trial. You can choose whether to have a one week or 2 week free trial. You can cancel anytime during the free trial.</div>
+                    <h3 class="panel-body">From the desktop or in the app you will have an option of starting a free trial. You can choose whether to have a one week or 2 week free trial. You can cancel anytime during the free trial.</h3>
                   </div>
                 </div>
                 <div class="row"><div class="col-12"><hr class="hr_style_web_01"></div></div>
@@ -277,7 +277,7 @@
                     </h4>
                   </div>
                   <div id="cm13" class="panel-collapse collapse">
-                    <div class="panel-body">On the app there is an Introduction section. Begin here. It has videos and audios which help you understand what the app does, and how to make the most of it.</div>
+                    <h3 class="panel-body">On the app there is an Introduction section. Begin here. It has videos and audios which help you understand what the app does, and how to make the most of it.</h3>
                   </div>
                 </div>
                 <div class="row"><div class="col-12"><hr class="hr_style_web_01"></div></div>
@@ -288,7 +288,7 @@
                     </h4>
                   </div>
                   <div id="cm14" class="panel-collapse collapse">
-                    <div class="panel-body">It is up to you but 10 minutes/day will be enough to begin feeling the benefits. You could just do the 'My daily practice' every day.</div>
+                    <h3 class="panel-body">It is up to you but 10 minutes/day will be enough to begin feeling the benefits. You could just do the 'My daily practice' every day.</h3>
                   </div>
                 </div>
               </div>
@@ -303,7 +303,7 @@
                     </h4>
                   </div>
                   <div id="cm21" class="panel-collapse collapse">
-                    <div class="panel-body">Self-awareness is a simple way of noticing what you are thinking and feeling, in your mind and in your body. These thoughts and feelings decide our behaviour. By noticing them we can be curious, learn more about them and explore where they come from.</div>
+                    <h3 class="panel-body">Self-awareness is a simple way of noticing what you are thinking and feeling, in your mind and in your body. These thoughts and feelings decide our behaviour. By noticing them we can be curious, learn more about them and explore where they come from.</h3>
                   </div>
                 </div>
                 <div class="row"><div class="col-12"><hr class="hr_style_web_01"></div></div>
@@ -314,7 +314,7 @@
                     </h4>
                   </div>
                   <div id="cm22" class="panel-collapse collapse">
-                    <div class="panel-body">Our mind is reactive and we are usually not aware of, or in control of our reactions. These reactions often create the mental health problems we experience. By understanding our thoughts, feelings and emotions better, we can better manage our reactions, and so manage our own mental health.</div>
+                    <h3 class="panel-body">Our mind is reactive and we are usually not aware of, or in control of our reactions. These reactions often create the mental health problems we experience. By understanding our thoughts, feelings and emotions better, we can better manage our reactions, and so manage our own mental health.</h3>
                   </div>
                 </div>
                 <div class="row"><div class="col-12"><hr class="hr_style_web_01"></div></div>
@@ -325,7 +325,7 @@
                     </h4>
                   </div>
                   <div id="cm23" class="panel-collapse collapse">
-                    <div class="panel-body">By understanding ourselves, our reactions and our own emotional needs we can understand others better, and this can help us to reduce conflict in our relationships. By learning to communicate with care we can have relationships with depth and meaning.</div>
+                    <h3 class="panel-body">By understanding ourselves, our reactions and our own emotional needs we can understand others better, and this can help us to reduce conflict in our relationships. By learning to communicate with care we can have relationships with depth and meaning.</h3>
                   </div>
                 </div>
                 <div class="row"><div class="col-12"><hr class="hr_style_web_01"></div></div>
@@ -336,7 +336,7 @@
                     </h4>
                   </div>
                   <div id="cm25" class="panel-collapse collapse">
-                    <div class="panel-body">Studies suggest that our soft skills play a much greater role in our long term success than academic achievement. They include emotional intelligence, communication, leadership, empathy, resilience and integrity. All of these are enhanced by self-awareness and the app has a dedicated Work and Leadership section to explore.</div>
+                    <h3 class="panel-body">Studies suggest that our soft skills play a much greater role in our long term success than academic achievement. They include emotional intelligence, communication, leadership, empathy, resilience and integrity. All of these are enhanced by self-awareness and the app has a dedicated Work and Leadership section to explore.</h3>
                   </div>
                 </div>
               </div>
@@ -351,7 +351,7 @@
                     </h4>
                   </div>
                   <div id="cm31" class="panel-collapse collapse">
-                    <div class="panel-body">We host a live event every two weeks on different subjects and explore how self-awareness can help with that. There is usually an invited guest and an opportunity to contribute and ask questions. You can access our library of past events through the Events section.</div>
+                    <h3 class="panel-body">We host a live event every two weeks on different subjects and explore how self-awareness can help with that. There is usually an invited guest and an opportunity to contribute and ask questions. You can access our library of past events through the Events section.</h3>
                   </div>
                 </div>
                 <div class="row"><div class="col-12"><hr class="hr_style_web_01"></div></div>
@@ -362,7 +362,7 @@
                     </h4>
                   </div>
                   <div id="cm33" class="panel-collapse collapse">
-                    <div class="panel-body">We have trained coaches that can be accessed through the app. They are familiar with the app and can offer 1-2-1 coaching for an extra fee. You can ask a coach a question as part of your subscription through the Forum, and this can be done anonymously.</div>
+                    <h3 class="panel-body">We have trained coaches that can be accessed through the app. They are familiar with the app and can offer 1-2-1 coaching for an extra fee. You can ask a coach a question as part of your subscription through the Forum, and this can be done anonymously.</h3>
                   </div>
                 </div>
                 <div class="row"><div class="col-12"><hr class="hr_style_web_01"></div></div>
@@ -373,7 +373,7 @@
                     </h4>
                   </div>
                   <div id="cm34" class="panel-collapse collapse">
-                    <div class="panel-body">The app has a community forum for you to make new friends and share your thoughts. There is also a feature where you can ask one of our trained coaches a question anonymously.</div>
+                    <h3 class="panel-body">The app has a community forum for you to make new friends and share your thoughts. There is also a feature where you can ask one of our trained coaches a question anonymously.</h3>
                   </div>
                 </div>
               </div>
@@ -388,7 +388,7 @@
                     </h4>
                   </div>
                   <div id="cm41" class="panel-collapse collapse">
-                    <div class="panel-body">Teenagers are under so much pressure and need support to manage their mental health, make sense of their emotions, and develop the soft skills to succeed in life. We have a completely separate app designed for teenagers which can be accessed through the main menu in the app.</div>
+                    <h3 class="panel-body">Teenagers are under so much pressure and need support to manage their mental health, make sense of their emotions, and develop the soft skills to succeed in life. We have a completely separate app designed for teenagers which can be accessed through the main menu in the app.</h3>
                   </div>
                 </div>
               </div>
@@ -403,7 +403,7 @@
                     </h4>
                   </div>
                   <div id="cm51" class="panel-collapse collapse in">
-                    <div class="panel-body">Please email us: support@happierme.app</div>
+                    <h3 class="panel-body">Please email us: support@happierme.app</h3>
                   </div>
                 </div>
                 <div class="row"><div class="col-12"><hr class="hr_style_web_01"></div></div>
@@ -414,7 +414,7 @@
                     </h4>
                   </div>
                   <div id="cm52" class="panel-collapse collapse">
-                    <div class="panel-body">Click on My subscriptions in your profile and you can cancel your subscription from there. It will run till your next renewal date.</div>
+                    <h3 class="panel-body">Click on My subscriptions in your profile and you can cancel your subscription from there. It will run till your next renewal date.</h3>
                   </div>
                 </div>
                 <div class="row"><div class="col-12"><hr class="hr_style_web_01"></div></div>
@@ -425,7 +425,7 @@
                     </h4>
                   </div>
                   <div id="cm53" class="panel-collapse collapse">
-                    <div class="panel-body">In the hamburger menu of the app (top right in the app) there is a Refer a friend button. You can also buy a subscription for someone else.</div>
+                    <h3 class="panel-body">In the hamburger menu of the app (top right in the app) there is a Refer a friend button. You can also buy a subscription for someone else.</h3>
                   </div>
                 </div>
               </div>
