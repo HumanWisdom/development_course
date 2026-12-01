@@ -7,8 +7,8 @@ import { Component } from '@angular/core';
 })
 export class WebFooterComponent {
 
+  currentYear = new Date().getFullYear();
+
   constructor() { }
-
-
 
 }

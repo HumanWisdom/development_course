@@ -1,5 +1,6 @@
 import { Component, OnInit,OnDestroy, ChangeDetectorRef, ElementRef, ViewChild } from '@angular/core';
 import { Router } from '@angular/router';
+import { Meta } from '@angular/platform-browser';
 import {Location } from '@angular/common'
 import {OnboardingService} from '../../../../../shared/services/onboarding.service'
 
@@ -50,7 +51,7 @@ export class AddToCartPage implements OnInit, OnDestroy {
   cartitemList = [];
   
 
-  constructor(private router: Router,private service:OnboardingService, private location:Location, private cd: ChangeDetectorRef) {
+  constructor(private router: Router,private service:OnboardingService, private location:Location, private cd: ChangeDetectorRef, private meta: Meta) {
     if(localStorage.getItem('subscribepage') === 'T') {
       this.router.navigate(['/adults/onboarding/login'],{replaceUrl:true,skipLocationChange:true})
     }
@@ -63,6 +64,7 @@ export class AddToCartPage implements OnInit, OnDestroy {
    }
 
   ngOnInit() {
+    this.meta.updateTag({ name: 'robots', content: 'noindex, follow' });
     if(localStorage.getItem('giftwisdom') === 'F')   {
       this.enableGift = true;
     } 
