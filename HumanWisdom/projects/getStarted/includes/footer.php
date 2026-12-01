@@ -1,4 +1,4 @@
-
+﻿
 <style>
   @media screen and (min-width: 1600px) {
       .fixed_w {
@@ -439,7 +439,7 @@
   <div class="row center_flex mt30px display_df_none">
     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  tcenter">
       <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
-        Copyright © 2024 HappierMe. All rights reserved
+        Copyright © <?php echo date('Y'); ?> HappierMe. All rights reserved
       </h4>
     </div>
   </div>
@@ -448,7 +448,7 @@
   <div class="row center_flex mt70px display_m_none">
     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  tcenter">
       <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff  opacity-50">
-        Copyright © 2024 HappierMe. All rights reserved
+        Copyright © <?php echo date('Y'); ?> HappierMe. All rights reserved
       </h4>
     </div>
   </div>
