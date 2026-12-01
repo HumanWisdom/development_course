@@ -111,11 +111,16 @@
                   <span class="blog_highlight_black">The key to healing is to understand the hurt each person feels</span>. Sometimes we can heal our own hurt through a journey of forgiveness and by connecting with our own wisdom. We may realise that the real reason for our hurt lay in us — in our unmet expectations for example. The other way is to try and heal the other persons hurt. We can do this by listening deeply to their story without interrupting or being defensive, making a real effort to understand things from their perspective. Then we can say sorry. This is not about accepting blame, or blaming others, but stepping away from that field of blame, and realising it does not serve the healing process.
                 </h4>
 
-                <div class="row mt20px rmb80px">
+                <!-- <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/mz91oY29obg" title="How to Use Wisdom to Enhance Your Relationships and Achieve Success" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
-                </div>
+                </div> -->
+                <iframe id="youtubeIntro" loading="lazy" title="youtubeIntro"
+            src="https://www.youtube.com/embed/mz91oY29obg"
+            class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
+            onclick="return logevent('click_play_video_home', 'index.php')"></iframe>
+
 
                 <h4 class="mtb0px blog_desc">
                   <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/three-steps-enquiry/s37000" target="_blank">To heal ourselves, there is a simple 3-step process of enquiry we can all follow.</a> The first step is to be aware of what we are feeling, for example we may be feeling hurt, or envious. The second step is to take ownership of how we are feeling and accept that the feeling comes from within us, without blaming ourselves or others. This is not easy. The last step is to ask a simple question — <span class="blog_highlight_black">What is going on in our mind to make us feel this way?</span> Doing the work of looking and learning about ourselves translates what we may have read, for example in this article, into a living reality in ourselves. This is like <span class="blog_highlight_black">switching a light on in our own mind</span>, and with this understanding we can see that deep down we are all the same human being — others also act from their conditioning, self-interest, and feeling of being hurt — as we do. Their mind is also comparing, and they are not aware of it. They have expectations they are not aware of which they expect others to meet — just as we do. This understanding brings compassion because we see others are not aware of what is going on in the deeper layers of their own thinking, and that leads to compassion. With compassion we can forgive ourselves and others, and this can heal the most intractable problems in relationships. This wisdom can prevent these problems from occurring in the first place. This leads to peace.
@@ -142,7 +147,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/newsletter-signup">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">

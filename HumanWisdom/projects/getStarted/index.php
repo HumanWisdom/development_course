@@ -99,8 +99,9 @@ if (!headers_sent()) {
                 <span class="meetolly-rating-label"><strong>4.8</strong> App store rating</span>
               </p>
               <div class="meetolly-text">
-                <h1 class="meetolly-title">Understand yourself and feel happier.</h1>
-                <p class="meetolly-subtitle">Discover why you think and feel the way you do.<br class="meetolly-subtitle-br"> Feel less stressed, build better relationships, and thrive at work and in life.</p>
+                <p style="color: white; font: size 18px;margin-bottom: 0px;"> YOUR COMPANION FOR</p>
+                <h1 class="meetolly-title">Mental wellbeing and happier relationships</h1>
+                <p class="meetolly-subtitle">HappierMe helps you discover why you think, feel and react the way you do. Learn to prevent problems and address their root cause for lasting change.</p>
               </div>
             </div>
             <div class="meetolly-cta">

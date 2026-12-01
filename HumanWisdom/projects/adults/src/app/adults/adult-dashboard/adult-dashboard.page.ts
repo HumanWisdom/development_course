@@ -6,6 +6,7 @@ import { Router,ActivatedRoute } from '@angular/router';
 // import { FacebookLoginProvider, GoogleLoginProvider, SocialAuthService } from 'angularx-social-login';
 import { AdultsService } from '../adults.service';
 import { LogEventService } from '../../../../../shared/services/log-event.service';
+import { AnalyticsEvents } from '../../../../../shared/services/analytics-events';
 import { OnboardingService } from '../../../../../shared/services/onboarding.service';
 import { SharedService } from '../../../../../shared/services/shared.service';
 import { Constant } from '../../../../../shared/services/constant';
@@ -388,6 +389,7 @@ getAlertcloseEvent($event) {
     this.meta.updateTag({ property: 'title', content: 'HappierMe App: Personal Growth & Self-Help' })
     this.meta.updateTag({ property: 'description', content: 'Discover the ultimate tool for personal growth and self-help with the HappierMe app. Get daily inspiration, mindfulness practices, and effective techniques for managing anger and stress, building better relationships, improving self-esteem, overcoming addiction, thriving at work and in leadership, managing money and love, living with peace, dealing with death, handling criticism, navigating success and failure, making better decisions, and shaping opinions and beliefs.' })
     this.meta.updateTag({ property: 'keywords', content: 'human wisdom, app, personal growth, self-help, daily inspiration, mindfulness practices, anger management, stress management, relationships, self-esteem, addiction, work, workplace, leadership, money, love, food and health, living with peace, dealing with death, criticism, success and failure, decision making, opinions and beliefs' })
+    this.meta.updateTag({ name: 'robots', content: 'noindex, follow' })
 
 
     this.dash = this.router.url.includes('adult-dashboard');
@@ -4205,6 +4207,7 @@ getAlertcloseEvent($event) {
   }
 
   SubscribeToPremium() {
+    this.logeventservice.logNewEvent(AnalyticsEvents.ADULT_HOME_SUBSCRIBE_NOW);
     this.router.navigate(['/subscription/start-your-free-trial']);
   }
 

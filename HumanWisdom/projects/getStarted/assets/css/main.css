@@ -51,7 +51,7 @@ a {
 }
 
 body:not(.page-work):not(.page-education):not(.page-teenagers):not(.page-healthcare):not(.page-newsletter) p:hover {
-  color: green;
+  /* color: green; */
   text-decoration: underline;
 }
 
@@ -3421,6 +3421,10 @@ body.page-newsletter .newsletter-subtitle:hover {
 
 .dfooter_links a h4 {
   margin-bottom: 10px;
+}
+.dfooter_links a p{
+    margin-bottom: 10px;
+
 }
 
 .dfooter_links a:last-child h4 {

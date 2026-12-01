@@ -3,6 +3,7 @@ import { AbstractControl, NgForm, UntypedFormBuilder, Validators } from "@angula
 import { ActivatedRoute, Router, RouterModule } from "@angular/router";
 import { PlatformModule } from '@angular/cdk/platform';
 import { LogEventService } from "../../services/log-event.service";
+import { AnalyticsEvents } from "../../services/analytics-events";
 import { OnboardingService } from "../..//services/onboarding.service";
 import { SharedService } from "../../services/shared.service";
 import { environment } from "../../../environments/environment";
@@ -1738,6 +1739,7 @@ export class LoginSignupPage implements OnInit, AfterViewInit, OnDestroy {
   }
 
   getsignuptab() {
+    this.logeventservice.logNewEvent(this.isAdults ? AnalyticsEvents.ADULT_HEADER_SIGNUP_SCREEN3_1 : AnalyticsEvents.TEEN_HEADER_SIGNUP_SCREEN3_1);
     this.isSignUp = true;
     this.showAlert = false;
     this.passwordhide = true;
@@ -1873,6 +1875,7 @@ export class LoginSignupPage implements OnInit, AfterViewInit, OnDestroy {
   }
 
   getLoginTab() {
+    this.logeventservice.logNewEvent(this.isAdults ? AnalyticsEvents.ADULT_LOGIN_SCREEN2 : AnalyticsEvents.TEEN_LOGIN_SCREEN2);
     this.logeventservice.logEvent('view_login');
     this.isSignUp = false;
     this.passwordhide = true;
