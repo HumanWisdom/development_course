@@ -63,7 +63,7 @@
                 <h2 class="popuptitle">
                   Overcome stress and anxiety
                 </h2>
-                <h6 class="para">Learn to address the root cause, and not just the symptoms.</h5>
+                 <p class="para">Learn to address the root cause, and not just the symptoms.  </p>
               </div>
             </div>
           </div>
@@ -81,7 +81,7 @@
                         <h3 style="margin-top:0px;" class="fs_18px fw_600 f_15px  fc_000000">
                           Guided programs
                         </h3>
-                        <h6 class="review">Covering Stress, Anxiety, Depression and Bereavement </h6>
+                         <p class="review">Covering Stress, Anxiety, Depression and Bereavement   </p>
                       </div>
                     </div>
                   </div>
@@ -95,7 +95,7 @@
                         <h3 style="margin-top:0px;" class="fs_18px fw_600 f_15px  fc_000000">
                           Hundreds of podcasts
                         </h3>
-                        <h6 class="review">Insightful conversations on mental wellbeing </h5>
+                         <p class="review">Insightful conversations on mental wellbeing </p>
                       </div>
                     </div>
                   </div>
@@ -109,7 +109,7 @@
                         <h3 style="margin-top:0px;" class="  fs_18px fw_600 f_15px  fc_000000">
                           Feel better now
                         </h3>
-                        <h6 class="review">Breathing and tapping exercises for quick relief </h5>
+                         <p class="review">Breathing and tapping exercises for quick relief   </p>
                       </div>
                     </div>
                   </div>
@@ -130,7 +130,7 @@
                         <h3 style="margin-top:0px;" class=" fs_18px fw_600 f_15px  fc_000000">
                           Short videos
                         </h3>
-                        <h6 class="review">Wellbeing tips from trained coaches </h5>
+                         <p class="review">Wellbeing tips from trained coaches   </p>
                       </div>
                     </div>
                   </div>
@@ -142,7 +142,7 @@
                       </div>
                       <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0 pr20px mb10px">
                         <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000 f_15px "> Guided journaling</h3>
-                        <h6 class="review">Your private journal with questions for personal growth </h5>
+                         <p class="review">Your private journal with questions for personal growth   </p>
                       </div>
                     </div>
                   </div>
@@ -154,7 +154,7 @@
                       </div>
                       <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0 pr20px mb10px">
                         <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000 f_15px ">Community forum</h3>
-                        <h6 class="review">Find support, share your thoughts and make friends </h5>
+                         <p class="review">Find support, share your thoughts and make friends   </p>
                       </div>
                     </div>
                   </div>
@@ -208,7 +208,7 @@
                 <h2 class="popuptitle">
                   Build deeper relationships
                 </h2>
-                <h6 class="para">Learn to avoid and overcome relationship problems and build deeper connections.</h5>
+                 <p class="para">Learn to avoid and overcome relationship problems and build deeper connections.  </p>
               </div>
             </div>
           </div>
@@ -226,7 +226,7 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Guided programs
                       </h3>
-                      <h6 class="review">Covering Relationships, Emotional needs, Communication, Kindness and Love </h6>
+                       <p class="review">Covering Relationships, Emotional needs, Communication, Kindness and Love   </p>
                     </div>
                   </div>
                 </div>
@@ -241,8 +241,8 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Hundreds of podcasts
                       </h3>
-                      <h6 class="review">Conversations on healing strained relationships, building deeper connections and
-                        finding love </h5>
+                       <p class="review">Conversations on healing strained relationships, building deeper connections and
+                        finding love   </p>
                     </div>
                   </div>
                 </div>
@@ -257,9 +257,9 @@
                       <h3 style="margin-top:0px;" class="  fs_18px fw_600  fc_000000">
                         Blog
                       </h3>
-                      <h6 class="review">
+                       <p class="review">
                         In-depth articles on building your relationship skills
-                        </h5>
+                          </p>
                     </div>
                   </div>
                 </div>
@@ -279,7 +279,7 @@
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">
                         Short videos
                       </h3>
-                      <h6 class="review">Relationship tips from trained coaches </h5>
+                       <p class="review">Relationship tips from trained coaches   </p>
                     </div>
                   </div>
                 </div>
@@ -292,7 +292,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000"> Guided journaling</h3>
-                      <h6 class="review">Your private journal with questions for personal growth </h5>
+                       <p class="review">Your private journal with questions for personal growth   </p>
                     </div>
                   </div>
                 </div>
@@ -305,7 +305,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">Community forum</h3>
-                      <h6 class="review">Find support, share your thoughts and make friends </h5>
+                       <p class="review">Find support, share your thoughts and make friends   </p>
                     </div>
                   </div>
                 </div>
@@ -357,7 +357,7 @@
                 <h2 class="popuptitle">
                   Build a meditation practice
                 </h2>
-                <h6 class="para">Learn how to get started and reap the benefits of meditation.</h5>
+                 <p class="para">Learn how to get started and reap the benefits of meditation.  </p>
               </div>
             </div>
           </div>
@@ -374,7 +374,7 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Guided programs
                       </h3>
-                      <h6 class="review">Covering Meditation, Breathing exercises, and Inner boredom </h6>
+                       <p class="review">Covering Meditation, Breathing exercises, and Inner boredom   </p>
                     </div>
                   </div>
                 </div>
@@ -388,7 +388,7 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Nature meditations
                       </h3>
-                      <h6 class="review">Explore a fresh way of connecting with nature </h5>
+                       <p class="review">Explore a fresh way of connecting with nature   </p>
                     </div>
                   </div>
                 </div>
@@ -402,9 +402,9 @@
                       <h3 style="margin-top:0px;" class="  fs_18px fw_600  fc_000000">
                         Audio meditations
                       </h3>
-                      <h6 class="review">
+                       <p class="review">
                         A library of audio meditations and soundscapes
-                        </h5>
+                          </p>
                     </div>
                   </div>
                 </div>
@@ -457,7 +457,7 @@
                 <h2 class="popuptitle">
                   Build soft skills for work success
                 </h2>
-                <h6 class="para">Learn to be a better leader and succeed at work.</h5>
+                 <p class="para">Learn to be a better leader and succeed at work.  </p>
               </div>
             </div>
           </div>
@@ -475,8 +475,8 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Guided programs
                       </h3>
-                      <h6 class="review">Covering Work, Leadership, Critical thinking, Decision making, Communication,
-                        Success and failure, and Bullying </h6>
+                       <p class="review">Covering Work, Leadership, Critical thinking, Decision making, Communication,
+                        Success and failure, and Bullying   </p>
                     </div>
                   </div>
                 </div>
@@ -491,8 +491,8 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Hundreds of podcasts
                       </h3>
-                      <h6 class="review">Conversations on leadership, dealing with work pressures, decision making, finding
-                        your purpose and bullying </h5>
+                       <p class="review">Conversations on leadership, dealing with work pressures, decision making, finding
+                        your purpose and bullying   </p>
                     </div>
                   </div>
                 </div>
@@ -505,7 +505,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000"> Guided journaling</h3>
-                      <h6 class="review">your private journal for reflection and personal growth </h5>
+                       <p class="review">your private journal for reflection and personal growth   </p>
                     </div>
                   </div>
                 </div>
@@ -524,7 +524,7 @@
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">
                         Blog
                       </h3>
-                      <h6 class="review">In-depth articles on being happier at work and developing your people skills </h5>
+                       <p class="review">In-depth articles on being happier at work and developing your people skills   </p>
                     </div>
                   </div>
                 </div>
@@ -537,7 +537,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000"> Coaching</h3>
-                      <h6 class="review">Trained coaches for personalised support </h5>
+                       <p class="review">Trained coaches for personalised support   </p>
                     </div>
                   </div>
                 </div>
@@ -550,7 +550,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">Self-awareness</h3>
-                      <h6 class="review">Exercises to develop your self-awareness and emotional intelligence </h5>
+                       <p class="review">Exercises to develop your self-awareness and emotional intelligence   </p>
                     </div>
                   </div>
                 </div>
@@ -602,7 +602,7 @@
                 <h2 class="popuptitle">
                   Break harmful habits
                 </h2>
-                <h6 class="para">Understand why harmful habits develop and how to break free from them</h5>
+                 <p class="para">Understand why harmful habits develop and how to break free from them  </p>
               </div>
             </div>
           </div>
@@ -619,7 +619,7 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Guided programs
                       </h3>
-                      <h6 class="review">Covering Addiction, Emotional pain, Pleasure, Boredom and Conditioning </h6>
+                       <p class="review">Covering Addiction, Emotional pain, Pleasure, Boredom and Conditioning   </p>
                     </div>
                   </div>
                 </div>
@@ -633,7 +633,7 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Hundreds of podcasts
                       </h3>
-                      <h6 class="review">Discussions on why addiction occurs and how to overcome it </h5>
+                       <p class="review">Discussions on why addiction occurs and how to overcome it   </p>
                     </div>
                   </div>
                 </div>
@@ -645,7 +645,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000"> Blog</h3>
-                      <h6 class="review">In-depth articles on understanding and overcoming harmful habits </h5>
+                       <p class="review">In-depth articles on understanding and overcoming harmful habits   </p>
                     </div>
                   </div>
                 </div>
@@ -664,7 +664,7 @@
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">
                         Breathing exercises
                       </h3>
-                      <h6 class="review">To regain control of your emotions</h5>
+                       <p class="review">To regain control of your emotions  </p>
                     </div>
                   </div>
                 </div>
@@ -676,7 +676,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000"> Coaching</h3>
-                      <h6 class="review">Speak to one of our trained coaches for extra support </h5>
+                       <p class="review">Speak to one of our trained coaches for extra support   </p>
                     </div>
                   </div>
                 </div>
@@ -688,7 +688,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">Community forum</h3>
-                      <h6 class="review">Find support, share your thoughts and make friends </h5>
+                       <p class="review">Find support, share your thoughts and make friends   </p>
                     </div>
                   </div>
                 </div>
@@ -740,7 +740,7 @@
                 <h2 class="popuptitle">
                   Manage your emotions
                 </h2>
-                <h6 class="para">Learn to understand and master your emotions.</h5>
+                 <p class="para">Learn to understand and master your emotions.  </p>
               </div>
             </div>
           </div>
@@ -757,7 +757,7 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Guided programs
                       </h3>
-                      <h6 class="review">Covering Anger, Fear, Desire, Loneliness and Envy </h6>
+                       <p class="review">Covering Anger, Fear, Desire, Loneliness and Envy   </p>
                     </div>
                   </div>
                 </div>
@@ -771,7 +771,7 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Hundreds of podcasts
                       </h3>
-                      <h6 class="review">Conversations on understanding and managing emotions </h5>
+                       <p class="review">Conversations on understanding and managing emotions   </p>
                     </div>
                   </div>
                 </div>
@@ -783,9 +783,9 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000"> Guided journaling</h3>
-                      <h6 class="review">
+                       <p class="review">
                         Understand your feelings and where they come from
-                        </h5>
+                          </p>
                     </div>
                   </div>
                 </div>
@@ -803,7 +803,7 @@
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">
                         Breathing exercises
                       </h3>
-                      <h6 class="review">To regain control of your emotions </h5>
+                       <p class="review">To regain control of your emotions   </p>
                     </div>
                   </div>
                 </div>
@@ -815,7 +815,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000"> Short videos</h3>
-                      <h6 class="review">Quick tips from trained coaches on regulating emotions </h5>
+                       <p class="review">Quick tips from trained coaches on regulating emotions   </p>
                     </div>
                   </div>
                 </div>
@@ -827,7 +827,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">Community forum</h3>
-                      <h6 class="review">Find support, share your thoughts and make friends </h5>
+                       <p class="review">Find support, share your thoughts and make friends   </p>
                     </div>
                   </div>
                 </div>
@@ -879,7 +879,7 @@
                 <h2 class="popuptitle">
                   Develop your self-awareness
                 </h2>
-                <h6 class="para">A life-changing skill for a happier and more successful life</h5>
+                 <p class="para">A life-changing skill for a happier and more successful life  </p>
               </div>
             </div>
           </div>
@@ -896,7 +896,7 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Guided programs
                       </h3>
-                      <h6 class="review">Covering Awareness, Insight, Inquiry, Seeing the world freshly </h6>
+                       <p class="review">Covering Awareness, Insight, Inquiry, Seeing the world freshly   </p>
                     </div>
                   </div>
                 </div>
@@ -910,7 +910,7 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Hundreds of podcasts
                       </h3>
-                      <h6 class="review">Discussions on how to learn about ourselves and how our minds work</h5>
+                       <p class="review">Discussions on how to learn about ourselves and how our minds work  </p>
                     </div>
                   </div>
                 </div>
@@ -922,7 +922,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000"> Blog</h3>
-                      <h6 class="review">In-depth articles on the benefits of self-awareness </h5>
+                       <p class="review">In-depth articles on the benefits of self-awareness   </p>
                     </div>
                   </div>
                 </div>
@@ -940,7 +940,7 @@
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">
                         Guided journaling
                       </h3>
-                      <h6 class="review">Exercises to learn about thoughts and feelings</h5>
+                       <p class="review">Exercises to learn about thoughts and feelings  </p>
                     </div>
                   </div>
                 </div>
@@ -952,7 +952,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000"> Guided meditations</h3>
-                      <h6 class="review">To feel calm, find clarity and be your best self</h5>
+                       <p class="review">To feel calm, find clarity and be your best self  </p>
                     </div>
                   </div>
                 </div>
@@ -964,7 +964,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">Short videos</h3>
-                      <h6 class="review">Helpful tips to discover who you are </h5>
+                       <p class="review">Helpful tips to discover who you are   </p>
                     </div>
                   </div>
                 </div>
@@ -1016,7 +1016,7 @@
                 <h2 class="popuptitle">
                   Supporting parents to flourish
                 </h2>
-                <h6 class="para">Learn how to look after yourself, and be the best parent you can be.</h5>
+                 <p class="para">Learn how to look after yourself, and be the best parent you can be.  </p>
               </div>
             </div>
           </div>
@@ -1033,7 +1033,7 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Guided programs
                       </h3>
-                      <h6 class="review">Covering Stress, Anxiety and Communication</h6>
+                       <p class="review">Covering Stress, Anxiety and Communication  </p>
                     </div>
                   </div>
                 </div>
@@ -1047,7 +1047,7 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Hundreds of podcasts
                       </h3>
-                      <h6 class="review">On dealing with overwhelm, talking to kids, mistakes to avoid and more </h5>
+                       <p class="review">On dealing with overwhelm, talking to kids, mistakes to avoid and more   </p>
                     </div>
                   </div>
                 </div>
@@ -1059,7 +1059,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000"> Blog</h3>
-                      <h6 class="review">In-depth articles on parenting </h5>
+                       <p class="review">In-depth articles on parenting   </p>
                     </div>
                   </div>
                 </div>
@@ -1077,7 +1077,7 @@
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">
                         Community forum
                       </h3>
-                      <h6 class="review">Find support, share your thoughts and make friends </h5>
+                       <p class="review">Find support, share your thoughts and make friends   </p>
                     </div>
                   </div>
                 </div>
@@ -1089,7 +1089,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000"> Breathing exercises</h3>
-                      <h6 class="review">To deal with stressful situations </h5>
+                       <p class="review">To deal with stressful situations   </p>
                     </div>
                   </div>
                 </div>
@@ -1101,7 +1101,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">Short videos</h3>
-                      <h6 class="review">Quick tips on parenting from trained coaches </h5>
+                       <p class="review">Quick tips on parenting from trained coaches   </p>
                     </div>
                   </div>
                 </div>
@@ -1153,7 +1153,7 @@
                 <h2 class="popuptitle">
                   A separate app, just for teenagers
                 </h2>
-                <h6 class="para">Supporting teenagers to be happier and succeed in life</h5>
+                 <p class="para">Supporting teenagers to be happier and succeed in life  </p>
               </div>
             </div>
           </div>
@@ -1170,8 +1170,8 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Guided programs
                       </h3>
-                      <h6 class="review">75+ in-depth programs on Mental health, Emotions, Relationships, and Success in
-                        school </h6>
+                       <p class="review">75+ in-depth programs on Mental health, Emotions, Relationships, and Success in
+                        school   </p>
                     </div>
                   </div>
                 </div>
@@ -1185,7 +1185,7 @@
                       <h3 style="margin-top:0px;" class="fs_18px fw_600  fc_000000">
                         Hundreds of podcasts
                       </h3>
-                      <h6 class="review">On dealing with common challenges teenagers face </h5>
+                       <p class="review">On dealing with common challenges teenagers face   </p>
                     </div>
                   </div>
                 </div>
@@ -1197,7 +1197,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000"> Feel better now</h3>
-                      <h6 class="review">Breathing and tapping exercises for quick relief </h5>
+                       <p class="review">Breathing and tapping exercises for quick relief   </p>
                     </div>
                   </div>
                 </div>
@@ -1215,7 +1215,7 @@
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">
                         Community forum
                       </h3>
-                      <h6 class="review">Find support, share your thoughts and make friends </h5>
+                       <p class="review">Find support, share your thoughts and make friends   </p>
                     </div>
                   </div>
                 </div>
@@ -1227,7 +1227,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000"> Teen talk</h3>
-                      <h6 class="review">Conversations with teens from around the world </h5>
+                       <p class="review">Conversations with teens from around the world   </p>
                     </div>
                   </div>
                 </div>
@@ -1239,7 +1239,7 @@
                     </div>
                     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0">
                       <h3 style="margin-top:0px;" class=" fs_18px fw_600  fc_000000">Short videos</h3>
-                      <h6 class="review">Quick tips from trained coaches to help teens flourish in life </h5>
+                       <p class="review">Quick tips from trained coaches to help teens flourish in life   </p>
                     </div>
                   </div>
                 </div>
