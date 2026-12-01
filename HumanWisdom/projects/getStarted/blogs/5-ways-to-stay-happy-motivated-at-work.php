@@ -85,11 +85,17 @@
                   It is essential to be open to critical feedback and invite others to offer it to you. Criticism that is good for your professional growth is necessary for you to move up your career ladder. Accept criticism with gratitude, learn from your mistakes, and move forward.
                 </h4>
 
-                <div class="row mt20px rmb80px">
+                <!-- <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/GYbpYnkGJ0U" title="Wisdom for a happier life" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
-                </div>
+                </div> -->
+
+                <iframe id="youtubeIntro" loading="lazy" title="youtubeIntro"
+            src="https://www.youtube.com/embed/GYbpYnkGJ0U"
+            class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
+            onclick="return logevent('click_play_video_home', 'index.php')"></iframe>
+
 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
                   3. Acknowledge your small wins
@@ -136,7 +142,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/newsletter-signup">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">

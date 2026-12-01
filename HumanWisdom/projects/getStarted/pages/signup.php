@@ -529,7 +529,7 @@
                             </div>
                             <div class="row mt30px">
                               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                                <h1 class="mtb0px fs_32px fw_600 lh_130p fc_834b66 ta_lc"> Sign up for our newsletter! </h1>
+                                <p class="mtb0px fs_32px fw_600 lh_130p fc_834b66 ta_lc"> Sign up for our newsletter! </p>
                               </div>
                             </div>
                           </div>

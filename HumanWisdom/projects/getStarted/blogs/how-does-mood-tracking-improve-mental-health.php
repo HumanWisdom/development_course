@@ -122,7 +122,7 @@
 
                 <div class="row mt20px rm80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <img src="https://miro.medium.com/v2/resize:fit:1264/format:webp/1*1NAX2R7kZeox0ma_CnNzPg.png" class="img-responsive" alt="The Benefits of Mood Tracking for Mental Health with HappierMe">
+                    <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/blogs/66_3.webp" class="img-responsive" alt="The Benefits of Mood Tracking for Mental Health with HappierMe">
                   </div>
                 </div>
 
