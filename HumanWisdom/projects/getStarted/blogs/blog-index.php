@@ -2918,7 +2918,7 @@ Work</button>
               <a class="BlogCard" href="5-ways-to-stay-happy-motivated-at-work.php">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/111.webp" class="img-responsive img_blogs" alt="Blog_img">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/28.webp" class="img-responsive img_blogs" alt="Blog_img">
                   </div>
                 </div>
 
@@ -3025,7 +3025,7 @@ Work</button>
               <a class="BlogCard" href="wisdom-comes-from-understanding-yourself-not-from-experience.php">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/114.webp" class="img-responsive img_blogs" alt="Blog_img">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/25.webp" class="img-responsive img_blogs" alt="Blog_img">
                   </div>
                 </div>
 
@@ -3061,7 +3061,7 @@ Work</button>
               <a class="BlogCard" href="wisdom-provides-a-path-to-peace-in-ourselves.php">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/115.webp" class="img-responsive img_blogs" alt="Blog_img">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/29.webp" class="img-responsive img_blogs" alt="Blog_img">
                   </div>
                 </div>
 
@@ -3076,7 +3076,7 @@ Work</button>
 
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
-                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">Wisdom provides a path to peace — in ourselves, in our relationships, and in the world.
+                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">Self-awareness provides a path to peace — in ourselves, in our relationships, and in the world.
 
 
 
