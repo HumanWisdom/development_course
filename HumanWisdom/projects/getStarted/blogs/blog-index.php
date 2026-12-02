@@ -2792,7 +2792,7 @@ Work</button>
 
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
-                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">5 ways to renew your spirit in 2024
+                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">5 ways to renew your spirit 
 
 
 
@@ -2827,7 +2827,8 @@ Work</button>
 
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
-                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">5 ways to renew your spirit in 2024
+                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">Healing a strained relationship
+
 
 
 
@@ -3039,7 +3040,8 @@ Work</button>
 
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
-                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">5 Ways to Stay Happy & Motivated at Work
+                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">Wisdom comes from Understanding Yourself, not from Experience
+
 
 
 
