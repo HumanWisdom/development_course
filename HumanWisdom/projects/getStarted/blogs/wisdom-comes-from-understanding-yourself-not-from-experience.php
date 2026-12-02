@@ -46,7 +46,7 @@
 
             <div class="row mt20px rmb80px">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/115.webp" class="img-responsive" alt="Wisdom comes from Understanding Yourself, not from Experience">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/114.webp" class="img-responsive" alt="Wisdom comes from Understanding Yourself, not from Experience">
               </div>
             </div>
 
@@ -83,7 +83,7 @@
             class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
             onclick="return logevent('click_play_video_home', 'index.php')"></iframe>
 
-                <h4 class="mtb0px blog_desc">
+                <h4 class="mtb20px blog_desc">
                   Consider this example. It is an amalgam of several true stories.
                 </h4>
 
