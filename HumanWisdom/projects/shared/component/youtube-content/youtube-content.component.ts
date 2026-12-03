@@ -1,4 +1,4 @@
-import { Component, OnInit, OnDestroy, Input, ElementRef, ViewChild, ChangeDetectorRef, NgZone, Optional } from '@angular/core';
+import { Component, OnInit, OnDestroy, Input, ElementRef, ViewChild, ChangeDetectorRef, NgZone } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { HttpClient } from '@angular/common/http';
@@ -6,7 +6,6 @@ import { Location } from '@angular/common';
 import { NavigationService } from '../../services/navigation.service';
 import { SharedService } from '../../services/shared.service';
 import { ProgramType } from '../../models/program-model';
-import { VideoSeoService } from '../../services/video-seo.service';
 
 @Component({
   selector: 'HumanWisdom-youtube-content',
@@ -80,8 +79,7 @@ export class YoutubeContentComponent implements OnInit, OnDestroy {
     private navigationService: NavigationService,
     private http: HttpClient,
     private cdr: ChangeDetectorRef,
-    private ngZone: NgZone,
-    @Optional() private videoSeo?: VideoSeoService
+    private ngZone: NgZone
   ) {
     this.linkcode = this.route.snapshot.paramMap.get('videolink');
     if (this.linkcode) {
@@ -212,27 +210,7 @@ export class YoutubeContentComponent implements OnInit, OnDestroy {
       this.isPlaying = false;
     }
 
-    this.applyYoutubeSeo();
     this.fetchYouTubeDetails();
-  }
-
-  private applyYoutubeSeo(): void {
-    if (!this.videoSeo || !this.linkcode) {
-      return;
-    }
-    const cleanId = this.linkcode.includes('=')
-      ? this.linkcode.split('=')[0]
-      : (this.linkcode.includes('%3D') ? this.linkcode.split('%3D')[0] : this.linkcode);
-    const thumbnail = this.videoSeo.resolveRasterPoster(
-      '',
-      this.getThumbnailUrl() || `https://i.ytimg.com/vi/${cleanId}/hqdefault.jpg`
-    );
-    this.videoSeo.setVideoMetadata({
-      title: this.ytVideoTitle || this.title || this.headerTitle || 'HappierMe Video',
-      thumbnailUrl: thumbnail,
-      contentUrl: `https://www.youtube.com/watch?v=${cleanId}`,
-      embedUrl: `https://www.youtube.com/embed/${cleanId}`,
-    });
   }
 
   fetchYouTubeDetails() {
@@ -249,7 +227,6 @@ export class YoutubeContentComponent implements OnInit, OnDestroy {
           this.ngZone.run(() => {
             this.ytVideoTitle = data.title;
             if (data.author_name) this.ytAuthorName = data.author_name;
-            this.applyYoutubeSeo();
             this.cdr.detectChanges();
           });
         }
@@ -329,7 +306,6 @@ export class YoutubeContentComponent implements OnInit, OnDestroy {
     document.removeEventListener('MSFullscreenChange', this.onFullscreenChange);
     window.removeEventListener('message', this.onMessage);
     this.stopProgressPolling();
-    this.videoSeo?.clearVideoSchema();
   }
 
   // ── Progress polling (every 400ms) ───────────────────────────────────

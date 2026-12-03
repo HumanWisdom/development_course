@@ -69,7 +69,6 @@
                         </div>
                         <video *ngIf="currentIndex === i" autoplay disablePictureInPicture draggable="false" class="cvideo"
                           playsinline webkit-playsinline
-                          [attr.poster]="videoPosterUrl"
                           [style.opacity]="videoReady ? '1' : '0'"
                           [style.transition]="'opacity 0.3s ease'"
                           [ngClass]="[
@@ -137,8 +136,7 @@
                         </svg>
                         <span>Tap for sound</span>
                       </div>
-                      <video autoplay disablePictureInPicture class="cvideo" playsinline webkit-playsinline
-                        [attr.poster]="videoPosterUrl" [ngClass]="[
+                      <video autoplay disablePictureInPicture class="cvideo" playsinline webkit-playsinline [ngClass]="[
                         isIOS ? 'cvideo_ext_di_no_radius' : 'cvideo_ext_di',
                         isPortrait ? 'video-portrait' : isLandscape ? 'video-landscape' : (wisdomshort ? 'video-portrait' : 'video-square')
                       ]" #videoPlayer controls controlsList="nodownload" (click)="onVideoClick()"
