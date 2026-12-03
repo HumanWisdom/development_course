@@ -6,6 +6,7 @@ import {
   OnDestroy,
   AfterViewInit,
   HostListener,
+  Optional,
 } from '@angular/core';
 import { ActivatedRoute, NavigationStart, Router } from '@angular/router';
 import { DomSanitizer } from '@angular/platform-browser';
@@ -24,6 +25,7 @@ import { SharedService } from '../../services/shared.service';
 import { Constant } from '../../services/constant';
 import { CommonService } from '../../services/common.service';
 import { ProgramType } from '../../models/program-model';
+import { VideoSeoService } from '../../services/video-seo.service';
 import { Subscription } from 'rxjs';
 import * as Hammer from 'hammerjs';
 
@@ -115,6 +117,7 @@ export class S3VideoComponent implements OnInit, OnDestroy, AfterViewInit {
   public videoReady = false; // hides video element until browser has enough data to play
   public isMuted = false;
   public showSoundHint = false;
+  public videoPosterUrl = VideoSeoService.DEFAULT_THUMBNAIL;
   private soundHintTimer: any = null;
   private audioGestureArmed = false;
   private readonly gestureEvents = ['click', 'pointerdown', 'touchstart', 'mousedown', 'keydown'];
@@ -149,7 +152,8 @@ export class S3VideoComponent implements OnInit, OnDestroy, AfterViewInit {
     private readonly location: Location,
     private readonly router: Router,
     private readonly navigationService: NavigationService,
-    private readonly service: CommonService
+    private readonly service: CommonService,
+    @Optional() private readonly videoSeo?: VideoSeoService
   ) {
     this.isAdults = SharedService.ProgramId === ProgramType.Adults;
     this.isIOS = typeof navigator !== 'undefined' && (/iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && (navigator as any).maxTouchPoints > 1));
@@ -315,96 +319,69 @@ export class S3VideoComponent implements OnInit, OnDestroy, AfterViewInit {
             if (isFree === true) {
               this.isFreeShort = true;
               this.initializeData();
-              const allowSwipe = isLoggedIn && isSubscriber && fromIndex;
-              localStorage.setItem('isSwipeAllow', allowSwipe ? 'true' : 'false');
-              this.isSwipeAllow = allowSwipe;
               const code = `https://d1tenzemoxuh75.cloudfront.net/wisdom_shorts/videos/${this.linkcode}`;
-              this.videoLink = this.getSafeUrl(code);
-              this.canRender = true;
-              setTimeout(() => this.ensureAutoPlay(), 0);
+              this.activateVideoForPlayback(code, isLoggedIn && isSubscriber && fromIndex);
+            } else if (isLoggedIn && isSubscriber) {
+              this.initializeData();
+              const code = `https://d1tenzemoxuh75.cloudfront.net/wisdom_shorts/videos/${this.linkcode}`;
+              this.activateVideoForPlayback(code, fromIndex);
             } else {
-              if (isLoggedIn && isSubscriber) {
-                this.initializeData();
-                const code = `https://d1tenzemoxuh75.cloudfront.net/wisdom_shorts/videos/${this.linkcode}`;
-                this.videoLink = this.getSafeUrl(code);
-                if (fromIndex) {
-                  localStorage.setItem('isSwipeAllow', 'true');
-                  this.isSwipeAllow = true;
-                } else {
-                  localStorage.setItem('isSwipeAllow', 'false');
-                  this.isSwipeAllow = false;
-                }
-                this.canRender = true;
-                setTimeout(() => this.ensureAutoPlay(), 0);
-              } else {
-                localStorage.setItem('isSwipeAllow', 'false');
-                this.isSwipeAllow = false;
-                this.canRender = false;
-                this.router.navigate([
-                  `${SharedService.getprogramName()}/subscription/start-your-free-trial`,
-                ]);
-                return;
-              }
+              this.redirectToFreeTrial();
             }
           },
           error: () => {
             if (isLoggedIn && isSubscriber) {
               this.initializeData();
               const code = `https://d1tenzemoxuh75.cloudfront.net/wisdom_shorts/videos/${this.linkcode}`;
-              this.videoLink = this.getSafeUrl(code);
-              if (fromIndex) {
-                localStorage.setItem('isSwipeAllow', 'true');
-                this.isSwipeAllow = true;
-              } else {
-                localStorage.setItem('isSwipeAllow', 'false');
-                this.isSwipeAllow = false;
-              }
-              this.canRender = true;
-              setTimeout(() => this.ensureAutoPlay(), 0);
+              this.activateVideoForPlayback(code, fromIndex);
             } else {
-              localStorage.setItem('isSwipeAllow', 'false');
-              this.isSwipeAllow = false;
-              this.canRender = false;
-              this.router.navigate([
-                `${SharedService.getprogramName()}/subscription/start-your-free-trial`,
-              ]);
-              return;
+              this.redirectToFreeTrial();
             }
           }
         });
+      } else if (isLoggedIn && isSubscriber) {
+        this.initializeData();
+        const code = `https://d1tenzemoxuh75.cloudfront.net/wisdom_shorts/videos/${this.linkcode}`;
+        this.activateVideoForPlayback(code, fromIndex);
       } else {
-        if (isLoggedIn && isSubscriber) {
-          this.initializeData();
-          const code = `https://d1tenzemoxuh75.cloudfront.net/wisdom_shorts/videos/${this.linkcode}`;
-          this.videoLink = this.getSafeUrl(code);
-          if (fromIndex) {
-            localStorage.setItem('isSwipeAllow', 'true');
-            this.isSwipeAllow = true;
-          } else {
-            localStorage.setItem('isSwipeAllow', 'false');
-            this.isSwipeAllow = false;
-          }
-          this.canRender = true;
-          setTimeout(() => this.ensureAutoPlay(), 0);
-        } else {
-          localStorage.setItem('isSwipeAllow', 'false');
-          this.isSwipeAllow = false;
-          this.canRender = false;
-          this.router.navigate([
-            `${SharedService.getprogramName()}/subscription/start-your-free-trial`,
-          ]);
-          return;
-        }
+        this.redirectToFreeTrial();
       }
     } else {
       this.initializeData();
       const code = `https://d1tenzemoxuh75.cloudfront.net/${this.linkcode}`;
-      this.videoLink = this.getSafeUrl(code);
-      localStorage.setItem('isSwipeAllow', 'false');
-      this.isSwipeAllow = false;
-      this.canRender = true;
-      setTimeout(() => this.ensureAutoPlay(), 0);
+      this.activateVideoForPlayback(code, false);
     }
+  }
+
+  private activateVideoForPlayback(rawUrl: string, allowSwipe: boolean): void {
+    localStorage.setItem('isSwipeAllow', allowSwipe ? 'true' : 'false');
+    this.isSwipeAllow = allowSwipe;
+    this.videoLink = this.getSafeUrl(rawUrl);
+    this.canRender = true;
+    this.applyVideoSeo(rawUrl, this.videoTitle);
+    setTimeout(() => this.ensureAutoPlay(), 0);
+  }
+
+  private redirectToFreeTrial(): void {
+    localStorage.setItem('isSwipeAllow', 'false');
+    this.isSwipeAllow = false;
+    this.canRender = false;
+    this.router.navigate([
+      `${SharedService.getprogramName()}/subscription/start-your-free-trial`,
+    ]);
+  }
+
+  private applyVideoSeo(rawUrl: string, title?: string): void {
+    if (!this.videoSeo) {
+      return;
+    }
+    this.videoPosterUrl = this.videoSeo.resolveRasterPoster(rawUrl);
+    this.videoSeo.setVideoMetadata({
+      title: title || this.videoTitle || this.headerTitle || 'HappierMe Video',
+      thumbnailUrl: this.videoPosterUrl,
+      contentUrl: rawUrl,
+      embedUrl: window.location.href.split('?')[0],
+    });
   }
 
   ngAfterViewInit(): void {
@@ -960,14 +937,8 @@ export class S3VideoComponent implements OnInit, OnDestroy, AfterViewInit {
         return;
       }
 
-      this.videoTitle = this.wisdomShortOrderList[this.currentIndex].title;
       const currentVideoItem = this.wisdomShortOrderList[this.currentIndex];
-      if (currentVideoItem) {
-        this.isPortrait = !!currentVideoItem.isPortrait;
-        this.isLandscape = !!currentVideoItem.isLandscape;
-      }
-      this.checkVideoOrientation(currentVideoItem);
-      this.updateHeaderTitle();
+      this.syncCurrentSlideMetadata(currentVideoItem);
 
       // Allow Angular view to render, then play new active video
       this.safeTimeout(() => {
@@ -1000,21 +971,31 @@ export class S3VideoComponent implements OnInit, OnDestroy, AfterViewInit {
         ? this.wisdomShortOrderList.length - 1
         : this.currentIndex - 1;
 
-    this.videoTitle = this.wisdomShortOrderList[this.currentIndex].title;
     const currentVideoItem = this.wisdomShortOrderList[this.currentIndex];
-    if (currentVideoItem) {
-      this.isPortrait = !!currentVideoItem.isPortrait;
-      this.isLandscape = !!currentVideoItem.isLandscape;
-    }
-    this.checkVideoOrientation(currentVideoItem);
     this.hasTrackedThisVideo = false;
-    this.updateHeaderTitle();
+    this.syncCurrentSlideMetadata(currentVideoItem);
 
     // Allow Angular view to render, then play new active video
     this.safeTimeout(() => {
       this.playActiveVideo(playbackId);
       this.isSwiping = false;
     }, 150);
+  }
+
+  private syncCurrentSlideMetadata(currentVideoItem: any): void {
+    if (!currentVideoItem) {
+      return;
+    }
+    this.videoTitle = currentVideoItem.title;
+    this.isPortrait = !!currentVideoItem.isPortrait;
+    this.isLandscape = !!currentVideoItem.isLandscape;
+    this.checkVideoOrientation(currentVideoItem);
+    this.updateHeaderTitle();
+    const slideCode = (currentVideoItem.code || '').toString();
+    const slideUrl = slideCode.startsWith('http')
+      ? slideCode
+      : `https://d1tenzemoxuh75.cloudfront.net/wisdom_shorts/videos/${slideCode}`;
+    this.applyVideoSeo(slideUrl, currentVideoItem.title);
   }
 
   isSlideVisible(i: number): boolean {
@@ -1071,6 +1052,7 @@ export class S3VideoComponent implements OnInit, OnDestroy, AfterViewInit {
     }
 
     this.detachDragListeners();
+    this.videoSeo?.clearVideoSchema();
 
     localStorage.setItem('isSwipeAllow', 'false');
     localStorage.removeItem('fromIndex');

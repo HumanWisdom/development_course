@@ -306,4 +306,17 @@ export class BlogArticlePage {
     this.showAllComments = true;
   }
 
+  openPartnershipVideo(event: Event) {
+    if (event) {
+      event.preventDefault();
+    }
+    const program = this.isAdults ? 'adults' : 'teenagers';
+    this.router.navigate([
+      `/${program}/videopage`,
+      'partnership-videos-partnership_program_01.mp4',
+      'T',
+      'HappierMe Partnership Program Overview',
+    ]);
+  }
+
 }

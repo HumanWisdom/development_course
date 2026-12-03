@@ -281,13 +281,24 @@
                   <!-- video -->
                   <div class="row">
                     <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                      <video controls playsinline class="cvideo"
-                        poster="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/pp_video_01.webp"
-                        controlsList="nodownload">
-                        <source
-                          src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/partnership/videos/partnership_program_01.mp4"
-                          type="video/mp4">
-                      </video>
+                      <a
+                        [href]="isAdults ? '/adults/videopage/partnership-videos-partnership_program_01.mp4/T/HappierMe%20Partnership%20Program%20Overview' : '/teenagers/videopage/partnership-videos-partnership_program_01.mp4/T/HappierMe%20Partnership%20Program%20Overview'"
+                        (click)="openPartnershipVideo($event)"
+                        aria-label="Watch HappierMe Partnership Program Overview"
+                        class="cvideo"
+                        style="position: relative; display: block; overflow: hidden; border-radius: 12px; cursor: pointer;">
+                        <img
+                          src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/pp_video_01.webp"
+                          alt="HappierMe Partnership Program Overview"
+                          style="width: 100%; height: auto; display: block;" />
+                        <span
+                          aria-hidden="true"
+                          style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; width: 64px; height: 46px; border-radius: 12px; background: rgba(0, 0, 0, 0.55);">
+                          <svg width="20" height="22" viewBox="0 0 18.37 19.18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18.37 9.59L0 0V19.18L18.37 9.59Z" fill="#ffffff"/>
+                          </svg>
+                        </span>
+                      </a>
                     </div>
                   </div>
                   <!-- /video -->
