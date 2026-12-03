@@ -60,10 +60,10 @@
               </p>
             </a>
 
-            <a id="partnershipfooter">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+            <a id ="partnershipfooter">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Partnership Program
-              </h4>
+</p>
             </a>
 
             <!-- <a href="">
@@ -76,92 +76,92 @@
       </div>
 
       <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 ">
-        <h4 class="mt0px mb15px fs_15px fw_600 lh_150p fc_ffffff color_wh">
+        <p class="mt0px mb15px fs_15px fw_600 lh_150p fc_ffffff color_wh">
           Get HappierMe
-        </h4>
+</p>
 
         <div class="row">
           <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 dfooter_links">
             <a href="https://happierme.app/adults/onboarding/add-to-cart">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Gift HappierMe
-              </h4>
+</p>
             </a>
 
             <a href="https://happierme.app/adults/redeem-subscription-landing">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Redeem a gift
-              </h4>
+</p>
             </a>
 
             <a href="../pages/work.php">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 HappierMe for Work
-              </h4>
+</p>
             </a>
 
             <a href="../pages/education.php">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 HappierMe for Education
-              </h4>
+</p>
             </a>
 
             <a href="../pages/healthcare.php">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 HappierMe for Healthcare
-              </h4>
+</p>
             </a>
 
             <a href="https://happierme.app/pages/newsletter.php">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Sign up for our newsletter
-              </h4>
+</p>
             </a>
           </div>
         </div>
       </div>
 
       <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 ">
-        <h4 class="mt0px mb15px fs_15px fw_600 lh_150p fc_ffffff color_wh">
+        <p class="mt0px mb15px fs_15px fw_600 lh_150p fc_ffffff color_wh">
           Support
-        </h4>
+</p>
 
         <div class="row">
           <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0  dfooter_links">
             <a href="../pages/faq.php">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 FAQ
-              </h4>
+</p>
             </a>
 
             <a id="contactUsFooter">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Contact us
-              </h4>
+</p>
             </a>
 
             <a href="../pages/terms-conditions.php">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 User Agreement
-              </h4>
+</p>
             </a>
 
             <a href="../pages/privacy-policy.php">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Privacy policy
-              </h4>
+</p>
             </a>
 
             <a href="../pages/cookie-policy.php">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Cookie policy
-              </h4>
+</p>
             </a>
 
             <a href="../pages/accessibility.php">
-              <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Accessibility Statement
-              </h4>
+</p>
             </a>
           </div>
         </div>
@@ -237,9 +237,9 @@
               <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0  dfooter_links">
                   <a href="../pages/about-us.php">
-                    <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+                    <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Our story
-                    </h4>
+</p>
                   </a>
 
                   <!-- <a href="https://happierme.app/adults/hwp-project">
@@ -250,20 +250,20 @@
 
                   <a href="https://happierme.app/adults/testimonials">
                     <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
-                      Success stories
+                      Success stories 
                     </h4>
                   </a>
 
                   <a href="https://happierme.app/adults/blogs">
-                    <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+                    <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Blog
-                    </h4>
+</p>
                   </a>
 
                   <a href="../pages/partnership.php">
-                    <h4 class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+                    <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Partnership Program
-                    </h4>
+</p>
                   </a>
 
                   <!-- <a>
