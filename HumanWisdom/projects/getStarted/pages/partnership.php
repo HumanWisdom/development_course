@@ -260,9 +260,8 @@
 
         <div class="row center_flex" data-aos="fade-up" data-aos-delay="200">
           <div class="col-lg-6 col-md-6 col-sm-10 col-xs-10  col-10 p0">
-          <video width="100%" height="auto" controls  loop poster="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/website_partnership.webp">
-    <source src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/videos/partnership.mp4" type="video/mp4" />
-    <source src="how-it-works-short.webm" type="video/webm" />
+          <video width="100%" height="auto" controls loop data-hw-lazy-video="1" poster="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/website_partnership.webp">
+    <source data-src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/videos/partnership.mp4" type="video/mp4" />
     Your browser does not support the video tag.
 </video>  
             <!-- <video controls playinline class="w100p"

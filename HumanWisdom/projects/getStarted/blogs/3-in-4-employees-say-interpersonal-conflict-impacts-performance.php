@@ -149,10 +149,7 @@
 
 <!-- <iframe width="560" height="315" src="https://www.youtube.com/embed/VLQJKIf0n8k?si=nsdYt1SuXo9EChOL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
 
- <iframe id="youtubeIntro" loading="lazy" title="youtubeIntro"
-            src="https://www.youtube.com/embed/VLQJKIf0n8k?si=nsdYt1SuXo9EChOL"
-            class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
-            onclick="return logevent('click_play_video_home', 'index.php')"></iframe>
+ <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('VLQJKIf0n8k', 'Deepening Relationships and Resolving Interpersonal Conflict', 'https://i.ytimg.com/vi/VLQJKIf0n8k/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
                 <h4 class="mtb0px blog_sub_title">
                     Self-awareness is the key to avoiding conflict and building stronger relationships

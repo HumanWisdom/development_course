@@ -133,10 +133,7 @@
                   </div>
                 </div> -->
 
-                <iframe id="youtubeIntro" loading="lazy" title="youtubeIntro"
-            src="https://www.youtube.com/embed/MgsYk1SZh-w"
-            class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
-            onclick="return logevent('click_play_video_home', 'index.php')"></iframe>
+                <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('MgsYk1SZh-w', 'Discover HappierMe in Just 1 Minute', 'https://d1tenzemoxuh75.cloudfront.net/website/yt_coverimg.webp', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
                 <h4 class="mtb0px blog_sub_title">
                   How do your Prejudices Affect You?

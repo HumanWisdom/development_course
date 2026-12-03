@@ -81,10 +81,7 @@
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/GYbpYnkGJ0U" title="Wisdom for a happier life" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
                 </div> -->
-                  <iframe id="youtubeIntro" loading="lazy" title="youtubeIntro"
-            src="https://www.youtube.com/embed/GYbpYnkGJ0U"
-            class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
-            onclick="return logevent('click_play_video_home', 'index.php')"></iframe>
+                  <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('GYbpYnkGJ0U', 'Wisdom for a Happier Life', 'https://i.ytimg.com/vi/GYbpYnkGJ0U/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
                 <h4 class="mtb0px blog_desc">
                   All the core <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Leadership">leadership</a> skills managers need to excel at their jobs and make staff feel valued and supported. A deeper self-understanding, which leads to wisdom, can help managers boost their <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Communication">communication</a> skills, empathy, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Relationships">relationship</a> skills and their resilience to cope with the many challenges they face.

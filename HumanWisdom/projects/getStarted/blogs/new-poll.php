@@ -142,14 +142,7 @@ That’s 76% of people saying leadership failure has more to do with emotional r
               
               </h4>
 
-              <iframe 
-          class="yt-embed"
-  src="https://www.youtube.com/embed/ROP4llA74DA?si=B5eJDofaslLWUoZX"
-  title="YouTube video player"
-  frameborder="0"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen
-  >
-</iframe>
+              <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('ROP4llA74DA', 'How to Boost Wellbeing and Productivity Using Human Skills', 'https://d1tenzemoxuh75.cloudfront.net/website/webp/Youtube+player.webp', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
 <!-- <h4 class="mtb0px blog_desc">
 
@@ -408,14 +401,7 @@ Download the Happierme app </a>and explore it for free.
                 </h4>
 
 
- <iframe 
-          class="yt-embed"
-  src="https://www.youtube.com/embed/MgsYk1SZh-w?si=W0fNDWGby2z0-Pth"
-  title="YouTube video player"
-  frameborder="0"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen
-  >
-</iframe>
+ <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('MgsYk1SZh-w', 'Discover HappierMe in Just 1 Minute', 'https://d1tenzemoxuh75.cloudfront.net/website/yt_coverimg.webp', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
 
 <h4 class="mtb30px blog_title">

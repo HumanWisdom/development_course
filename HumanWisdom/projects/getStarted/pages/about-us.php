@@ -613,10 +613,7 @@
 
       <div class="row center_flex justify-content-center" data-aos="fade-up" data-aos-delay="200">
         <div class="w-810px au-founder-video">
-          <iframe id="youtubeIntro" loading="lazy" title="The one insight that can transform your happiness"
-            src="https://www.youtube.com/embed/qcOZnwQ3jxM?si=h1vq4zHtZwaPYq8E" class="cvideo_b yt-embed"
-            allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
-            onclick="return logevent('click_play_video_founder', 'about-us.php')"></iframe>
+          <?php require_once('../includes/video-catalog.php'); hw_render_inline_youtube_facade('qcOZnwQ3jxM', 'The one insight that can transform your happiness', 'https://i.ytimg.com/vi/qcOZnwQ3jxM/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed'); ?>
         </div>
       </div>
 
