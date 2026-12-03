@@ -82,7 +82,7 @@
 
                 <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/9xMbiLx7y1g" title="How can we avoid and overcome stress?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('9xMbiLx7y1g', 'How can we avoid and overcome stress?', 'https://i.ytimg.com/vi/9xMbiLx7y1g/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                   </div>
                 </div>
 
@@ -96,7 +96,7 @@
 
                 <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/YRGiIiS38H4" title="5 Simple Ways to Improve Your Workplace Happiness" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('YRGiIiS38H4', '5 Simple Ways to Improve Your Workplace Happiness', 'https://i.ytimg.com/vi/YRGiIiS38H4/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                   </div>
                 </div>
 
@@ -134,7 +134,7 @@
 
                 <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/GYbpYnkGJ0U" title="An introduction to the HappierMe app [1:27]" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('GYbpYnkGJ0U', 'An introduction to the HappierMe app [1:27]', 'https://i.ytimg.com/vi/GYbpYnkGJ0U/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                   </div>
                 </div>
 

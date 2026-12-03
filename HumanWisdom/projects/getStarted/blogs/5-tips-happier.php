@@ -123,10 +123,7 @@
                 </h4>
 
 
-                  <iframe id="youtubeIntro" loading="lazy" title="youtubeIntro"
-            src="https://www.youtube.com/embed/7237BsN5cio?si=w_bWTli4PpmOrfxo"
-            class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
-            onclick="return logevent('click_play_video_home', 'index.php')"></iframe>
+                  <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('7237BsN5cio', '5 Tips to Be Happier Every Day', 'https://i.ytimg.com/vi/7237BsN5cio/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                 <!-- <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                     <img src="https://miro.medium.com/v2/resize:fit:1358/format:webp/1*wnwv2errErKcVBbfaGScig.png" class="img-responsive" alt="Being curious about your own mind">

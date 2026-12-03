@@ -72,10 +72,7 @@
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/Fthu7yVCgP4" title="Finding Inner Peace: Harnessing the Power of Wisdom for Serenity and Tranquility" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
                 </div> -->
-                  <iframe id="youtubeIntro" loading="lazy" title="youtubeIntro"
-            src="https://www.youtube.com/embed/Fthu7yVCgP4"
-            class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
-            onclick="return logevent('click_play_video_home', 'index.php')"></iframe>
+                  <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('Fthu7yVCgP4', 'Finding Inner Peace: Harnessing the Power of Wisdom', 'https://i.ytimg.com/vi/Fthu7yVCgP4/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
                 <h4 class="mtb20px blog_desc">
                   All our experiences from childhood are stored in our memory. These form the basis of our opinions, beliefs, and our many <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Identity">identities</a>, to which we become attached. The combination of our physical appearance and our unique memories combine to create the sense of the ‘me’. Our mind seeks to strengthen this sense of ‘me’ through all of its activities — the accumulation of possessions, the need for importance and power, and the pursuit of pleasure, which we equate with happiness. <span class="blog_highlight_black">We join groups out of a shared interest, like chess, or based on our identities (National, religious, political, based on skin colour, or our sexual orientation) to feel more comfortable and safer.</span> The group becomes part of the ‘me’ — if it is criticised I feel personally criticised, and if it is praised I feel I am being personally praised. <span class="blog_highlight_black">As soon as a group forms it seeks to grow in influence and power, and a competition starts with other groups. This sows the seeds of conflict which can ultimately lead to war. All this happens without our awareness. Conditioning is not right or wrong, just a fact that needs to be understood.</span> If we understand what is going on, we can be in control and make rational choices for our lives.
@@ -100,10 +97,7 @@
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/Qql7xTP3BF0" title="How can we make the world a better place?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
                 </div> -->
-                  <iframe id="youtubeIntro" loading="lazy" title="youtubeIntro"
-            src="https://www.youtube.com/embed/Qql7xTP3BF0"
-            class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
-            onclick="return logevent('click_play_video_home', 'index.php')"></iframe>
+                  <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('Qql7xTP3BF0', 'How Can We Make the World a Better Place?', 'https://i.ytimg.com/vi/Qql7xTP3BF0/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
                 <h4 class="mtb0px blog_desc">
                   I realise that I need to begin with myself. <span class="blog_highlight_black">My curiosity leads me to understand how conditioning creates identity, identity creates division, and division can lead to conflict and war.</span> I become aware of my conditioning and how it has helped create my various identities — national, religious, and political. I see clearly that if I could let go of my attachment to my various identities, there would be no division between me and another human being, and that would contribute to peace in the world.
