@@ -105,7 +105,7 @@
 
                 <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/YRGiIiS38H4" title="5 simple ways to be happier at work" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('YRGiIiS38H4', '5 simple ways to be happier at work', 'https://i.ytimg.com/vi/YRGiIiS38H4/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                   </div>
                 </div>
 
@@ -173,7 +173,7 @@
 
                 <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/hK9BFIkf9E8" title="The HumanWisdom app | Best HumanWisdom app" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('hK9BFIkf9E8', 'The HumanWisdom app | Best HumanWisdom app', 'https://i.ytimg.com/vi/hK9BFIkf9E8/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                   </div>
                 </div>
 

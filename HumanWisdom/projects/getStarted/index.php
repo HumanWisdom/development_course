@@ -296,6 +296,12 @@ if (!headers_sent()) {
         if (!video || !playBtn) return;
 
         playBtn.addEventListener('click', function() {
+          video.querySelectorAll('source[data-src]').forEach(function(s) {
+            if (!s.getAttribute('src')) {
+              s.setAttribute('src', s.getAttribute('data-src'));
+              video.load();
+            }
+          });
           video.controls = true;
           playBtn.hidden = true;
           var playPromise = video.play();

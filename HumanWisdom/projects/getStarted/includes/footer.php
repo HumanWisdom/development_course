@@ -60,6 +60,12 @@
               </p>
             </a>
 
+            <a href="../watch.php">
+              <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+                Videos
+              </p>
+            </a>
+
             <a id ="partnershipfooter">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Partnership Program
@@ -258,6 +264,12 @@
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Blog
 </p>
+                  </a>
+
+                  <a href="../watch.php">
+                    <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
+                      Videos
+                    </p>
                   </a>
 
                   <a href="../pages/partnership.php">

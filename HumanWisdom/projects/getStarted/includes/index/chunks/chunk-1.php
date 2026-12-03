@@ -126,6 +126,7 @@
             playsinline
             webkit-playsinline
             preload="metadata"
+            poster="https://d1tenzemoxuh75.cloudfront.net/website/meetolly.webp"
                       aria-label="Olly AI">
             <source data-src="https://d1tenzemoxuh75.cloudfront.net/onboarding/olly_AI.mp4" type="video/mp4">
           </video>
