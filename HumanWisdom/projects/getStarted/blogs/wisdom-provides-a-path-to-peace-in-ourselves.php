@@ -91,7 +91,7 @@
                   </div>
                 </div>
 
-                <h4 class="mtb0px blog_sub_title">
+                <h4 class="mtb0px blog_desc">
                   If I am an ordinary human being, without position or authority, what can I do to help make the world a more peaceful place?
                 </h4>
 
@@ -105,7 +105,7 @@
             class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
             onclick="return logevent('click_play_video_home', 'index.php')"></iframe>
 
-                <h4 class="mtb0px blog_desc">
+                <h4 class="mtb20px blog_desc">
                   I realise that I need to begin with myself. <span class="blog_highlight_black">My curiosity leads me to understand how conditioning creates identity, identity creates division, and division can lead to conflict and war.</span> I become aware of my conditioning and how it has helped create my various identities — national, religious, and political. I see clearly that if I could let go of my attachment to my various identities, there would be no division between me and another human being, and that would contribute to peace in the world.
                 </h4>
 
