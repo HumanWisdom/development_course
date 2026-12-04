@@ -38,14 +38,71 @@ if (!function_exists('hw_watch_base_path')) {
     }
 }
 
+if (!function_exists('hw_watch_is_production')) {
+    function hw_watch_is_production()
+    {
+        $host = strtolower(trim((string) ($_SERVER['HTTP_HOST'] ?? '')));
+        $host = preg_replace('/:\d+$/', '', $host);
+        if ($host === '' || strpos($host, 'cli') === 0) {
+            return false;
+        }
+        return in_array($host, ['happierme.app', 'www.happierme.app'], true);
+    }
+}
+
+if (!function_exists('hw_watch_is_trusted_proxy_ip')) {
+    function hw_watch_is_trusted_proxy_ip($ip)
+    {
+        $ip = trim((string) $ip);
+        if ($ip === '') {
+            return false;
+        }
+        $configured = trim((string) getenv('HW_TRUSTED_PROXIES'));
+        if ($configured !== '') {
+            $allowed = array_map('trim', explode(',', $configured));
+            return in_array($ip, $allowed, true);
+        }
+        if ($ip === '127.0.0.1' || $ip === '::1') {
+            return true;
+        }
+        // Only treat RFC1918/link-local reverse proxy addresses as trusted when directly connected.
+        if (filter_var($ip, FILTER_VALIDATE_IP, FILTER_FLAG_IPV4)) {
+            return filter_var($ip, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE) === false;
+        }
+        return false;
+    }
+}
+
+if (!function_exists('hw_watch_is_https_request')) {
+    function hw_watch_is_https_request()
+    {
+        if (!empty($_SERVER['HTTPS']) && strtolower((string) $_SERVER['HTTPS']) !== 'off') {
+            return true;
+        }
+        if ((string) ($_SERVER['SERVER_PORT'] ?? '') === '443') {
+            return true;
+        }
+        if (hw_watch_is_trusted_proxy_ip($_SERVER['REMOTE_ADDR'] ?? '')) {
+            $forwardedProto = strtolower(trim(explode(',', (string) ($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? ''))[0]));
+            if ($forwardedProto === 'https') {
+                return true;
+            }
+            if (strtolower((string) ($_SERVER['HTTP_X_FORWARDED_SSL'] ?? '')) === 'on') {
+                return true;
+            }
+        }
+        return false;
+    }
+}
+
 if (!function_exists('hw_watch_origin')) {
     function hw_watch_origin()
     {
         $host = trim((string) ($_SERVER['HTTP_HOST'] ?? ''));
         if ($host === '' || strpos($host, 'cli') === 0) {
-            return 'https://happierme.app';
+            return 'http://localhost';
         }
-        $scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
+        $scheme = hw_watch_is_https_request() ? 'https' : 'http';
         return $scheme . '://' . $host;
     }
 }
@@ -83,7 +140,6 @@ if (!function_exists('hw_watch_catalog')) {
                 'type' => 'mp4',
                 'contentUrl' => HW_WATCH_CDN_ORIGIN . '/onboarding/olly_AI.mp4',
                 'thumbnailUrl' => HW_WATCH_CDN_ORIGIN . '/website/meetolly.webp',
-                'uploadDate' => '2025-01-01T00:00:00+00:00',
                 'category' => 'AI Guide',
                 'sourcePage' => '/',
                 'sourceLabel' => 'HappierMe Home',
@@ -101,12 +157,10 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'An introduction to HappierMe — learn how self-awareness, emotional intelligence, and daily life skills can help you prevent problems and live a happier life.',
                 'type' => 'youtube',
                 'youtubeId' => 'MgsYk1SZh-w',
-                'contentUrl' => 'https://www.youtube.com/watch?v=MgsYk1SZh-w',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/MgsYk1SZh-w?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => HW_WATCH_CDN_ORIGIN . '/website/yt_coverimg.webp',
                 'fallbackThumbnailUrl' => 'https://i.ytimg.com/vi/MgsYk1SZh-w/hqdefault.jpg',
                 'duration' => 'PT1M',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Introduction',
                 'sourcePage' => '/',
                 'sourceLabel' => 'HappierMe Home',
@@ -121,7 +175,6 @@ if (!function_exists('hw_watch_catalog')) {
                 'contentUrl' => HW_WATCH_CDN_ORIGIN . '/breathing/videos/1.5.mp4',
                 'thumbnailUrl' => HW_WATCH_CDN_ORIGIN . '/website/webp/Feel_betternew.webp',
                 'duration' => 'PT2M',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Breathing Exercise',
                 'sourcePage' => '/',
                 'sourceLabel' => 'Feel Better Now',
@@ -139,7 +192,6 @@ if (!function_exists('hw_watch_catalog')) {
                 'type' => 'mp4',
                 'contentUrl' => HW_WATCH_S3_ORIGIN . '/website/videos/partnership.mp4',
                 'thumbnailUrl' => HW_WATCH_S3_ORIGIN . '/website/webp/website_partnership.webp',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Partnerships',
                 'sourcePage' => '/pages/partnership',
                 'sourceLabel' => 'Partnership Program',
@@ -157,7 +209,6 @@ if (!function_exists('hw_watch_catalog')) {
                 'type' => 'mp4',
                 'contentUrl' => HW_WATCH_S3_ORIGIN . '/partnership/videos/partnership_program_01.mp4',
                 'thumbnailUrl' => HW_WATCH_S3_ORIGIN . '/assets/webp/pp_video_01.webp',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Partnerships',
                 'sourcePage' => '/pages/partnership',
                 'sourceLabel' => 'Partnership Program',
@@ -176,7 +227,6 @@ if (!function_exists('hw_watch_catalog')) {
                 'type' => 'mp4',
                 'contentUrl' => HW_WATCH_S3_ORIGIN . '/partnership/videos/partnership_program_02.mp4',
                 'thumbnailUrl' => HW_WATCH_S3_ORIGIN . '/assets/svgs/tiles/partnership/pp_video_02.png',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Partnerships',
                 'sourcePage' => '/pages/partnership',
                 'sourceLabel' => 'Partnership Program',
@@ -193,11 +243,9 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'See how HappierMe for Work helps organisations improve employee wellbeing, emotional intelligence, communication, and leadership.',
                 'type' => 'youtube',
                 'youtubeId' => 'ROP4llA74DA',
-                'contentUrl' => 'https://www.youtube.com/watch?v=ROP4llA74DA',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/ROP4llA74DA?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => HW_WATCH_CDN_ORIGIN . '/website/webp/Youtube+player.webp',
                 'fallbackThumbnailUrl' => 'https://i.ytimg.com/vi/ROP4llA74DA/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Workplace Wellbeing',
                 'sourcePage' => '/pages/work',
                 'sourceLabel' => 'HappierMe for Work',
@@ -210,11 +258,9 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Discover how the HappierMe Teenagers app helps young people manage emotions, overcome stress and anxiety, and build healthy friendships.',
                 'type' => 'youtube',
                 'youtubeId' => 'HJ4Rkc1bX70',
-                'contentUrl' => 'https://www.youtube.com/watch?v=HJ4Rkc1bX70',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/HJ4Rkc1bX70?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => HW_WATCH_CDN_ORIGIN . '/website/yt-player.png',
                 'fallbackThumbnailUrl' => 'https://i.ytimg.com/vi/HJ4Rkc1bX70/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Teenagers',
                 'sourcePage' => '/pages/teenagers',
                 'sourceLabel' => 'HappierMe for Teenagers',
@@ -227,10 +273,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Dr Manoj Krishna, founder of HappierMe, shares a foundational insight into how understanding your own mind can reduce suffering and transform happiness.',
                 'type' => 'youtube',
                 'youtubeId' => 'qcOZnwQ3jxM',
-                'contentUrl' => 'https://www.youtube.com/watch?v=qcOZnwQ3jxM',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/qcOZnwQ3jxM?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/qcOZnwQ3jxM/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'About HappierMe',
                 'sourcePage' => '/pages/about-us',
                 'sourceLabel' => 'About HappierMe',
@@ -244,7 +288,6 @@ if (!function_exists('hw_watch_catalog')) {
                 'type' => 'mp4',
                 'contentUrl' => HW_WATCH_S3_ORIGIN . '/website/videos/adults_intro.mp4',
                 'thumbnailUrl' => HW_WATCH_S3_ORIGIN . '/website/webp/intro_happierme.webp',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Introduction',
                 'sourcePage' => '/pages/nfsn-landing',
                 'sourceLabel' => 'HappierMe Overview',
@@ -262,7 +305,6 @@ if (!function_exists('hw_watch_catalog')) {
                 'type' => 'mp4',
                 'contentUrl' => HW_WATCH_S3_ORIGIN . '/website/videos/launch.mp4',
                 'thumbnailUrl' => HW_WATCH_S3_ORIGIN . '/website/webp/intro_happierme.webp',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Introduction',
                 'sourcePage' => '/pages/nfsn-landing',
                 'sourceLabel' => 'HappierMe Overview',
@@ -279,11 +321,9 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'See how HappierMe partners with the National Family Support Network to support family mental wellbeing and emotional resilience.',
                 'type' => 'youtube',
                 'youtubeId' => '3hdc9uyZgaI',
-                'contentUrl' => 'https://www.youtube.com/watch?v=3hdc9uyZgaI',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/3hdc9uyZgaI?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => HW_WATCH_S3_ORIGIN . '/website/webp/family-video.webp',
                 'fallbackThumbnailUrl' => 'https://i.ytimg.com/vi/3hdc9uyZgaI/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Partnerships',
                 'sourcePage' => '/pages/nfsn',
                 'sourceLabel' => 'HappierMe & NFSN',
@@ -296,10 +336,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Explore how emotional intelligence and self-awareness help you navigate difficult feelings, build stronger relationships, and prevent burnout.',
                 'type' => 'youtube',
                 'youtubeId' => 'y5hd9MHnUyM',
-                'contentUrl' => 'https://www.youtube.com/watch?v=y5hd9MHnUyM',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/y5hd9MHnUyM?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/y5hd9MHnUyM/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Emotional Intelligence',
                 'sourcePage' => '/blogs/power-emotional-intelligence',
                 'sourceLabel' => 'HappierMe Blog',
@@ -312,10 +350,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Understand how self-knowledge and wisdom help reduce workplace conflict, retain talent, and support students and educators.',
                 'type' => 'youtube',
                 'youtubeId' => 'GYbpYnkGJ0U',
-                'contentUrl' => 'https://www.youtube.com/watch?v=GYbpYnkGJ0U',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/GYbpYnkGJ0U?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/GYbpYnkGJ0U/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Wisdom & Learning',
                 'sourcePage' => '/blogs/wisdom-comes-from-understanding-yourself-not-from-experience',
                 'sourceLabel' => 'HappierMe Blog',
@@ -328,10 +364,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Learn practical, self-awareness-based ways to address the root causes of stress and build lasting calm.',
                 'type' => 'youtube',
                 'youtubeId' => '9xMbiLx7y1g',
-                'contentUrl' => 'https://www.youtube.com/watch?v=9xMbiLx7y1g',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/9xMbiLx7y1g?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/9xMbiLx7y1g/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Stress Management',
                 'sourcePage' => '/blogs/stress-impacts-performance-at-work',
                 'sourceLabel' => 'Stress & Performance',
@@ -344,10 +378,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Discover how self-awareness helps reduce conflict at work and in personal relationships.',
                 'type' => 'youtube',
                 'youtubeId' => 'VLQJKIf0n8k',
-                'contentUrl' => 'https://www.youtube.com/watch?v=VLQJKIf0n8k',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/VLQJKIf0n8k?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/VLQJKIf0n8k/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Relationships',
                 'sourcePage' => '/blogs/find-love-and-deepen-your-relationships',
                 'sourceLabel' => 'Relationships Blog',
@@ -360,10 +392,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Insights on emotional intelligence, workplace wellbeing, and caring for mental health in demanding environments.',
                 'type' => 'youtube',
                 'youtubeId' => 'hW9WCSqDHNw',
-                'contentUrl' => 'https://www.youtube.com/watch?v=hW9WCSqDHNw',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/hW9WCSqDHNw?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/hW9WCSqDHNw/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Workplace Wellbeing',
                 'sourcePage' => '/blogs/worker-says',
                 'sourceLabel' => 'Workplace Blog',
@@ -376,10 +406,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Five practical, self-awareness habits that support everyday calm, clarity, and happiness.',
                 'type' => 'youtube',
                 'youtubeId' => '7237BsN5cio',
-                'contentUrl' => 'https://www.youtube.com/watch?v=7237BsN5cio',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/7237BsN5cio?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/7237BsN5cio/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Happiness',
                 'sourcePage' => '/blogs/5-tips-happier',
                 'sourceLabel' => '5 Tips to Be Happier',
@@ -392,10 +420,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Walk through how the HappierMe app supports healing strained relationships and building emotional intelligence.',
                 'type' => 'youtube',
                 'youtubeId' => 'usBs0EUJIY8',
-                'contentUrl' => 'https://www.youtube.com/watch?v=usBs0EUJIY8',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/usBs0EUJIY8?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/usBs0EUJIY8/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'App Guide',
                 'sourcePage' => '/blogs/healing-a-strained-relationship',
                 'sourceLabel' => 'Healing Relationships',
@@ -408,10 +434,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Explore practical wisdom for strengthening relationships, resolving misunderstandings, and succeeding in life.',
                 'type' => 'youtube',
                 'youtubeId' => 'mz91oY29obg',
-                'contentUrl' => 'https://www.youtube.com/watch?v=mz91oY29obg',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/mz91oY29obg?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/mz91oY29obg/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Relationships',
                 'sourcePage' => '/blogs/healing-a-strained-relationship',
                 'sourceLabel' => 'Healing Relationships',
@@ -424,10 +448,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Learn how connecting with inner wisdom helps reduce workplace conflict and foster collaboration.',
                 'type' => 'youtube',
                 'youtubeId' => 'rJV8eu8WM1Q',
-                'contentUrl' => 'https://www.youtube.com/watch?v=rJV8eu8WM1Q',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/rJV8eu8WM1Q?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/rJV8eu8WM1Q/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Workplace Wellbeing',
                 'sourcePage' => '/blogs/how-can-organizations-reduce-workplace-conflict-and-boost-collaboration',
                 'sourceLabel' => 'Workplace Collaboration',
@@ -440,10 +462,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Understand what triggers chronic stress in the mind and how self-awareness helps you live with greater ease.',
                 'type' => 'youtube',
                 'youtubeId' => 'vTjRTvDRWrw',
-                'contentUrl' => 'https://www.youtube.com/watch?v=vTjRTvDRWrw',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/vTjRTvDRWrw?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/vTjRTvDRWrw/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Stress Management',
                 'sourcePage' => '/blogs/live-with-less-stress',
                 'sourceLabel' => 'Live With Less Stress',
@@ -456,10 +476,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Learn why addressing the root causes of mental distress early helps prevent bigger mental health challenges.',
                 'type' => 'youtube',
                 'youtubeId' => 'L_3mdtY1fWs',
-                'contentUrl' => 'https://www.youtube.com/watch?v=L_3mdtY1fWs',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/L_3mdtY1fWs?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/L_3mdtY1fWs/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Mental Health',
                 'sourcePage' => '/blogs/mental-health-preventation',
                 'sourceLabel' => 'Mental Health Prevention',
@@ -472,10 +490,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Explore why developing human wisdom and emotional intelligence is essential in the age of artificial intelligence.',
                 'type' => 'youtube',
                 'youtubeId' => 'kNMcacX5TiA',
-                'contentUrl' => 'https://www.youtube.com/watch?v=kNMcacX5TiA',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/kNMcacX5TiA?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/kNMcacX5TiA/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Human Intelligence',
                 'sourcePage' => '/blogs/to-regulate-ai-we-need-to-improve-human-intelligence',
                 'sourceLabel' => 'AI & Human Intelligence',
@@ -488,10 +504,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'See how HappierMe supports schools, universities, and students to manage stress and thrive.',
                 'type' => 'youtube',
                 'youtubeId' => 'wrLXICd6Zuw',
-                'contentUrl' => 'https://www.youtube.com/watch?v=wrLXICd6Zuw',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/wrLXICd6Zuw?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/wrLXICd6Zuw/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Education',
                 'sourcePage' => '/blogs/students-flourish',
                 'sourceLabel' => 'Students Flourish',
@@ -504,10 +518,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Discover how self-awareness opens a path to peace within yourself and deeper resilience.',
                 'type' => 'youtube',
                 'youtubeId' => 'Fthu7yVCgP4',
-                'contentUrl' => 'https://www.youtube.com/watch?v=Fthu7yVCgP4',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/Fthu7yVCgP4?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/Fthu7yVCgP4/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Inner Peace',
                 'sourcePage' => '/blogs/wisdom-provides-a-path-to-peace-in-ourselves',
                 'sourceLabel' => 'Peace in Ourselves',
@@ -520,10 +532,8 @@ if (!function_exists('hw_watch_catalog')) {
                 'description' => 'Explore how personal self-awareness and compassion contribute to a more peaceful world.',
                 'type' => 'youtube',
                 'youtubeId' => 'Qql7xTP3BF0',
-                'contentUrl' => 'https://www.youtube.com/watch?v=Qql7xTP3BF0',
                 'embedUrl' => 'https://www.youtube-nocookie.com/embed/Qql7xTP3BF0?rel=0&modestbranding=1&playsinline=1',
                 'thumbnailUrl' => 'https://i.ytimg.com/vi/Qql7xTP3BF0/hqdefault.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Inner Peace',
                 'sourcePage' => '/blogs/wisdom-provides-a-path-to-peace-in-ourselves',
                 'sourceLabel' => 'Peace in Ourselves',
@@ -537,7 +547,6 @@ if (!function_exists('hw_watch_catalog')) {
                 'type' => 'mp4',
                 'contentUrl' => HW_WATCH_CDN_ORIGIN . '/Introduction/videos/Intro_pathway.mp4',
                 'thumbnailUrl' => HW_WATCH_S3_ORIGIN . '/assets/images/tiles/video_posters/introduction/introduction_01.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Guided Program',
                 'sourcePage' => '/adults/pathway/',
                 'sourceLabel' => 'PATHWAY Program',
@@ -555,7 +564,6 @@ if (!function_exists('hw_watch_catalog')) {
                 'type' => 'mp4',
                 'contentUrl' => HW_WATCH_CDN_ORIGIN . '/Introduction/videos/emotions_pathway.mp4',
                 'thumbnailUrl' => HW_WATCH_S3_ORIGIN . '/assets/images/tiles/video_posters/introduction/introduction_01.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Guided Program',
                 'sourcePage' => '/pages/faq',
                 'sourceLabel' => 'HappierMe FAQ',
@@ -573,7 +581,6 @@ if (!function_exists('hw_watch_catalog')) {
                 'type' => 'mp4',
                 'contentUrl' => HW_WATCH_CDN_ORIGIN . '/Introduction/videos/mind_pathway.mp4',
                 'thumbnailUrl' => HW_WATCH_S3_ORIGIN . '/assets/images/tiles/video_posters/introduction/introduction_01.jpg',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Guided Program',
                 'sourcePage' => '/pages/faq',
                 'sourceLabel' => 'HappierMe FAQ',
@@ -591,7 +598,6 @@ if (!function_exists('hw_watch_catalog')) {
                 'type' => 'mp4',
                 'contentUrl' => HW_WATCH_CDN_ORIGIN . '/get-support-now/videos/1.6.mp4',
                 'thumbnailUrl' => HW_WATCH_CDN_ORIGIN . '/website/webp/Feel_betternew.webp',
-                'uploadDate' => '2024-01-01T00:00:00+00:00',
                 'category' => 'Feel Better Now',
                 'sourcePage' => '/blogs/difficult-emotions',
                 'sourceLabel' => 'Difficult Emotions Guide',
@@ -606,6 +612,47 @@ if (!function_exists('hw_watch_catalog')) {
     }
 }
 
+if (!function_exists('hw_watch_is_valid_catalog_entry')) {
+    function hw_watch_is_valid_catalog_entry(array $entry)
+    {
+        $slug = trim((string) ($entry['slug'] ?? ''));
+        $title = trim((string) ($entry['title'] ?? ''));
+        $desc = trim((string) ($entry['description'] ?? ''));
+        $thumbUrl = trim((string) ($entry['thumbnailUrl'] ?? ''));
+        $type = $entry['type'] ?? '';
+        $playerLoc = trim((string) ($entry['embedUrl'] ?? ''));
+        $contentLoc = trim((string) ($entry['contentUrl'] ?? ''));
+
+        if ($slug === '' || $title === '' || $desc === '' || $thumbUrl === '' || preg_match('/\.svg(\?|$)/i', $thumbUrl)) {
+            return false;
+        }
+        if ($type === 'youtube') {
+            return $playerLoc !== '';
+        }
+        if ($type === 'mp4') {
+            return $contentLoc !== '';
+        }
+        return false;
+    }
+}
+
+if (!function_exists('hw_watch_validated_catalog')) {
+    /**
+     * Curated catalog entries that pass watch-page & video-sitemap validation.
+     * Shared by both watch.php (hub ItemList) and video-sitemap.php.
+     */
+    function hw_watch_validated_catalog()
+    {
+        $valid = [];
+        foreach (hw_watch_catalog() as $slug => $entry) {
+            if (is_array($entry) && hw_watch_is_valid_catalog_entry($entry)) {
+                $valid[$slug] = $entry;
+            }
+        }
+        return $valid;
+    }
+}
+
 if (!function_exists('hw_watch_build_schema')) {
     /**
      * Build a VideoObject associative array for a catalog video entry.
@@ -613,13 +660,13 @@ if (!function_exists('hw_watch_build_schema')) {
     function hw_watch_build_schema(array $video, $watchPageUrl)
     {
         $ogImage = $video['thumbnailUrl'] ?? HW_WATCH_DEFAULT_THUMBNAIL;
+        $type = $video['type'] ?? '';
         $schema = [
             '@context' => 'https://schema.org',
             '@type' => 'VideoObject',
             'name' => $video['title'],
             'description' => $video['description'],
             'thumbnailUrl' => [$ogImage],
-            'uploadDate' => $video['uploadDate'] ?? '2024-01-01T00:00:00+00:00',
             'publisher' => [
                 '@type' => 'Organization',
                 'name' => 'HappierMe',
@@ -635,19 +682,20 @@ if (!function_exists('hw_watch_build_schema')) {
             ],
         ];
 
+        if (!empty($video['uploadDate'])) {
+            $schema['uploadDate'] = $video['uploadDate'];
+        }
         if (!empty($video['fallbackThumbnailUrl'])) {
             $schema['thumbnailUrl'][] = $video['fallbackThumbnailUrl'];
         }
         if (!empty($video['duration'])) {
             $schema['duration'] = $video['duration'];
         }
-        if (!empty($video['contentUrl'])) {
+        if ($type === 'mp4' && !empty($video['contentUrl'])) {
             $schema['contentUrl'] = $video['contentUrl'];
         }
-        if (($video['type'] ?? '') === 'youtube' && !empty($video['embedUrl'])) {
+        if ($type === 'youtube' && !empty($video['embedUrl'])) {
             $schema['embedUrl'] = $video['embedUrl'];
-        } else {
-            $schema['embedUrl'] = $watchPageUrl;
         }
         return $schema;
     }
@@ -655,8 +703,8 @@ if (!function_exists('hw_watch_build_schema')) {
 
 if (!function_exists('hw_watch_render_schema_for_slugs')) {
     /**
-     * Output <script type="application/ld+json"> VideoObject tag(s) for one or more
-     * curated slugs in the <head> of landing/solution/blog PHP pages.
+     * Deprecated for non-watch pages (blogs/landing/pages): VideoObject schema
+     * should only be emitted on dedicated watch pages (watch.php).
      */
     function hw_watch_render_schema_for_slugs(array $slugs)
     {
@@ -876,10 +924,8 @@ if (!function_exists('hw_watch_resolve_video')) {
                     'description' => 'Watch ' . $customTitle . ' on HappierMe — practical self-awareness, emotional intelligence, and mental wellbeing.',
                     'type' => 'youtube',
                     'youtubeId' => $ytId,
-                    'contentUrl' => 'https://www.youtube.com/watch?v=' . $ytId,
                     'embedUrl' => 'https://www.youtube-nocookie.com/embed/' . $ytId . '?rel=0&modestbranding=1&playsinline=1',
                     'thumbnailUrl' => 'https://i.ytimg.com/vi/' . $ytId . '/hqdefault.jpg',
-                    'uploadDate' => '2024-01-01T00:00:00+00:00',
                     'category' => 'HappierMe Video',
                     'ctaLabel' => 'Try HappierMe for free',
                     'ctaUrl' => '/organisation-choose/happierme',
@@ -921,7 +967,6 @@ if (!function_exists('hw_watch_resolve_video')) {
                     'type' => 'mp4',
                     'contentUrl' => $origin . '/' . $normalizedMp4,
                     'thumbnailUrl' => $customPoster !== '' ? $customPoster : HW_WATCH_DEFAULT_THUMBNAIL,
-                    'uploadDate' => '2024-01-01T00:00:00+00:00',
                     'category' => 'HappierMe Video',
                     'ctaLabel' => 'Try HappierMe for free',
                     'ctaUrl' => '/organisation-choose/happierme',
