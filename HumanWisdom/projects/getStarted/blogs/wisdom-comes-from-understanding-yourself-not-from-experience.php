@@ -57,7 +57,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom">Wisdom</a> <span class="blog_highlight_black">is not an easy word to define</span>. Perhaps it includes the ability to understand yourself and others clearly, manage your emotions, make good decisions, have happy relationships, and be at peace with yourself. It is not a fixed state to achieve, but like a river, always flowing. A natural by-product of living with wisdom is compassion.
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom">self-awareness</a> <span class="blog_highlight_black">is not an easy word to define</span>. Perhaps it includes the ability to understand yourself and others clearly, manage your emotions, make good decisions, have happy relationships, and be at peace with yourself. It is not a fixed state to achieve, but like a river, always flowing. A natural by-product of living with wisdom is compassion.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
