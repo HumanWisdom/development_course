@@ -1,5 +1,6 @@
 import { Component, OnInit, ViewEncapsulation } from '@angular/core';
 import { Router } from '@angular/router';
+import { Meta } from '@angular/platform-browser';
 import { SharedService } from '../../../../shared/services/shared.service';
 import { ProgramType } from '../../../models/program-model';
 
@@ -18,7 +19,7 @@ export class RedeemSubscriptionLandingPage implements OnInit {
   public enabledGiftCard = false;
   isAdults: boolean = true;
   
-    constructor(private router:Router) {
+    constructor(private router:Router, private meta: Meta) {
       if (SharedService.ProgramId == ProgramType.Adults) {
         this.isAdults = true;
       } else {
@@ -29,6 +30,7 @@ export class RedeemSubscriptionLandingPage implements OnInit {
   // constructor(private router: Router) { }
 
   ngOnInit() {
+    this.meta.updateTag({ name: 'robots', content: 'noindex, follow' });
     this.getUserDetail();
     let url: any = window.location.href;
     if (url.toString().includes('landing')) {

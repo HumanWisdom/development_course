@@ -208,8 +208,7 @@
                       <h4 class="mtb0px blog_desc">
                           Explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/self-interest">Guided program on Self-interest</a> to find out more.
                       </h4>
-                      <iframe class="yt-embed" src="https://www.youtube.com/embed/VLQJKIf0n8k?si=wkzICmixo1xvHNU9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="">
-                      </iframe>
+                      <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('VLQJKIf0n8k', 'Deepening Relationships and Resolving Interpersonal Conflict', 'https://i.ytimg.com/vi/VLQJKIf0n8k/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                       <h4 class="mtb0px blog_sub_title">
                         8. How much commitment do you bring to a relationship?
                         </h4>

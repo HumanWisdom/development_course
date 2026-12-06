@@ -46,7 +46,7 @@
 
             <div class="row mt20px rmb80px">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*QasOr1b6tADRKBb1MyF2gg.png" class="img-responsive" alt="5 Ways to Stay Happy &amp; Motivated at Work">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/28.webp" class="img-responsive" alt="5 Ways to Stay Happy &amp; Motivated at Work">
               </div>
             </div>
 
@@ -85,11 +85,14 @@
                   It is essential to be open to critical feedback and invite others to offer it to you. Criticism that is good for your professional growth is necessary for you to move up your career ladder. Accept criticism with gratitude, learn from your mistakes, and move forward.
                 </h4>
 
-                <div class="row mt20px rmb80px">
+                <!-- <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/GYbpYnkGJ0U" title="Wisdom for a happier life" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
-                </div>
+                </div> -->
+
+                <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('GYbpYnkGJ0U', 'Wisdom for a Happier Life', 'https://i.ytimg.com/vi/GYbpYnkGJ0U/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
+
 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
                   3. Acknowledge your small wins
@@ -136,7 +139,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/newsletter-signup">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">

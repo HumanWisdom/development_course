@@ -332,14 +332,8 @@
           <div class="col-lg-6 col-md-6 col-sm-10 col-xs-10 p0">
 
           <div style="position: relative; width: 100%; max-width: 100%;">
-          <iframe 
-          class="yt-embed"
-          src="https://www.youtube.com/embed/3hdc9uyZgaI?si=tYXF_U7mFZbpO5qa"
-          title="YouTube video player"
-          frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen
-  >
-</iframe></div>
+          <?php require_once('../includes/video-catalog.php'); hw_render_inline_youtube_facade('3hdc9uyZgaI', 'HappierMe and the National Family Support Network', 'https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/family-video.webp', 'youtube-player hw-yt-facade yt-embed'); ?>
+          </div>
 <br/>
 <br/>
           <!-- <a href="https://www.youtube.com/watch?v=3hdc9uyZgaI"  lass="w100p">
@@ -557,14 +551,8 @@
 
         <div class="row center_flex" data-aos="fade-up" data-aos-delay="200">
           <div class="col-lg-6 col-md-6 col-sm-10 col-xs-10 p0">
-          <iframe 
-          class="yt-embed"
-  src="https://www.youtube.com/embed/MgsYk1SZh-w?si=IzvnMCna7jS8K80H"
-  title="YouTube video player"
-  frameborder="0"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen
-  >
-</iframe>        </div>
+          <?php hw_render_inline_youtube_facade('MgsYk1SZh-w', 'Discover HappierMe in Just 1 Minute', 'https://d1tenzemoxuh75.cloudfront.net/website/yt_coverimg.webp', 'youtube-player hw-yt-facade yt-embed'); ?>
+          </div>
       </section>
       <!-- /video -->
 
@@ -582,14 +570,7 @@
 
         <div class="row center_flex" data-aos="fade-up" data-aos-delay="200">
           <div class="col-lg-6 col-md-6 col-sm-10 col-xs-10 p0">
-          <iframe 
-          class="yt-embed"
-  src="https://www.youtube.com/embed/HJ4Rkc1bX70?si=eAi7g7vzur-h1IBb"
-  title="YouTube video player"
-  frameborder="0"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen
-  >
-</iframe>
+          <?php hw_render_inline_youtube_facade('HJ4Rkc1bX70', 'HappierMe for Teenagers', 'https://d1tenzemoxuh75.cloudfront.net/website/yt-player.png', 'youtube-player hw-yt-facade yt-embed'); ?>
           </div>
         </div>
       </section>

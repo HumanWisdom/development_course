@@ -146,7 +146,7 @@
 
                 <div class="row mt20px rm80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/MgsYk1SZh-w" title="Introduction to the HappierMe app" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('MgsYk1SZh-w', 'Introduction to the HappierMe app', 'https://d1tenzemoxuh75.cloudfront.net/website/yt_coverimg.webp', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                   </div>
                 </div>
 
@@ -180,7 +180,7 @@
 
                 <div class="row mtb20px rm80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/9xMbiLx7y1g" title="How can we avoid and overcome stress?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('9xMbiLx7y1g', 'How can we avoid and overcome stress?', 'https://i.ytimg.com/vi/9xMbiLx7y1g/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                   </div>
                 </div>
 

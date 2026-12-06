@@ -3,6 +3,8 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { AdultsService } from '../../adults.service';
 import { SharedService } from '../../../../../../shared/services/shared.service';
 import { ProgramType } from '../../../../../../shared/models/program-model';
+import { LogEventService } from '../../../../../../shared/services/log-event.service';
+import { AnalyticsEvents } from '../../../../../../shared/services/analytics-events';
 
 @Component({
   selector: 'app-cards',
@@ -22,7 +24,8 @@ export class CardsPage implements OnInit {
   constructor(
     private route: ActivatedRoute,
     private router: Router,
-    private service: AdultsService
+    private service: AdultsService,
+    private logEventService: LogEventService
   ) {
     this.isAdults = SharedService.ProgramId === ProgramType.Adults;
     this.id = this.route.snapshot.paramMap.get('id');
@@ -149,6 +152,10 @@ export class CardsPage implements OnInit {
   }
 
   navigateToResource(card: any) {
+    this.logEventService.logNewEvent(
+      this.isAdults ? AnalyticsEvents.ADULT_VID_SCREEN6 : AnalyticsEvents.TEEN_VID_SCREEN6,
+      { title: card?.Title, url: card?.Url }
+    );
     // Mark card as viewed
     const viewed = JSON.parse(sessionStorage.getItem('viewed_onboarding_cards') || '[]');
     if (!viewed.includes(card.Url)) {
@@ -179,6 +186,15 @@ export class CardsPage implements OnInit {
   // }
 
   onContinue() {
+    if (this.allViewed) {
+      this.logEventService.logNewEvent(
+        this.isAdults ? AnalyticsEvents.ADULT_COMPLETE_ONBOARDING : AnalyticsEvents.TEEN_COMPLETE_ONBOARDING
+      );
+    } else {
+      this.logEventService.logNewEvent(
+        this.isAdults ? AnalyticsEvents.ADULT_SKIP_SCREEN6 : AnalyticsEvents.TEEN_SKIP_SCREEN6
+      );
+    }
     const program = SharedService.getprogramName();
     // if (SharedService.isSubscriber()) {
     //   this.router.navigate([`/${program}/today`], { state: { topicId: this.id } });

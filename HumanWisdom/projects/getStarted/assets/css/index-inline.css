@@ -438,7 +438,7 @@ body .web_home_divlanding p.hero-no-card-note:hover {
   padding-top: 0px !important;
 }
 p:hover {
-  color: #000 !important;
+  /* color: #000 !important; */
   text-decoration:none !important;
 }
 

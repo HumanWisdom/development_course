@@ -46,7 +46,7 @@
 
             <div class="row mt20px rmb80px">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*SjHuLhDBgsQXCUKZrjWqRg.png" class="img-responsive" alt="Wisdom comes from Understanding Yourself, not from Experience">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/25.webp" class="img-responsive" alt="Wisdom comes from Understanding Yourself, not from Experience">
               </div>
             </div>
 
@@ -57,7 +57,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom">Wisdom</a> <span class="blog_highlight_black">is not an easy word to define</span>. Perhaps it includes the ability to understand yourself and others clearly, manage your emotions, make good decisions, have happy relationships, and be at peace with yourself. It is not a fixed state to achieve, but like a river, always flowing. A natural by-product of living with wisdom is compassion.
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom">self-awareness</a> <span class="blog_highlight_black">is not an easy word to define</span>. Perhaps it includes the ability to understand yourself and others clearly, manage your emotions, make good decisions, have happy relationships, and be at peace with yourself. It is not a fixed state to achieve, but like a river, always flowing. A natural by-product of living with wisdom is compassion.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -72,13 +72,15 @@
                   <span class="blog_highlight_black">There are many people who are successful and great at their jobs, but who live without a sense of joy</span>, with sorrows accumulated from their disappointments, with strong prejudices against those who are different, and with anger at those they perceive have hurt them. They make decisions based on their fear, self-interest, and their unconscious conditioning influences. Many of their relationships are unhappy. They are poor listeners and have forgotten how to love others. They may have accumulated wealth and fame but are not at peace with themselves. They need more and more to distract themselves from their own inner sadness and emptiness, which never goes away.
                 </h4>
 
-                <div class="row mt20px rmb80px">
+                <!-- <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/GYbpYnkGJ0U" title="Wisdom for a happier life" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
-                </div>
+                </div> -->
 
-                <h4 class="mtb0px blog_desc">
+                  <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('GYbpYnkGJ0U', 'Wisdom for a Happier Life', 'https://i.ytimg.com/vi/GYbpYnkGJ0U/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
+
+                <h4 class="mtb20px blog_desc">
                   Consider this example. It is an amalgam of several true stories.
                 </h4>
 
@@ -111,7 +113,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/newsletter-signup">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">

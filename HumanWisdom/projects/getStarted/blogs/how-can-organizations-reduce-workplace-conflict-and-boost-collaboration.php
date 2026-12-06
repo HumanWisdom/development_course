@@ -50,7 +50,7 @@
 
             <div class="row mt20px rmb80px">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*-MExOq023Stbuk0cngfDOQ.jpeg" class="img-responsive" alt="Four pieces of a jigsaw">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/112.webp" class="img-responsive" alt="Four pieces of a jigsaw">
               </div>
             </div>
 
@@ -104,7 +104,7 @@
                   <span class="blog_highlight_black">The</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/">HappierMe</a> <span class="blog_highlight_black">app makes this process of self-awareness easy, with more than 60 bite-sized modules</span> and a growing library of content. This awareness is then applied practically to help boost relationship and communication skills, boost collaboration and reduce conflict, and help people meet challenges with much less stress and anxiety.
                 </h4>
 
-                <div class="row mt20px rmb80px">
+                <!-- <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/GYbpYnkGJ0U" title="Wisdom for a happier life" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
@@ -114,9 +114,15 @@
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/rJV8eu8WM1Q" title="Connect with your wisdom, live your best life." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
-                </div>
+                </div> -->
+                  <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('GYbpYnkGJ0U', 'Wisdom for a Happier Life', 'https://i.ytimg.com/vi/GYbpYnkGJ0U/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
+              <div class="row mt20px rm80px">
+             <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('rJV8eu8WM1Q', 'Connect With Your Wisdom, Live Your Best Life', 'https://i.ytimg.com/vi/rJV8eu8WM1Q/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
+                    </div>
 
-                <h4 class="mtb0px blog_desc">
+            
+
+                <h4 class="mtb20px blog_desc">
                   This <span class="blog_highlight_black">wisdom can transform the culture of organizations</span> and they can become happier places to work. This can boost retention, productivity, litigation and result in better outcomes for all concerned.
                 </h4>
 

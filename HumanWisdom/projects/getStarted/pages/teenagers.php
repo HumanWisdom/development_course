@@ -12,6 +12,7 @@
   <meta property="og:url" content="https://happierme.app/">
   <meta property="og:type" content="Website">
   <meta property="og:image" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg">
+  <!-- <meta property="og:image" content=https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg> -->
   <meta property="og:image:width" content="414" />
   <meta property="og:image:height" content="232" />
 

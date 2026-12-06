@@ -1,6 +1,7 @@
 import { ChangeDetectorRef, Component, ElementRef, OnInit, ViewChild } from '@angular/core';
 import { Router } from '@angular/router';
 // import { FacebookLoginProvider, GoogleLoginProvider, SocialAuthService } from 'angularx-social-login';
+import { Meta } from '@angular/platform-browser';
 import { AdultsService } from '../adults.service';
 import { LogEventService } from '../../../../../shared/services/log-event.service';
 import { OnboardingService } from '../../../../../shared/services/onboarding.service';
@@ -158,7 +159,8 @@ export class PersonalisedForYouSearchPage implements OnInit {
     private location: Location,
     private router: Router,
     private platform: Platform,
-    private commonService: CommonService
+    private commonService: CommonService,
+    private meta: Meta
   ) {
 
     // SharedService.setDataInLocalStorage(Constant.NaviagtedFrom, Constant.NullValue);
@@ -198,6 +200,7 @@ export class PersonalisedForYouSearchPage implements OnInit {
   }
 
   ngOnInit() {
+    this.meta.updateTag({ name: 'robots', content: 'noindex, follow' });
     if (this.platform.IOS || this.platform.SAFARI || this.iOS()) {
       this.isIos = true;
     }

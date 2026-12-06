@@ -15,6 +15,7 @@ $cssPath = hw_asset_url($base . '/assets/css/organisation.css');
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title><?= hw_org_h($pageTitle) ?></title>
   <meta name="description" content="Create your HappierMe account and start your free access.">
+  <meta name="robots" content="noindex, follow">
   <link rel="icon" href="https://d1tenzemoxuh75.cloudfront.net/../assets/images/logo/logo_favicon_transparent.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

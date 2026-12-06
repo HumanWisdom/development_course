@@ -6,6 +6,8 @@ AcceptPathInfo On
 DirectoryIndex index.php
 
 # Old underscore URLs keep working: /blogs/blog_index -> /blogs/blog-index
+# Preserve underscores inside /watch/ (e.g. YouTube IDs and media filenames).
+RewriteCond %{REQUEST_URI} !^/?watch(?:/|$)
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^([^_]*)_(.*)$ $1-$2 [R=301,L,QSA]
@@ -33,6 +35,11 @@ RewriteRule ^ - [L]
 
 # /free/{id} and /organisation-choose/{id} -> script.php/{id} (PATH_INFO)
 RewriteRule ^(free|organisation(?:-[A-Za-z]+)?)/([^/]+)/?$ $1.php/$2 [L,QSA]
+
+# Dedicated video watch pages and video sitemap
+RewriteRule ^watch/?$ watch.php [L,QSA]
+RewriteRule ^watch/(.+?)/?$ watch.php/$1 [L,QSA]
+RewriteRule ^video-sitemap\.xml$ video-sitemap.php [L,QSA]
 
 # /pages/work -> pages/work.php when that file exists
 RewriteCond %{REQUEST_FILENAME} !-d

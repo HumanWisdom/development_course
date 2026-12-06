@@ -11,8 +11,8 @@
   <meta property="og:title" id="tag1" content="About HappierMe | Reduce suffering and build happier lives">
   <meta property="og:type" content="website" />
   <meta property="og:description" content="Learn about HappierMe's mission to reduce suffering and help people lead happier lives. Founded by former surgeon Dr Manoj Krishna and selected by Mind.">
-  <meta property="og:image" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
-  <meta property="og:image:alt" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
+  <!-- <meta property="og:image" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" /> -->
+  <!-- <meta property="og:image:alt" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" /> -->
   <meta property="og:image:width" content="414" />
   <meta property="og:image:height" content="232" />
   <meta property="og:title" content="HappierMe: For a happier life">
@@ -613,10 +613,7 @@
 
       <div class="row center_flex justify-content-center" data-aos="fade-up" data-aos-delay="200">
         <div class="w-810px au-founder-video">
-          <iframe id="youtubeIntro" loading="lazy" title="The one insight that can transform your happiness"
-            src="https://www.youtube.com/embed/qcOZnwQ3jxM?si=h1vq4zHtZwaPYq8E" class="cvideo_b yt-embed"
-            allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
-            onclick="return logevent('click_play_video_founder', 'about-us.php')"></iframe>
+          <?php require_once('../includes/video-catalog.php'); hw_render_inline_youtube_facade('qcOZnwQ3jxM', 'The one insight that can transform your happiness', 'https://i.ytimg.com/vi/qcOZnwQ3jxM/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed'); ?>
         </div>
       </div>
 

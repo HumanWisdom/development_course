@@ -46,19 +46,19 @@
 
             <div class="row mt20px rmb80px">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*AebWjDBzr8Tjlszpjofqsg.png" class="img-responsive" alt="5 ways to renew your spirit in 2024">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/107.webp" class="img-responsive" alt="5 ways to renew your spirit in 2024">
               </div>
             </div>
 
             <div class="row">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                <div class="row mt20px rmb80px">
+                <!-- <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/AXMniz9xLVU" title="Four secrets to a happier life" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
-                </div>
+                </div> -->
 
-                <h4 class="mtb0px blog_desc">
+                <h4 class="mtb0px blog_desc">It’s the 1st of January 2024. 
                  We celebrate the New Year as a time of taking stock and looking forward, a time of renewal. However, it is the same old ‘you’ moving from one year to the next. Without inner change, external change is more difficult, because our deep seated patterns of thinking operate in our subconscious and continue to shape our lives in old ways. How can we renew our spirit and give it a spring clean to meet life in a fresh way, to make way for new beginnings and make the most of the year ahead?
                 </h4>
 
@@ -86,11 +86,11 @@
                   5. <span class="blog_highlight_black">Forgive, forget, and let go:</span> The only life we have to live is right now and we cannot do that fully if we are constantly ruminating about our past hurts. It is easy to fall into the trap of feeling like a victim. Freedom lies in forgiving others because we realize that holding on to the past no longer serves us. Forgiveness takes the pain out of the memory, allowing us to let it go. Forgiveness is easier if we realize that deep down we are the same human being and we all act from the same hidden drivers in our thinking — our conditioning, our fear and self-interest. We all get hurt and react to that hurt by hurting others. This is not easy but when we see this is in our own interest, we can move on and make the most of our life today. <span class="blog_highlight_black">These modules on the HappierMe app may help:</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">Relationships</a>, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~34.mp3/1/T/The%20Power%20of%20Forgiveness">Podcast on Forgiveness</a>, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~28.mp3/1/T/Healing%20Emotional%20Pain">Overcoming emotional pain</a>.
                 </h4>
 
-                <div class="row mt20px rmb80px">
+                <!-- <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/P7ROqUuuQoc" title="Introduction to HappierMe" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
-                </div>
+                </div> -->
 
                 <h4 class="mtb0px blog_desc">
                   Journaling is a great way to reflect on your own life. The HappierMe app has an online journal with guided questions which can open up fresh ways of thinking. It’s free to download and browse.
@@ -105,7 +105,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/newsletter-signup">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">

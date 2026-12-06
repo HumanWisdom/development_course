@@ -46,7 +46,7 @@
 
             <div class="row mt20px rmb80px">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*C4RY2V2SQQV7PIYxVZz9dw.png" class="img-responsive" alt="What is Quiet Quitting &amp; How Can Wisdom Help Retain Employees?">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/113.webp" class="img-responsive" alt="What is Quiet Quitting &amp; How Can Wisdom Help Retain Employees?">
               </div>
             </div>
 
@@ -76,11 +76,12 @@
                   Employers can support the mental health of employees by offering training in preventing problems from arising in the first place and then active support if someone is struggling. Unfortunately, 70% of staff do not seek help for their <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">mental health</a> problems because of the stigma attached and because they are worried about what employers will think of them. We also need to realise the division between home and work does not exist — in that people carry the problems from home to work, and vice versa — so supporting staff in all aspects of their personal and professional lives is crucial. <span class="blog_highlight_black">This is where wellness apps, like the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php">HappierMe app</a><span class="blog_highlight_black">, can play an important role. It is a low-cost solution for most staff to help them be happy and manage their mental health, with counselling support offered to those who need it.</span>
                 </h4>
 
-                <div class="row mt20px rmb80px">
+                <!-- <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/GYbpYnkGJ0U" title="Wisdom for a happier life" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
-                </div>
+                </div> -->
+                  <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('GYbpYnkGJ0U', 'Wisdom for a Happier Life', 'https://i.ytimg.com/vi/GYbpYnkGJ0U/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
                 <h4 class="mtb0px blog_desc">
                   All the core <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Leadership">leadership</a> skills managers need to excel at their jobs and make staff feel valued and supported. A deeper self-understanding, which leads to wisdom, can help managers boost their <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Communication">communication</a> skills, empathy, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Relationships">relationship</a> skills and their resilience to cope with the many challenges they face.
@@ -123,7 +124,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/newsletter-signup">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">

@@ -47,7 +47,7 @@
 
             <div class="row mt20px rmb80px">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*WFRRV5ftM2LWYbWcd_Ugxw.png" class="img-responsive" alt="To manage AI, we need to improve human intelligence">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/109.webp" class="img-responsive" alt="To manage AI, we need to improve human intelligence">
               </div>
             </div>
 
@@ -99,7 +99,7 @@
 
                 <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*oX2M-mhCaEFd-3LnWnY6ng.jpeg" class="img-responsive" alt="Understanding how our minds work">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/109_1.webp" class="img-responsive" alt="Understanding how our minds work">
                   </div>
                 </div>
 
@@ -111,11 +111,14 @@
                   It is this hidden ‘operating system’ that determines how we think and act and contributes to our lack of intelligence. It follows that a deeper understanding of how our minds work can bring illumination, and transformation. Here are a few examples, but for a more in depth understanding read my book <em>Understanding Me Understanding You — an enquiry into being human</em>, or refer to the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/understand-how-your-mind-works"><em>How the mind works</em> section</a> of the <a class="blog_highlight_peach td_underline" href="https://happierme.app">HappierMe app</a>.
                 </h4>
 
-                <div class="row mt20px rmb80px">
+                <!-- <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/kNMcacX5TiA" title="Video tour of the HappierMe app" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
-                </div>
+                </div> -->
+
+                <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('kNMcacX5TiA', 'To Regulate AI, We Need to Improve Human Intelligence', 'https://i.ytimg.com/vi/kNMcacX5TiA/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
+
 
                 <h4 class="mtb0px blog_sub_title">
                   Self-interest
@@ -149,11 +152,14 @@
                   This is not an argument to ban AI, but to educate ourselves to become more deeply intelligent so we can use it more wisely. This inner intelligence comes from shining a light into the back room of our thinking and the operating system we share. An understanding of the many hidden drivers in our own thinking like our conditioning, self-interest, inner emptiness and fear leads to wisdom. With this wisdom we can make better choices, keeping in mind our own needs and the needs of humanity as a whole. They are the same, because we will perish as a species without this wisdom. I recall the words of the legendary naturalist Sir David Attenborough who said ‘To continue we humans need wisdom’
                 </h4>
 
-                <div class="row mt20px rmb80px">
+                <!-- <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/MgsYk1SZh-w" title="Introduction to the HappierMe self awareness app (1 min)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
-                </div>
+                </div> -->
+
+                <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('MgsYk1SZh-w', 'Discover HappierMe in Just 1 Minute', 'https://d1tenzemoxuh75.cloudfront.net/website/yt_coverimg.webp', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
+
 
                 <h4 class="mtb0px blog_desc">
                   To begin your journey of self-understanding so you can discover this inner intelligence or wisdom for yourself, have a look at the <a class="blog_highlight_peach td_underline" href="https://happierme.app">HappierMe self-awareness app</a>. No one can give you this wisdom — you have to find it for yourself, and when you do, you will see that it transforms your whole life, so you can live with joy, without suffering, and in peace with yourself and others.
@@ -172,7 +178,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/newsletter-signup">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">

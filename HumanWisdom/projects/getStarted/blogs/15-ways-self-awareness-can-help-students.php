@@ -151,8 +151,8 @@
 
                 <h4 class="mtb0px blog_desc">
                   There are so many pressures on students these days – from parents, society, social media etc. and it can be very confusing for them to decide what they want to do with their life. A deeper self-understanding can help them find out what they love to do and discover their true calling in life. Listen to this podcast on the subject: 
-                  <a class="blog_highlight_peach td_underline" href="https://humanwisdom.podbean.com/e/finding-our-true-purpose-in-life/">
-                    https://humanwisdom.podbean.com/e/finding-our-true-purpose-in-life/
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/micro-learning/inner/23">
+                   https://happierme.app/adults/micro-learning/inner/23
                   </a>
                 </h4>
 
@@ -170,8 +170,8 @@
 
                 <h4 class="mtb0px blog_desc">
                   About 10-12% of the population in most studies suffers from addiction. A deeper understanding of the hidden drivers in our thinking that drive us to addiction can help us avoid it, and more easily overcome it – these include our conditioning, our inability to cope with, and need to escape from emotional pain, and our need for pleasure and stimulation. Listen to this podcast on the subject: 
-                  <a class="blog_highlight_peach td_underline" href="https://humanwisdom.podbean.com/e/avoiding-and-overcoming-addiction/">
-                    https://humanwisdom.podbean.com/e/avoiding-and-overcoming-addiction/
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~21.mp3/21/F/Avoiding%20addiction/podcast">
+                    https://happierme.app/adults/audiopage/~podcasts~21.mp3/21/F/Avoiding%20addiction/podcast
                   </a>
                 </h4>
 

@@ -58,7 +58,7 @@
 
             <div class="row mt20px rmb80px">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*n5ANk45Do8ltzRI2DLqL-g.png" class="img-responsive" alt="How does mood tracking improve mental health?">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/66.webp" class="img-responsive" alt="15 ways to help students flourish">
               </div>
             </div>
 
@@ -122,7 +122,7 @@
 
                 <div class="row mt20px rm80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <img src="https://miro.medium.com/v2/resize:fit:1264/format:webp/1*1NAX2R7kZeox0ma_CnNzPg.png" class="img-responsive" alt="The Benefits of Mood Tracking for Mental Health with HappierMe">
+                    <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/blogs/66_3.webp" class="img-responsive" alt="The Benefits of Mood Tracking for Mental Health with HappierMe">
                   </div>
                 </div>
 
@@ -164,10 +164,7 @@
                   </div>
                 </div> -->
 
-                <iframe id="youtubeIntro" loading="lazy" title="youtubeIntro"
-            src="https://www.youtube.com/embed/MgsYk1SZh-w"
-            class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
-            onclick="return logevent('click_play_video_home', 'index.php')"></iframe>
+                <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('MgsYk1SZh-w', 'Discover HappierMe in Just 1 Minute', 'https://d1tenzemoxuh75.cloudfront.net/website/yt_coverimg.webp', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
                 <h4 class="mtb0px blog_sub_title">
                   Long-Term Benefits of Mood Tracking and the Daily Check-in Habit
