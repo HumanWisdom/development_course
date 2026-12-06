@@ -49,7 +49,6 @@
       @media (max-width: 767px) {
 
         /* Force White Plus/Minus Icons on Mobile Accordion - Override SVG from main.css */
-        /* Override: #accordion_footer .panel-title>a:after { content: url(...svg...) } */
         #accordion_footer .panel-title > a::after,
         #accordion_footer .panel-title > a.accordion-toggle::after,
         .dfooter #accordion_footer .panel-title > a::after,
@@ -108,82 +107,10 @@
           padding: 10px;
         }
 
-        /* Education testimonials — Figma mobile: 315×249 cards */
-        .owl_testimonials .owl-carousel .owl-item {
-          display: flex !important;
-          height: auto !important;
-        }
-
-        .owl_testimonials .owl-carousel .owl-item .item {
-          display: flex !important;
-          height: 100% !important;
-        }
-
-        .owl_testimonials .div_testimonials.edu-testimonial-card {
-          width: 315px !important;
-          max-width: 315px !important;
-          height: 249px !important;
-          min-height: 249px !important;
-          max-height: 249px !important;
-          padding: 24px !important;
-          gap: 30px !important;
-          border-radius: 20px !important;
-          display: flex !important;
-          flex-direction: column !important;
-          box-sizing: border-box !important;
-        }
-
         .owl-carousel .owl-stage {
           width: auto !important;
         }
-
-      /* Reduce section padding on mobile to fix large gaps */
-      section {
-        padding-top: 20px !important;
-        padding-bottom: 20px !important;
       }
-      
-      .section-header {
-        padding-bottom: 20px !important;
-      }
-    }
-
-    /* Education hero copy — Figma: 383px, black title, left-aligned */
-    @media screen and (min-width: 768px) {
-      body.page-education .healthcare-hero-shell .absolute_desc > .edu-hero-copy,
-      body.page-education .healthcare-hero-shell .absolute_desc_m > .edu-hero-copy {
-        max-width: 383px !important;
-        width: 383px !important;
-        flex: 0 0 383px !important;
-        text-align: left !important;
-      }
-
-      body.page-education .edu-hero-title,
-      body.page-education section.hpt120px .absolute_desc_m h1.edu-hero-title {
-        font-family: 'Poppins', sans-serif !important;
-        font-size: 36px !important;
-        font-weight: 600 !important;
-        line-height: 140% !important;
-        color: rgba(0, 0, 0, 1) !important;
-        text-align: left !important;
-        margin: 0 !important;
-      }
-
-      body.page-education .edu-hero-subtitle {
-        color: rgba(0, 0, 0, 1) !important;
-        text-align: left !important;
-      }
-    }
-
-    @media screen and (min-width: 1600px) {
-      body.page-education .healthcare-hero-shell .absolute_desc > .edu-hero-copy,
-      body.page-education .healthcare-hero-shell .absolute_desc_m > .edu-hero-copy,
-      body.page-education .healthcare-hero-shell .absolute_desc > [class*="col-"].edu-hero-copy,
-      body.page-education .healthcare-hero-shell .absolute_desc_m > [class*="col-"].edu-hero-copy {
-        max-width: 383px !important;
-        width: 383px !important;
-      }
-    }
     </style>
   </head>
 
@@ -199,50 +126,41 @@
 
     <section class="hpt120px">
       <div class="row" data-aos="fade-up" data-aos-delay="100">
-        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0 healthcare-hero-shell">
+        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 healthcare-hero-shell">
 
           <div class="row prelative" data-aos="fade-up" data-aos-delay="100">
-            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0 mt3rem">
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_landing.webp" class="img-responsive w100p display_m_none h-800" alt="Boost student wellbeing, learning and emotional intelligence">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 mt3rem">
+              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_landing.webp" class="img-responsive w100p display_m_none h-800" alt="Build life skills for wellbeing, relationships and work">
 
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_mobile.webp" class="img-responsive w100p display_d_none" alt="Boost student wellbeing, learning and emotional intelligence">
+              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_mobile.webp" class="img-responsive w100p display_d_none" alt="Build life skills for wellbeing, relationships and work">
 
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_widescreen.webp" class="img-responsive w100p display_m_none wide-screen-only" loading="lazy" alt="Boost student wellbeing, learning and emotional intelligence">
+              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_widescreen.webp" class="img-responsive w100p display_m_none wide-screen-only" loading="lazy" alt="Build life skills for wellbeing, relationships and work">
             </div>
           </div>
-    
+
           <div class="row center_flex absolute_desc absolute_desc_m" data-aos="fade-up" data-aos-delay="500">
-            <div class="col-lg-4 col-md-4 col-sm-10 col-xs-10  col-10 p0 tleft edu-hero-copy">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0 mt20px">
-                <h1 class="mtb0px fs_36px fw_600 lh_140p fc_000000 edu-hero-title">
-                  <span class="display_m_none">
-                    Boost student wellbeing, learning and emotional intelligence
-                  </span>
-                  <span class="display_d_none">
-                    HappierMe for education
-                  </span>
-                </h1>
-              </div>
-    
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0 mtb20px">
-                <h5 class="mt20px mb30px fs_15px fw_400 lh_160p fc_000000 edu-hero-subtitle">
-                  <span class="display_m_none">
-                    Give students all the support they need to help reduce stress and anxiety, manage their own mental health, be happier and learn the soft skills they need to succeed at work.
-                  </span>
-                  <span class="display_d_none">
-                    Boost student well-being, learning, and emotional intelligence with HappierMe. Give students all the support they need to help reduce stress and anxiety, manage their own mental health, be happier and learn the soft skills they need to succeed at work.
-                  </span>
-                </h5>
-              </div>
-    
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12  col-12 p0">
-                  <a href="#bring_happierme">
-                    <button class="fs_15px fw_600 lh_140p fc_ffffff btn_tff req_button" >
-                      Request a demo
-                    </button>
+            <div class="col-lg-4 col-md-4 col-sm-10 col-xs-10 col-10 p0 edu-hero-stack">
+              <h1>
+                Build life skills for wellbeing, relationships and work.
+              </h1>
+
+              <h5>
+                Help students develop self-awareness and emotional skills to manage life’s challenges, make better decisions and thrive in education and beyond.
+              </h5>
+
+              <div class="edu-hero-ctas">
+                <div class="edu-hero-try">
+                  <a href="../organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff edu-hero-btn">
+                    Try free for 10 days
                   </a>
+                  <p class="edu-hero-note">No credit card required</p>
                 </div>
+                <a href="#bring_happierme" class="fs_18px fw_600 lh_140p btn_tff req_button edu-hero-btn edu-hero-btn--outline" id="requestDemoForEducation">
+                  <span class="edu-hero-link-label">Request a demo</span>
+                  <svg class="edu-hero-link-chevron" viewBox="0 0 9 14.73" width="8" height="13" aria-hidden="true" focusable="false">
+                    <path d="M1.15 1.2L7.6 7.365L1.15 13.53" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
               </div>
             </div>
           </div>
@@ -251,172 +169,207 @@
       </div>
     </section>
 
+    <section class="edu-trust" aria-label="Trust badges">
+      <div class="edu-trust-inner">
+        <div class="edu-trust-item">
+          <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/orcha_certifie.svg" width="60" height="45" alt="ORCHA Certified">
+          <span>ORCHA approved for use in healthcare</span>
+        </div>
+        <div class="edu-trust-item">
+          <img src="https://d1tenzemoxuh75.cloudfront.net/website/working_with_mind.svg" width="104" height="45" alt="Working with Mind">
+          <span>Featured in Mind’s app library</span>
+        </div>
+      </div>
+    </section>
+
     <main id="main">
 
-
-      <!-- description -->
-      <section>
-        <div class="row center_flex">
-          <div class="p0 flex_block w-1245px gap_40px gap_m24px">
-            <!-- <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 pr0px tleft ta_lc mb20px display_d_none" data-aos="fade-up" data-aos-delay="200">
-              <h2 class="mtb0px fs_24px fw_600 lh_150p fc_834b66">
-                Develop a mind that is calm, and open to learning
-              </h2>
-            </div> -->
-
-            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12  col-12 pl0px cpr_a ml15px" data-aos="fade-up" data-aos-delay="100">
-              <img src="https://d1tenzemoxuh75.cloudfront.net/website/education_mobile.webp" class="img-responsive education_app_img" alt="Develop a mind that is calm, and open to learning">
-            </div>
-
-            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 col-12 pr0px tleft w-384px mt0px edu-desc-copy" data-aos="fade-up" data-aos-delay="200">
-              <h2 class="mtb0px fs_30px fw_600 lh_140p fc_000000 edu-desc-title">
-                Develop a mind that is calm, and open to learning
-              </h2>
-
-              <h5 class="mtb0px fs_15px fw_400 lh_150p fc_000000 edu-desc-subtitle">
-                How we think matters! We can avoid and overcome so many challenges we face every day by understanding ourselves and how our minds work. This can help students to self-regulate their habits, emotions and mental health, have happier relationships, and shine in the world.
-              </h5>
-            </div>
+      <!-- Student challenges -->
+      <section class="edu-section edu-challenge-section">
+        <div class="edu-section-inner">
+          <div class="edu-section-head" data-aos="fade-up" data-aos-delay="100">
+            <h2 class="edu-section-title">
+              <span class="edu-copy-desktop display_m_none">Multiple student challenges.<br>One proactive solution.</span>
+              <span class="edu-copy-mobile display_d_none">Multiple student challenges. One proactive solution.</span>
+            </h2>
+            <p class="edu-section-sub">HappierMe helps address these challenges by building self-awareness and emotional skills that support wellbeing, relationships, academic success and employability.</p>
+          </div>
+          <div class="edu-challenge-cards" data-aos="fade-up" data-aos-delay="200">
+            <article class="edu-challenge-card edu-challenge-card--1">
+              <div class="edu-challenge-stat-group">
+                <p class="edu-challenge-stat">40%</p>
+                <p class="edu-challenge-text">of students report anxiety and depression. Only 1 in 3 access student support services.</p>
+              </div>
+              <p class="edu-challenge-cite">(Nurture-U)</p>
+            </article>
+            <article class="edu-challenge-card edu-challenge-card--2">
+              <div class="edu-challenge-stat-group">
+                <p class="edu-challenge-stat">50%</p>
+                <p class="edu-challenge-text">of students report high levels of loneliness</p>
+              </div>
+              <p class="edu-challenge-cite">(Nurture-U)</p>
+            </article>
+            <article class="edu-challenge-card edu-challenge-card--3">
+              <div class="edu-challenge-stat-group">
+                <p class="edu-challenge-stat">33%</p>
+                <p class="edu-challenge-text">of US students considered withdrawing from their programme</p>
+              </div>
+              <p class="edu-challenge-cite">(Gallup-Lumina)</p>
+            </article>
+            <article class="edu-challenge-card edu-challenge-card--4">
+              <div class="edu-challenge-stat-group">
+                <p class="edu-challenge-stat">80%</p>
+                <p class="edu-challenge-text">of employers say graduates aren’t fully work ready</p>
+              </div>
+              <p class="edu-challenge-cite">(Chartered Management Institute)</p>
+            </article>
           </div>
         </div>
       </section>
-      <!-- /description -->
+      <!-- /student challenges -->
 
-      <!-- did you know -->
-      <section class="edu-dyk-section">
-        <div class="section-header edu-dyk-header">
+      <!-- video -->
+      <section class="edu-section edu-video-section">
+        <div class="section-header-teen">
           <div class="row center_flex" data-aos="fade-up" data-aos-delay="100">
-            <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0">
-              <h2 class="mtb0px fs_30px fw_600 lh_150p fc_000000 edu-dyk-title">
-                Did you know?
-              </h2>
+            <div class="edu-section-head">
+              <h2 class="edu-section-title">Supporting students to thrive</h2>
             </div>
           </div>
         </div>
 
-        <div class="row center_flex div_dyk edu-dyk-band">
-          <div class="p0 div_dyk_l1 w-980px">
-
-            <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="100">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                    80%
-                  </h2>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    of students suffer from stress
-                  </h5>
-                </div>
-              </div>
+        <div class="row center_flex" data-aos="fade-up" data-aos-delay="200">
+          <div class="col-lg-12 col-md-12 col-sm-10 col-xs-10 col-10 p0 edu-video-wrap">
+            <div class="youtube-player edu-youtube-player">
+              <button
+                id="eduYoutubeCover"
+                type="button"
+                aria-label="Play HappierMe for Education video">
+                <img
+                  src="https://d1tenzemoxuh75.cloudfront.net/website/webp/Youtube+player.webp"
+                  alt="Supporting students to thrive with HappierMe" />
+                <span
+                  aria-hidden="true"
+                  style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,0.25);">
+                  <svg width="18.37" height="19.18" viewBox="0 0 18.37 19.18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18.37 9.59L0 0V19.18L18.37 9.59Z" fill="rgba(234,234,234,1)"/>
+                  </svg>
+                </span>
+              </button>
+              <iframe
+                id="eduYoutube"
+                class="yt-embed"
+                src="about:blank"
+                data-src="https://www.youtube-nocookie.com/embed/wrLXICd6Zuw?autoplay=1&rel=0&modestbranding=1&playsinline=1"
+                title="Supporting students to thrive with HappierMe"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
+                allowfullscreen></iframe>
             </div>
-
-            <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="200">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                    44%
-                  </h2>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    of students use alcohol or drugs to cope with their problems
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="300">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                    33%
-                  </h2>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    of students report that they were often or always lonely
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="400">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                    42%
-                  </h2>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    of students suffer from anxiety
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="500">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                    50%
-                  </h2>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    of students report some thoughts of self-harm
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="600">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                    75%
-                  </h2>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    of students conceal symptoms due to fears of stigma
-                  </h5>
-                </div>
-              </div>
-            </div>
-
           </div>
         </div>
       </section>
-      <!-- /did you know -->
+      <!-- /video -->
+
+      <!-- HappierMe helps students thrive -->
+      <section class="edu-section edu-perf-section">
+        <div class="edu-section-inner">
+          <div class="edu-section-head" data-aos="fade-up" data-aos-delay="100">
+            <h2 class="edu-section-title">HappierMe helps students thrive</h2>
+          </div>
+          <div class="edu-pillars" data-aos="fade-up" data-aos-delay="200">
+            <article class="edu-pillar">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/mentall.svg" class="edu-pillar-icon" width="79" height="60" alt="">
+              <div class="edu-pillar-copy">
+                <h3 class="edu-pillar-title">Proactive mental wellbeing</h3>
+                <p class="edu-pillar-text">Build self-awareness and emotional skills to help prevent mental health problems and feel happier in themselves.</p>
+              </div>
+            </article>
+            <article class="edu-pillar">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/relationnn.svg" class="edu-pillar-icon" width="75" height="60" alt="">
+              <div class="edu-pillar-copy">
+                <h3 class="edu-pillar-title">Stronger relationships</h3>
+                <p class="edu-pillar-text">Develop empathy and communication skills to build healthy relationships and resolve conflict.</p>
+              </div>
+            </article>
+            <article class="edu-pillar">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/makk.svg" class="edu-pillar-icon" width="66" height="60" alt="">
+              <div class="edu-pillar-copy">
+                <h3 class="edu-pillar-title">Better decision making</h3>
+                <p class="edu-pillar-text">Understand how emotions, values and past experiences and beliefs influence thinking and behaviour to make wiser choices in life.</p>
+              </div>
+            </article>
+            <article class="edu-pillar">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/prodddd.svg" class="edu-pillar-icon" width="75" height="60" alt="">
+              <div class="edu-pillar-copy">
+                <h3 class="edu-pillar-title">Improved employability</h3>
+                <p class="edu-pillar-text">Build the human skills employers value, including emotional intelligence, resilience, team work and critical thinking.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- /HappierMe helps students thrive -->
+
+      <!-- How HappierMe is different -->
+      <section class="edu-section edu-diff-section">
+        <div class="edu-section-inner">
+          <div class="edu-section-head" data-aos="fade-up" data-aos-delay="100">
+            <h2 class="edu-section-title">How HappierMe is different</h2>
+            <p class="edu-section-sub">Most apps help you cope. HappierMe helps you understand yourself and change.</p>
+          </div>
+          <div class="edu-diff-cards" data-aos="fade-up" data-aos-delay="200">
+            <article class="edu-diff-card">
+              <div class="edu-diff-card-top edu-diff-card-top--prevention">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/Prevention.svg" alt="" width="66" height="66" class="edu-diff-icon display_m_none">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/preventation_mob.svg" alt="" width="66" height="66" class="edu-diff-icon display_d_none">
+              </div>
+              <div class="edu-diff-card-body">
+                <h3 class="edu-diff-card-title">Prevention-first approach</h3>
+                <p class="edu-diff-card-text">Build skills to manage challenges early, before stress and mental health problems escalate.</p>
+              </div>
+            </article>
+            <article class="edu-diff-card">
+              <div class="edu-diff-card-top edu-diff-card-top--root">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/root.svg" alt="" width="66" height="66" class="edu-diff-icon display_m_none">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/route_mob.svg" alt="" width="66" height="66" class="edu-diff-icon display_d_none">
+              </div>
+              <div class="edu-diff-card-body">
+                <h3 class="edu-diff-card-title">Address the root causes</h3>
+                <p class="edu-diff-card-text">Understand hidden patterns of thinking and behaviour that contribute to stress, conflict and poor decisions, creating the foundation for lasting change.</p>
+              </div>
+            </article>
+            <article class="edu-diff-card">
+              <div class="edu-diff-card-top edu-diff-card-top--skills">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/build.svg" alt="" width="66" height="66" class="edu-diff-icon display_m_none">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/skills_mob.svg" alt="" width="66" height="66" class="edu-diff-icon display_d_none">
+              </div>
+              <div class="edu-diff-card-body">
+                <h3 class="edu-diff-card-title">Build skills for life</h3>
+                <p class="edu-diff-card-text">Develop self-awareness, emotional intelligence and interpersonal skills to thrive in education and beyond.</p>
+              </div>
+            </article>
+            <article class="edu-diff-card">
+              <div class="edu-diff-card-top edu-diff-card-top--challenges">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/life.svg" alt="" width="66" height="66" class="edu-diff-icon display_m_none">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/life_mob.svg" alt="" width="66" height="66" class="edu-diff-icon display_d_none">
+              </div>
+              <div class="edu-diff-card-body">
+                <h3 class="edu-diff-card-title">Navigate life’s challenges</h3>
+                <p class="edu-diff-card-text">Help students develop the confidence and emotional skills to deal with setbacks, manage uncertainty and keep growing.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- /How HappierMe is different -->
 
       <!-- testimonials -->
       <section class="edu-testimonials-section">
         <div class="section-header edu-testimonials-header">
           <div class="row center_flex tcenter" data-aos="fade-up" data-aos-delay="100">
             <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0">
-              <h2 class="mtb0px fs_30px fw_600 lh_120p fc_000000 edu-testimonials-title">
-                The HappierMe impact across institutions
+              <h2 class="mtb0px fw_600 fc_000000 edu-testimonials-title">
+                The HappierMe impact
               </h2>
             </div>
           </div>
@@ -436,7 +389,7 @@
                         <p class="edu-testimonial-role">Student, UK</p>
                       </div>
                     </div>
-                    <p class="edu-testimonial-quote">HappierMe has helped me become emotionally intelligent. I used to be shy, passive and fearful. The app has transformed my way of thinking and relieved me of my anxiety. Whatever you struggle with, there are modules to help.</p>
+                    <p class="edu-testimonial-quote">“HappierMe has helped me become emotionally intelligent. I used to be shy, passive and fearful. The app has transformed my way of thinking and relieved me of my anxiety. Whatever you struggle with, there are modules to help.”</p>
                   </div>
                 </div>
 
@@ -449,7 +402,7 @@
                         <p class="edu-testimonial-role">Student, India</p>
                       </div>
                     </div>
-                    <p class="edu-testimonial-quote">HappierMe is more than an app to me. Whenever I need an answer to a question and I'm too shy or impatient to talk to somebody about it, HappierMe is my go to app. It has helped me be emotionally intelligent and given me an understanding of my emotions.</p>
+                    <p class="edu-testimonial-quote">“HappierMe is more than an app to me. Whenever I need an answer to a question and I'm too shy or impatient to talk to somebody about it, HappierMe is my go to app. It has helped me be emotionally intelligent and given me an understanding of my emotions.”</p>
                   </div>
                 </div>
 
@@ -462,7 +415,7 @@
                         <p class="edu-testimonial-role">Psychiatrist, Symbiosis University, India</p>
                       </div>
                     </div>
-                    <p class="edu-testimonial-quote">The HappierMe App has been introduced to Symbiosis University students. I think it is an absolute necessity to provide this amazing platform to students in Universities worldwide, to help them take charge of their own wellbeing and succeed in life.</p>
+                    <p class="edu-testimonial-quote">“The HappierMe app has been introduced to Symbiosis University students. I think it is an absolute necessity to provide this amazing platform to students in universities worldwide, to help them take charge of their own wellbeing and succeed in life.”</p>
                   </div>
                 </div>
 
@@ -475,7 +428,7 @@
                         <p class="edu-testimonial-role">Vice Chancellor, UK</p>
                       </div>
                     </div>
-                    <p class="edu-testimonial-quote">After a lifetime in education, I think there is an urgent need for solutions to help students deal with problems like stress, anxiety, addiction and conflict in their relationships. I believe the HappierMe project is one of those solutions.</p>
+                    <p class="edu-testimonial-quote">“After a lifetime in education, I think there is an urgent need for solutions to help students deal with problems like stress, anxiety, addiction and conflict in their relationships. I believe the HappierMe project is one of those solutions.”</p>
                   </div>
                 </div>
 
@@ -488,7 +441,7 @@
                         <p class="edu-testimonial-role">Texas, USA</p>
                       </div>
                     </div>
-                    <p class="edu-testimonial-quote">HappierMe has helped me build a better relationship with myself and others. This app provided a safe space for me to explore my thoughts and feelings, guided by insightful exercises and resources tailored to my needs.</p>
+                    <p class="edu-testimonial-quote">“HappierMe has helped me build a better relationship with myself and others. This app provided a safe space for me to explore my thoughts and feelings, guided by insightful exercises and resources tailored to my needs.”</p>
                   </div>
                 </div>
 
@@ -501,7 +454,7 @@
                         <p class="edu-testimonial-role">England</p>
                       </div>
                     </div>
-                    <p class="edu-testimonial-quote">The HappierMe App has helped me to look at what I think, how I think, and helped me to question why I think in certain ways. This understanding has transformed my life.</p>
+                    <p class="edu-testimonial-quote">“The HappierMe App has helped me to look at what I think, how I think, and helped me to question why I think in certain ways. This understanding has transformed my life.”</p>
                   </div>
                 </div>
 
@@ -514,7 +467,7 @@
                         <p class="edu-testimonial-role">Student, UAE</p>
                       </div>
                     </div>
-                    <p class="edu-testimonial-quote">Through its modules, awareness exercises and life stories the HappierMe app has helped me better understand why I think and act the way I do. This gave me a new perspective on how to handle various situations, including stress, peer pressure, and social media.</p>
+                    <p class="edu-testimonial-quote">“Through its modules, awareness exercises and life stories the HappierMe app has helped me better understand why I think and act the way I do. This gave me a new perspective on how to handle various situations, including stress, peer pressure, and social media.”</p>
                   </div>
                 </div>
 
@@ -527,7 +480,7 @@
                         <p class="edu-testimonial-role">USA</p>
                       </div>
                     </div>
-                    <p class="edu-testimonial-quote">HappierMe is a unique and inspiring app that has encouraged me to dig deeper within myself. Its various modules and journaling activities have helped me learn more about myself and how to cope with life's challenges.</p>
+                    <p class="edu-testimonial-quote">“HappierMe is a unique and inspiring app that has encouraged me to dig deeper within myself. Its various modules and journaling activities have helped me learn more about myself and how to cope with life's challenges.”</p>
                   </div>
                 </div>
 
@@ -540,7 +493,7 @@
                         <p class="edu-testimonial-role">Student, USA</p>
                       </div>
                     </div>
-                    <p class="edu-testimonial-quote">HappierMe is the best app I've found that fosters self connection, awareness, and an overall happier life. As a Psychology graduate I can say the lessons taught on this app are ones that will stick with you for a lifetime.</p>
+                    <p class="edu-testimonial-quote">“HappierMe is the best app I've found that fosters self connection, awareness, and an overall happier life. As a Psychology graduate I can say the lessons taught on this app are ones that will stick with you for a lifetime.”</p>
                   </div>
                 </div>
 
@@ -560,260 +513,88 @@
       </section>
       <!-- /testimonials -->
 
-
-      <!-- inspiring -->
-      <section class="edu-inspire-section">
-        <div class="section-header edu-inspire-header">
-          <div class="row center_flex tcenter" data-aos="fade-up" data-aos-delay="100">
-            <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0">
-              <h2 class="mtb0px fs_30px fw_600 lh_140p fc_000000 edu-inspire-title">
-                Inspiring fresh ways of thinking
-              </h2>
-            </div>
+      <!-- Human skills -->
+      <section class="edu-section edu-skills-section">
+        <div class="edu-section-inner">
+          <div class="edu-section-head" data-aos="fade-up" data-aos-delay="100">
+            <h2 class="edu-section-title">
+              <span class="edu-copy-desktop display_m_none">Building human skills to thrive<br>in the age of AI</span>
+              <span class="edu-copy-mobile display_d_none">Building human skills to thrive in the age of AI</span>
+            </h2>
+            <p class="edu-section-sub">As AI transforms the workplace, human skills matter more than ever. HappierMe helps students build these skills to thrive in education, work and life.</p>
           </div>
-        </div>
-
-        <div class="row center_flex">
-          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  col-10 p0 tcenter div_inspire">
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="200">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_employability.svg" class="img-responsive" alt="Boost employability">
-                </div>
+          <div class="edu-skills-grid" data-aos="fade-up" data-aos-delay="200">
+            <article class="edu-skill-card">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_well_being.svg" class="edu-skill-icon" width="46" height="46" alt="">
+              <div>
+                <h3 class="edu-skill-title">Self-awareness</h3>
+                <p class="edu-skill-text">Understand the thoughts, emotions and patterns behind your behaviour to develop greater self-understanding, confidence and clarity.</p>
               </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Boost employability
-                  </h3>
-                </div>
+            </article>
+            <article class="edu-skill-card">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_intelligence.svg" class="edu-skill-icon" width="46" height="46" alt="">
+              <div>
+                <h3 class="edu-skill-title">Emotional intelligence and resilience</h3>
+                <p class="edu-skill-text">Understand and manage your emotions, navigate stress and uncertainty, and respond constructively to life's challenges.</p>
               </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Soft skills like communication, teamwork, emotional intelligence, critical thinking, and creativity are a natural by-product of self-understanding.
-                  </h5>
-                </div>
+            </article>
+            <article class="edu-skill-card">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_dealing_criticism.svg" class="edu-skill-icon" width="46" height="46" alt="">
+              <div>
+                <h3 class="edu-skill-title">Communication &amp; relationships</h3>
+                <p class="edu-skill-text">Communicate with clarity and empathy, handle criticism, resolve conflict and build stronger relationships.</p>
               </div>
-            </div>
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="300">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_intelligence.svg" class="img-responsive" alt="Emotional intelligence">
-                </div>
+            </article>
+            <article class="edu-skill-card">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_critical_thinking.svg" class="edu-skill-icon" width="46" height="46" alt="">
+              <div>
+                <h3 class="edu-skill-title">Critical thinking &amp; decision-making</h3>
+                <p class="edu-skill-text">Recognise biases, question assumptions and develop sound judgement to make better decisions.</p>
               </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Emotional intelligence
-                  </h3>
-                </div>
+            </article>
+            <article class="edu-skill-card">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_productivity.svg" class="edu-skill-icon" width="46" height="46" alt="">
+              <div>
+                <h3 class="edu-skill-title">Adaptability &amp; growth</h3>
+                <p class="edu-skill-text">Embrace change, overcome the fear of failure and develop the confidence to learn, adapt and grow.</p>
               </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Understanding your emotions boosts your EQ, and this can help staff manage their mental health and have happier relationships.
-                  </h5>
-                </div>
+            </article>
+            <article class="edu-skill-card">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_leadership.svg" class="edu-skill-icon" width="46" height="46" alt="">
+              <div>
+                <h3 class="edu-skill-title">Self-compassion and acceptance</h3>
+                <p class="edu-skill-text">Develop a kinder relationship with yourself, reduce self-criticism and learn to accept what you cannot change while taking positive steps forward.</p>
               </div>
-            </div>
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="400">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_learning.svg" class="img-responsive" alt="Better learning">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Better learning
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Happy students who are not stressed or anxious, and who have healthy relationships are able to learn better.
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <div class="row center_flex">
-          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  col-10 p0 tcenter div_inspire">
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="500">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_leadership.svg" class="img-responsive" alt="Leadership skills">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Leadership skills
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Leadership skills are a by-product of self-awareness. The <a class="fc_cb6171" href="https://happierme.app/adults/leadership">Leadership</a> section offers students a way of developing these skills to succeed at work.
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="600">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_critical_thinking.svg" class="img-responsive" alt="Critical thinking">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Critical thinking
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Self-awareness helps you to think clearly, solve problems, and make better decisions. This can lead to healthier habits.
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="700">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_addiction.svg" class="img-responsive" alt="Overcome Addiction">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Overcome Addiction
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Our need for pleasure, our conditioning, and escaping from emotional pain drive addiction. We help people avoid and overcome it.
-                  </h5>
-                </div>
-              </div>
-            </div>
-            
-          </div>
-        </div>
-
-        <div class="row center_flex">
-          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  col-10 p0 tcenter div_inspire">
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="800">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_relationships.svg" class="img-responsive" alt="Relationships">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Relationships
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Happy relationships enhance learning and lay the foundation for long-term happiness. We have a dedicated 
-                    <a class="fc_cb6171" href="https://happierme.app/adults/curated/have-fulfilling-relationships">
-                      Relationship section 
-                    </a>
-                    for users to explore.
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="900">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_stress.svg" class="img-responsive" alt="Overcome stress & anxiety">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Overcome stress & anxiety  
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    We offer quick solutions to relieve stress and anxiety, and then understand the root cause for prevention and long-term solutions.
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="1000">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_dealing_criticism.svg" class="img-responsive" alt="Dealing with criticism">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Dealing with criticism 
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    We help students accept feedback with a positive attitude, which can enhance their learning and employability.
-                  </h5>
-                </div>
-              </div>
-            </div>
-            
+            </article>
           </div>
         </div>
       </section>
-      <!-- /inspiring -->
+      <!-- /Human skills -->
+
+      <!-- Measure wellbeing: cream banner 400px; image from work page overflows -->
+      <section class="edu-measure">
+        <div class="edu-measure-band" aria-hidden="true"></div>
+        <div class="edu-measure-inner" data-aos="fade-up" data-aos-delay="100">
+          <div class="edu-measure-media">
+            <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/meawell.svg" class="img-responsive" alt="Organization Dashboard">
+          </div>
+          <div class="edu-measure-copy">
+            <h2 class="edu-section-title">Measure wellbeing.<br class="display_m_none"> Support students to thrive.</h2>
+            <p>Give student support teams valuable insights into wellbeing, engagement and progress, helping them identify trends and provide more effective support.<br>All data is anonymised to protect individual privacy.</p>
+          </div>
+        </div>
+      </section>
+      <!-- /Measure wellbeing -->
 
       <!-- bring happierme -->
+      <?php
+        $hm_demo_title = 'Help students thrive in education and beyond';
+        $hm_demo_subtitle = 'Discover how HappierMe can support student wellbeing, relationships and lifelong skills development at your institution.';
+        $hm_demo_email_placeholder = 'Email';
+        $hm_demo_org_placeholder = 'Institution name';
+        $hm_demo_secondary_label = 'Try HappierMe free for 10 days';
+        $hm_demo_secondary_href = '../organisation-choose.php/happierme';
+      ?>
       <?php include('../includes/happierme-email.php'); ?>
       <!-- /bring happierme -->
 
@@ -822,7 +603,7 @@
         <div class="section-header edu-blog-header">
           <div class="row center_flex" data-aos="fade-up" data-aos-delay="100">
             <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0">
-              <h2 class="mtb0px fs_30px fw_600 lh_120p fc_000000 edu-blog-title">
+              <h2 class="mtb0px fw_600 fc_000000 edu-blog-title">
                 Explore our blog
               </h2>
             </div>
@@ -834,34 +615,34 @@
 
             <div class="owl_blog">
               <div class="owl-carousel owl-theme">
-                <a class="item" data-aos="fade-up" data-aos-delay="200"href="../blogs/15-ways-self-awareness-can-help-students.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="200" href="../blogs/15-ways-self-awareness-can-help-students.php">
                   <div class="div_blog">
                     <div class="row">
-                      <div class="col-xs-12  col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
+                      <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                         <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/19.webp" class="img-responsive" alt="15 ways self-awareness can help students">
                       </div>
                     </div>
 
                     <div class="row">
-                      <div class="col-xs-12  col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12">
+                      <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
                         <h4 class="mtb0px fs_18px fw_500 lh_150p fc_000000">
-                          15 ways self-awareness can help students 
+                          15 ways self-awareness can help students
                         </h4>
                       </div>
                     </div>
                   </div>
                 </a>
 
-                <a class="item" data-aos="fade-up" data-aos-delay="300"href="../blogs/the-purpose-of-education.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="300" href="../blogs/the-purpose-of-education.php">
                   <div class="div_blog">
                     <div class="row">
-                      <div class="col-xs-12  col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
+                      <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                         <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/10.webp" class="img-responsive" alt="The purpose of education">
                       </div>
                     </div>
 
                     <div class="row">
-                      <div class="col-xs-12  col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12">
+                      <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
                         <h4 class="mtb0px fs_18px fw_500 lh_150p fc_000000">
                           The purpose of education
                         </h4>
@@ -870,16 +651,16 @@
                   </div>
                 </a>
 
-                <a class="item" data-aos="fade-up" data-aos-delay="400"href="../blogs/responding-to-criticism.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="400" href="../blogs/responding-to-criticism.php">
                   <div class="div_blog">
                     <div class="row">
-                      <div class="col-xs-12  col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
+                      <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                         <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/3.webp" class="img-responsive" alt="Responding to criticism">
                       </div>
                     </div>
 
                     <div class="row">
-                      <div class="col-xs-12  col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12">
+                      <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
                         <h4 class="mtb0px fs_18px fw_500 lh_150p fc_000000">
                           Responding to criticism
                         </h4>
@@ -892,9 +673,10 @@
               <div class="edu-blog-footer">
                 <a class="sap edu-blog-more" href="https://happierme.app/adults/blogs">
                   <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">
-                    View all blogs
+                    <span class="edu-copy-desktop display_m_none">View all blogs</span>
+                    <span class="edu-copy-mobile display_d_none">Find out more</span>
                   </h4>
-                  <span class="chevron-pink"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
+                  <span class="chevron-pink edu-copy-desktop display_m_none"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
                 </a>
                 <div class="owl-theme mt10px edu-blog-nav">
                   <div class="owl-controls">
@@ -918,34 +700,147 @@
     <!-- vendor_footer -->
     <?php include('../includes/vendor-footer.php'); ?>
     <!-- /vendor_footer -->
+    <link rel="stylesheet" href="<?= hw_asset_url('../assets/css/education.css'); ?>">
+    <!-- Force Figma mobile title sizes (beats deferred index.css overrides) -->
+    <style id="edu-mobile-title-figma">
+      @media (max-width: 1200px) {
+        body.page-education .edu-measure-copy {
+          flex: 0 0 auto !important;
+          flex-basis: auto !important;
+          min-width: 0 !important;
+          height: auto !important;
+        }
+      }
+      @media (max-width: 767px) {
+        body.page-education .edu-measure,
+        body.page-education .edu-measure-inner {
+          height: auto !important;
+          min-height: 0 !important;
+        }
+        body.page-education .edu-measure-inner {
+          flex-direction: column !important;
+          gap: 18px !important;
+          padding: 0 !important;
+        }
+        body.page-education .edu-measure-copy {
+          order: -1 !important;
+          flex: 0 0 auto !important;
+          flex-basis: auto !important;
+          min-width: 0 !important;
+          width: 100% !important;
+          max-width: 335px !important;
+          height: auto !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+        body.page-education .edu-measure-media {
+          flex: 0 0 auto !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+        body.page-education main#main h2.edu-testimonials-title,
+        body.page-education main#main h2.edu-section-title,
+        body.page-education main#main h2.edu-blog-title,
+        body.page-education main#main .edu-measure-copy h2.edu-section-title,
+        body.page-education #bring_happierme h2.work-demo-title,
+        body.page-education section.hpt120px ~ main#main .edu-testimonials-header h2.edu-testimonials-title,
+        body.page-education section.hpt120px ~ main#main .section-header h2.edu-testimonials-title,
+        body.page-education section.hpt120px ~ main#main .section-header h2.edu-blog-title {
+          font-family: Poppins, sans-serif !important;
+          font-size: 24px !important;
+          font-weight: 600 !important;
+          letter-spacing: 0 !important;
+          width: 335px !important;
+          max-width: 335px !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+          text-align: center !important;
+          white-space: normal !important;
+        }
+        body.page-education main#main h2.edu-testimonials-title {
+          line-height: 1.5 !important;
+        }
+        body.page-education main#main h2.edu-section-title,
+        body.page-education main#main .edu-measure-copy h2 {
+          line-height: 1.4 !important;
+        }
+        body.page-education main#main h2.edu-blog-title,
+        body.page-education .edu-blog-header h2.edu-blog-title {
+          line-height: 1.2 !important;
+          display: block !important;
+          width: 100% !important;
+          max-width: 335px !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+          text-align: center !important;
+        }
+        body.page-education #bring_happierme h2.work-demo-title {
+          line-height: 1.5 !important;
+          color: #fff !important;
+        }
+        body.page-education main#main .edu-diff-section h2.edu-section-title {
+          line-height: 1.2 !important;
+        }
+        body.page-education main#main h2 .edu-copy-desktop,
+        body.page-education main#main .edu-copy-desktop {
+          display: none !important;
+        }
+        body.page-education main#main h2.edu-section-title .edu-copy-mobile,
+        body.page-education main#main h2.edu-testimonials-title .edu-copy-mobile,
+        body.page-education main#main h2.edu-blog-title .edu-copy-mobile,
+        body.page-education section.hpt120px ~ main#main section h2 .edu-copy-mobile {
+          display: inline !important;
+          font-family: Poppins, sans-serif !important;
+          font-size: 24px !important;
+          font-weight: 600 !important;
+          letter-spacing: 0 !important;
+          color: inherit !important;
+        }
+      }
+    </style>
 
     <script>
       (function () {
         var eduTestimonialsMode = null;
+        var eduBlogMode = null;
+        var owlWaitStarted = false;
 
-        function ensureTestimonialItems($tc) {
-          var $items = $tc.find('.item');
+        function $jq() {
+          return window.jQuery || window.$;
+        }
+
+        function hasOwl() {
+          var $ = $jq();
+          return !!($ && $.fn && typeof $.fn.owlCarousel === 'function');
+        }
+
+        function flattenCarouselItems($carousel) {
+          var $ = $jq();
+          if (!$) return $carousel;
+          var $items = $carousel.find('.item');
           if (!$items.length) return $();
           $items.detach();
-          $tc.children().remove();
-          $tc.append($items);
+          $carousel.children().remove();
+          $carousel.append($items);
           return $items;
         }
 
         function initEducationTestimonialsCarousel() {
-          if (typeof window.jQuery === 'undefined') return;
-          var $ = window.jQuery;
+          var $ = $jq();
+          if (!$) return false;
           var $tc = $('body.page-education .owl_testimonials .owl-carousel');
-          if (!$tc.length) return;
+          if (!$tc.length) return true;
 
           var isMobile = window.matchMedia('(max-width: 767px)').matches;
           var nextMode = isMobile ? 'mobile' : 'desktop';
 
           if (eduTestimonialsMode === nextMode) {
-            if (nextMode === 'desktop' && !$tc.hasClass('owl-loaded') && typeof $.fn.owlCarousel === 'function') {
+            if (nextMode === 'desktop' && !$tc.hasClass('owl-loaded') && hasOwl()) {
               // Owl loaded after first attempt — continue
+            } else if (nextMode === 'mobile' && !$tc.hasClass('edu-testimonials-native')) {
+              // fall through
             } else {
-              return;
+              return true;
             }
           }
 
@@ -955,25 +850,25 @@
             } catch (e) {}
           }
 
-          ensureTestimonialItems($tc);
+          flattenCarouselItems($tc);
           $tc.removeClass('edu-testimonials-native owl-loaded owl-drag owl-grab');
           $tc.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '' });
 
           if (isMobile) {
             $tc.addClass('edu-testimonials-native');
             eduTestimonialsMode = 'mobile';
-            return;
+            return true;
           }
 
-          if (typeof $.fn.owlCarousel !== 'function') {
+          if (!hasOwl()) {
             eduTestimonialsMode = null;
-            return;
+            return false;
           }
 
           $tc.owlCarousel({
             stagePadding: 0,
             loop: false,
-            margin: 30,
+            margin: 20,
             nav: false,
             autoWidth: false,
             dots: false,
@@ -989,24 +884,154 @@
           });
           $tc.trigger('to.owl.carousel', [0, 0]);
           eduTestimonialsMode = 'desktop';
+          return true;
         }
 
-        function scheduleInit() {
-          initEducationTestimonialsCarousel();
-          setTimeout(initEducationTestimonialsCarousel, 100);
-          setTimeout(initEducationTestimonialsCarousel, 500);
-          setTimeout(initEducationTestimonialsCarousel, 1500);
+        function initEducationBlogCarousel() {
+          var $ = $jq();
+          if (!$) return false;
+          var $blog = $('body.page-education .owl_blog .owl-carousel');
+          var $nav = $('body.page-education .edu-blog-nav .owl-nav, body.page-education .owl_blog .owl-nav');
+          if (!$blog.length) return true;
+
+          var isMobile = window.matchMedia('(max-width: 767px)').matches;
+          var nextMode = isMobile ? 'mobile' : 'desktop';
+
+          if (eduBlogMode === nextMode) {
+            if (nextMode === 'desktop' && !$blog.hasClass('owl-loaded') && hasOwl()) {
+              // fall through
+            } else if (nextMode === 'mobile' && !$blog.hasClass('edu-blog-native')) {
+              // fall through
+            } else {
+              return true;
+            }
+          }
+
+          if ($blog.hasClass('owl-loaded')) {
+            try {
+              $blog.trigger('destroy.owl.carousel');
+            } catch (e) {}
+          }
+
+          flattenCarouselItems($blog);
+          $blog.removeClass('edu-blog-native owl-loaded owl-drag owl-grab');
+          $blog.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '' });
+
+          if (isMobile) {
+            $blog.addClass('edu-blog-native');
+            eduBlogMode = 'mobile';
+            return true;
+          }
+
+          if (!hasOwl()) {
+            eduBlogMode = null;
+            return false;
+          }
+
+          $blog.owlCarousel({
+            stagePadding: 50,
+            loop: false,
+            margin: 40,
+            nav: true,
+            autoWidth: true,
+            dots: false,
+            touchDrag: true,
+            mouseDrag: true,
+            pullDrag: true,
+            navText: [
+              '<span class="bi bi-chevron-left"></span>',
+              '<span class="bi bi-chevron-right"></span>'
+            ],
+            navContainer: $nav.length ? $nav : false,
+            responsive: {
+              0: { items: 1 },
+              600: { items: 3 },
+              1000: { items: 3 }
+            }
+          });
+          eduBlogMode = 'desktop';
+          return true;
+        }
+
+        function runInits() {
+          var testimonialsOk = initEducationTestimonialsCarousel();
+          var blogOk = initEducationBlogCarousel();
+          return testimonialsOk && blogOk;
+        }
+
+        function waitForOwlAndInit() {
+          if (runInits()) return;
+          if (owlWaitStarted) return;
+          owlWaitStarted = true;
+
+          function tryAgain() {
+            if (runInits()) {
+              document.removeEventListener('hw:owl-ready', tryAgain);
+              owlWaitStarted = false;
+            }
+          }
+
+          document.addEventListener('hw:owl-ready', tryAgain);
+
+          var tries = 0;
+          var timer = setInterval(function () {
+            tries += 1;
+            if (runInits() || tries > 60) {
+              clearInterval(timer);
+              document.removeEventListener('hw:owl-ready', tryAgain);
+              owlWaitStarted = false;
+            }
+          }, 250);
         }
 
         if (document.readyState === 'loading') {
-          document.addEventListener('DOMContentLoaded', scheduleInit);
+          document.addEventListener('DOMContentLoaded', waitForOwlAndInit);
         } else {
-          scheduleInit();
+          waitForOwlAndInit();
         }
-        window.addEventListener('load', scheduleInit);
-        document.addEventListener('hw:owl-ready', initEducationTestimonialsCarousel);
-        window.addEventListener('resize', initEducationTestimonialsCarousel);
+        window.addEventListener('load', waitForOwlAndInit);
+        window.addEventListener('resize', function () {
+          eduTestimonialsMode = null;
+          eduBlogMode = null;
+          if (!runInits()) {
+            owlWaitStarted = false;
+            waitForOwlAndInit();
+          }
+        });
       })();
+    </script>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        var eduFrame = document.getElementById('eduYoutube');
+        var eduCover = document.getElementById('eduYoutubeCover');
+        if (eduFrame && eduCover) {
+          eduCover.addEventListener('click', function () {
+            if (!eduFrame.src || eduFrame.src === 'about:blank' || eduFrame.src.indexOf('about:blank') !== -1) {
+              eduFrame.src = eduFrame.getAttribute('data-src');
+            }
+            eduCover.style.display = 'none';
+          });
+        }
+
+        /* Hero “Request a demo” → smooth scroll to #bring_happierme */
+        var demoBtn = document.getElementById('requestDemoForEducation');
+        var demoSection = document.getElementById('bring_happierme');
+        if (demoBtn && demoSection) {
+          demoBtn.addEventListener('click', function (e) {
+            e.preventDefault();
+            var header = document.querySelector('.header_fixed');
+            var offset = header ? header.offsetHeight + 16 : 180;
+            var top = demoSection.getBoundingClientRect().top + window.pageYOffset - offset;
+            window.scrollTo({ top: top, behavior: 'smooth' });
+            if (history.replaceState) {
+              history.replaceState(null, '', '#bring_happierme');
+            } else {
+              window.location.hash = 'bring_happierme';
+            }
+          });
+        }
+      });
     </script>
 
   </body>

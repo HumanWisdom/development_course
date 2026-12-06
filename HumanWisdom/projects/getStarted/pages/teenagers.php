@@ -2,27 +2,26 @@
 <html lang="en">
 
 <head>
-  <title>Teen Mental Health, Wellbeing & Life Skills | HappierMe</title>
-  <meta property="title" content="Teen Mental Health, Wellbeing & Life Skills | HappierMe">
+  <title>Teen Mental Health, Wellbeing &amp; Life Skills | HappierMe</title>
+  <meta property="title" content="Teen Mental Health, Wellbeing &amp; Life Skills | HappierMe">
   <meta property="description" content="Help teenagers build confidence, manage stress and strengthen relationships with HappierMe. Selected by Mind and ORCHA certified.">
   <meta name="keywords" content="teen mental health,teen wellbeing,teenage mental health, emotional wellbeing for teens, stress management for teens, anxiety in teenagers, self-awareness for teenagers, emotional intelligence for teens, confidence for teenagers, resilience for teenagers, life skills for teenagers">
-  <meta property="og:title" content="Teen Mental Health, Wellbeing & Life Skills | HappierMe">
+  <meta property="og:title" content="Teen Mental Health, Wellbeing &amp; Life Skills | HappierMe">
   <meta property="og:description" content="Help teenagers build confidence, manage stress and strengthen relationships with HappierMe. Selected by Mind and ORCHA certified.">
   <meta property="og:site_name" content="HappierMe">
   <meta property="og:url" content="https://happierme.app/">
   <meta property="og:type" content="Website">
-  <meta property="og:image" content=https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg>
+  <meta property="og:image" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg">
   <meta property="og:image:width" content="414" />
   <meta property="og:image:height" content="232" />
 
-
   <!--Canonical Tag-->
   <link rel="canonical" href="https://happierme.app" />
+
   <!-- vendor_header -->
   <?php include('../includes/vendor-header.php'); ?>
 
   <?php hw_defer_stylesheet('../assets/css/index-inline.css'); ?>
-  <?php /* Load last so mobile title/video overrides beat deferred index/responsive */ ?>
   <?php hw_defer_stylesheet('../assets/css/teenagers.css'); ?>
 </head>
 
@@ -37,157 +36,193 @@
       style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 
-  <section class="hpt120px">
-    <div class="row" data-aos="fade-up" data-aos-delay="100">
-      <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 healthcare-hero-shell">
-
-        <div class="row prelative" data-aos="fade-up" data-aos-delay="100">
-          <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 mt3rem">
-          <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/teenagers_landing.webp"
-         class="img-responsive w100p display_m_none h-800" 
-         loading="lazy" 
-         alt="HappierMe for Teenagers">
-
-    <!-- Mobile -->
-    <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/teen_mobile.webp"
-         class="img-responsive w100p display_d_none" 
-         loading="lazy" 
-         alt="HappierMe for Teenagers">
-
-    <!-- Wide Screen (Extra Large) -->
-    <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/teen_widescreen.webp"
-         class="img-responsive w100p display_m_none wide-screen-only"
-         loading="lazy"
-         alt="HappierMe for Teenagers">
+  <!-- 1. Hero -->
+  <section class="teen-hero">
+    <div class="teen-hero-band">
+      <div class="teen-hero-inner">
+        <div class="teen-hero-media">
+          <img
+            src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/teenagers_landing.webp"
+            class="teen-hero-img-desktop"
+            width="600"
+            height="450"
+            alt="HappierMe for Teenagers">
+          <img
+            src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/teen_mobile.webp"
+            class="teen-hero-img-mobile"
+            width="335"
+            height="251"
+            alt="HappierMe for Teenagers">
+          <div class="teen-hero-olly-badge">
+            <p class="teen-hero-olly-title">Meet Olly!</p>
+            <p class="teen-hero-olly-sub">Your personal guide<br>to a happier life.</p>
           </div>
         </div>
 
-        <div class="row center_flex absolute_desc absolute_desc_m" data-aos="fade-up" data-aos-delay="500">
-          <div class="col-lg-4 col-md-4 col-sm-10 col-xs-10 col-10 p0 tleft">
-            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 mt20px">
-              <h1 class="mtb0px fs_36px fw_600 lh_140p fc_000000 ta_lct">
-                HappierMe for Teenagers
-              </h1>
-            </div>
+        <div class="teen-hero-copy">
+          <div class="teen-hero-text">
+            <h1 class="teen-hero-title">Skills to feel happier and be yourself.</h1>
+            <p class="teen-hero-subtitle">Learn to manage your emotions, feel more confident, build stronger relationships and navigate life&apos;s challenges.</p>
+          </div>
 
-            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 mtb20px">
-              <h2 class="mtb0px fs_24px fw_400 lh_140p fc_000000 ta_lct">
-                Your guide to a happier and successful life
-              </h2>
-            </div>
- <!-- d-lg-flex d-lg-flex d-md-flex d-sm-flex -->
-            <div class="row" style="display:block;">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 d-flex">
-                <div class="col-lg-1 col-md-1 col-sm-1 col-xs-1 col-1 p0 w5p">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/wh_tick_black.svg" class=""
-                    loading="lazy" alt="tick">
-                </div>
-                <div class="col-lg-11 col-md-11 col-sm-11 col-xs-11 col-11 p0">
-                  <h3 class="mtb0px fs_15px fw_400 lh_140p fc_000000" style="text-align:left;">
-                    Manage your emotions
-                  </h3>
-                </div>
-              </div>
-            </div>
-            <div class="row mtb5px">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 d-flex  p0">
-                <div class="col-lg-1 col-md-1 col-sm-1 col-xs-1 col-1 p0 w5p">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/wh_tick_black.svg" class=""
-                    loading="lazy">
-                </div>
-                <div class="col-lg-11 col-md-11 col-sm-11 col-xs-11 col-11 p0">
-                  <h3 class="mtb0px fs_15px fw_400 lh_140p fc_000000" style="text-align:left;">
-                    Overcome stress and anxiety
-                  </h3>
-                </div>
-              </div>
-            </div>
-            <div class="row mtb5px">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 d-flex p0">
-                <div class="col-lg-1 col-md-1 col-sm-1 col-xs-1 col-1 p0 w5p">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/wh_tick_black.svg" class=""
-                    loading="lazy" alt="tick">
-                </div>
-                <div class="col-lg-11 col-md-11 col-sm-11 col-xs-11 col-11 p0">
-                  <h3 class="mtb0px fs_15px fw_400 lh_140p fc_000000" style="text-align:left;">
-                    Have happier relationships
-                  </h3>
-                </div>
-              </div>
-            </div>
-            <div class="row mtb5px">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 d-flex p0">
-                <div class="col-lg-1 col-md-1 col-sm-1 col-xs-1 col-1 p0 w5p">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/wh_tick_black.svg" class=""
-                    loading="lazy" alt="tick">
-                </div>
-                <div class="col-lg-11 col-md-11 col-sm-11 col-xs-11 col-11 p0">
-                  <h3 class="mtb0px fs_15px fw_400 lh_140p fc_000000" style="text-align:left;">
-                    Feel good about yourself
-                  </h3>
-                </div>
-              </div>
-            </div>
-
-            <div class="teen-hero-cta-block">
-            <div class="teen-hero-cta">
-              <a id="teenagerCoverClick" class="">
-                <button class="fs_15px fw_600 lh_140p fc_ffffff btn_tff1">
-                  Try HappierMe for free
-                </button>
-              </a>
-              <p class="teen-hero-no-card">No credit card required.</p>
-            </div>
-
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h3 class="mtb0px fs_12px fw_400 lh_140p fc_000000 dflex">
-                  Available for
-                  <span class="fw_600">
-                    Teenagers
-                  </span> and
-                  <span class="fw_600">
-                    Adults,
-                  </span>
-                  on
-                  <a href="https://apps.apple.com/in/app/happierme-master-your-mind/id1588535567 "><img
-                      src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/wh_appstore.svg" 
-                      loading="lazy" alt="appstore">
-                  </a>and
-                  <a href="https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US  "><img
-                      src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/wh_playstore.svg"
-                      loading="lazy" alt="playstore"></a>
-                </h3>
-              </div>
-            </div>
-            </div>
-
+          <div class="teen-hero-cta-wrap">
+            <a id="teenagerCoverClick" class="teen-hero-cta-btn" href="javascript:void(0)">Try the app free for 10 days</a>
+            <p class="teen-hero-note">No credit card required</p>
           </div>
         </div>
-
       </div>
     </div>
   </section>
-
+  <!-- /Hero -->
 
   <main id="main">
 
+    <!-- 2. Trust bar -->
+    <section class="teen-trust" aria-label="Trust badges">
+      <div class="teen-trust-inner">
+        <div class="teen-trust-item">
+          <img
+            src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/orcha_certifie.svg"
+            class="teen-trust-orcha"
+            width="60"
+            height="45"
+            alt="ORCHA Certified">
+          <span>ORCHA approved for use in healthcare</span>
+        </div>
+        <div class="teen-trust-item">
+          <img
+            src="https://d1tenzemoxuh75.cloudfront.net/website/working_with_mind.svg"
+            class="teen-trust-mind"
+            width="104"
+            height="45"
+            alt="Working with Mind">
+          <span>Featured in Mind&rsquo;s app library</span>
+        </div>
+      </div>
+    </section>
+    <!-- /Trust bar -->
 
-    <!-- video -->
-    <section>
-      <div class="section-header-teen">
-        <div class="row center_flex" data-aos="fade-up" data-aos-delay="100">
-          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0">
-            <h2 class="mtb0px fs_24px fw_600 lh_140p teen-video-title">
-              Learn the skills you need to succeed in life
-            </h2>
+    <!-- 3. One solution for multiple teen challenges. -->
+    <section class="teen-section teen-challenge-section">
+      <div class="teen-container-1340">
+        <div class="teen-section-head">
+          <h2 class="teen-section-title">One solution for multiple teen challenges.</h2>
+          <p class="teen-section-sub">HappierMe helps teenagers develop emotional skills to support their wellbeing, build stronger relationships, thrive at school and navigate life&apos;s challenges.</p>
+        </div>
+
+        <div class="teen-stats-grid">
+          <div class="teen-stat-card teen-stat-card--coral">
+            <div class="teen-stat-top">
+              <p class="teen-stat-num">20%</p>
+              <p class="teen-stat-desc">of teens had a probable mental health disorder</p>
+            </div>
+            <p class="teen-stat-src">(NHS England)</p>
+          </div>
+
+          <div class="teen-stat-card teen-stat-card--teal">
+            <div class="teen-stat-top">
+              <p class="teen-stat-num">47%</p>
+              <p class="teen-stat-desc">of 17 year olds are addicted to social media</p>
+            </div>
+            <p class="teen-stat-src">(UCL study)</p>
+          </div>
+
+          <div class="teen-stat-card teen-stat-card--amber">
+            <div class="teen-stat-top">
+              <p class="teen-stat-num">33%</p>
+              <p class="teen-stat-desc">of US high school students experienced persistent sadness</p>
+            </div>
+            <p class="teen-stat-src">(CDC)</p>
+          </div>
+
+          <div class="teen-stat-card teen-stat-card--berry">
+            <div class="teen-stat-top">
+              <p class="teen-stat-num">44%</p>
+              <p class="teen-stat-desc">of teenagers reported high levels of loneliness</p>
+            </div>
+            <p class="teen-stat-src">(YouGov)</p>
           </div>
         </div>
       </div>
+    </section>
+    <!-- /One solution -->
 
-      <div class="row center_flex" data-aos="fade-up" data-aos-delay="200">
-        <div class="col-lg-6 col-md-6 col-sm-10 col-xs-10 col-10 p0 w-980px teen-video-wrap">
+    <!-- 4. HappierMe helps teenagers thrive -->
+    <section class="teen-section teen-pillars-section">
+      <div class="teen-container-1340">
+        <div class="teen-section-head">
+          <h2 class="teen-section-title">HappierMe helps teenagers thrive</h2>
+        </div>
+
+        <div class="teen-pillars-grid">
+          <div class="teen-pillar-item">
+            <img
+              src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/mentall.svg"
+              class="teen-pillar-icon"
+              width="79"
+              height="60"
+              alt="Preventive mental wellbeing"
+              loading="lazy">
+            <div class="teen-pillar-copy">
+              <h3>Preventive mental wellbeing</h3>
+              <p>Build emotional skills to manage stress and anxiety, deal with challenges and feel happier in yourself.</p>
+            </div>
+          </div>
+
+          <div class="teen-pillar-item">
+            <img
+              src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/relationnn.svg"
+              class="teen-pillar-icon"
+              width="75"
+              height="60"
+              alt="Stronger relationships"
+              loading="lazy">
+            <div class="teen-pillar-copy">
+              <h3>Stronger relationships</h3>
+              <p>Develop empathy and communication skills to build healthier friendships and relationships, and resolve conflicts.</p>
+            </div>
+          </div>
+
+          <div class="teen-pillar-item">
+            <img
+              src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/makk.svg"
+              class="teen-pillar-icon"
+              width="66"
+              height="60"
+              alt="Better decision making"
+              loading="lazy">
+            <div class="teen-pillar-copy">
+              <h3>Better decision making</h3>
+              <p>Understand how emotions, beliefs and past experiences influence your choices, and learn to make wiser decisions.</p>
+            </div>
+          </div>
+
+          <div class="teen-pillar-item">
+            <img
+              src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/prodddd.svg"
+              class="teen-pillar-icon"
+              width="75"
+              height="60"
+              alt="Skills for life"
+              loading="lazy">
+            <div class="teen-pillar-copy">
+              <h3>Skills for life</h3>
+              <p>Develop confidence, resilience, teamwork and critical thinking to thrive at school, at work and in life.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /HappierMe helps teenagers thrive -->
+
+    <!-- 5. HappierMe for Teens video -->
+    <section class="teen-section teen-video-section">
+      <div class="teen-container-980">
+        <div class="teen-section-head">
+          <h2 class="teen-section-title teen-section-title--tight">HappierMe for Teens</h2>
+        </div>
+
+        <div class="teen-video-wrap">
           <div class="youtube-player teen-youtube-player">
             <button
               id="teenYoutubeCover"
@@ -195,7 +230,8 @@
               aria-label="Play HappierMe for Teens video">
               <img
                 src="https://d1tenzemoxuh75.cloudfront.net/website/yt-player.png"
-                alt="HappierMe for Teens video cover" />
+                alt="HappierMe for Teens video cover"
+                loading="lazy" />
             </button>
             <iframe
               id="teenYoutube"
@@ -212,804 +248,526 @@
     </section>
     <!-- /video -->
 
-
-    <!-- topics -->
-    <section>
-      <div class="section-header">
-        <div class="row center_flex" data-aos="fade-up" data-aos-delay="100">
-          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0">
-            <h2 class="mt0px fs_24px fw_600 lh_140p teen-support-title">
-              Get all the support you need when life gets tough
-            </h2>
-          </div>
+    <!-- 6. How HappierMe is different -->
+    <section class="teen-section teen-diff-section">
+      <div class="teen-container-1340">
+        <div class="teen-section-head">
+          <h2 class="teen-section-title teen-section-title--tight">How HappierMe is different</h2>
+          <p class="teen-section-sub">Most apps help you cope. HappierMe helps you understand yourself and change.</p>
         </div>
-      </div>
 
-      <div class="teen-topics-bubbles-band" data-aos="fade-up" data-aos-delay="200">
-        <div class="row center_flex">
-          <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 w-980px center_flex">
-
-          <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/teenegers_bubbles.webp"
-            class="img-responsive w100p display_m_none w-980px" style="position: relative; margin-top:-11%; margin-bottom:-11%;" alt="modules" loading="lazy">
-
-          <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/bubble_mobile.webp"
-            class="img-responsive w100p display_d_none" loading="lazy" style="position: relative; margin-top:-11%; margin-bottom:-11%;" alt="performance and productivity">
-
-        </div>
-        </div>
-      </div>
-    </section>
-    <!-- /topics -->
-
-
-    <!-- description -->
-    <section class="mt40px">
-      <div class="row center_flex">
-        <div class="p0 flex_block w-1245px gap_40px gap_m24px">
-          <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 col-12 pl0px" data-aos="fade-up" data-aos-delay="100">
-            <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/teens_app.webp"
-              class="img-responsive teens-app-img " loading="lazy" alt="Feel calm">
-          </div>
-
-          <div class="col-lg-5 col-md-5 col-sm-12 col-xs-12 col-12 pr0px tleft ta_lc w-384px mt0px teen-calm-copy" data-aos="fade-up" data-aos-delay="200">
-            <h2 class="mtb0px fs_24px fw_600 lh_140p teen-calm-title">
-              <span class="teen-calm-title-desktop">Feel calm, capable,<br>
-              and better everyday,<br>
-              with HappierMe!</span>
-              <span class="teen-calm-title-mobile">
-                <span class="teen-calm-line">Feel calm, capable, and</span>
-                <span class="teen-calm-line">better everyday, with</span>
-                <span class="teen-calm-line">HappierMe!</span>
-              </span>
-            </h2>
-
-            <h5 class="mtb0px fw_400 lh_150p fc_000000 teen-calm-subtitle">
-              <span class="teen-calm-subtitle-desktop">The app helps you not only to feel better now, but<br>
-              also to understand your own mind, so you can be<br>
-              in charge of your emotions, habits and mental<br>
-              health.</span>
-              <span class="teen-calm-subtitle-mobile">
-                <span class="teen-calm-line">The app helps you not only to feel better now, but also</span>
-                <span class="teen-calm-line">to understand your own mind, so you can be in charge</span>
-                <span class="teen-calm-line">of your emotions, habits and mental health.</span>
-              </span>
-            </h5>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="section-header teen-dykt-header">
-        <div class="row center_flex" data-aos="fade-up" data-aos-delay="100">
-          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0">
-            <h2 class="mtb0px fs_24px fw_600 lh_120p teen-dykt-title">
-              Did you know?
-            </h2>
-          </div>
-        </div>
-      </div>
-
-      <div class="row center_flex div_dykt">
-        <div class="p0 div_dyk_l1 w-980px">
-
-          <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="100">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                  20%
-                </h2>
-              </div>
+        <div class="teen-diff-grid">
+          <div class="teen-diff-card">
+            <div class="teen-diff-top teen-diff-top--coral">
+              <img
+                src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/Prevention.svg"
+                class="teen-diff-icon display_m_none"
+                width="66"
+                height="80"
+                alt=""
+                loading="lazy">
+              <img
+                src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/preventation_mob.svg"
+                class="teen-diff-icon display_d_none"
+                width="66"
+                height="66"
+                alt=""
+                loading="lazy">
             </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                  of teens reports a mental health problem
-                </h5>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h6 class="mtb0px fs_12px fw_400 lh_140p fc_000000">
-                  (NHS)
-                </h6>
-              </div>
+            <div class="teen-diff-body teen-diff-body--coral">
+              <h3>Prevention-first approach</h3>
+              <p>Build emotional skills to manage challenges early, before stress and anxiety become overwhelming.</p>
             </div>
           </div>
 
-          <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="200">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                  42%
-                </h2>
-              </div>
+          <div class="teen-diff-card">
+            <div class="teen-diff-top teen-diff-top--teal">
+              <img
+                src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/root.svg"
+                class="teen-diff-icon display_m_none"
+                width="58"
+                height="80"
+                alt=""
+                loading="lazy">
+              <img
+                src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/route_mob.svg"
+                class="teen-diff-icon display_d_none"
+                width="58"
+                height="66"
+                alt=""
+                loading="lazy">
             </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                  of teens feel persistently sad
-                </h5>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h6 class="mtb0px fs_12px fw_400 lh_140p fc_000000">
-                  (CDC)
-                </h6>
-              </div>
+            <div class="teen-diff-body teen-diff-body--teal">
+              <h3>Address the root causes</h3>
+              <p>Understand why you think, feel and react as you do, and why others do the same, to create positive, lasting change.</p>
             </div>
           </div>
 
-          <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="300">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                  48%
-                </h2>
-              </div>
+          <div class="teen-diff-card">
+            <div class="teen-diff-top teen-diff-top--amber">
+              <img
+                src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/build.svg"
+                class="teen-diff-icon display_m_none"
+                width="80"
+                height="62"
+                alt=""
+                loading="lazy">
+              <img
+                src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/skills_mob.svg"
+                class="teen-diff-icon display_d_none"
+                width="72"
+                height="62"
+                alt=""
+                loading="lazy">
             </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                  of teens feel addicted to social media
-                </h5>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h6 class="mtb0px fs_12px fw_400 lh_140p fc_000000">
-                  (Millenium Cohort study)
-                </h6>
-              </div>
+            <div class="teen-diff-body teen-diff-body--amber">
+              <h3>Build skills for life</h3>
+              <p>Develop self-awareness, emotional intelligence and interpersonal skills to thrive at school and beyond.</p>
             </div>
           </div>
 
-          <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="400">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                  69%
-                </h2>
-              </div>
+          <div class="teen-diff-card">
+            <div class="teen-diff-top teen-diff-top--berry">
+              <img
+                src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/life.svg"
+                class="teen-diff-icon display_m_none"
+                width="80"
+                height="64"
+                alt=""
+                loading="lazy">
+              <img
+                src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/life_mob.svg"
+                class="teen-diff-icon display_d_none"
+                width="72"
+                height="64"
+                alt=""
+                loading="lazy">
             </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                  of teens feel lonely
-                </h5>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h6 class="mtb0px fs_12px fw_400 lh_140p fc_000000">
-                  (Yougov)
-                </h6>
-              </div>
+            <div class="teen-diff-body teen-diff-body--berry">
+              <h3>Navigate life&rsquo;s challenges</h3>
+              <p>Build confidence and resilience to handle setbacks, manage uncertainty and grow through life&apos;s ups and downs.</p>
             </div>
           </div>
-
-          <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="500">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                  33%
-                </h2>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                  of teens feel anxious
-                </h5>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h6 class="mtb0px fs_12px fw_400 lh_140p fc_000000">
-                  (NIH)
-                </h6>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="600">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                  20%
-                </h2>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                  of teens experience bullying
-                </h5>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h6 class="mtb0px fs_12px fw_400 lh_140p fc_000000">
-                  (Ofcom)
-                </h6>
-              </div>
-            </div>
-          </div>
-
         </div>
       </div>
     </section>
+    <!-- /How HappierMe is different -->
 
-
-    <!-- testimonials -->
-    <section>
-      <div class="section-header">
-        <div class="row center_flex tcenter" data-aos="fade-up" data-aos-delay="100">
-          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0">
-            <h2 class="mtb0px fs_24px fw_600 lh_140p fc_000000 teen-testimonials-title">
-              Teens love HappierMe
-            </h2>
-          </div>
+    <!-- 7. Users love HappierMe -->
+    <section class="teen-section teen-testimonials-section">
+      <div class="teen-testimonials-wrap">
+        <div class="teen-section-head">
+          <h2 class="teen-section-title">Users love HappierMe</h2>
         </div>
-      </div>
 
-      <div class="row center_flex">
-        <div class="teen-testimonials-wrap">
-
-          <div class="owl_testimonials">
-            <div class="owl-carousel owl-theme">
-              <div class="item" data-aos="fade-up" data-aos-delay="400">
-                <div class="div_testimonialst teen-testimonial-card">
-                  <div class="teen-testimonial-header">
-                    <img
-                      src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_samaira_giri.webp"
-                      class="teen-testimonial-avatar" alt="Samaira" loading="lazy">
-                    <div class="teen-testimonial-meta">
-                      <p class="teen-testimonial-name">Samaira</p>
-                      <p class="teen-testimonial-role">Student, India</p>
-                    </div>
+        <div class="owl_testimonials">
+          <div class="owl-carousel owl-theme">
+            <div class="item">
+              <div class="teen-testimonial-card">
+                <div class="teen-testimonial-header">
+                  <img
+                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_sree.webp"
+                    class="teen-testimonial-avatar"
+                    width="80"
+                    height="80"
+                    alt="Sree"
+                    loading="lazy">
+                  <div class="teen-testimonial-meta">
+                    <p class="teen-testimonial-name">Sree</p>
+                    <p class="teen-testimonial-role">Student, Dubai</p>
                   </div>
-                  <p class="teen-testimonial-quote">&ldquo;HappierMe is more than an app to me. Whenever I need an answer to a question and I'm too shy or impatient to talk to somebody about it, HappierMe is my go to app. It has helped me be emotionally intelligent and given me an understanding of my emotions.&rdquo;</p>
                 </div>
+                <p class="teen-testimonial-quote">&ldquo;The HappierMe app has been a game-changer in my journey towards wellness and wisdom. The app offers a range of practical tools such as the Awareness exercises and Journaling that have been incredibly beneficial to me.&rdquo;</p>
               </div>
-
-
-              <div class="item" data-aos="fade-up" data-aos-delay="500">
-                <div class="div_testimonialst teen-testimonial-card">
-                  <div class="teen-testimonial-header">
-                    <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_sree.webp"
-                      class="teen-testimonial-avatar" alt="Sree" loading="lazy">
-                    <div class="teen-testimonial-meta">
-                      <p class="teen-testimonial-name">Sree</p>
-                      <p class="teen-testimonial-role">Student, Dubai</p>
-                    </div>
-                  </div>
-                  <p class="teen-testimonial-quote">&ldquo;The HappierMe app has been a game-changer in my journey towards wellness and wisdom. The app offers a range of practical tools such as the Awareness exercises and Journaling that have been incredibly beneficial to me.&rdquo;</p>
-                </div>
-              </div>
-
-
-              <div class="item" data-aos="fade-up" data-aos-delay="600">
-                <div class="div_testimonialst teen-testimonial-card">
-                  <div class="teen-testimonial-header">
-                    <img
-                      src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_adam_beagley.webp"
-                      class="teen-testimonial-avatar" alt="Adam Beagley" loading="lazy">
-                    <div class="teen-testimonial-meta">
-                      <p class="teen-testimonial-name">Adam Beagley</p>
-                      <p class="teen-testimonial-role">Student, UK</p>
-                    </div>
-                  </div>
-                  <p class="teen-testimonial-quote">&ldquo;HappierMe has helped me become emotionally intelligent. I used to be shy, passive and fearful. The app has transformed my way of thinking and relieved me of my anxiety. Whatever you struggle with, there are modules to help.&rdquo;</p>
-                </div>
-              </div>
-
-
-              <div class="item" data-aos="fade-up" data-aos-delay="600">
-                <div class="div_testimonialst teen-testimonial-card">
-                  <div class="teen-testimonial-header">
-                    <img
-                      src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_rahul_bagale.webp"
-                      class="teen-testimonial-avatar" alt="Dr Rahul Bagale" loading="lazy">
-                    <div class="teen-testimonial-meta">
-                      <p class="teen-testimonial-name">Dr Rahul Bagale</p>
-                      <p class="teen-testimonial-role">Psychiatrist, Symbiosis University, India</p>
-                    </div>
-                  </div>
-                  <p class="teen-testimonial-quote">&ldquo;The HappierMe App has been introduced to Symbiosis University students. I think it is an absolute necessity to provide this amazing platform to students in Universities worldwide, to help them take charge of their own wellbeing and succeed in life.&rdquo;</p>
-                </div>
-              </div>
-
-              <div class="item" data-aos="fade-up" data-aos-delay="600">
-                <div class="div_testimonialst teen-testimonial-card">
-                  <div class="teen-testimonial-header">
-                    <img
-                      src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_dominic_curran.webp"
-                      class="teen-testimonial-avatar" alt="Dominic Curran" loading="lazy">
-                    <div class="teen-testimonial-meta">
-                      <p class="teen-testimonial-name">Dominic Curran</p>
-                      <p class="teen-testimonial-role">England</p>
-                    </div>
-                  </div>
-                  <p class="teen-testimonial-quote">&ldquo;The HappierMe App has helped me to look at what I think, how I think, and helped me to question why I think in certain ways. This understanding has transformed my life.&rdquo;</p>
-                </div>
-              </div>
-
-              <div class="item" data-aos="fade-up" data-aos-delay="500">
-                <div class="div_testimonialst teen-testimonial-card">
-                  <div class="teen-testimonial-header">
-                    <img
-                      src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_swati_nair.webp"
-                      class="teen-testimonial-avatar" alt="Swati" loading="lazy">
-                    <div class="teen-testimonial-meta">
-                      <p class="teen-testimonial-name">Swati</p>
-                      <p class="teen-testimonial-role">Student, UAE</p>
-                    </div>
-                  </div>
-                  <p class="teen-testimonial-quote">&ldquo;Through its modules, awareness exercises and life stories the HappierMe app has helped me better understand why I think and act the way I do. This gave me a new perspective on how to handle various situations like stress and peer pressure.&rdquo;</p>
-                </div>
-              </div>
-
-              <div class="item">
-                <div class="div_testimonialst teen-testimonial-card">
-                  <div class="teen-testimonial-header">
-                    <img
-                      src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_camille_hoffheinz.webp"
-                      alt="Camille" loading="lazy" class="teen-testimonial-avatar">
-                    <div class="teen-testimonial-meta">
-                      <p class="teen-testimonial-name">Camille</p>
-                      <p class="teen-testimonial-role">USA</p>
-                    </div>
-                  </div>
-                  <p class="teen-testimonial-quote">&ldquo;HappierMe is a unique and inspiring app that has encouraged me to dig deeper within myself. Its various modules and journaling activities have helped me learn more about myself and how to cope with life's challenges.&rdquo;</p>
-                </div>
-              </div>
-
-              <div class="item" data-aos="fade-up" data-aos-delay="200">
-                <div class="div_testimonialst teen-testimonial-card">
-                  <div class="teen-testimonial-header">
-                    <img
-                      src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_leah_christensen.webp"
-                      class="teen-testimonial-avatar" alt="Leah Christensen" loading="lazy">
-                    <div class="teen-testimonial-meta">
-                      <p class="teen-testimonial-name">Leah Christensen</p>
-                      <p class="teen-testimonial-role">Student, USA</p>
-                    </div>
-                  </div>
-                  <p class="teen-testimonial-quote">&ldquo;HappierMe is the best app I&rsquo;ve found that fosters self connection, awareness, and an overall happier life. As a Psychology graduate I can say the lessons that are taught on this app are ones that will stick with you for a lifetime.&rdquo;</p>
-                </div>
-              </div>
-
-
             </div>
 
-            <div class="teen-testimonials-footer">
-              <a class="sap teen-testimonials-more" href="https://happierme.app/teenagers/testimonials">
-                <h4 class="mtb0px fs_18px fw_500 lh_150p fc_cb6171 td_underline">
-                  View all Success stories
-                </h4>
-                <span class="chevron-pink"><span style="-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
-              </a>
-              <div class="owl-theme mt10px teen-testimonials-nav">
-                <div class="owl-controls">
-                  <div class="owl-nav owl-nav-w"></div>
+            <div class="item">
+              <div class="teen-testimonial-card">
+                <div class="teen-testimonial-header">
+                  <img
+                    src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/Brenda+McChesney.webp"
+                    class="teen-testimonial-avatar"
+                    width="80"
+                    height="80"
+                    alt="Brenda McChesney"
+                    loading="lazy">
+                  <div class="teen-testimonial-meta">
+                    <p class="teen-testimonial-name">Brenda McChesney</p>
+                    <p class="teen-testimonial-role">Director, National Family Support Network, USA</p>
+                  </div>
                 </div>
+                <p class="teen-testimonial-quote">&ldquo;HappierMe is the best app I have found to assist entire families, and the root cause of their struggles, rather than just the symptoms.&rdquo;</p>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="teen-testimonial-card">
+                <div class="teen-testimonial-header">
+                  <img
+                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_adam_beagley.webp"
+                    class="teen-testimonial-avatar"
+                    width="80"
+                    height="80"
+                    alt="Adam Beagley"
+                    loading="lazy">
+                  <div class="teen-testimonial-meta">
+                    <p class="teen-testimonial-name">Adam Beagley</p>
+                    <p class="teen-testimonial-role">Student, UK</p>
+                  </div>
+                </div>
+                <p class="teen-testimonial-quote">&ldquo;HappierMe has helped me become emotionally intelligent. I used to be shy, passive and fearful. The app has transformed my way of thinking and relieved me of my anxiety. Whatever you struggle with, there are modules to help.&rdquo;</p>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="teen-testimonial-card">
+                <div class="teen-testimonial-header">
+                  <img
+                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_samaira_giri.webp"
+                    class="teen-testimonial-avatar"
+                    width="80"
+                    height="80"
+                    alt="Samaira"
+                    loading="lazy">
+                  <div class="teen-testimonial-meta">
+                    <p class="teen-testimonial-name">Samaira</p>
+                    <p class="teen-testimonial-role">Student, India</p>
+                  </div>
+                </div>
+                <p class="teen-testimonial-quote">&ldquo;HappierMe is more than an app to me. Whenever I need an answer to a question and I&apos;m too shy or impatient to talk to somebody about it, HappierMe is my go to app. It has helped me be emotionally intelligent and given me an understanding of my emotions.&rdquo;</p>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="teen-testimonial-card">
+                <div class="teen-testimonial-header">
+                  <img
+                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_rahul_bagale.webp"
+                    class="teen-testimonial-avatar"
+                    width="80"
+                    height="80"
+                    alt="Dr Rahul Bagale"
+                    loading="lazy">
+                  <div class="teen-testimonial-meta">
+                    <p class="teen-testimonial-name">Dr Rahul Bagale</p>
+                    <p class="teen-testimonial-role">Psychiatrist, Symbiosis University, India</p>
+                  </div>
+                </div>
+                <p class="teen-testimonial-quote">&ldquo;The HappierMe App has been introduced to Symbiosis University students. I think it is an absolute necessity to provide this amazing platform to students in Universities worldwide, to help them take charge of their own wellbeing and succeed in life.&rdquo;</p>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="teen-testimonial-card">
+                <div class="teen-testimonial-header">
+                  <img
+                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_dominic_curran.webp"
+                    class="teen-testimonial-avatar"
+                    width="80"
+                    height="80"
+                    alt="Dominic Curran"
+                    loading="lazy">
+                  <div class="teen-testimonial-meta">
+                    <p class="teen-testimonial-name">Dominic Curran</p>
+                    <p class="teen-testimonial-role">England</p>
+                  </div>
+                </div>
+                <p class="teen-testimonial-quote">&ldquo;The HappierMe App has helped me to look at what I think, how I think, and helped me to question why I think in certain ways. This understanding has transformed my life.&rdquo;</p>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="teen-testimonial-card">
+                <div class="teen-testimonial-header">
+                  <img
+                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_swati_nair.webp"
+                    class="teen-testimonial-avatar"
+                    width="80"
+                    height="80"
+                    alt="Swati"
+                    loading="lazy">
+                  <div class="teen-testimonial-meta">
+                    <p class="teen-testimonial-name">Swati</p>
+                    <p class="teen-testimonial-role">Student, UAE</p>
+                  </div>
+                </div>
+                <p class="teen-testimonial-quote">&ldquo;Through its modules, awareness exercises and life stories the HappierMe app has helped me better understand why I think and act the way I do. This gave me a new perspective on how to handle various situations like stress and peer pressure.&rdquo;</p>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="teen-testimonial-card">
+                <div class="teen-testimonial-header">
+                  <img
+                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_camille_hoffheinz.webp"
+                    class="teen-testimonial-avatar"
+                    width="80"
+                    height="80"
+                    alt="Camille"
+                    loading="lazy">
+                  <div class="teen-testimonial-meta">
+                    <p class="teen-testimonial-name">Camille</p>
+                    <p class="teen-testimonial-role">USA</p>
+                  </div>
+                </div>
+                <p class="teen-testimonial-quote">&ldquo;HappierMe is a unique and inspiring app that has encouraged me to dig deeper within myself. Its various modules and journaling activities have helped me learn more about myself and how to cope with life&apos;s challenges.&rdquo;</p>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="teen-testimonial-card">
+                <div class="teen-testimonial-header">
+                  <img
+                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_leah_christensen.webp"
+                    class="teen-testimonial-avatar"
+                    width="80"
+                    height="80"
+                    alt="Leah Christensen"
+                    loading="lazy">
+                  <div class="teen-testimonial-meta">
+                    <p class="teen-testimonial-name">Leah Christensen</p>
+                    <p class="teen-testimonial-role">Student, USA</p>
+                  </div>
+                </div>
+                <p class="teen-testimonial-quote">&ldquo;HappierMe is the best app I&rsquo;ve found that fosters self connection, awareness, and an overall happier life. As a Psychology graduate I can say the lessons that are taught on this app are ones that will stick with you for a lifetime.&rdquo;</p>
               </div>
             </div>
           </div>
 
+          <div class="teen-testimonials-footer">
+            <a class="teen-testimonials-more" href="https://happierme.app/teenagers/testimonials">
+              <span class="teen-link-text">View all success stories</span>
+              <span class="chevron-pink"><span style="-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
+            </a>
+            <div class="owl-theme teen-testimonials-nav">
+              <div class="owl-controls">
+                <div class="owl-nav owl-nav-w"></div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
     <!-- /testimonials -->
 
+    <!-- 8. Building human skills to thrive in the age of AI -->
+    <section class="teen-section teen-skills-section">
+      <div class="teen-container-980">
+        <div class="teen-section-head">
+          <h2 class="teen-section-title">Building human skills<br>to thrive in the age of AI</h2>
+          <p class="teen-section-sub">As AI transforms our lives, human skills matter more than ever. HappierMe helps teens build these skills to thrive in school, at work and in life.</p>
+        </div>
 
-    <!-- inspiring -->
-    <section>
-      <div class="section-header teen-inspire-header">
-        <div class="row center_flex tcenter" data-aos="fade-up" data-aos-delay="100">
-          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0">
-            <h2 class="mtb0px fs_24px fw_600 lh_120p teen-inspire-title">
-              Inspiring you to succeed in life
-            </h2>
+        <div class="teen-skills-grid">
+          <div class="teen-skill-card">
+            <img
+              src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_manage_your_emotions.svg"
+              class="teen-skill-icon"
+              width="46"
+              height="46"
+              alt="Self-awareness"
+              loading="lazy">
+            <div class="teen-skill-copy">
+              <h3>Self-awareness</h3>
+              <p>Understand your thoughts, emotions and behaviour patterns to build greater self-understanding, confidence and clarity.</p>
+            </div>
+          </div>
+
+          <div class="teen-skill-card">
+            <img
+              src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_overcome_stress_and_anxiety.svg"
+              class="teen-skill-icon"
+              width="46"
+              height="46"
+              alt="Emotional intelligence and resilience"
+              loading="lazy">
+            <div class="teen-skill-copy">
+              <h3>Emotional intelligence and resilience</h3>
+              <p>Understand and manage your emotions, handle stress and uncertainty, and respond more calmly to life&apos;s challenges.</p>
+            </div>
+          </div>
+
+          <div class="teen-skill-card">
+            <img
+              src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_communication.svg"
+              class="teen-skill-icon"
+              width="46"
+              height="46"
+              alt="Communication and relationships"
+              loading="lazy">
+            <div class="teen-skill-copy">
+              <h3>Communication &amp; relationships</h3>
+              <p>Communicate with clarity and empathy, handle criticism, resolve conflicts and build stronger relationships.</p>
+            </div>
+          </div>
+
+          <div class="teen-skill-card">
+            <img
+              src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_critical_thinking.svg"
+              class="teen-skill-icon"
+              width="46"
+              height="46"
+              alt="Critical thinking and decision-making"
+              loading="lazy">
+            <div class="teen-skill-copy">
+              <h3>Critical thinking &amp; decision-making</h3>
+              <p>Question your assumptions, recognise biases and think independently to make wiser choices.</p>
+            </div>
+          </div>
+
+          <div class="teen-skill-card">
+            <img
+              src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_success_and_failure.svg"
+              class="teen-skill-icon"
+              width="46"
+              height="46"
+              alt="Adaptability and growth"
+              loading="lazy">
+            <div class="teen-skill-copy">
+              <h3>Adaptability &amp; growth</h3>
+              <p>Embrace change, overcome the fear of failure and develop the confidence to learn, adapt and grow.</p>
+            </div>
+          </div>
+
+          <div class="teen-skill-card">
+            <img
+              src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_relationships.svg"
+              class="teen-skill-icon"
+              width="46"
+              height="46"
+              alt="Self-compassion and acceptance"
+              loading="lazy">
+            <div class="teen-skill-copy">
+              <h3>Self-compassion and acceptance</h3>
+              <p>Be kinder to yourself, reduce self-criticism and learn to accept what you cannot change while taking positive steps forward.</p>
+            </div>
           </div>
         </div>
       </div>
+    </section>
+    <!-- /Building human skills -->
 
-      <div class="row center_flex">
-        <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0 tcenter div_inspire">
-
-          <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="200">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_manage_exam_pressure.svg"
-                  class="img-responsive" alt="Improved productivity" loading="lazy">
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                  Manage exam pressure
-                </h3>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                  The app guides you to manage the pressure of exams with practical tips on how to plan your studies.
-
-                </h5>
-              </div>
-            </div>
+    <!-- 9. Simple, transparent pricing -->
+    <section class="teen-pricing-section" id="div_subscription">
+      <div class="teen-pricing-inner">
+        <div class="teen-pricing-header">
+          <div class="teen-pricing-titles">
+            <h2 class="teen-pricing-title">Simple, transparent pricing</h2>
+            <p class="teen-pricing-sub">Start free. Upgrade anytime. Cancel anytime.</p>
           </div>
 
-          <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="300">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_manage_your_emotions.svg"
-                  class="img-responsive" alt="Emotional intelligence" loading="lazy">
-              </div>
+          <div class="teen-pricing-perks">
+            <div class="teen-pricing-perk">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/star.svg" width="26" height="24" alt="" loading="lazy">
+              <span>Expert guidance</span>
             </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                  Manage your emotions
-                </h3>
-              </div>
+            <div class="teen-pricing-perk">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/goals.svg" width="24" height="23" alt="" loading="lazy">
+              <span>Personalised content to meet your goals</span>
             </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                  Unlock the power of your emotional intelligence, and understand and manage your emotions like anger,
-                  envy or loneliness.
-
-                </h5>
-              </div>
+            <div class="teen-pricing-perk">
+              <span class="teen-pricing-dot" aria-hidden="true"></span>
+              <span>Daily practices that fit your life</span>
             </div>
           </div>
-
-          <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="400">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_choosing_a_career.svg"
-                  class="img-responsive" alt="Well-being" loading="lazy">
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                  Choosing a career
-                </h3>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                  Navigate the confusion of choosing a career for yourself and make better choices.
-                </h5>
-              </div>
-            </div>
-          </div>
-
         </div>
-      </div>
 
-      <div class="row center_flex">
-        <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0 tcenter div_inspire">
-
-          <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="500">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_success_and_failure.svg"
-                  class="img-responsive" alt="Success and Failure" loading="lazy">
+        <div class="teen-pricing-plans-wrap">
+          <div class="teen-pricing-plans">
+            <div class="teen-plan-card teen-plan-card--monthly" id="sub-plan-monthly">
+              <div class="teen-plan-info">
+                <p class="teen-plan-name">Monthly</p>
+                <p class="teen-plan-trial">7-day free trial</p>
+                <p class="teen-plan-price" id="monthlyPricingModelHeading">INR 300/mo.</p>
               </div>
+              <a class="teen-plan-btn teen-plan-btn--outline teen-pricing-cta-monthly" href="javascript:void(0)">Start free trial</a>
             </div>
 
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                  Success and Failure
-                </h3>
+            <div class="teen-plan-card teen-plan-card--yearly" id="sub-plan-yearly">
+              <div class="teen-plan-info">
+                <p class="teen-plan-name">Yearly</p>
+                <p class="teen-plan-trial">14-day free trial</p>
+                <p class="teen-plan-price" id="annualPricingModelHeading">INR 1,020/yr</p>
+                <span id="spanAnnualLabel" class="visually-hidden">INR 85/mo.</span>
               </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                  Find out what success means to each of us, how we can be successful in our lives, and how we can deal
-                  with failure when it occurs.
-
-
-
-                </h5>
-              </div>
+              <a id="teenagersPricing" class="teen-plan-btn teen-plan-btn--primary" href="javascript:void(0)">Start free trial</a>
             </div>
           </div>
 
-          <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="600">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_critical_thinking.svg"
-                  class="img-responsive" alt="Critical thinking" loading="lazy">
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                  Critical thinking
-                </h3>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-
-                  The app guides you to think clearly, have more confidence and make better decisions at every step of
-                  your life. </h5>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="700">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_addiction.svg"
-                  class="img-responsive" alt="Addiction" loading="lazy">
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                  Addiction
-                </h3>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                  Understand how habits form and the hidden driver behind addiction. Use this to self-regulate your
-                  habits and deal with addiction.
-                </h5>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <div class="row center_flex">
-        <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0 tcenter div_inspire">
-
-          <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="800">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_relationships.svg"
-                  class="img-responsive" alt="Relationships " loading="lazy">
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                  Relationships
-                </h3>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                  Have happier relationships with your parents and friends. Overcome your loneliness and be happier.
-                </h5>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="900">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <img
-                  src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_overcome_stress_and_anxiety.svg"
-                  class="img-responsive" alt="Attract" loading="lazy">
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                  Overcome stress & anxiety
-                </h3>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                  The app offers quick solutions to relieve stress and anxiety, and also helps you to avoid and manage
-                  them better for the long term. </h5>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="1000">
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_communication.svg"
-                  class="img-responsive" alt="Communication" loading="lazy">
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                  Communication
-                </h3>
-              </div>
-            </div>
-
-            <div class="row">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-
-                  The Communication module explores how you can be a better listener, speak with care, and deepen your
-                  connection with others. </h5>
-              </div>
-            </div>
-          </div>
-
+          <p class="teen-pricing-disclaimer">
+            <span id="totalAnnualPricingModelHeading">After your free trial, the yearly subscription is INR 1,020 and automatically renews each year until cancelled.</span><br>
+            Cancel anytime. &nbsp;<a href="../pages/terms-conditions.php">Terms &amp; Conditions</a>
+          </p>
         </div>
       </div>
     </section>
-    <!-- /inspiring -->
-    <!-- subscription -->
-    <div class="frame-wrapper-9" id="div_subscription">
-      <div class="div-39">
-        <div class="div-40">
-          <div class="div-wrapper-6">
-            <div class="text-wrapper-25">Simple, transparent pricing</div>
-            <span class="div-subs">Start free. Upgrade anytime. Cancel anytime.</span>
-          </div>
-          <div class="div-41">
-            <div class="div-42">
-              <img class="group-6" src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/star.svg" alt="Expert" />
-              <div class="text-wrapper-26">Expert guidance</div>
-            </div>
-            <div class="div-43">
-              <img class="vector-6" src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/goals.svg" alt="Goals" />
-              <p class="text-wrapper-27">Personalised content to meet your goals</p>
-            </div>
-            <div class="div-42">
-              <div class="ellipse"></div>
-              <p class="text-wrapper-26">Daily practices that fit your life</p>
-            </div>
-          </div>
-        </div>
-        <div class="frame-wrapper-10">
-          <div class="div-44">
-            <div class="div-45">
-              <div class="group-7" id="sub-plan-yearly">
-                <div class="rectangle-2"></div>
-                <div class="div-wrapper-7"><div class="text-wrapper-28">14-day free trial</div></div>
-                <div class="div-46">
-                  <div class="text-wrapper-29">Yearly</div>
-                  <p class="INR-yr-INR">
-                    <span class="text-wrapper-31" id="annualPricingModelHeading">₹2400/yr</span>
-                  </p>
-                </div>
-                <div class="text-wrapper-32" id="spanAnnualLabel">₹200/mo.</div>
-              </div>
-              <div class="group-8" id="sub-plan-monthly">
-                <div class="rectangle-3"></div>
-                <div class="div-47">
-                  <div class="text-wrapper-29">Monthly</div>
-                  <div class="text-wrapper-33">7-day free trial</div>
-                </div>
-                <div class="text-wrapper-34" id="monthlyPricingModelHeading">₹300/mo.</div>
-              </div>
-            </div>
-            <p class="after-your-free">
-              <span class="text-wrapper-35" id="totalAnnualPricingModelHeading">After your free trial, the yearly subscription is ₹2400/yr and automatically renews each year until cancelled.</span>
-            </p>
-            <div id="AnnualTypebtn">
-              <div id="teenagers-AnnualType">
-                <a id="teenagersPricing" href="javascript:void(0)">
-                  <div class="div-wrapper-4"><div class="text-wrapper-5">Start your free trial</div></div>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
+    <!-- /pricing -->
+
+    <!-- 10. Standalone Bottom CTA -->
+    <section class="teen-section teen-bottom-cta-section">
+      <div class="teen-container-980 teen-bottom-cta-inner">
+        <a id="teenagerBottomCta" class="teen-bottom-cta-btn" href="javascript:void(0)">Try HappierMe free for 10 days</a>
+        <p class="teen-bottom-cta-note">No credit card required</p>
       </div>
-    </div>
-    <!-- /subscription -->
+    </section>
+    <!-- /Bottom CTA -->
 
+    <!-- 11. Explore our blog -->
+    <section class="teen-blog-section" id="teenBlogSection">
+      <div class="teen-container-980">
+        <h2 class="teen-blog-title">Explore our blog</h2>
 
-
-
-
-
-    <!-- blog -->
-    <section class="teen-blog-section">
-      <div class="div-13 teen-blog-wrap" id="teenBlogSection">
-        <h2 class="text-wrapper-blog teen-blog-title">Explore our blog</h2>
-        <div class="blog-outer">
-          <div class="blog-track-wrap">
-            <div class="blog-scroll" id="blog-scroll">
-              <a href="../blogs/transforming-the-lives-of-children-through-self-knowledge.php" class="blog-card">
-                <img class="blog-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/62.webp" alt="Transforming the lives of children through self-knowledge" loading="lazy" />
-                <div class="blog-caption">
-                  <p class="blog-title">Transforming the lives of children through self-knowledge</p>
-                </div>
-              </a>
-              <a href="../blogs/the-future-of-education-a-happierme-survey.php" class="blog-card">
-                <img class="blog-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/63.webp" alt="The Future of Education: A HappierMe Survey" loading="lazy" />
-                <div class="blog-caption">
-                  <p class="blog-title">The Future of Education: A HappierMe Survey</p>
-                </div>
-              </a>
-              <a href="../blogs/transforming-education-to-meet-the-needs-of-students-and-society.php" class="blog-card">
-                <img class="blog-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/64.webp" alt="Transforming education to meet the needs of students and society" loading="lazy" />
-                <div class="blog-caption">
-                  <p class="blog-title">Transforming education to meet the needs of students and society.</p>
-                </div>
-              </a>
-              <a href="../blogs/does-education-make-us-intelligent.php" class="blog-card">
-                <img class="blog-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/60.webp" alt="Does education make us intelligent?" loading="lazy" />
-                <div class="blog-caption">
-                  <p class="blog-title">Does education make us intelligent?</p>
-                </div>
-              </a>
-              <a href="../blogs/how-to-manage-your-own-mental-health.php" class="blog-card">
-                <img class="blog-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/54.webp" alt="How to manage your own mental health" loading="lazy" />
-                <div class="blog-caption">
-                  <p class="blog-title">How to manage your own mental health</p>
-                </div>
-              </a>
+        <div class="teen-blog-track" id="blog-scroll">
+          <a href="../blogs/transforming-the-lives-of-children-through-self-knowledge.php" class="teen-blog-card">
+            <img class="teen-blog-card-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/62.webp" alt="Transforming the lives of children through self-knowledge" loading="lazy" />
+            <div class="teen-blog-card-caption">
+              <p class="teen-blog-card-title">Transforming the lives of children through self-knowledge</p>
             </div>
-          </div>
-          <div class="blog-footer">
-            <a href="https://happierme.app/blogs/blog-index.php" class="blog-more teen-blog-more">
-              <span>View all blogs</span>
-              <span class="chevron-pink"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
-            </a>
-            <div class="coaches-nav-btns">
-              <button class="coach-arrow coach-arrow-left" id="blog-prev" type="button" aria-label="Previous" onclick="blogScroll(-1)" disabled>
-                <i class="bi bi-chevron-left"></i>
-              </button>
-              <button class="coach-arrow coach-arrow-right" id="blog-next" type="button" aria-label="Next" onclick="blogScroll(1)">
-                <i class="bi bi-chevron-right"></i>
-              </button>
+          </a>
+
+          <a href="../blogs/the-future-of-education-a-happierme-survey.php" class="teen-blog-card">
+            <img class="teen-blog-card-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/63.webp" alt="The Future of Education: A HappierMe Survey" loading="lazy" />
+            <div class="teen-blog-card-caption">
+              <p class="teen-blog-card-title">The Future of Education: A HappierMe Survey</p>
             </div>
+          </a>
+
+          <a href="../blogs/transforming-education-to-meet-the-needs-of-students-and-society.php" class="teen-blog-card">
+            <img class="teen-blog-card-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/64.webp" alt="Transforming education to meet the needs of students and society" loading="lazy" />
+            <div class="teen-blog-card-caption">
+              <p class="teen-blog-card-title">Transforming education to meet the needs of students and society.</p>
+            </div>
+          </a>
+
+          <a href="../blogs/does-education-make-us-intelligent.php" class="teen-blog-card">
+            <img class="teen-blog-card-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/60.webp" alt="Does education make us intelligent?" loading="lazy" />
+            <div class="teen-blog-card-caption">
+              <p class="teen-blog-card-title">Does education make us intelligent?</p>
+            </div>
+          </a>
+
+          <a href="../blogs/how-to-manage-your-own-mental-health.php" class="teen-blog-card">
+            <img class="teen-blog-card-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/54.webp" alt="How to manage your own mental health" loading="lazy" />
+            <div class="teen-blog-card-caption">
+              <p class="teen-blog-card-title">How to manage your own mental health</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="teen-blog-footer">
+          <a href="https://happierme.app/blogs/blog-index.php" class="teen-blog-more">See all posts</a>
+          <div class="teen-blog-nav">
+            <button class="teen-blog-arrow" id="blog-prev" type="button" aria-label="Previous" onclick="blogScroll(-1)" disabled>
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <button class="teen-blog-arrow" id="blog-next" type="button" aria-label="Next" onclick="blogScroll(1)">
+              <i class="bi bi-chevron-right"></i>
+            </button>
           </div>
         </div>
       </div>
     </section>
     <!-- /blog -->
-
-
 
     <!-- footer -->
     <?php include('../includes/footer.php'); ?>
@@ -1023,10 +781,8 @@
       var prevBtn = document.getElementById('blog-prev');
       var nextBtn = document.getElementById('blog-next');
       if (!el || !prevBtn || !nextBtn) return;
-      var atStart = el.scrollLeft <= 1;
-      var atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 1;
-      var outer = el.closest('.blog-outer');
-      if (outer) outer.classList.toggle('is-scrolled', !atStart);
+      var atStart = el.scrollLeft <= 2;
+      var atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 2;
       prevBtn.disabled = atStart;
       nextBtn.disabled = atEnd;
     }
@@ -1034,7 +790,7 @@
     function blogScroll(dir) {
       var el = document.getElementById('blog-scroll');
       if (!el) return;
-      el.scrollBy({ left: dir * 490, behavior: 'smooth' });
+      el.scrollBy({ left: dir * 510, behavior: 'smooth' });
       setTimeout(updateBlogNavButtons, 350);
     }
 
@@ -1042,35 +798,41 @@
       var blogScrollEl = document.getElementById('blog-scroll');
       if (blogScrollEl) {
         updateBlogNavButtons();
+        setTimeout(updateBlogNavButtons, 300);
+        window.addEventListener('load', updateBlogNavButtons);
+        window.addEventListener('resize', updateBlogNavButtons);
         blogScrollEl.addEventListener('scroll', updateBlogNavButtons);
       }
 
-      var y = document.getElementById('sub-plan-yearly');
-      var m = document.getElementById('sub-plan-monthly');
-      var d = document.getElementById('totalAnnualPricingModelHeading');
-      if (!y || !m || !d) return;
-      function yearlyDisclaimer() {
-        var annual = document.getElementById('annualPricingModelHeading');
-        var price = annual ? annual.textContent.trim() : '';
-        return 'After your free trial, the yearly subscription is ' + price + ' and automatically renews each year until cancelled.';
+      var introFrame = document.getElementById('teenYoutube');
+      var introCover = document.getElementById('teenYoutubeCover');
+      if (introFrame && introCover) {
+        introCover.addEventListener('click', function () {
+          if (!introFrame.src || introFrame.src === 'about:blank') {
+            introFrame.src = introFrame.getAttribute('data-src');
+          }
+          introCover.style.display = 'none';
+        });
       }
-      function monthlyDisclaimer() {
-        var monthly = document.getElementById('monthlyPricingModelHeading');
-        var price = monthly ? monthly.textContent.trim() : '';
-        return 'After your free trial, the monthly subscription is ' + price + ' and automatically renews each month until cancelled.';
+
+      var bottomCta = document.getElementById('teenagerBottomCta');
+      if (bottomCta) {
+        bottomCta.addEventListener('click', function (e) {
+          e.preventDefault();
+          var base = (typeof url !== 'undefined' && url) ? url : 'https://happierme.app';
+          window.location.href = base + '/teenagers/intro-carousel';
+        });
       }
-      function pickMonthly() {
-        y.classList.add('sub-plan-off');
-        m.classList.add('sub-plan-on');
-        d.textContent = monthlyDisclaimer();
+
+      var monthlyBtn = document.querySelector('.teen-pricing-cta-monthly');
+      if (monthlyBtn) {
+        monthlyBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          localStorage.setItem('pricing', true);
+          var base = (typeof url !== 'undefined' && url) ? url : 'https://happierme.app';
+          window.location.href = base + '/teenagers/onboarding/login';
+        });
       }
-      function pickYearly() {
-        y.classList.remove('sub-plan-off');
-        m.classList.remove('sub-plan-on');
-        d.textContent = yearlyDisclaimer();
-      }
-      y.addEventListener('click', pickYearly);
-      m.addEventListener('click', pickMonthly);
     });
   </script>
 
@@ -1115,7 +877,7 @@
         }
 
         ensureTestimonialItems($tc);
-        $tc.removeClass('teen-testimonials-native teen-testimonials-wide owl-loaded owl-drag owl-grab');
+        $tc.removeClass('teen-testimonials-native owl-loaded owl-drag owl-grab');
         $tc.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '' });
 
         if (isMobile) {
@@ -1132,7 +894,7 @@
         $tc.owlCarousel({
           stagePadding: 0,
           loop: false,
-          margin: 30,
+          margin: 20,
           nav: true,
           autoWidth: false,
           dots: false,
@@ -1152,8 +914,8 @@
 
       function scheduleInit() {
         initTeenTestimonialsCarousel();
-        setTimeout(initTeenTestimonialsCarousel, 100);
-        setTimeout(initTeenTestimonialsCarousel, 500);
+        setTimeout(initTeenTestimonialsCarousel, 150);
+        setTimeout(initTeenTestimonialsCarousel, 600);
         setTimeout(initTeenTestimonialsCarousel, 1500);
       }
 
@@ -1166,20 +928,6 @@
       document.addEventListener('hw:owl-ready', initTeenTestimonialsCarousel);
       window.addEventListener('resize', initTeenTestimonialsCarousel);
     })();
-  </script>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      var introFrame = document.getElementById('teenYoutube');
-      var introCover = document.getElementById('teenYoutubeCover');
-      if (!introFrame || !introCover) return;
-      introCover.addEventListener('click', function () {
-        if (!introFrame.src || introFrame.src === 'about:blank') {
-          introFrame.src = introFrame.getAttribute('data-src');
-        }
-        introCover.style.display = 'none';
-      });
-    });
   </script>
 
 </body>
