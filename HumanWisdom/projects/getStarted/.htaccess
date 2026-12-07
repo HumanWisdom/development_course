@@ -1,9 +1,15 @@
-# Hide .php in the browser, and still serve the same pages without the extension.
-# /pages/work.php  -> 301 -> /pages/work  -> internally pages/work.php
-# /organisation-choose.php/happierme -> /organisation-choose/happierme
 RewriteEngine On
+# 02.12.2026 Fix Redirect Issue
+RewriteBase /
 AcceptPathInfo On
 DirectoryIndex index.php
+
+
+# 02.12.2026 Remove /pages/ from public PHP URLs
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{REQUEST_URI} !^/pages/teenagers\.php$ [NC]
+RewriteRule ^pages/(.+\.php)$ /$1 [R=301,L,NE]
+
 
 # Old underscore URLs keep working: /blogs/blog_index -> /blogs/blog-index
 RewriteCond %{REQUEST_FILENAME} !-f
@@ -26,6 +32,9 @@ RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
 RewriteCond %{THE_REQUEST} \s/+([^\s?]+)\.php(/[^\s?]*)?(?:[\s?]|$) [NC]
 RewriteRule ^ /%1%2 [R=301,L,NE,QSA]
 
+# 02.12.2026 Open blog-index.php for /blogs
+RewriteRule ^blogs/?$ blogs/blog-index.php [END]
+
 # Real files and directories (css, js, images) are served as-is.
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d
@@ -33,6 +42,10 @@ RewriteRule ^ - [L]
 
 # /free/{id} and /organisation-choose/{id} -> script.php/{id} (PATH_INFO)
 RewriteRule ^(free|organisation(?:-[A-Za-z]+)?)/([^/]+)/?$ $1.php/$2 [L,QSA]
+
+# 02.12.2026 Internally redirect /work -> pages/work.php
+RewriteCond %{DOCUMENT_ROOT}/pages/$1.php -f
+RewriteRule ^(.+?)/?$ pages/$1.php [END,QSA]
 
 # /pages/work -> pages/work.php when that file exists
 RewriteCond %{REQUEST_FILENAME} !-d

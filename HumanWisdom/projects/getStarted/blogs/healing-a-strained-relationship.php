@@ -47,7 +47,7 @@
 
             <div class="row mt20px rmb80px">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*xIEEQXGBNpE0EFEqQBzt2Q.jpeg" class="img-responsive" alt="Healing a strained relationship">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/108.webp" class="img-responsive" alt="Healing a strained relationship">
               </div>
             </div>
 
@@ -95,7 +95,7 @@
 
                 <div class="row mt20px rmb80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/usBs0EUJIY8" title="Introducing the HumanWisdom App: How to Use It and Why It's the Best" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('usBs0EUJIY8', 'Introducing the HumanWisdom App: How to Use It and Why It', 'https://i.ytimg.com/vi/usBs0EUJIY8/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                   </div>
                 </div>
 
@@ -116,10 +116,7 @@
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/mz91oY29obg" title="How to Use Wisdom to Enhance Your Relationships and Achieve Success" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
                 </div> -->
-                <iframe id="youtubeIntro" loading="lazy" title="youtubeIntro"
-            src="https://www.youtube.com/embed/mz91oY29obg"
-            class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
-            onclick="return logevent('click_play_video_home', 'index.php')"></iframe>
+                <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('mz91oY29obg', 'Wisdom for Relationships and Success', 'https://i.ytimg.com/vi/mz91oY29obg/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
 
                 <h4 class="mtb0px blog_desc">

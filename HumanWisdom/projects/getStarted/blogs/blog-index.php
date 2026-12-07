@@ -2792,7 +2792,7 @@ Work</button>
 
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
-                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">5 ways to renew your spirit in 2024
+                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">5 ways to renew your spirit 
 
 
 
@@ -2827,7 +2827,8 @@ Work</button>
 
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
-                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">5 ways to renew your spirit in 2024
+                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">Healing a strained relationship
+
 
 
 
@@ -2853,7 +2854,7 @@ Work</button>
 
                 <div class="row mt20px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                    <button class="mtb0px fs_12px fw_400 lh_150p fc_834b66 btn_blogp"> Relationships
+                    <button class="mtb0px fs_12px fw_400 lh_150p fc_834b66 btn_blogp"> Work
                     </button>
 
 
@@ -2917,7 +2918,7 @@ Work</button>
               <a class="BlogCard" href="5-ways-to-stay-happy-motivated-at-work.php">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/111.webp" class="img-responsive img_blogs" alt="Blog_img">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/28.webp" class="img-responsive img_blogs" alt="Blog_img">
                   </div>
                 </div>
 
@@ -2959,6 +2960,8 @@ Work</button>
                 <div class="row mt20px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <button class="mtb0px fs_12px fw_400 lh_150p fc_834b66 btn_blogp"> Work
+                    </button>
+<button class="mtb0px fs_12px fw_400 lh_150p fc_834b66 btn_blogp"> Relationship
                     </button>
 
 
@@ -3024,13 +3027,13 @@ Work</button>
               <a class="BlogCard" href="wisdom-comes-from-understanding-yourself-not-from-experience.php">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/114.webp" class="img-responsive img_blogs" alt="Blog_img">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/25.webp" class="img-responsive img_blogs" alt="Blog_img">
                   </div>
                 </div>
 
                 <div class="row mt20px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                    <button class="mtb0px fs_12px fw_400 lh_150p fc_834b66 btn_blogp"> Work
+                    <button class="mtb0px fs_12px fw_400 lh_150p fc_834b66 btn_blogp"> Mental health
                     </button>
 
 
@@ -3039,7 +3042,8 @@ Work</button>
 
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
-                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">5 Ways to Stay Happy & Motivated at Work
+                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">Wisdom comes from Understanding Yourself, not from Experience
+
 
 
 
@@ -3059,7 +3063,7 @@ Work</button>
               <a class="BlogCard" href="wisdom-provides-a-path-to-peace-in-ourselves.php">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/115.webp" class="img-responsive img_blogs" alt="Blog_img">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/29.webp" class="img-responsive img_blogs" alt="Blog_img">
                   </div>
                 </div>
 
@@ -3074,7 +3078,7 @@ Work</button>
 
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
-                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">Wisdom provides a path to peace — in ourselves, in our relationships, and in the world.
+                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">Self-awareness provides a path to peace — in ourselves, in our relationships, and in the world.
 
 
 
@@ -3090,12 +3094,50 @@ Work</button>
                
               </a>
             </div>   
-             <!-- <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
+             <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="5-ways-to-stay-happy-motivated-at-work.php">
+              <a class="BlogCard" href="15-ways-self-awareness-can-help-students.php">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/111.webp" class="img-responsive img_blogs" alt="Blog_img">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/19.webp" class="img-responsive img_blogs" alt="Blog_img">
+                  </div>
+                </div>
+
+                <div class="row mt20px">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
+                    <button class="mtb0px fs_12px fw_400 lh_150p fc_834b66 btn_blogp"> Work
+                    </button>
+                    <button class="mtb0px fs_12px fw_400 lh_150p fc_834b66 btn_blogp"> Mental Health
+                    </button>
+
+
+                  </div>
+                </div>
+
+                <div class="row">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
+                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">15 ways self-awareness can help students
+
+
+
+
+
+
+
+
+
+</h4>
+                  </div>
+                </div>
+               
+              </a>
+            </div>    
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
+
+              <a class="BlogCard" href="being-happy-at-work.php">
+                <div class="row">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/116.webp" class="img-responsive img_blogs" alt="Blog_img">
                   </div>
                 </div>
 
@@ -3110,7 +3152,9 @@ Work</button>
 
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
-                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">5 Ways to Stay Happy & Motivated at Work
+                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">7 ways to be happier at work
+
+
 
 
 
@@ -3124,7 +3168,82 @@ Work</button>
                 </div>
                
               </a>
-            </div>    -->
+            </div>    
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
+
+              <a class="BlogCard" href="we-all-feel-hurt-why.php">
+                <div class="row">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/117.webp" class="img-responsive img_blogs" alt="Blog_img">
+                  </div>
+                </div>
+
+                <div class="row mt20px">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
+                    <button class="mtb0px fs_12px fw_400 lh_150p fc_834b66 btn_blogp"> Relationship
+                    </button>
+
+
+                  </div>
+                </div>
+
+                <div class="row">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
+                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">We all feel hurt — Why?
+
+
+
+
+
+
+
+
+
+
+</h4>
+                  </div>
+                </div>
+               
+              </a>
+            </div>    
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
+
+              <a class="BlogCard" href="to-be-mentally-healthy-we-need-self-awareness.php">
+                <div class="row">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/23.webp" class="img-responsive img_blogs" alt="Blog_img">
+                  </div>
+                </div>
+
+                <div class="row mt20px">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
+                    <button class="mtb0px fs_12px fw_400 lh_150p fc_834b66 btn_blogp"> Mental Health
+                    </button>
+
+
+                  </div>
+                </div>
+
+                <div class="row">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
+                    <h4 class="mt20px mb10px fs_18px fw_500 lh_140p fc_000000">To be mentally healthy, we need self-awareness
+
+
+
+
+
+
+
+
+
+
+</h4>
+                  </div>
+                </div>
+               
+              </a>
+            </div>    
+
             
 </div>
           <div class="blog-empty is-hidden" id="blog-empty">No articles match your search.</div>

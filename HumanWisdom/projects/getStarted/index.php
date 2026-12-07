@@ -33,7 +33,7 @@ if (!headers_sent()) {
   <meta property="og:site_name" content="HappierMe">
   <meta property="og:url" content="https://happierme.app">
   <meta property="og:type" content="">
-  <meta property="og:image" content="https://d1tenzemoxuh75.cloudfront.net/assets/images/logo/logo_favicon_transparent_v3.png">
+  <meta property="og:image" content="https://d1tenzemoxuh75.cloudfront.net/assets/images/logo/logo_favicon_transparent_v3.webp">
   <!-- <meta property="og:image" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/landing.png"> -->
   <!-- <meta property="og:image" content=https://d1tenzemoxuh75.cloudfront.net/website/webp/teens_app_01.webp>
      <meta property="og:image" content="">
@@ -89,11 +89,11 @@ if (!headers_sent()) {
             <div class="meetolly-intro">
               <p class="meetolly-rating" role="group" aria-label="4.8 App store rating">
                 <span class="meetolly-stars" aria-hidden="true">
-                  <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="">
-                  <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="">
-                  <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="">
-                  <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="">
-                  <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="">
+                  <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="hero-rating-star">
+                  <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="hero-rating-star">
+                  <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="hero-rating-star">
+                  <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="hero-rating-star">
+                  <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="hero-rating-star">
                 </span>
                 <img class="hero-app-icon" src="assets/svgs/hero-rating-apple.svg" width="17" height="20" alt="" aria-hidden="true">
                 <span class="meetolly-rating-label"><strong>4.8</strong> App store rating</span>
@@ -132,14 +132,14 @@ if (!headers_sent()) {
                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 pt_18px">
                   <p class="mtb0px fs_12px fw_400 lh_140p fc_000000 ta_lc mb_16px rating-row" role="group" aria-label="4.8 App store rating">
                     <span class="rating_a" aria-hidden="true">
-                      <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="">
-                      <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="">
-                      <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="">
-                      <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="">
-                      <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="">
+                      <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="hero-rating-star">
+                      <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="hero-rating-star">
+                      <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="hero-rating-star">
+                      <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="hero-rating-star">
+                      <img class="hero-star" src="assets/svgs/hero-rating-star.svg" width="16" height="16" alt="hero-rating-star">
                     </span>
                     <span class="appstore_a" aria-hidden="true">
-                      <img class="hero-app-icon" src="assets/svgs/hero-rating-apple.svg" width="17" height="20" alt="">
+                      <img class="hero-app-icon" src="assets/svgs/hero-rating-apple.svg" width="17" height="20" alt="hero-app-icon">
                     </span>
                     <span class="rating-label"><span class="fs_15px fw_700 lh_140p">4.8</span> App store rating</span>
                   </p>
@@ -296,6 +296,12 @@ if (!headers_sent()) {
         if (!video || !playBtn) return;
 
         playBtn.addEventListener('click', function() {
+          video.querySelectorAll('source[data-src]').forEach(function(s) {
+            if (!s.getAttribute('src')) {
+              s.setAttribute('src', s.getAttribute('data-src'));
+              video.load();
+            }
+          });
           video.controls = true;
           playBtn.hidden = true;
           var playPromise = video.play();

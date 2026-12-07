@@ -46,7 +46,7 @@
 
             <div class="row mt20px rmb80px">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/115.webp" class="img-responsive" alt="Wisdom comes from Understanding Yourself, not from Experience">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/25.webp" class="img-responsive" alt="Wisdom comes from Understanding Yourself, not from Experience">
               </div>
             </div>
 
@@ -57,7 +57,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom">Wisdom</a> <span class="blog_highlight_black">is not an easy word to define</span>. Perhaps it includes the ability to understand yourself and others clearly, manage your emotions, make good decisions, have happy relationships, and be at peace with yourself. It is not a fixed state to achieve, but like a river, always flowing. A natural by-product of living with wisdom is compassion.
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom">self-awareness</a> <span class="blog_highlight_black">is not an easy word to define</span>. Perhaps it includes the ability to understand yourself and others clearly, manage your emotions, make good decisions, have happy relationships, and be at peace with yourself. It is not a fixed state to achieve, but like a river, always flowing. A natural by-product of living with wisdom is compassion.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -78,12 +78,9 @@
                   </div>
                 </div> -->
 
-                  <iframe id="youtubeIntro" loading="lazy" title="youtubeIntro"
-            src="https://www.youtube.com/embed/GYbpYnkGJ0U"
-            class="cvideo_b yt-embed" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen
-            onclick="return logevent('click_play_video_home', 'index.php')"></iframe>
+                  <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('GYbpYnkGJ0U', 'Wisdom for a Happier Life', 'https://i.ytimg.com/vi/GYbpYnkGJ0U/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
-                <h4 class="mtb0px blog_desc">
+                <h4 class="mtb20px blog_desc">
                   Consider this example. It is an amalgam of several true stories.
                 </h4>
 

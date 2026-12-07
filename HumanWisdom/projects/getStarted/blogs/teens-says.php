@@ -294,14 +294,7 @@ If we interrupt, problem-solve too quickly, or minimize their feelings, they shu
 
                 <div class="row center_flex" data-aos="fade-up" data-aos-delay="200">
           <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-          <iframe 
-          class="yt-embed"
-  src="https://www.youtube.com/embed/HJ4Rkc1bX70?si=eAi7g7vzur-h1IBb"
-  title="YouTube video player"
-  frameborder="0"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen
-  >
-</iframe>
+          <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('HJ4Rkc1bX70', 'HappierMe for Teenagers', 'https://d1tenzemoxuh75.cloudfront.net/website/yt-player.png', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 </div>
 </div>  <h4 class="mtb30px blog_title">
 

@@ -2042,6 +2042,7 @@ function initIndexPageGa() {
     if (ollyVideo && ollySection && "IntersectionObserver" in window && !ollySection.dataset.hwOllyIo) {
         ollySection.dataset.hwOllyIo = "1";
         var ollySectionVisible = false;
+        var ollyUserInteracted = false;
         var playOlly = function () {
             ollyVideo.muted = true;
             var start = function () {
@@ -2050,7 +2051,7 @@ function initIndexPageGa() {
                 if (p && typeof p.catch === "function") p.catch(function () {});
             };
             ollyVideo.querySelectorAll("source[data-src]").forEach(function (source) {
-                source.src = source.getAttribute("data-src");
+                if (!source.src) source.src = source.getAttribute("data-src");
             });
             if (ollyVideo.readyState >= 2) {
                 start();
@@ -2059,13 +2060,25 @@ function initIndexPageGa() {
                 ollyVideo.load();
             }
         };
+        var onOllyUserGesture = function () {
+            ollyUserInteracted = true;
+            ["wheel", "touchstart", "mousemove", "pointerdown", "keydown"].forEach(function (evt) {
+                window.removeEventListener(evt, onOllyUserGesture, true);
+            });
+            if (ollySectionVisible && ollyVideo.paused) {
+                playOlly();
+            }
+        };
+        ["wheel", "touchstart", "mousemove", "pointerdown", "keydown"].forEach(function (evt) {
+            window.addEventListener(evt, onOllyUserGesture, { capture: true, passive: true, once: true });
+        });
         var ollyIo = new IntersectionObserver(
             function (entries) {
                 entries.forEach(function (ent) {
                     if (ent.isIntersecting) {
                         if (!ollySectionVisible) {
                             ollySectionVisible = true;
-                            playOlly();
+                            if (ollyUserInteracted) playOlly();
                         }
                     } else {
                         ollySectionVisible = false;
@@ -2362,5 +2375,39 @@ $(document).ready(function(){
     });
 
     initHumanSkillsLink();
+
+    // Delegated click-to-play for inline YouTube facades and lazy MP4 videos
+    if (!window.__hwInlineVideoInit) {
+        window.__hwInlineVideoInit = true;
+        document.addEventListener('click', function (e) {
+            var btn = e.target && e.target.closest ? e.target.closest('.hw-yt-facade-btn') : null;
+            if (btn) {
+                var box = btn.closest('.hw-yt-facade');
+                var frame = box ? box.querySelector('iframe[data-src]') : null;
+                if (frame) {
+                    if (!frame.src || frame.src === 'about:blank' || frame.src.indexOf('about:blank') !== -1) {
+                        frame.src = frame.getAttribute('data-src');
+                    }
+                    btn.style.display = 'none';
+                }
+                return;
+            }
+            var vid = e.target && e.target.closest ? e.target.closest('video[data-hw-lazy-video]') : null;
+            if (vid) {
+                var loadedAny = false;
+                vid.querySelectorAll('source[data-src]').forEach(function (s) {
+                    if (!s.getAttribute('src')) {
+                        s.setAttribute('src', s.getAttribute('data-src'));
+                        loadedAny = true;
+                    }
+                });
+                if (loadedAny) {
+                    vid.load();
+                    var p = vid.play();
+                    if (p && typeof p.catch === 'function') p.catch(function () {});
+                }
+            }
+        });
+    }
     
 });
