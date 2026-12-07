@@ -88,7 +88,7 @@
                   </div>
                 </div>
 
-                <h4 class="mtb0px blog_sub_title">
+                <h4 class="mtb0px blog_desc">
                   If I am an ordinary human being, without position or authority, what can I do to help make the world a more peaceful place?
                 </h4>
 
@@ -99,7 +99,7 @@
                 </div> -->
                   <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('Qql7xTP3BF0', 'How Can We Make the World a Better Place?', 'https://i.ytimg.com/vi/Qql7xTP3BF0/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
-                <h4 class="mtb0px blog_desc">
+                <h4 class="mtb20px blog_desc">
                   I realise that I need to begin with myself. <span class="blog_highlight_black">My curiosity leads me to understand how conditioning creates identity, identity creates division, and division can lead to conflict and war.</span> I become aware of my conditioning and how it has helped create my various identities — national, religious, and political. I see clearly that if I could let go of my attachment to my various identities, there would be no division between me and another human being, and that would contribute to peace in the world.
                 </h4>
 
