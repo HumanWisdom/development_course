@@ -1,5 +1,7 @@
 <?php
+$hm_demo_title = $hm_demo_title ?? 'Bring HappierMe to your organization';
 $hm_demo_subtitle = $hm_demo_subtitle ?? 'Connect with our specialists today and see how we can help you prioritize a happier workspace';
+$hm_demo_email_placeholder = $hm_demo_email_placeholder ?? 'Work email';
 $hm_demo_org_placeholder = $hm_demo_org_placeholder ?? 'Company name';
 $hm_demo_secondary_label = $hm_demo_secondary_label ?? '';
 $hm_demo_secondary_href = $hm_demo_secondary_href ?? '';
@@ -10,7 +12,7 @@ $hm_demo_secondary_href = $hm_demo_secondary_href ?? '';
 
             <div class="work-demo-copy" data-aos="fade-up" data-aos-delay="100">
               <h2 class="mtb0px fs_30px fw_600 lh_120p fc_ffffff work-demo-title">
-                Bring HappierMe to your organization
+                <?= htmlspecialchars($hm_demo_title, ENT_QUOTES, 'UTF-8'); ?>
               </h2>
               <h4 class="mtb0px fs_15px fw_400 lh_160p fc_ffffff work-demo-subtitle">
                 <?= htmlspecialchars($hm_demo_subtitle, ENT_QUOTES, 'UTF-8'); ?>
@@ -28,7 +30,7 @@ $hm_demo_secondary_href = $hm_demo_secondary_href ?? '';
                       </div>
                     </div>
                     <div class="div_input">
-                      <input type="text" class="form-control fc_01" id="email" name="email" placeholder="Work email">
+                      <input type="text" class="form-control fc_01" id="email" name="email" placeholder="<?= htmlspecialchars($hm_demo_email_placeholder, ENT_QUOTES, 'UTF-8'); ?>">
                       <div class="fc_icons">
                         <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/web_form_mail.svg" class="img-responsive" alt="">
                       </div>

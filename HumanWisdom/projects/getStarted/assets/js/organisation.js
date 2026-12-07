@@ -1249,11 +1249,11 @@
     return id;
   }
 
-  /** Org id from /free.php/happierme or /organisation-signup.php/happierme. */
+  /** Org id from /free/happierme, /free.php/happierme, or /organisation-signup/happierme. */
   function orgIdFromPath() {
     try {
       var path = String(window.location.pathname || "");
-      var match = path.match(/\/(?:free|organisation(?:-[A-Za-z]+)?)\.php\/([a-zA-Z0-9_-]+)\/?$/i);
+      var match = path.match(/\/(?:free|organisation(?:-[A-Za-z]+)?)(?:\.php)?\/([a-zA-Z0-9_-]+)\/?$/i);
       return match ? match[1] : "";
     } catch (e) {
       return "";
@@ -1262,24 +1262,24 @@
 
   function isOrgFlowEntry() {
     try {
-      return /\/(?:free|organisation(?:-signup)?)\.php(?:\/|$)/i.test(String(window.location.pathname || ""));
+      return /\/(?:free|organisation(?:-[A-Za-z]+)?)(?:\.php)?(?:\/|$)/i.test(String(window.location.pathname || ""));
     } catch (e) {
       return false;
     }
   }
 
   /**
-   * On /free.php?id=nfsn → /free.php/nfsn so the org id stays visible in the path.
+   * On /free?id=nfsn → /free/nfsn (or /free.php?id=nfsn → /free.php/nfsn) so the org id stays visible in the path.
    * Does not remove an id that is already in the path.
    */
   function preferPathOrgId(id) {
     if (!id) return;
     try {
       var url = new URL(window.location.href);
-      var pathMatch = url.pathname.match(/^(.*\/(?:free|organisation(?:-[A-Za-z]+)?)\.php)(?:\/[a-zA-Z0-9_-]+)?\/?$/i);
+      var pathMatch = url.pathname.match(/^(.*\/(?:free|organisation(?:-[A-Za-z]+)?)(?:\.php)?)(?:\/[a-zA-Z0-9_-]+)?\/?$/i);
       if (!pathMatch) return;
 
-      var scriptBase = pathMatch[1].replace(/organisation-Adv\.php$/i, "free.php");
+      var scriptBase = pathMatch[1].replace(/organisation-Adv(\.php)?$/i, "free$1");
       var nextPath = scriptBase + "/" + id;
       var changed = false;
 
@@ -1297,7 +1297,10 @@
   }
 
   function captureOrgIdFromUrl() {
-    var id = new URLSearchParams(window.location.search).get("id") || orgIdFromPath();
+    var id =
+      new URLSearchParams(window.location.search).get("id") ||
+      orgIdFromPath() ||
+      (org && org.id ? org.id : "");
     id = String(id || "").trim().replace(/[^a-zA-Z0-9_-]/g, "");
     if (!id && isOrgFlowEntry()) {
       id = DEFAULT_ORG_ID;
@@ -1317,12 +1320,11 @@
   }
 
   /**
-   * Call GET /api/GetOrganization/{OrganizationId} using localStorage only.
-   * Org id in /free.php/{id} (or ?id=) is kept in the address bar.
+   * Call GET /api/GetOrganization/{OrganizationId}.
+   * Org id in /free/{id} (or /free.php/{id} / ?id=) is kept in the address bar.
    */
   function setupGetOrganization() {
-    captureOrgIdFromUrl();
-    var id = getStoredOrganizationId();
+    var id = captureOrgIdFromUrl() || getStoredOrganizationId() || (org && org.id ? normalizeOrgId(org.id) : "");
     if (!id) return;
 
     fetch(apiBase + "/GetOrganization/" + encodeURIComponent(id), {

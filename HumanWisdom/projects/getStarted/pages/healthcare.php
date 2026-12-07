@@ -10,17 +10,15 @@
     <meta property="og:title" id="tag1" content="Healthcare Staff and Patient Wellbeing | HappierMe">
     <meta property="og:type" content="website" />
     <meta property="og:description" content="Support healthier staff and patients with HappierMe. ORCHA approved, our prevention-first approach builds self-awareness, stronger relationships and resilience.">
-   
+
     <meta property="og:image" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
     <meta property="og:image:alt" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
     <meta property="og:image:width" content="414" />
     <meta property="og:image:height" content="232" />
-   
-    <meta property="og:site_name" content=HappierMe>
-    <meta property="og:url" content=https://happierme.app/>
-   
-    
-    <!-- <meta property="og:image" content=https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/healthcare_app.webp> -->
+
+    <meta property="og:site_name" content="HappierMe">
+    <meta property="og:url" content="https://happierme.app/">
+
     <!--Schema tag for Organization :-->
     <script type="application/ld+json">
   [
@@ -45,13 +43,9 @@
     <?php include('../includes/vendor-header.php'); ?>
     <!-- /vendor_header -->
 
-    <link rel="stylesheet" href="<?= hw_asset_url('../assets/css/healthcare.css'); ?>">
-
     <style>
       @media (max-width: 767px) {
-
         /* Force White Plus/Minus Icons on Mobile Accordion - Override SVG from main.css */
-        /* Override: #accordion_footer .panel-title>a:after { content: url(...svg...) } */
         #accordion_footer .panel-title > a::after,
         #accordion_footer .panel-title > a.accordion-toggle::after,
         .dfooter #accordion_footer .panel-title > a::after,
@@ -74,7 +68,7 @@
           -webkit-filter: none !important;
           transform: none !important;
         }
-        
+
         #accordion_footer .panel-title > a[aria-expanded="true"]::after,
         #accordion_footer .panel-title > a.accordion-toggle[aria-expanded="true"]::after,
         .dfooter #accordion_footer .panel-title > a[aria-expanded="true"]::after,
@@ -84,11 +78,7 @@
           background: none !important;
           background-image: none !important;
         }
-               .owl-carousel .owl-stage {
-          width: auto !important;
-        }
 
-        /* New override for Bootstrap 5 .accordion-button if present - Exact match from about-us.php */
         .accordion-button::after {
           background-image: none !important;
           content: "+" !important;
@@ -102,70 +92,58 @@
           align-items: center !important;
           justify-content: center !important;
         }
-        
+
         .accordion-button:not(.collapsed)::after {
           background-image: none !important;
           content: "-" !important;
           transform: none !important;
         }
-        
+
         .accordion {
           padding: 10px;
         }
-
-        /* Native testimonial / blog carousels hug content on mobile */
-    }
+      }
     </style>
   </head>
 
   <body class="page-healthcare">
   <?php
-      // Simulate fetching country data from a database or external API
-      $countries = 
-     ["United States", "Canada", "Afghanistan", "Albania", "Algeria", "American Samoa", "Andorra", "Angola", "Anguilla", "Antarctica", "Antigua and/or Barbuda", "Argentina", "Armenia", "Aruba", "Australia", "Austria", "Azerbaijan", "Bahamas", "Bahrain", "Bangladesh", "Barbados", "Belarus", "Belgium", "Belize", "Benin", "Bermuda", "Bhutan", "Bolivia", "Bosnia and Herzegovina", "Botswana", "Bouvet Island", "Brazil", "British Indian Ocean Territory", "Brunei Darussalam", "Bulgaria", "Burkina Faso", "Burundi", "Cambodia", "Cameroon", "Cape Verde", "Cayman Islands", "Central African Republic", "Chad", "Chile", "China", "Christmas Island", "Cocos (Keeling) Islands", "Colombia", "Comoros", "Congo", "Cook Islands", "Costa Rica", "Croatia (Hrvatska)", "Cuba", "Cyprus", "Czech Republic", "Denmark", "Djibouti", "Dominica", "Dominican Republic", "East Timor", "Ecudaor", "Egypt", "El Salvador", "Equatorial Guinea", "Eritrea", "Estonia", "Ethiopia", "Falkland Islands (Malvinas)", "Faroe Islands", "Fiji", "Finland", "France", "France, Metropolitan", "French Guiana", "French Polynesia", "French Southern Territories", "Gabon", "Gambia", "Georgia", "Germany", "Ghana", "Gibraltar", "Greece", "Greenland", "Grenada", "Guadeloupe", "Guam", "Guatemala", "Guinea", "Guinea-Bissau", "Guyana", "Haiti", "Heard and Mc Donald Islands", "Honduras", "Hong Kong", "Hungary", "Iceland", "India", "Indonesia", "Iran (Islamic Republic of)", "Iraq", "Ireland", "Israel", "Italy", "Ivory Coast", "Jamaica", "Japan", "Jordan", "Kazakhstan", "Kenya", "Kiribati", "Korea, Democratic People's Republic of", "Korea, Republic of", "Kosovo", "Kuwait", "Kyrgyzstan", "Lao People's Democratic Republic", "Latvia", "Lebanon", "Lesotho", "Liberia", "Libyan Arab Jamahiriya", "Liechtenstein", "Lithuania", "Luxembourg", "Macau", "Macedonia", "Madagascar", "Malawi", "Malaysia", "Maldives", "Mali", "Malta", "Marshall Islands", "Martinique", "Mauritania", "Mauritius", "Mayotte", "Mexico", "Micronesia, Federated States of", "Moldova, Republic of", "Monaco", "Mongolia", "Montserrat", "Morocco", "Mozambique", "Myanmar", "Namibia", "Nauru", "Nepal", "Netherlands", "Netherlands Antilles", "New Caledonia", "New Zealand", "Nicaragua", "Niger", "Nigeria", "Niue", "Norfork Island", "Northern Mariana Islands", "Norway", "Oman", "Pakistan", "Palau", "Panama", "Papua New Guinea", "Paraguay", "Peru", "Philippines", "Pitcairn", "Poland", "Portugal", "Puerto Rico", "Qatar", "Reunion", "Romania", "Russian Federation", "Rwanda", "Saint Kitts and Nevis", "Saint Lucia", "Saint Vincent and the Grenadines", "Samoa", "San Marino", "Sao Tome and Principe", "Saudi Arabia", "Senegal", "Seychelles", "Sierra Leone", "Singapore", "Slovakia", "Slovenia", "Solomon Islands", "Somalia", "South Africa", "South Georgia South Sandwich Islands", "South Sudan", "Spain", "Sri Lanka", "St. Helena", "St. Pierre and Miquelon", "Sudan", "Suriname", "Svalbarn and Jan Mayen Islands", "Swaziland", "Sweden", "Switzerland", "Syrian Arab Republic", "Taiwan", "Tajikistan", "Tanzania, United Republic of", "Thailand", "Togo", "Tokelau", "Tonga", "Trinidad and Tobago", "Tunisia", "Turkey", "Turkmenistan", "Turks and Caicos Islands", "Tuvalu", "Uganda", "Ukraine", "United Arab Emirates", "United Kingdom", "United States minor outlying islands", "Uruguay", "Uzbekistan", "Vanuatu", "Vatican City State", "Venezuela", "Vietnam", "Virigan Islands (British)", "Virgin Islands (U.S.)", "Wallis and Futuna Islands", "Western Sahara", "Yemen", "Yugoslavia", "Zaire", "Zambia", "Zimbabwe"]
+      $countries = ["United States", "Canada", "Afghanistan", "Albania", "Algeria", "American Samoa", "Andorra", "Angola", "Anguilla", "Antarctica", "Antigua and/or Barbuda", "Argentina", "Armenia", "Aruba", "Australia", "Austria", "Azerbaijan", "Bahamas", "Bahrain", "Bangladesh", "Barbados", "Belarus", "Belgium", "Belize", "Benin", "Bermuda", "Bhutan", "Bolivia", "Bosnia and Herzegovina", "Botswana", "Bouvet Island", "Brazil", "British Indian Ocean Territory", "Brunei Darussalam", "Bulgaria", "Burkina Faso", "Burundi", "Cambodia", "Cameroon", "Cape Verde", "Cayman Islands", "Central African Republic", "Chad", "Chile", "China", "Christmas Island", "Cocos (Keeling) Islands", "Colombia", "Comoros", "Congo", "Cook Islands", "Costa Rica", "Croatia (Hrvatska)", "Cuba", "Cyprus", "Czech Republic", "Denmark", "Djibouti", "Dominica", "Dominican Republic", "East Timor", "Ecudaor", "Egypt", "El Salvador", "Equatorial Guinea", "Eritrea", "Estonia", "Ethiopia", "Falkland Islands (Malvinas)", "Faroe Islands", "Fiji", "Finland", "France", "France, Metropolitan", "French Guiana", "French Polynesia", "French Southern Territories", "Gabon", "Gambia", "Georgia", "Germany", "Ghana", "Gibraltar", "Greece", "Greenland", "Grenada", "Guadeloupe", "Guam", "Guatemala", "Guinea", "Guinea-Bissau", "Guyana", "Haiti", "Heard and Mc Donald Islands", "Honduras", "Hong Kong", "Hungary", "Iceland", "India", "Indonesia", "Iran (Islamic Republic of)", "Iraq", "Ireland", "Israel", "Italy", "Ivory Coast", "Jamaica", "Japan", "Jordan", "Kazakhstan", "Kenya", "Kiribati", "Korea, Democratic People's Republic of", "Korea, Republic of", "Kosovo", "Kuwait", "Kyrgyzstan", "Lao People's Democratic Republic", "Latvia", "Lebanon", "Lesotho", "Liberia", "Libyan Arab Jamahiriya", "Liechtenstein", "Lithuania", "Luxembourg", "Macau", "Macedonia", "Madagascar", "Malawi", "Malaysia", "Maldives", "Mali", "Malta", "Marshall Islands", "Martinique", "Mauritania", "Mauritius", "Mayotte", "Mexico", "Micronesia, Federated States of", "Moldova, Republic of", "Monaco", "Mongolia", "Montserrat", "Morocco", "Mozambique", "Myanmar", "Namibia", "Nauru", "Nepal", "Netherlands", "Netherlands Antilles", "New Caledonia", "New Zealand", "Nicaragua", "Niger", "Nigeria", "Niue", "Norfork Island", "Northern Mariana Islands", "Norway", "Oman", "Pakistan", "Palau", "Panama", "Papua New Guinea", "Paraguay", "Peru", "Philippines", "Pitcairn", "Poland", "Portugal", "Puerto Rico", "Qatar", "Reunion", "Romania", "Russian Federation", "Rwanda", "Saint Kitts and Nevis", "Saint Lucia", "Saint Vincent and the Grenadines", "Samoa", "San Marino", "Sao Tome and Principe", "Saudi Arabia", "Senegal", "Seychelles", "Sierra Leone", "Singapore", "Slovakia", "Slovenia", "Solomon Islands", "Somalia", "South Africa", "South Georgia South Sandwich Islands", "South Sudan", "Spain", "Sri Lanka", "St. Helena", "St. Pierre and Miquelon", "Sudan", "Suriname", "Svalbarn and Jan Mayen Islands", "Swaziland", "Sweden", "Switzerland", "Syrian Arab Republic", "Taiwan", "Tajikistan", "Tanzania, United Republic of", "Thailand", "Togo", "Tokelau", "Tonga", "Trinidad and Tobago", "Tunisia", "Turkey", "Turkmenistan", "Turks and Caicos Islands", "Tuvalu", "Uganda", "Ukraine", "United Arab Emirates", "United Kingdom", "United States minor outlying islands", "Uruguay", "Uzbekistan", "Vanuatu", "Vatican City State", "Venezuela", "Vietnam", "Virigan Islands (British)", "Virgin Islands (U.S.)", "Wallis and Futuna Islands", "Western Sahara", "Yemen", "Yugoslavia", "Zaire", "Zambia", "Zimbabwe"];
     ?>
+
     <!-- header -->
     <?php include('../includes/header.php'); ?>
     <!-- /header -->
-    
+
     <section class="hpt120px">
       <div class="row" data-aos="fade-up" data-aos-delay="100">
-        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0 healthcare-hero-shell">
+        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 healthcare-hero-shell">
 
           <div class="row prelative" data-aos="fade-up" data-aos-delay="100">
-            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0 mt3rem">
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/healthcare_landing.webp" class="img-responsive w100p display_m_none h-800" alt="Support your staff to be happier at work, and patients to lead healthier lives.">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 mt3rem">
+              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/healthcare_landing.webp" class="img-responsive w100p display_m_none h-800" alt="Help staff and patients to be happier and healthier.">
 
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/healthcare_mobile.webp" class="img-responsive w100p display_d_none" alt="Support your staff to be happier at work, and patients to lead healthier lives.">
+              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/healthcare_mobile.webp" class="img-responsive w100p display_d_none" alt="Help staff and patients to be happier and healthier.">
 
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/health_widescreen.webp" class="img-responsive w100p display_m_none wide-screen-only" loading="lazy" alt="Support your staff to be happier at work, and patients to lead healthier lives.">
+              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/health_widescreen.webp" class="img-responsive w100p display_m_none wide-screen-only" loading="lazy" alt="Help staff and patients to be happier and healthier.">
             </div>
           </div>
 
           <div class="row center_flex absolute_desc absolute_desc_m" data-aos="fade-up" data-aos-delay="500">
-            <div class="col-lg-4 col-md-4 col-sm-10 col-xs-10  col-10 p0 tleft">
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0 mt20px m-tcenter">
-                <h1 class="mtb0px fs_36px fw_600 lh_140p d-contents hc-hero-title">
-                  Support your staff to be happier at work, and patients to lead healthier lives.
-                </h1>
-              </div>
-
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0 mtb20px m-tcenter">
-                <h5 class="mt20px mb30px fs_15px fw_400 lh_160p fc_000000 d-contents">
-                  Support staff to be more resilient, avoid burnout, manage their own emotions and mental health, and be more compassionate.
-                  <br>
-                  Empower patients to self-regulate their habits, emotions and mental health so they can lead happier and healthier lives.
-                </h5>
-              </div>
-
-              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12  col-12 p0">
-                  <a href="#bring_happierme">
-                    <button class="fs_15px fw_600 lh_140p fc_ffffff btn_tff req_button">
-                      Request a demo
-                    </button>
+            <div class="hc-hero-stack">
+              <h1>Help staff and patients to be happier and healthier.</h1>
+              <h5>Build self-awareness and emotional skills to manage stress, improve resilience, develop healthier habits and strengthen relationships.</h5>
+              <div class="hc-hero-ctas">
+                <div class="hc-hero-try">
+                  <a href="../organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff hc-hero-btn">
+                    Try free for 10 days
                   </a>
+                  <p class="hc-hero-note">No credit card required</p>
                 </div>
+                <a href="#bring_happierme" id="requestDemoForHealthcare" class="fs_18px fw_600 lh_140p btn_tff req_button hc-hero-btn hc-hero-btn--outline">
+                  <span class="hc-hero-link-label">Request a demo</span>
+                  <span class="hc-hero-link-chevron" aria-hidden="true"><svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.25 1.25L6.75 7L1.25 12.75" stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </a>
               </div>
             </div>
           </div>
@@ -176,587 +154,459 @@
 
     <main id="main">
 
+      <!-- Trust bar: ORCHA + Macmillan + Mind -->
+      <section class="hc-trust" aria-label="Trust badges">
+        <div class="hc-trust-inner">
+          <div class="hc-trust-item">
+            <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/orcha_certifie.svg" alt="ORCHA Certified" width="60" height="45">
+            <span>ORCHA approved for<br class="display_m_none"> use in healthcare</span>
+          </div>
+          <div class="hc-trust-item hc-trust-item--macmillan">
+            <img src="https://d1tenzemoxuh75.cloudfront.net/website/macmillansupport.svg" alt="Macmillan Cancer Support" width="120" height="28">
+            <span>Featured in Macmillan’s<br class="display_m_none"> cancer support app library</span>
+          </div>
+          <div class="hc-trust-item">
+            <img src="https://d1tenzemoxuh75.cloudfront.net/website/working_with_mind.svg" alt="Working with Mind" width="104" height="45">
+            <span>Featured in Mind’s<br class="display_m_none"> app library</span>
+          </div>
+        </div>
+      </section>
+      <!-- /Trust bar -->
 
-      <!-- description -->
-      <section>
+      <!-- Multiple healthcare challenges. One proactive solution. -->
+      <section class="hc-section hc-challenge-section">
+        <div class="hc-section-inner">
+          <div class="hc-section-head" data-aos="fade-up" data-aos-delay="100">
+            <h2 class="hc-section-title">
+              <span class="hc-copy-desktop display_m_none">Multiple healthcare challenges.<br>One proactive solution.</span>
+              <span class="hc-copy-mobile display_d_none">Multiple healthcare challenges. One proactive solution.</span>
+            </h2>
+            <p class="hc-section-sub">HappierMe helps address these challenges by building self-awareness and emotional skills that support wellbeing, relationships, healthier habits and better decision making.</p>
+          </div>
+          <div class="hc-challenge-cards" data-aos="fade-up" data-aos-delay="200">
+            <div class="hc-challenge-card hc-challenge-card--1">
+              <div class="hc-challenge-stat-block">
+                <p class="hc-challenge-stat">46%</p>
+                <p class="hc-challenge-text">of healthcare staff report burnout</p>
+              </div>
+              <p class="hc-challenge-cite">(CDC)</p>
+            </div>
+            <div class="hc-challenge-card hc-challenge-card--2">
+              <div class="hc-challenge-stat-block">
+                <p class="hc-challenge-stat">20%</p>
+                <p class="hc-challenge-text">of people have a mental health condition</p>
+              </div>
+              <p class="hc-challenge-cite">(NHS England)</p>
+            </div>
+            <div class="hc-challenge-card hc-challenge-card--3">
+              <div class="hc-challenge-stat-block">
+                <p class="hc-challenge-stat">15%</p>
+                <p class="hc-challenge-text">of people experience a substance abuse disorder each year</p>
+              </div>
+              <p class="hc-challenge-cite">(SAMHSA)</p>
+            </div>
+            <div class="hc-challenge-card hc-challenge-card--4">
+              <div class="hc-challenge-stat-block">
+                <p class="hc-challenge-stat">30%</p>
+                <p class="hc-challenge-text">of adults experience loneliness</p>
+              </div>
+              <p class="hc-challenge-cite">(SAMHSA)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- /Multiple healthcare challenges -->
+
+      <!-- Video: Tackling burnout in healthcare -->
+      <section class="hc-section hc-video-section">
+        <div class="hc-section-inner">
+          <div class="hc-section-head" data-aos="fade-up" data-aos-delay="100">
+            <h2 class="hc-section-title">Tackling burnout in healthcare</h2>
+          </div>
+        </div>
         <div class="row center_flex">
-          <div class="p0 flex_block w-1245px gap_40px gap_m24px" >
-            <!-- Mobile-only heading: shows above image on mobile -->
-            <div class="col-12 p0 tcenter display_d_none hc-desc-heading-mobile" data-aos="fade-up" data-aos-delay="100">
-              <h2 class="mtb0px fs_18px fw_600 lh_140p fc_000000">
-                Take charge of your mental health, habits and emotions.
-              </h2>
-            </div>
-
-            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12  col-12 pl0px cpr_a " data-aos="fade-up" data-aos-delay="100">
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/healthcare_app.webp" class="img-responsive" alt="Take charge of your mental health, habits and emotions.">
-            </div>
-
-            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12  col-12 pr0px tleft w-384px mt0px hc-desc-copy" data-aos="fade-up" data-aos-delay="200">
-              <!-- Desktop heading: hidden on mobile (mobile uses the div above) -->
-              <h2 class="mtb0px fs_30px fw_600 lh_140p fc_000000 display_m_none hc-desc-title">
-                Take charge of your<br class="display_m_none">
-                mental health, habits<br class="display_m_none">
-                and emotions.
-              </h2>
-
-              <h5 class="mtb0px fs_15px fw_400 lh_150p fc_000000 hc-desc-subtitle">
-                Reduce the demand for healthcare by helping patients self-regulate their habits and manage their own mental health.
-              </h5>
-
-              <h5 class="mtb0px fs_15px fw_400 lh_150p fc_000000 hc-desc-subtitle">
-                Reduce burnout, boost retention and productivity by supporting staff to develop a positive attitude, have healthy relationships, and be happier.
-              </h5>
+          <div class="col-lg-12 col-md-12 col-sm-10 col-xs-10 col-10 p0 hc-video-wrap" data-aos="fade-up" data-aos-delay="200">
+            <div class="youtube-player hc-youtube-player">
+              <button
+                type="button"
+                id="hcYoutubeCover"
+                class="yt-cover"
+                aria-label="Play Tackling burnout in healthcare video"
+                style="position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer;z-index:2;display:block;">
+                <img
+                  src="https://d1tenzemoxuh75.cloudfront.net/website/webp/Youtube+player.webp"
+                  class="img-responsive"
+                  style="width:100%;height:100%;object-fit:cover;display:block;"
+                  alt="Tackling burnout in healthcare" />
+                <span
+                  aria-hidden="true"
+                  style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,0.25);">
+                  <svg width="18.37" height="19.18" viewBox="0 0 18.37 19.18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18.37 9.59L0 0V19.18L18.37 9.59Z" fill="rgba(234,234,234,1)"/>
+                  </svg>
+                </span>
+              </button>
+              <iframe
+                id="hcYoutube"
+                class="yt-embed"
+                src="about:blank"
+                data-src="https://www.youtube-nocookie.com/embed/9xMbiLx7y1g?autoplay=1&rel=0&modestbranding=1&playsinline=1"
+                title="Tackling burnout in healthcare"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
+                allowfullscreen></iframe>
             </div>
           </div>
         </div>
       </section>
-      <!-- /description -->
+      <!-- /Video -->
 
-      <!-- did you know -->
-      <section>
-        <div class="section-header hc-dyk-header">
-          <div class="row center_flex" data-aos="fade-up" data-aos-delay="100">
-            <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  col-10 p0">
-              <h2 class="mtb0px fs_30px fw_600 lh_150p mb0px fc_000000 hc-dyk-title">
-                Did you know?
-              </h2>
-            </div>
+      <!-- HappierMe supports both patients and staff -->
+      <section class="hc-section hc-perf-section">
+        <div class="hc-section-inner">
+          <div class="hc-section-head" data-aos="fade-up" data-aos-delay="100">
+            <h2 class="hc-section-title">HappierMe supports both patients and staff</h2>
           </div>
-        </div>
-        
-        <div class="row center_flex div_dyk">
-          <div class="p0 div_dyk_l1 w-980px">
-
-            <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="100">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                    60-80%
-                  </h2>
-                </div>
+          <div class="hc-pillars" data-aos="fade-up" data-aos-delay="200">
+            <article class="hc-pillar">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/mentall.svg" class="hc-pillar-icon" width="79" height="60" alt="">
+              <div class="hc-pillar-copy">
+                <h3 class="hc-pillar-title">Proactive mental wellbeing</h3>
+                <p class="hc-pillar-text">Build self-awareness and emotional skills to manage stress, prevent burnout, strengthen resilience and help prevent mental health problems.</p>
               </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    of primary care visits are linked to stress 
-                    <span class="fs_12px">
-                      (NIH)
-                    </span>
-                  </h5>
-                </div>
+            </article>
+            <article class="hc-pillar">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/relationnn.svg" class="hc-pillar-icon" width="75" height="60" alt="">
+              <div class="hc-pillar-copy">
+                <h3 class="hc-pillar-title">Stronger relationships</h3>
+                <p class="hc-pillar-text">Develop empathy and communication skills to build healthier relationships, resolve conflict and reduce loneliness.</p>
               </div>
-            </div>
-
-            <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="200">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                    79%
-                  </h2>
-                </div>
+            </article>
+            <article class="hc-pillar">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/makk.svg" class="hc-pillar-icon" width="66" height="60" alt="">
+              <div class="hc-pillar-copy">
+                <h3 class="hc-pillar-title">Healthier habits</h3>
+                <p class="hc-pillar-text">Understand the underlying emotional drivers of unhealthy habits and addictive behaviours to make lasting positive changes.</p>
               </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    of healthcare staff report burnout
-                    <span class="fs_12px">
-                      (CDC)
-                    </span>
-                  </h5>
-                </div>
+            </article>
+            <article class="hc-pillar">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/prodddd.svg" class="hc-pillar-icon" width="75" height="60" alt="">
+              <div class="hc-pillar-copy">
+                <h3 class="hc-pillar-title">Navigating life's challenges</h3>
+                <p class="hc-pillar-text">Develop the confidence and emotional skills to cope with setbacks, manage uncertainty and make better decisions under pressure.</p>
               </div>
-            </div>
-
-            <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="300">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                    42%
-                  </h2>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Obesity rate 
-                    <span class="fs_12px">
-                      (CDC)
-                    </span>
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="400">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                    1 in 6
-                  </h2>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    people have a substance abuse problem
-                    <span class="fs_12px">
-                      (HHS)
-                    </span>
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="500">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                    1 in 5
-                  </h2>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    people have a mental health problem
-                    <span class="fs_12px">
-                      (HHS)
-                    </span>
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="600">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h2 class="mt0px mb5px fs_24px fw_600 lh_120p fc_000000">
-                    70%
-                  </h2>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    of people with depression don’t seek help
-                  </h5>
-                </div>
-              </div>
-            </div>
-
+            </article>
           </div>
         </div>
       </section>
-      <!-- /did you know -->
+      <!-- /HappierMe supports both patients and staff -->
+
+      <!-- How HappierMe is different -->
+      <section class="hc-section hc-diff-section">
+        <div class="hc-section-inner">
+          <div class="hc-section-head" data-aos="fade-up" data-aos-delay="100">
+            <h2 class="hc-section-title">How HappierMe is different</h2>
+            <p class="hc-section-sub">Most apps help you cope. HappierMe helps you understand yourself and change.</p>
+          </div>
+          <div class="hc-diff-cards" data-aos="fade-up" data-aos-delay="200">
+            <article class="hc-diff-card">
+              <div class="hc-diff-card-top hc-diff-card-top--prevention">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/Prevention.svg" alt="" width="66" height="66" class="hc-diff-icon display_m_none">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/preventation_mob.svg" alt="" width="66" height="66" class="hc-diff-icon display_d_none">
+              </div>
+              <div class="hc-diff-card-body">
+                <h3 class="hc-diff-card-title">Prevention-first approach</h3>
+                <p class="hc-diff-card-text">Build skills to manage challenges early, before stress and mental health problems escalate.</p>
+              </div>
+            </article>
+            <article class="hc-diff-card">
+              <div class="hc-diff-card-top hc-diff-card-top--root">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/root.svg" alt="" width="66" height="66" class="hc-diff-icon display_m_none">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/route_mob.svg" alt="" width="66" height="66" class="hc-diff-icon display_d_none">
+              </div>
+              <div class="hc-diff-card-body">
+                <h3 class="hc-diff-card-title">Address the root causes</h3>
+                <p class="hc-diff-card-text">Understand hidden patterns of thinking and behaviour that contribute to stress, conflict and poor decisions, creating the foundation for lasting change.</p>
+              </div>
+            </article>
+            <article class="hc-diff-card">
+              <div class="hc-diff-card-top hc-diff-card-top--skills">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/build.svg" alt="" width="66" height="66" class="hc-diff-icon display_m_none">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/skills_mob.svg" alt="" width="66" height="66" class="hc-diff-icon display_d_none">
+              </div>
+              <div class="hc-diff-card-body">
+                <h3 class="hc-diff-card-title">Build skills for life</h3>
+                <p class="hc-diff-card-text">Develop self-awareness, emotional intelligence and interpersonal skills to thrive at work and at home.</p>
+              </div>
+            </article>
+            <article class="hc-diff-card">
+              <div class="hc-diff-card-top hc-diff-card-top--challenges">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/life.svg" alt="" width="66" height="66" class="hc-diff-icon display_m_none">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/life_mob.svg" alt="" width="66" height="66" class="hc-diff-icon display_d_none">
+              </div>
+              <div class="hc-diff-card-body">
+                <h3 class="hc-diff-card-title">Whole family wellbeing</h3>
+                <p class="hc-diff-card-text">Dedicated sections for teens, parents and adults support wellbeing across the whole family.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- /How HappierMe is different -->
 
       <!-- testimonials -->
-      <section class="work-testimonials-section">
-        <div class="section-header work-testimonials-header">
+      <section class="hc-testimonials-section">
+        <div class="section-header hc-testimonials-header">
           <div class="row center_flex tcenter" data-aos="fade-up" data-aos-delay="100">
             <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0">
-              <h2 class="mtb0px fs_30px fw_600 lh_120p fc_000000 work-testimonials-title">
-                The HappierMe impact<br class="display_d_none"> across organisations
+              <h2 class="mtb0px fw_600 fc_000000 hc-testimonials-title">
+                The HappierMe impact<br>across healthcare
               </h2>
             </div>
           </div>
         </div>
 
         <div class="row center_flex">
-          <div class="work-testimonials-wrap">
+          <div class="hc-testimonials-wrap">
             <div class="owl_container owl_testimonials">
               <div class="owl-carousel owl-theme">
 
                 <div class="item">
-                  <div class="div_testimonials work-testimonial-card">
-                    <div class="work-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_jondi_whitis.webp" class="work-testimonial-avatar" alt="Jondi Whitis" loading="lazy">
-                      <div class="work-testimonial-meta">
-                        <p class="work-testimonial-name">Jondi Whitis</p>
-                        <p class="work-testimonial-role">EFT trainer and coach, USA</p>
+                  <div class="div_testimonials hc-testimonial-card">
+                    <div class="hc-testimonial-header">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_dan_reidenberg.webp" class="hc-testimonial-avatar" alt="Dr Dan Reidenberg" loading="lazy">
+                      <div class="hc-testimonial-meta">
+                        <p class="hc-testimonial-name">Dr Dan Reidenberg</p>
+                        <p class="hc-testimonial-role">Director, Mental Health Coalition, USA</p>
                       </div>
                     </div>
-                    <p class="work-testimonial-quote">“Having trouble figuring it all out? The HappierMe app is an awesome resource for everyday living. You’ll find easy, soothing support here - modern tools for exploring your own inner wisdom, for every dilemma”</p>
+                    <p class="hc-testimonial-quote">“HappierMe is a well-designed intuitive app that provides many useful tools and resources for anyone wanting to improve their life resilience and well-being. Built upon the belief that the more you know the stronger you will be in moments of crisis HappierMe increases your knowledge awareness and internal strength in an easy to use format.”</p>
                   </div>
                 </div>
 
                 <div class="item">
-                  <div class="div_testimonials work-testimonial-card">
-                    <div class="work-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_garry_prigg.webp" class="work-testimonial-avatar" alt="Garry Prigg" loading="lazy">
-                      <div class="work-testimonial-meta">
-                        <p class="work-testimonial-name">Garry Prigg</p>
-                        <p class="work-testimonial-role">CEO, Australia</p>
+                  <div class="div_testimonials hc-testimonial-card">
+                    <div class="hc-testimonial-header">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/martha.webp" class="hc-testimonial-avatar" alt="Martha Van Dam" loading="lazy">
+                      <div class="hc-testimonial-meta">
+                        <p class="hc-testimonial-name">Martha Van Dam</p>
+                        <p class="hc-testimonial-role">Psychotherapist &amp; Cancer survivor, USA</p>
                       </div>
                     </div>
-                    <p class="work-testimonial-quote">“The HappierMe app is a pre-eminent asset for people of all ages. It changes peoples’ lives by assisting them to better know themselves and live with peace, love, harmony, and fulfilment. It is a wonderful gift to humanity.”</p>
+                    <p class="hc-testimonial-quote">“As a cancer survivor myself, I know that cancer affects much more than our physical health. Its emotional impact is felt by the whole family. HappierMe provides excellent, easy-to-use resources to help people understand and manage those emotional challenges. I use it myself and recommend it to my clients.”</p>
                   </div>
                 </div>
 
                 <div class="item">
-                  <div class="div_testimonials work-testimonial-card">
-                    <div class="work-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_saakshi_singla.webp" class="work-testimonial-avatar" alt="Saakshi Singla" loading="lazy">
-                      <div class="work-testimonial-meta">
-                        <p class="work-testimonial-name">Saakshi Singla</p>
-                        <p class="work-testimonial-role">Psychotherapist, India</p>
+                  <div class="div_testimonials hc-testimonial-card">
+                    <div class="hc-testimonial-header">
+                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_saakshi_singla.webp" class="hc-testimonial-avatar" alt="Sakshi Singla" loading="lazy">
+                      <div class="hc-testimonial-meta">
+                        <p class="hc-testimonial-name">Sakshi Singla</p>
+                        <p class="hc-testimonial-role">Psychotherapist, India</p>
                       </div>
                     </div>
-                    <p class="work-testimonial-quote">“HappierMe is what today’s world which is full of stress, needs so so desperately. I have been using the HappierMe app in my counselling practice and it’s helped me fast track recovery of childhood trauma parents have been carrying.”</p>
+                    <p class="hc-testimonial-quote">“HappierMe is what today’s world which is full of stress, needs so so desperately. I have been using the HappierMe app in my counselling practice and it’s helped me fast track recovery of childhood trauma parents have been carrying.”</p>
                   </div>
                 </div>
 
                 <div class="item">
-                  <div class="div_testimonials work-testimonial-card">
-                    <div class="work-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_tim_merrick.webp" class="work-testimonial-avatar" alt="Dr Tim Merrick" loading="lazy">
-                      <div class="work-testimonial-meta">
-                        <p class="work-testimonial-name">Dr Tim Merrick</p>
-                        <p class="work-testimonial-role">Executive Coach, USA</p>
+                  <div class="div_testimonials hc-testimonial-card">
+                    <div class="hc-testimonial-header">
+                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_jondi_whitis.webp" class="hc-testimonial-avatar" alt="Jondi Whitis" loading="lazy">
+                      <div class="hc-testimonial-meta">
+                        <p class="hc-testimonial-name">Jondi Whitis</p>
+                        <p class="hc-testimonial-role">EFT trainer and coach, USA</p>
                       </div>
                     </div>
-                    <p class="work-testimonial-quote">It's so easy to get caught up in all the things we have to do, want to do, and should do. The HappierMe app is such an excellent pocket companion that brings wisdom and joy back to our daily existence.</p>
+                    <p class="hc-testimonial-quote">“Having trouble figuring it all out? The HappierMe app is an awesome resource for everyday living. You’ll find easy, soothing support here - modern tools for exploring your own inner wisdom, for every dilemma”</p>
                   </div>
                 </div>
 
                 <div class="item">
-                  <div class="div_testimonials work-testimonial-card">
-                    <div class="work-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_dominic_curran.webp" class="work-testimonial-avatar" alt="Dominic Curran" loading="lazy">
-                      <div class="work-testimonial-meta">
-                        <p class="work-testimonial-name">Dominic Curran</p>
-                        <p class="work-testimonial-role">England</p>
+                  <div class="div_testimonials hc-testimonial-card">
+                    <div class="hc-testimonial-header">
+                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_garry_prigg.webp" class="hc-testimonial-avatar" alt="Garry Prigg" loading="lazy">
+                      <div class="hc-testimonial-meta">
+                        <p class="hc-testimonial-name">Garry Prigg</p>
+                        <p class="hc-testimonial-role">CEO, Australia</p>
                       </div>
                     </div>
-                    <p class="work-testimonial-quote">The HappierMe App has helped me to look at what I think, how I think, and helped me to question why I think in certain ways. This understanding has transformed my life.</p>
+                    <p class="hc-testimonial-quote">“The HappierMe app is a pre-eminent asset for people of all ages. It changes peoples’ lives by assisting them to better know themselves and live with peace, love, harmony, and fulfilment. It is a wonderful gift to humanity.”</p>
                   </div>
                 </div>
 
                 <div class="item">
-                  <div class="div_testimonials work-testimonial-card">
-                    <div class="work-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_anthony_seldon.webp" class="work-testimonial-avatar" alt="Sir Anthony Seldon" loading="lazy">
-                      <div class="work-testimonial-meta">
-                        <p class="work-testimonial-name">Sir Anthony Seldon</p>
-                        <p class="work-testimonial-role">Vice Chancellor, UK</p>
+                  <div class="div_testimonials hc-testimonial-card">
+                    <div class="hc-testimonial-header">
+                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_tim_merrick.webp" class="hc-testimonial-avatar" alt="Dr Tim Merrick" loading="lazy">
+                      <div class="hc-testimonial-meta">
+                        <p class="hc-testimonial-name">Dr Tim Merrick</p>
+                        <p class="hc-testimonial-role">Executive Coach, USA</p>
                       </div>
                     </div>
-                    <p class="work-testimonial-quote">After a lifetime in education, I think there is an urgent need for solutions to help students deal with problems like stress, anxiety, addiction and conflict in their relationships. I believe the HappierMe project is one of those solutions.</p>
+                    <p class="hc-testimonial-quote">“It's so easy to get caught up in all the things we have to do, want to do, and should do. The HappierMe app is such an excellent pocket companion that brings wisdom and joy back to our daily existence.”</p>
                   </div>
                 </div>
 
                 <div class="item">
-                  <div class="div_testimonials work-testimonial-card">
-                    <div class="work-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_suzanne_oades.webp" class="work-testimonial-avatar" alt="Suzanne Oades" loading="lazy">
-                      <div class="work-testimonial-meta">
-                        <p class="work-testimonial-name">Suzanne Oades</p>
-                        <p class="work-testimonial-role">Psychotherapist, UK</p>
+                  <div class="div_testimonials hc-testimonial-card">
+                    <div class="hc-testimonial-header">
+                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_dominic_curran.webp" class="hc-testimonial-avatar" alt="Dominic Curran" loading="lazy">
+                      <div class="hc-testimonial-meta">
+                        <p class="hc-testimonial-name">Dominic Curran</p>
+                        <p class="hc-testimonial-role">England</p>
                       </div>
                     </div>
-                    <p class="work-testimonial-quote">By knowing more about how my mind works, I have learned to make better choices in how I think, behave and act. The HappierMe app is a space where I feel supported to grow into the person I want to be.</p>
+                    <p class="hc-testimonial-quote">“The HappierMe App has helped me to look at what I think, how I think, and helped me to question why I think in certain ways. This understanding has transformed my life.”</p>
                   </div>
                 </div>
 
                 <div class="item">
-                  <div class="div_testimonials work-testimonial-card">
-                    <div class="work-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_laura_toop.webp" class="work-testimonial-avatar" alt="Laura Toop" loading="lazy">
-                      <div class="work-testimonial-meta">
-                        <p class="work-testimonial-name">Laura Toop</p>
-                        <p class="work-testimonial-role">Leadership consultant, London</p>
+                  <div class="div_testimonials hc-testimonial-card">
+                    <div class="hc-testimonial-header">
+                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_anthony_seldon.webp" class="hc-testimonial-avatar" alt="Sir Anthony Seldon" loading="lazy">
+                      <div class="hc-testimonial-meta">
+                        <p class="hc-testimonial-name">Sir Anthony Seldon</p>
+                        <p class="hc-testimonial-role">Vice Chancellor, UK</p>
                       </div>
                     </div>
-                    <p class="work-testimonial-quote">Oh how I wish I had this app available to me when my life imploded many years ago. For me, everyone should have access to this app, to unlock their own innate wisdom, their very own 'superpowers'.</p>
+                    <p class="hc-testimonial-quote">“After a lifetime in education, I think there is an urgent need for solutions to help students deal with problems like stress, anxiety, addiction and conflict in their relationships. I believe the HappierMe project is one of those solutions.”</p>
+                  </div>
+                </div>
+
+                <div class="item">
+                  <div class="div_testimonials hc-testimonial-card">
+                    <div class="hc-testimonial-header">
+                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_suzanne_oades.webp" class="hc-testimonial-avatar" alt="Suzanne Oades" loading="lazy">
+                      <div class="hc-testimonial-meta">
+                        <p class="hc-testimonial-name">Suzanne Oades</p>
+                        <p class="hc-testimonial-role">Psychotherapist, UK</p>
+                      </div>
+                    </div>
+                    <p class="hc-testimonial-quote">“By knowing more about how my mind works, I have learned to make better choices in how I think, behave and act. The HappierMe app is a space where I feel supported to grow into the person I want to be.”</p>
+                  </div>
+                </div>
+
+                <div class="item">
+                  <div class="div_testimonials hc-testimonial-card">
+                    <div class="hc-testimonial-header">
+                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_laura_toop.webp" class="hc-testimonial-avatar" alt="Laura Toop" loading="lazy">
+                      <div class="hc-testimonial-meta">
+                        <p class="hc-testimonial-name">Laura Toop</p>
+                        <p class="hc-testimonial-role">Leadership consultant, London</p>
+                      </div>
+                    </div>
+                    <p class="hc-testimonial-quote">“Oh how I wish I had this app available to me when my life imploded many years ago. For me, everyone should have access to this app, to unlock their own innate wisdom, their very own 'superpowers'.”</p>
                   </div>
                 </div>
 
               </div>
 
-              <div class="work-testimonials-footer">
-                <a class="sap work-testimonials-more" href="https://happierme.app/adults/testimonials">
+              <div class="hc-testimonials-footer">
+                <a class="sap hc-testimonials-more" href="https://happierme.app/adults/testimonials">
                   <h4 class="mtb0px fs_18px fw_500 lh_150p fc_cb6171 td_underline">
                     View all success stories
                   </h4>
                   <span class="chevron-pink"><span style="-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
                 </a>
               </div>
-
             </div>
           </div>
         </div>
       </section>
       <!-- /testimonials -->
 
-      <!-- inspiring -->
-      <section class="hc-inspire-section">
-        <div class="section-header hc-inspire-header">
-          <div class="row center_flex tcenter" data-aos="fade-up" data-aos-delay="100">
-            <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  col-10 p0">
-              <h2 class="mtb0px fs_30px fw_600 lh_120p fc_000000 hc-inspire-title">
-                Inspiring fresh ways of thinking
-              </h2>
-            </div>
+      <!-- Human skills -->
+      <section class="hc-section hc-skills-section">
+        <div class="hc-section-inner">
+          <div class="hc-section-head" data-aos="fade-up" data-aos-delay="100">
+            <h2 class="hc-section-title">
+              <span class="hc-copy-desktop display_m_none">Building human skills<br>for healthier, happier lives.</span>
+              <span class="hc-copy-mobile display_d_none">Building human skills for healthier, happier lives.</span>
+            </h2>
+            <p class="hc-section-sub">Our wellbeing, relationships and decisions are shaped by how we think, feel and respond to life's challenges. HappierMe helps staff and patients develop the skills to navigate these challenges and thrive.</p>
           </div>
-        </div>
-
-        <div class="row center_flex">
-          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  col-10 p0 tcenter div_inspire">
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="200">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_intelligence.svg" class="img-responsive" alt="Mental health">
-                </div>
+          <div class="hc-skills-grid" data-aos="fade-up" data-aos-delay="200">
+            <article class="hc-skill-card">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_well_being.svg" class="hc-skill-icon" width="46" height="46" alt="">
+              <div>
+                <h3 class="hc-skill-title">Self-awareness</h3>
+                <p class="hc-skill-text">Understand the thoughts, emotions and patterns behind your behaviour to develop greater self-understanding and make healthier choices.</p>
               </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Mental health
-                  </h3>
-                </div>
+            </article>
+            <article class="hc-skill-card">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_intelligence.svg" class="hc-skill-icon" width="46" height="46" alt="">
+              <div>
+                <h3 class="hc-skill-title">Emotional intelligence and resilience</h3>
+                <p class="hc-skill-text">Understand and manage your emotions, navigate stress and uncertainty, and respond constructively to life's challenges.</p>
               </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Understanding your mind helps you be in charge of your thoughts, feelings and reactions, and self-regulate your emotions and mental health.
-                  </h5>
-                </div>
+            </article>
+            <article class="hc-skill-card">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_dealing_criticism.svg" class="hc-skill-icon" width="46" height="46" alt="">
+              <div>
+                <h3 class="hc-skill-title">Communication &amp; relationships</h3>
+                <p class="hc-skill-text">Communicate with clarity and empathy, handle difficult conversations, resolve conflict and build stronger relationships.</p>
               </div>
-            </div>
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="300">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_happier.svg" class="img-responsive" alt="Be happier">
-                </div>
+            </article>
+            <article class="hc-skill-card">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_critical_thinking.svg" class="hc-skill-icon" width="46" height="46" alt="">
+              <div>
+                <h3 class="hc-skill-title">Critical thinking &amp; decision-making</h3>
+                <p class="hc-skill-text">Recognise biases, question assumptions and develop sound judgement to make better decisions.</p>
               </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Be happier
-                  </h3>
-                </div>
+            </article>
+            <article class="hc-skill-card">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_productivity.svg" class="hc-skill-icon" width="46" height="46" alt="">
+              <div>
+                <h3 class="hc-skill-title">Adaptability &amp; growth</h3>
+                <p class="hc-skill-text">Embrace change, overcome the fear of failure and develop the confidence to learn, adapt and grow.</p>
               </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Happiness is more of an inside job and comes from loving what you do, a positive attitude, and being grateful. Happy staff perform better.
-                  </h5>
-                </div>
+            </article>
+            <article class="hc-skill-card">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_leadership.svg" class="hc-skill-icon" width="46" height="46" alt="">
+              <div>
+                <h3 class="hc-skill-title">Self-compassion and acceptance</h3>
+                <p class="hc-skill-text">Develop a kinder relationship with yourself, reduce self-criticism and learn to accept what you cannot change while taking positive steps forward.</p>
               </div>
-            </div>
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="400">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_burnout.svg" class="img-responsive" alt="Avoid burnout">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Avoid burnout
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Avoid staff burnout by helping them deal with stress better in the present, and then understand the root cause to overcome it more easily.
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <div class="row center_flex">
-          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  col-10 p0 tcenter div_inspire">
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="500">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_kind.svg" class="img-responsive" alt="Be more kind">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Be more kind
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Patients and staff remember the kindness shown to them. Our kindness module explores what gets in the way of being more kind.
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="600">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_attitude.svg" class="img-responsive" alt="A positive attitude">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    A positive attitude
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Finding the good in people and situations helps develop a positive attitude, which helps people and organisations flourish.
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="700">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_relationships.svg" class="img-responsive" alt="Healthy relationships">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Healthy relationships
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    The more we understand ourselves, the easier it is to understand others, and have healthy relationships with meaning and without conflict.
-                  </h5>
-                </div>
-              </div>
-            </div>
-            
-          </div>
-        </div>
-
-        <div class="row center_flex">
-          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  col-10 p0 tcenter div_inspire">
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="800">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_critical_thinking.svg" class="img-responsive" alt="Make better decisions">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Make better decisions
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    By understanding our ego, our fear and our conditioning we can make better decisions, which can improve patient care and reduce complaints.
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="900">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_leadership.svg" class="img-responsive" alt="Leadership and emotional intelligence">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Leadership and emotional intelligence
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    <span class="hc-inspire-leadership-d">Every skill leaders need is enhanced by self-awareness - empathy, communication, emotional intelligence, resilience, integrity and so on.</span>
-                    <span class="hc-inspire-leadership-m">The app enables everyone to live with a positive attitude. This can change the culture of an organisation making it an attractive place to work.</span>
-                  </h5>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="1000">
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_addiction.svg" class="img-responsive" alt="Avoid unhealthy habits and addiction">
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
-                    Avoid unhealthy habits and addiction 
-                  </h3>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
-                    Self-awareness allows us to self-regulate our habits around sleep, food, alcohol and exercise helping us to lead healthier lives.
-                  </h5>
-                </div>
-              </div>
-            </div>
-            
+            </article>
           </div>
         </div>
       </section>
-      <!-- /inspiring -->
+      <!-- /Human skills -->
+
+      <!-- Measure wellbeing: cream banner 400px; image from work page overflows -->
+      <section class="hc-measure">
+        <div class="hc-measure-band" aria-hidden="true"></div>
+        <div class="hc-measure-inner" data-aos="fade-up" data-aos-delay="100">
+          <div class="hc-measure-media">
+            <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/meawell.svg" class="img-responsive" alt="Organization Dashboard">
+          </div>
+          <div class="hc-measure-copy">
+            <h2 class="hc-section-title">Measure wellbeing.<br>Support staff to thrive.</h2>
+            <p>Give staff support teams valuable insights into wellbeing, engagement and progress, helping them identify trends and provide more effective support.<br>All data is anonymised to protect individual privacy.</p>
+          </div>
+        </div>
+      </section>
+      <!-- /Measure wellbeing -->
 
       <!-- bring happierme -->
       <?php
-        $hm_demo_subtitle = 'Connect with us today and see how we can help you to support staff and patients';
-        $hm_demo_org_placeholder = 'Institute name';
-        include('../includes/happierme-email.php');
+        $hm_demo_title = 'Help staff and patients be happier and healthier';
+        $hm_demo_subtitle = 'Discover how HappierMe can support mental wellbeing, strengthen relationships, build healthier habits and improve decision-making.';
+        $hm_demo_email_placeholder = 'Email';
+        $hm_demo_org_placeholder = 'Organisation name';
+        $hm_demo_secondary_label = 'Try HappierMe free for 10 days';
+        $hm_demo_secondary_href = '../organisation-choose.php/happierme';
       ?>
+      <?php include('../includes/happierme-email.php'); ?>
       <!-- /bring happierme -->
 
       <!-- blog -->
-      <section class="work-blog-section">
-        <div class="section-header work-blog-header">
+      <section class="hc-blog-section">
+        <div class="section-header hc-blog-header">
           <div class="row center_flex" data-aos="fade-up" data-aos-delay="100">
             <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 col-10 p0">
-              <h2 class="mtb0px fs_30px fw_600 lh_120p fc_000000 work-blog-title">
+              <h2 class="mtb0px fw_600 fc_000000 hc-blog-title">
                 Explore our blog
               </h2>
             </div>
@@ -764,18 +614,20 @@
         </div>
 
         <div class="row center_flex">
-          <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 work-blog-wrap">
+          <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 hc-blog-wrap">
+
             <div class="owl_blog">
               <div class="owl-carousel owl-theme">
-                <a class="item" href="../blogs/avoid-and-overcome-burnout-with-self-awareness.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="200" href="../blogs/avoid-and-overcome-burnout-with-self-awareness.php">
                   <div class="div_blog">
                     <div class="row">
                       <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-12 p0">
                         <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/49.webp" class="img-responsive" alt="Avoid and overcome burnout, with wisdom">
                       </div>
                     </div>
+
                     <div class="row">
-                      <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-12 p0">
+                      <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-12">
                         <h4 class="mtb0px fs_18px fw_500 lh_150p fc_000000">
                           Avoid and overcome burnout, with wisdom
                         </h4>
@@ -784,15 +636,16 @@
                   </div>
                 </a>
 
-                <a class="item" href="../blogs/how-to-manage-your-own-mental-health.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="300" href="../blogs/how-to-manage-your-own-mental-health.php">
                   <div class="div_blog">
                     <div class="row">
                       <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-12 p0">
                         <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/54.webp" class="img-responsive" alt="Understanding the impact of loneliness on adults">
                       </div>
                     </div>
+
                     <div class="row">
-                      <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-12 p0">
+                      <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-12">
                         <h4 class="mtb0px fs_18px fw_500 lh_150p fc_000000">
                           Understanding the impact of loneliness on adults
                         </h4>
@@ -801,15 +654,16 @@
                   </div>
                 </a>
 
-                <a class="item" href="../blogs/difficult-emotions.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="400" href="../blogs/difficult-emotions.php">
                   <div class="div_blog">
                     <div class="row">
                       <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-12 p0">
                         <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/52.webp" class="img-responsive" alt="The Path to a Positive Mindset: Unleashing Inner Strength and Happiness">
                       </div>
                     </div>
+
                     <div class="row">
-                      <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-12 p0">
+                      <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-12">
                         <h4 class="mtb0px fs_18px fw_500 lh_150p fc_000000">
                           The Path to a Positive Mindset: Unleashing Inner Strength and Happiness
                         </h4>
@@ -819,20 +673,22 @@
                 </a>
               </div>
 
-              <div class="work-blog-footer">
-                <a class="sap work-blog-more" href="https://happierme.app/adults/blogs">
+              <div class="hc-blog-footer">
+                <a class="sap hc-blog-more" href="https://happierme.app/adults/blogs">
                   <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">
-                    View all blogs
+                    <span class="hc-copy-desktop display_m_none">See all posts</span>
+                    <span class="hc-copy-mobile display_d_none">Find out more</span>
                   </h4>
-                  <span class="chevron-pink"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
+                  <span class="chevron-pink hc-copy-desktop display_m_none"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
                 </a>
-                <div class="owl-theme work-blog-nav">
+                <div class="owl-theme mt10px hc-blog-nav">
                   <div class="owl-controls">
-                    <div class="owl-nav"></div>
+                    <div class="owl-nav owl-nav-w"></div>
                   </div>
                 </div>
               </div>
             </div>
+
           </div>
         </div>
       </section>
@@ -847,86 +703,179 @@
     <!-- vendor_footer -->
     <?php include('../includes/vendor-footer.php'); ?>
     <!-- /vendor_footer -->
+    <link rel="stylesheet" href="<?= hw_asset_url('../assets/css/healthcare.css'); ?>">
+    <!-- Force Figma mobile title sizes (beats deferred index.css overrides) -->
+    <style id="hc-mobile-title-figma">
+      @media (max-width: 1200px) {
+        body.page-healthcare .hc-measure-copy {
+          flex: 0 0 auto !important;
+          flex-basis: auto !important;
+          min-width: 0 !important;
+          height: auto !important;
+        }
+      }
+      @media (max-width: 767px) {
+        body.page-healthcare .hc-measure,
+        body.page-healthcare .hc-measure-inner {
+          height: auto !important;
+          min-height: 0 !important;
+        }
+        body.page-healthcare .hc-measure-inner {
+          flex-direction: column !important;
+          gap: 18px !important;
+          padding: 0 !important;
+        }
+        body.page-healthcare .hc-measure-copy {
+          order: -1 !important;
+          flex: 0 0 auto !important;
+          flex-basis: auto !important;
+          min-width: 0 !important;
+          width: 100% !important;
+          max-width: 335px !important;
+          height: auto !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+        body.page-healthcare .hc-measure-media {
+          flex: 0 0 auto !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+        body.page-healthcare main#main h2.hc-testimonials-title,
+        body.page-healthcare main#main h2.hc-section-title,
+        body.page-healthcare main#main h2.hc-blog-title,
+        body.page-healthcare main#main .hc-measure-copy h2.hc-section-title,
+        body.page-healthcare #bring_happierme h2.work-demo-title,
+        body.page-healthcare section.hpt120px ~ main#main .hc-testimonials-header h2.hc-testimonials-title,
+        body.page-healthcare section.hpt120px ~ main#main .section-header h2.hc-testimonials-title,
+        body.page-healthcare section.hpt120px ~ main#main .section-header h2.hc-blog-title {
+          font-family: Poppins, sans-serif !important;
+          font-size: 24px !important;
+          font-weight: 600 !important;
+          letter-spacing: 0 !important;
+          width: 335px !important;
+          max-width: 335px !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+          text-align: center !important;
+          white-space: normal !important;
+        }
+        body.page-healthcare main#main h2.hc-testimonials-title {
+          line-height: 1.5 !important;
+        }
+        body.page-healthcare main#main h2.hc-section-title,
+        body.page-healthcare main#main .hc-measure-copy h2 {
+          line-height: 1.4 !important;
+        }
+        body.page-healthcare main#main h2.hc-blog-title,
+        body.page-healthcare .hc-blog-header h2.hc-blog-title {
+          line-height: 1.2 !important;
+          display: block !important;
+          width: 100% !important;
+          max-width: 335px !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+          text-align: center !important;
+        }
+        body.page-healthcare #bring_happierme h2.work-demo-title {
+          line-height: 1.5 !important;
+          color: #fff !important;
+        }
+        body.page-healthcare main#main .hc-diff-section h2.hc-section-title {
+          line-height: 1.2 !important;
+        }
+        body.page-healthcare main#main h2 .hc-copy-desktop,
+        body.page-healthcare main#main .hc-copy-desktop {
+          display: none !important;
+        }
+        body.page-healthcare main#main h2.hc-section-title .hc-copy-mobile,
+        body.page-healthcare main#main h2.hc-testimonials-title .hc-copy-mobile,
+        body.page-healthcare main#main h2.hc-blog-title .hc-copy-mobile,
+        body.page-healthcare section.hpt120px ~ main#main section h2 .hc-copy-mobile {
+          display: inline !important;
+          font-family: Poppins, sans-serif !important;
+          font-size: 24px !important;
+          font-weight: 600 !important;
+          letter-spacing: 0 !important;
+          color: inherit !important;
+        }
+      }
+    </style>
 
     <script>
       (function () {
         var hcTestimonialsMode = null;
-        var hcBlogReady = false;
+        var hcBlogMode = null;
+        var owlWaitStarted = false;
 
-        function whenJqueryOwl(fn) {
-          var started = false;
-          function run() {
-            if (!window.jQuery || typeof window.jQuery.fn.owlCarousel !== 'function') return false;
-            if (started) return true;
-            started = true;
-            fn(window.jQuery);
-            return true;
-          }
-          if (run()) return;
-          document.addEventListener('hw:owl-ready', function () {
-            setTimeout(run, 0);
-            setTimeout(run, 250);
-          });
-          window.addEventListener('load', function () {
-            var n = 0;
-            var t = setInterval(function () {
-              n += 1;
-              if (run() || n > 50) clearInterval(t);
-            }, 100);
-          });
+        function $jq() {
+          return window.jQuery || window.$;
         }
 
-        function flattenCarouselItems($el) {
-          var $items = $el.find('.item');
+        function hasOwl() {
+          var $ = $jq();
+          return !!($ && $.fn && typeof $.fn.owlCarousel === 'function');
+        }
+
+        function flattenCarouselItems($carousel) {
+          var $ = $jq();
+          if (!$) return $carousel;
+          var $items = $carousel.find('.item');
           if (!$items.length) return $();
           $items.detach();
-          $el.children().remove();
-          $el.append($items);
+          $carousel.children().remove();
+          $carousel.append($items);
           return $items;
         }
 
-        function ensureTestimonialItems($tc) {
-          return flattenCarouselItems($tc);
-        }
-
-        function initHcTestimonialsCarousel($) {
+        function initHealthcareTestimonialsCarousel() {
+          var $ = $jq();
+          if (!$) return false;
           var $tc = $('body.page-healthcare .owl_testimonials .owl-carousel');
-          if (!$tc.length) return;
+          if (!$tc.length) return true;
 
           var isMobile = window.matchMedia('(max-width: 767px)').matches;
           var nextMode = isMobile ? 'mobile' : 'desktop';
 
           if (hcTestimonialsMode === nextMode) {
-            if (nextMode === 'mobile' && $tc.hasClass('owl-loaded')) {
-              // fall through — destroy leftover Owl and restore native scroll
-            } else if (nextMode === 'desktop' && !$tc.hasClass('owl-loaded') && typeof $.fn.owlCarousel === 'function') {
+            if (nextMode === 'desktop' && !$tc.hasClass('owl-loaded') && hasOwl()) {
+              // Owl loaded after first attempt — continue
+            } else if (nextMode === 'mobile' && !$tc.hasClass('hc-testimonials-native')) {
               // fall through
             } else {
-              return;
+              return true;
             }
           }
 
           if ($tc.hasClass('owl-loaded')) {
-            try { $tc.trigger('destroy.owl.carousel'); } catch (e) {}
+            try {
+              $tc.trigger('destroy.owl.carousel');
+            } catch (e) {}
           }
 
-          ensureTestimonialItems($tc);
-          $tc.removeClass('work-testimonials-native owl-loaded owl-drag owl-grab');
+          flattenCarouselItems($tc);
+          $tc.removeClass('hc-testimonials-native owl-loaded owl-drag owl-grab');
           $tc.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '' });
 
           if (isMobile) {
-            $tc.addClass('work-testimonials-native');
+            $tc.addClass('hc-testimonials-native');
             hcTestimonialsMode = 'mobile';
-            return;
+            return true;
+          }
+
+          if (!hasOwl()) {
+            hcTestimonialsMode = null;
+            return false;
           }
 
           $tc.owlCarousel({
             stagePadding: 0,
             loop: false,
-            margin: 30,
+            margin: 20,
             nav: false,
             autoWidth: false,
             dots: false,
+            startPosition: 0,
             touchDrag: true,
             mouseDrag: true,
             pullDrag: true,
@@ -936,62 +885,61 @@
               1100: { items: 3 }
             }
           });
+          $tc.trigger('to.owl.carousel', [0, 0]);
           hcTestimonialsMode = 'desktop';
+          return true;
         }
 
-        var hcBlogMode = null;
-
-        function initHcBlogCarousel($) {
+        function initHealthcareBlogCarousel() {
+          var $ = $jq();
+          if (!$) return false;
           var $blog = $('body.page-healthcare .owl_blog .owl-carousel');
-          var $nav = $('body.page-healthcare .owl_blog .owl-nav');
-          if (!$blog.length) return;
+          var $nav = $('body.page-healthcare .hc-blog-nav .owl-nav, body.page-healthcare .owl_blog .owl-nav');
+          if (!$blog.length) return true;
 
           var isMobile = window.matchMedia('(max-width: 767px)').matches;
-          var isWide = window.matchMedia('(min-width: 1400px)').matches;
-          var nextMode = isMobile ? 'mobile' : (isWide ? 'wide' : 'desktop');
+          var nextMode = isMobile ? 'mobile' : 'desktop';
 
           if (hcBlogMode === nextMode) {
-            if (nextMode === 'desktop' && !$blog.hasClass('owl-loaded') && typeof $.fn.owlCarousel === 'function') {
-              // fall through — init Owl
-            } else if (nextMode !== 'desktop' && $blog.hasClass('owl-loaded')) {
-              // fall through — destroy leftover Owl
+            if (nextMode === 'desktop' && !$blog.hasClass('owl-loaded') && hasOwl()) {
+              // fall through
+            } else if (nextMode === 'mobile' && !$blog.hasClass('hc-blog-native')) {
+              // fall through
             } else {
-              return;
+              return true;
             }
           }
 
           if ($blog.hasClass('owl-loaded')) {
-            try { $blog.trigger('destroy.owl.carousel'); } catch (e) {}
+            try {
+              $blog.trigger('destroy.owl.carousel');
+            } catch (e) {}
           }
 
           flattenCarouselItems($blog);
-          $blog.removeClass('hc-blog-native hc-blog-wide owl-loaded owl-drag owl-grab');
+          $blog.removeClass('hc-blog-native owl-loaded owl-drag owl-grab');
+          $blog.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '' });
 
           if (isMobile) {
             $blog.addClass('hc-blog-native');
             hcBlogMode = 'mobile';
-            return;
+            return true;
           }
 
-          // Wide screen: show all cards, no carousel / arrows (same as index.php)
-          if (isWide) {
-            $blog.addClass('hc-blog-wide');
-            hcBlogMode = 'wide';
-            hcBlogReady = true;
-            return;
+          if (!hasOwl()) {
+            hcBlogMode = null;
+            return false;
           }
-
-          if (typeof $.fn.owlCarousel !== 'function') return;
 
           $blog.owlCarousel({
+            stagePadding: 50,
             loop: false,
             margin: 40,
             nav: true,
-            dots: false,
             autoWidth: true,
-            stagePadding: 0,
-            mouseDrag: true,
+            dots: false,
             touchDrag: true,
+            mouseDrag: true,
             pullDrag: true,
             navText: [
               '<span class="bi bi-chevron-left"></span>',
@@ -999,31 +947,96 @@
             ],
             navContainer: $nav.length ? $nav : false,
             responsive: {
-              0: { items: 1, autoWidth: true },
-              768: { items: 2, autoWidth: true }
+              0: { items: 1 },
+              600: { items: 3 },
+              1000: { items: 3 }
             }
           });
           hcBlogMode = 'desktop';
-          hcBlogReady = true;
+          return true;
         }
 
-        function initAll($) {
-          initHcTestimonialsCarousel($);
-          initHcBlogCarousel($);
+        function runInits() {
+          var testimonialsOk = initHealthcareTestimonialsCarousel();
+          var blogOk = initHealthcareBlogCarousel();
+          return testimonialsOk && blogOk;
         }
 
-        whenJqueryOwl(function ($) {
-          initAll($);
-          setTimeout(function () { initAll($); }, 300);
-          setTimeout(function () { initHcBlogCarousel($); }, 900);
-          window.addEventListener('resize', function () {
-            initHcTestimonialsCarousel($);
-            initHcBlogCarousel($);
-          });
+        function waitForOwlAndInit() {
+          if (runInits()) return;
+          if (owlWaitStarted) return;
+          owlWaitStarted = true;
+
+          function tryAgain() {
+            if (runInits()) {
+              document.removeEventListener('hw:owl-ready', tryAgain);
+              owlWaitStarted = false;
+            }
+          }
+
+          document.addEventListener('hw:owl-ready', tryAgain);
+
+          var tries = 0;
+          var timer = setInterval(function () {
+            tries += 1;
+            if (runInits() || tries > 60) {
+              clearInterval(timer);
+              document.removeEventListener('hw:owl-ready', tryAgain);
+              owlWaitStarted = false;
+            }
+          }, 250);
+        }
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', waitForOwlAndInit);
+        } else {
+          waitForOwlAndInit();
+        }
+        window.addEventListener('load', waitForOwlAndInit);
+        window.addEventListener('resize', function () {
+          hcTestimonialsMode = null;
+          hcBlogMode = null;
+          if (!runInits()) {
+            owlWaitStarted = false;
+            waitForOwlAndInit();
+          }
         });
       })();
     </script>
-    
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        var hcFrame = document.getElementById('hcYoutube');
+        var hcCover = document.getElementById('hcYoutubeCover');
+        if (hcFrame && hcCover) {
+          hcCover.addEventListener('click', function () {
+            if (!hcFrame.src || hcFrame.src === 'about:blank' || hcFrame.src.indexOf('about:blank') !== -1) {
+              hcFrame.src = hcFrame.getAttribute('data-src');
+            }
+            hcCover.style.display = 'none';
+          });
+        }
+
+        /* Hero “Request a demo” → smooth scroll to #bring_happierme */
+        var demoBtn = document.getElementById('requestDemoForHealthcare');
+        var demoSection = document.getElementById('bring_happierme');
+        if (demoBtn && demoSection) {
+          demoBtn.addEventListener('click', function (e) {
+            e.preventDefault();
+            var header = document.querySelector('.header_fixed');
+            var offset = header ? header.offsetHeight + 16 : 180;
+            var top = demoSection.getBoundingClientRect().top + window.pageYOffset - offset;
+            window.scrollTo({ top: top, behavior: 'smooth' });
+            if (history.replaceState) {
+              history.replaceState(null, '', '#bring_happierme');
+            } else {
+              window.location.hash = 'bring_happierme';
+            }
+          });
+        }
+      });
+    </script>
+
   </body>
 
 </html>
