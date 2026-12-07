@@ -22,6 +22,7 @@ import { SelfAwarenessRedirectComponent } from './self-awareness-redirect.compon
 import { ChatBotComponent } from '../../../../shared/component/chat-bot/chat-bot.component';
 import { SocialLoginPage } from '../../../../shared/component/social-login/social-login.component';
 import { WellnessSurveyIntroPage } from '../../../../shared/component/wellness-survey-intro/wellness-survey-intro.page';
+import { FindAnswersCategoryGuard } from '../../../../shared/guard/find-answers-category.guard';
 
 const routes: Routes = [
   {
@@ -541,6 +542,7 @@ const routes: Routes = [
   },
   {
     path: 'find-answers/:url',
+    canActivate: [FindAnswersCategoryGuard],
     loadChildren: () => import('./find-answers/find-answers.module').then( m => m.FindAnswersModule)
   },
   {
