@@ -174,15 +174,16 @@ export class HamburgerComponent implements OnInit, AfterViewInit, OnChanges, OnD
     } else if (currentUrl.includes('/learn')) {
       targetTab = 'today';
     }
-    // Navigate to the same tab in the other program
+    // Navigate to the same tab in the other program on the same server/origin
+    const baseUrl = window.location.origin + '/';
     if (this.isAdults) {
       this.logeventservice.logEvent('click_happiermeforteenagers');
       this.logeventservice.logEvent('click_happierme_forteenagers');
-      window.location.href = environment.clientUrl + 'teenagers/' + targetTab;
+      window.location.href = baseUrl + 'teenagers/' + targetTab;
     } else {
       this.logeventservice.logEvent('click_happiermeforadults');
       this.logeventservice.logEvent('click_happierme_foradults');
-      window.location.href = environment.clientUrl + 'adults/today';
+      window.location.href = baseUrl + 'adults/today';
     }
   }
 
