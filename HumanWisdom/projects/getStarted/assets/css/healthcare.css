@@ -1,507 +1,2368 @@
-.mt3rem{
-    margin-top: 3rem;
-}
+/* HappierMe for Healthcare — Figma 13522:12707 (desktop) / 13526:16364 (mobile)
+   Section rhythm: 100px between desktop blocks; content max 1340 / 980 */
 
-/* Custom slider nav footer */
-.hc-slider-footer {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  margin-top: 12px;
-  width: 100%;
-  position: relative;
-}
-.hc-slider-nav-btns {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-/* "View all blogs" link – centered without position:absolute overlay */
-.hc-view-all-link {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  pointer-events: auto;
-  cursor: pointer;
-  z-index: 1;
-}
-
-
-
-/* Testimonials & blog footer: inset buttons to align with OWL stagePadding: 50 */
-.hc-testimonials-footer,
-.owl_blog .hc-slider-footer {
-  padding-right: 12rem;
-}
-
-/* Testimonials: Figma shows cards only — hide Owl's default nav */
-.owl_testimonials .owl-nav {
-  display: none !important;
-}
-.hc-arrow {
-  flex-shrink: 0;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  border: none;
-  background: rgba(173, 173, 173, 1);
-  color: #fff;
-  font-size: 16px;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+/* ---------- 1. Hero banner — Figma 1440×610 ---------- */
+/* Fixed header is 120px + 50px audience bar = 170px. */
+body.page-healthcare section.hpt120px {
+  margin: 0;
   padding: 0;
-  transition: background 0.2s;
-}
-.hc-arrow:disabled {
-  opacity: 0.5;
-}
-.hc-arrow .bi {
-  font-size: 13px;
-  line-height: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  padding-top: 170px;
 }
 
-/* Request a demo button – match hero button gradient */
-.btn_tff {
-  background: linear-gradient(180deg, #ed7d6f 0%, #d7586b 100%);
+body.page-healthcare .healthcare-hero-shell .mt3rem {
+  margin-top: 0 !important;
 }
 
-/* No text color change on hover for links on this page */
-a,h5:hover {
-  color: #000000;
-}
-
-/* Package cards: prevent global h6:hover colour/underline change */
-.div_price .card h4,
-.div_price .card h4:hover,
-.div_price .card h4 *,
-.div_price .card h4 *:hover {
-  color: #cb6171 !important;
-  text-decoration: none !important;
-}
-.div_price .card h6,
-.div_price .card h6:hover,
-.div_price .card h6 *,
-.div_price .card h6 *:hover {
-  color: #000000 !important;
-  text-decoration: none !important;
-}
-
-/* Hover state – matches "Chat with Olly now" button hover on index page */
-.btn_tff:hover,
-.btn_tff:focus:hover {
-  background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%);
-}
-
-/* Ensure the form section Request a demo button always matches */
-#Request-Demo,
-#Request-Demo:focus {
-  background: linear-gradient(180deg, #ED7D6F 0%, #D7586B 100%) !important;
-  color: #ffffff !important;
-}
-#Request-Demo:hover,
-#Request-Demo:active {
-  background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
-  color: #ffffff !important;
-}
-
-.section-header {
-    text-align: center;
-    padding-bottom: 40px;
-}
-.w-980px{
-    width:980px
-}
-.card{
-    width: 313px;
-    height: 145px;
-    border:none;
-    gap:10px;
-}
-.w-1245px{
-    width:1245px !important;
-}
-.gap_40px{
-    gap: 40px;
-}
-.w-384px{
-    width: 384px;;
-}
-
-.req_button {
-  width: 205px !important;
-  height: 47px !important;
-  padding: 13px 40px !important;
-  border-radius: 24px !important;
-}
-
-.healthcare-hero-shell {
+body.page-healthcare .healthcare-hero-shell {
   position: relative;
+  height: 610px;
+  max-height: 610px;
+  overflow: hidden;
 }
 
-.healthcare-hero-shell .hc-hero-title {
-  color: #000000;
-  font-family: 'Poppins', sans-serif;
-  font-weight: 600;
-  line-height: 1.4;
+body.page-healthcare .healthcare-hero-shell .prelative,
+body.page-healthcare .healthcare-hero-shell .mt3rem {
+  height: 610px;
+  max-height: 610px;
+  margin: 0 !important;
+  overflow: hidden;
 }
 
-.hc-inspire-leadership-m,
-.hc-blog-more-m {
-  display: none;
+body.page-healthcare .healthcare-hero-shell .h-800,
+body.page-healthcare .healthcare-hero-shell .wide-screen-only,
+body.page-healthcare .healthcare-hero-shell img.img-responsive.w100p.display_m_none,
+body.page-healthcare .healthcare-hero-shell img.img-responsive.w100p.h-800 {
+  width: 100% !important;
+  height: 610px !important;
+  max-height: 610px !important;
+  min-height: 610px !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  display: block;
+}
+
+/* Figma 13522:12359 — copy at left 230 / top 135, width 507 */
+body.page-healthcare .healthcare-hero-shell .absolute_desc,
+body.page-healthcare .healthcare-hero-shell .absolute_desc_m {
+  position: absolute !important;
+  top: 135px !important;
+  /* 230px inside a centered 1440 frame: 50% - 720 + 230 */
+  left: max(20px, calc(50% - 490px)) !important;
+  right: auto !important;
+  bottom: auto !important;
+  height: auto !important;
+  max-height: none !important;
+  width: 507px !important;
+  max-width: calc(100% - 250px) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  box-sizing: border-box !important;
+  z-index: 2 !important;
+}
+
+body.page-healthcare .healthcare-hero-shell .absolute_desc > .hc-hero-stack,
+body.page-healthcare .healthcare-hero-shell .absolute_desc_m > .hc-hero-stack {
+  margin-left: 0 !important;
+  width: 507px !important;
+  max-width: 100% !important;
+  text-align: left !important;
 }
 
 @media (min-width: 768px) {
-  .healthcare-hero-shell .absolute_desc {
-    position: absolute;
-    top: 3rem;
-    left: 0;
-    right: 0;
-    bottom: auto;
-    width: 980px !important;
-    max-width: calc(100% - 40px);
-    height: calc(100% - 3rem);
-    margin: 0 auto;
-    align-items: center;
-    justify-content: flex-start;
+  body.page-healthcare .healthcare-hero-shell,
+  body.page-healthcare .healthcare-hero-shell .prelative,
+  body.page-healthcare .healthcare-hero-shell .mt3rem {
+    height: 610px !important;
+    max-height: 610px !important;
+    min-height: 610px !important;
+    overflow: hidden;
+    background: #f5ece3;
   }
 
-  .healthcare-hero-shell .absolute_desc > [class*="col-"] {
-    flex: 0 0 383px;
-    max-width: 383px;
-    width: 383px;
-    margin-left: 0;
+  body.page-healthcare .healthcare-hero-shell img.img-responsive.w100p.display_m_none.h-800 {
+    display: block !important;
+    width: min(1440px, 100%) !important;
+    max-width: 1440px !important;
+    height: 610px !important;
+    max-height: 610px !important;
+    min-height: 610px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    aspect-ratio: auto !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell img.img-responsive.w100p.display_m_none.wide-screen-only {
+    display: none !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell .absolute_desc,
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m {
+    top: 135px !important;
+    left: max(20px, calc(50% - 490px)) !important;
+    width: 507px !important;
+    max-width: calc(100% - 40px) !important;
+    transform: none !important;
+    z-index: 2 !important;
   }
 }
 
-.div_dyk {
-    background: rgba(255, 247, 230, 1);
-    background-repeat: no-repeat;
-    background-position: center;
-    text-align: center;
-    padding: 62px 20px;
+@media (min-width: 1441px) {
+  body.page-healthcare .healthcare-hero-shell,
+  body.page-healthcare .healthcare-hero-shell .prelative,
+  body.page-healthcare .healthcare-hero-shell .mt3rem {
+    height: max(610px, calc(100vw * 1906 / 6000)) !important;
+    max-height: none !important;
+    min-height: 610px !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell img.img-responsive.w100p.display_m_none.h-800 {
+    display: none !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell img.img-responsive.w100p.display_m_none.wide-screen-only {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: 100% !important;
+    max-height: none !important;
+    min-height: 610px !important;
+    margin: 0 !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
 }
-.div_testimonials {
-  border-radius: 10px;
-  background: linear-gradient(180deg, #ED7D6F 0%, #D7586B 100%);
-  padding: 20px;
-  width: 300px !important;
-  height: 377px;
-  max-height: 400px;
+
+@media screen and (max-width: 1599px) {
+  body.page-healthcare .healthcare-hero-shell .h-800,
+  body.page-healthcare .h-800 {
+    height: 610px !important;
+    max-height: 610px !important;
+  }
+}
+
+body.page-healthcare .healthcare-hero-shell .hc-hero-stack {
+  width: 507px !important;
+  max-width: 100%;
+  padding: 0 !important;
+}
+
+/* Figma 13522:12715 — Poppins 600 / 45px / 1.2 / black */
+body.page-healthcare .hc-hero-stack h1,
+body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h1 {
+  font-family: Poppins, sans-serif !important;
+  font-size: 45px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  color: #000000 !important;
+  text-align: left !important;
+  margin: 0 !important;
+}
+
+/* Figma 13522:12362 — Poppins 400 / 18px / 1.6 / rgba(0,0,0,0.75) */
+body.page-healthcare .hc-hero-stack h5,
+body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h5 {
+  font-family: Poppins, sans-serif !important;
+  font-size: 18px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+  color: rgba(0, 0, 0, 0.75) !important;
+  -webkit-text-fill-color: rgba(0, 0, 0, 0.75);
+  text-align: left !important;
+  margin: 18px 0 0 !important;
+}
+
+body.page-healthcare .hc-hero-link-chevron {
+  display: none;
+}
+
+body.page-healthcare .hc-hero-ctas {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 30px;
+  width: auto !important;
+  max-width: 100%;
+}
+
+body.page-healthcare .hc-hero-try {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  flex: 0 0 auto;
 }
-.owl_testimonials .div_testimonials img {
-  height: 65px;
+
+body.page-healthcare .hc-hero-note,
+body.page-healthcare .hc-hero-note:hover,
+body.page-healthcare .hc-hero-try:hover .hc-hero-note,
+body.page-healthcare .hc-hero-try a:hover + .hc-hero-note {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  text-decoration: none !important;
+  text-align: center;
+  white-space: nowrap;
+}
+
+body.page-healthcare .hc-hero-ctas > a,
+body.page-healthcare .healthcare-hero-shell .hc-hero-ctas > a,
+body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas > a,
+body.page-healthcare .healthcare-hero-shell .absolute_desc_m a[href="#bring_happierme"] {
+  display: inline-flex !important;
+  width: auto !important;
+  max-width: none !important;
+  flex: 0 0 auto !important;
+  justify-content: center !important;
+  text-decoration: none;
+}
+
+body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline),
+body.page-healthcare .hc-hero-ctas .req_button:not(.hc-hero-btn--outline),
+body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline),
+body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas .req_button:not(.hc-hero-btn--outline),
+body.page-healthcare .req_button.hc-hero-btn:not(.hc-hero-btn--outline) {
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: auto !important;
+  min-height: 51px;
+  margin: 0 !important;
+  padding: 13px 24px !important;
+  border-radius: 24px !important;
+  background: linear-gradient(180deg, #ed7d6f 0%, #d7586b 100%) !important;
+  border: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  white-space: nowrap;
+  box-sizing: border-box;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+body.page-healthcare .hc-hero-ctas a.hc-hero-btn--outline,
+body.page-healthcare .hc-hero-ctas #requestDemoForHealthcare.hc-hero-btn--outline {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  width: auto !important;
+  height: auto !important;
+  min-height: 51px;
+  padding: 12px 24px !important;
+  box-sizing: border-box !important;
+  line-height: 1.4 !important;
+  border-radius: 24px !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  background: #fff !important;
+  background-image: none !important;
+  border: 1px solid #d7586b !important;
+  color: #d7586b !important;
+  -webkit-text-fill-color: #d7586b;
+  white-space: nowrap;
+  text-decoration: none !important;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+body.page-healthcare .hc-hero-ctas #requestDemoForHealthcare .hc-hero-link-label {
+  display: block;
+  height: auto;
+  line-height: 1.4;
+}
+
+body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):hover,
+body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):focus:hover,
+body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):active,
+body.page-healthcare .hc-hero-ctas a.hc-hero-btn:not(.hc-hero-btn--outline):hover,
+body.page-healthcare .hc-hero-ctas a.hc-hero-btn:not(.hc-hero-btn--outline):active {
+  background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
+  color: #fff !important;
+  text-decoration: none !important;
+}
+
+body.page-healthcare .hc-hero-ctas a.hc-hero-btn--outline:hover,
+body.page-healthcare .hc-hero-ctas a.hc-hero-btn--outline:focus:hover,
+body.page-healthcare .hc-hero-ctas a.hc-hero-btn--outline:active,
+body.page-healthcare .hc-hero-ctas #requestDemoForHealthcare.hc-hero-btn--outline:hover,
+body.page-healthcare .hc-hero-ctas #requestDemoForHealthcare.hc-hero-btn--outline:active {
+  background: #fff !important;
+  background-image: none !important;
+  border-color: #bf5061 !important;
+  color: #bf5061 !important;
+  -webkit-text-fill-color: #bf5061;
+}
+
+/* ---------- 2. Trust bar (1440×105, ORCHA + Macmillan + Mind) ---------- */
+body.page-healthcare .hc-trust {
+  background: #fff7e6;
+  min-height: 105px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+body.page-healthcare .hc-trust-inner {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 30px 80px;
+}
+
+body.page-healthcare .hc-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+body.page-healthcare .hc-trust-item img {
+  display: block;
+  height: 45px;
   width: auto;
   object-fit: contain;
 }
-.owl-carousel .owl-stage {
-    left:15%;
+
+body.page-healthcare .hc-trust-item--macmillan img {
+  height: 28px;
+  width: 120px;
+  object-fit: contain;
 }
 
-.div_subscription{
-    background: linear-gradient(92.82deg, #FCE6E4 -1.46%, #FCEFEB 53.2%, #FCCBCD 112.47%);
+body.page-healthcare .hc-trust-item span {
+  font-family: Poppins, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #000;
 }
-  .t-center{
-    text-align: center;
+
+/* ---------- Shared section shell (100px rhythm, 40px head→content) ---------- */
+body.page-healthcare .hc-section {
+  padding: 100px 50px 0;
+  box-sizing: border-box;
+}
+
+body.page-healthcare .hc-challenge-section {
+  padding-top: 100px;
+}
+
+body.page-healthcare .hc-section-inner {
+  max-width: 1340px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Figma 13522:12435 — title height 50, pillar row starts at y=110 → 60px gap */
+body.page-healthcare .hc-perf-section .hc-section-inner {
+  gap: 60px;
+}
+
+body.page-healthcare .hc-section-head {
+  max-width: 980px;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+body.page-healthcare .hc-section-title {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #000;
+}
+
+body.page-healthcare .hc-section-sub {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #000;
+}
+
+/* ---------- 3. Healthcare challenge cards (320×216) ---------- */
+body.page-healthcare .hc-challenge-cards {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 320px));
+  justify-content: space-between;
+  gap: 20px;
+}
+
+body.page-healthcare .hc-challenge-card {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  min-height: 216px;
+  border-radius: 20px;
+  padding: 36px;
+  text-align: center;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+body.page-healthcare .hc-challenge-card--1 { background: #eea170; }
+body.page-healthcare .hc-challenge-card--2 { background: #ed7d6f; }
+body.page-healthcare .hc-challenge-card--3 { background: #d75b68; }
+body.page-healthcare .hc-challenge-card--4 { background: #803358; }
+
+body.page-healthcare .hc-challenge-stat-group {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 100%;
+}
+
+body.page-healthcare .hc-challenge-stat {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+body.page-healthcare .hc-challenge-text {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #ffffff;
+}
+
+body.page-healthcare .hc-challenge-cite {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #ffffff;
+}
+
+/* Keep white text on hover */
+body.page-healthcare .hc-challenge-card p,
+body.page-healthcare .hc-challenge-card p:hover,
+body.page-healthcare .hc-challenge-card:hover p,
+body.page-healthcare .hc-challenge-stat,
+body.page-healthcare .hc-challenge-stat:hover,
+body.page-healthcare .hc-challenge-text,
+body.page-healthcare .hc-challenge-text:hover,
+body.page-healthcare .hc-challenge-cite,
+body.page-healthcare .hc-challenge-cite:hover {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff;
+  text-decoration: none !important;
+}
+
+/* ---------- 4. Video (title lh 1.2, gap 60, player 810×456, centered) ---------- */
+body.page-healthcare .hc-video-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+}
+
+body.page-healthcare .hc-video-section .hc-section-inner,
+body.page-healthcare .hc-video-section .section-header-teen {
+  width: 100%;
+  max-width: 810px;
+}
+
+body.page-healthcare .hc-video-section .hc-section-title {
+  line-height: 1.2;
+  white-space: nowrap;
+  text-align: center;
+}
+
+body.page-healthcare .hc-video-section > .row.center_flex {
+  width: 100%;
+  justify-content: center !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+body.page-healthcare .hc-video-wrap {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  max-width: min(810px, calc(100% - 40px)) !important;
+  flex: 0 1 810px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  float: none !important;
+  padding: 0 !important;
+}
+
+body.page-healthcare .hc-video-wrap .hc-youtube-player,
+body.page-healthcare .hc-video-wrap .youtube-player {
+  position: relative;
+  width: 100%;
+  max-width: 810px;
+  height: 455.625px;
+  aspect-ratio: auto;
+  border-radius: 0;
+  overflow: hidden;
+  background: #111;
+}
+
+body.page-healthcare .hc-video-wrap .youtube-player .yt-embed,
+body.page-healthcare .hc-video-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  border: 0;
+  display: block;
+}
+
+body.page-healthcare #eduYoutubeCover {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  cursor: pointer;
+  z-index: 2;
+}
+
+body.page-healthcare #eduYoutubeCover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---------- 5. HappierMe helps students thrive (pillars) ---------- */
+body.page-healthcare .hc-pillars {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 266px));
+  justify-content: space-between;
+  column-gap: 72px;
+  row-gap: 40px;
+  padding: 0 30px;
+  box-sizing: border-box;
+}
+
+body.page-healthcare .hc-pillar {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+  width: 100%;
+  max-width: 266px;
+}
+
+body.page-healthcare .hc-pillar-icon {
+  display: block;
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+  align-self: flex-start;
+}
+
+body.page-healthcare .hc-pillar-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+body.page-healthcare .hc-pillar-title {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #000;
+}
+
+body.page-healthcare .hc-pillar-text {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #000;
+}
+
+/* ---------- 6. How HappierMe is different (cards 320×408, top 150) ---------- */
+body.page-healthcare .hc-diff-section .hc-section-title {
+  line-height: 1.2;
+}
+
+body.page-healthcare .hc-diff-section .hc-section-title,
+body.page-healthcare .hc-diff-section .hc-section-title:hover,
+body.page-healthcare .hc-diff-section .hc-section-sub,
+body.page-healthcare .hc-diff-section .hc-section-sub:hover,
+body.page-healthcare .hc-diff-card-title,
+body.page-healthcare .hc-diff-card-title:hover,
+body.page-healthcare .hc-diff-card-text,
+body.page-healthcare .hc-diff-card-text:hover,
+body.page-healthcare .hc-diff-card:hover .hc-diff-card-title,
+body.page-healthcare .hc-diff-card:hover .hc-diff-card-text {
+  color: #000 !important;
+  text-decoration: none !important;
+}
+
+body.page-healthcare .hc-diff-cards {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 320px));
+  justify-content: space-between;
+  gap: 20px;
+}
+
+body.page-healthcare .hc-diff-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 320px;
+  min-height: 408px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+body.page-healthcare .hc-diff-card-top {
+  height: 150px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.page-healthcare .hc-diff-card-top--prevention { background: #eea170 !important; }
+body.page-healthcare .hc-diff-card-top--root { background: #ed7d6f !important; }
+body.page-healthcare .hc-diff-card-top--skills { background: #d75b68 !important; }
+body.page-healthcare .hc-diff-card-top--challenges { background: #803358 !important; }
+
+body.page-healthcare .hc-diff-card-top .hc-diff-icon {
+  width: 66px;
+  height: 66px;
+  object-fit: contain;
+  display: block;
+}
+
+body.page-healthcare .hc-diff-card-body {
+  flex: 1;
+  background: #fff7e6;
+  padding: 36px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+body.page-healthcare .hc-diff-card-top--prevention + .hc-diff-card-body { background: rgba(238, 161, 112, 0.1) !important; }
+body.page-healthcare .hc-diff-card-top--root + .hc-diff-card-body { background: rgba(237, 125, 111, 0.1) !important; }
+body.page-healthcare .hc-diff-card-top--skills + .hc-diff-card-body { background: rgba(215, 91, 104, 0.1) !important; }
+body.page-healthcare .hc-diff-card-top--challenges + .hc-diff-card-body { background: rgba(128, 51, 88, 0.1) !important; }
+
+body.page-healthcare .hc-diff-card-title {
+  margin: 0 0 9px;
+  font-family: Poppins, sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #000;
+}
+
+/* Figma 13522:12506 — 15px regular lh 1.5 */
+body.page-healthcare .hc-diff-card-text {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #000;
+}
+
+/* ---------- 7. Testimonials (Figma 13522:12541: 1340 row, gap 20, cards ~433×305, title 36) ---------- */
+body.page-healthcare .hc-testimonials-section {
+  margin-top: 100px;
+  padding: 0 50px;
+  box-sizing: border-box;
+}
+
+body.page-healthcare .hc-testimonials-section .hc-testimonials-header,
+body.page-healthcare main#main .section-header.hc-testimonials-header {
+  margin: 0 0 40px !important;
+  padding: 0 !important;
+}
+
+body.page-healthcare .hc-testimonials-title,
+body.page-healthcare main#main .hc-testimonials-header .hc-testimonials-title,
+body.page-healthcare section.hpt120px ~ main#main .hc-testimonials-header h2.hc-testimonials-title {
+  font-family: Poppins, sans-serif !important;
+  font-size: 36px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  color: #000 !important;
+  max-width: 676px !important;
+  text-align: center !important;
+}
+
+body.page-healthcare .hc-testimonials-wrap {
+  max-width: 1340px !important;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+body.page-healthcare .owl_testimonials {
+  --edu-testimonial-gap: 20px !important;
+}
+
+body.page-healthcare .owl_testimonials > .owl-carousel {
+  padding-bottom: 0;
+}
+
+body.page-healthcare .owl_testimonials > .owl-carousel:not(.owl-loaded):not(.hc-testimonials-native) {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  gap: 20px;
+  overflow: hidden;
+  width: 100%;
+}
+
+body.page-healthcare .owl_testimonials > .owl-carousel:not(.owl-loaded):not(.hc-testimonials-native) > .item {
+  flex: 0 0 calc((100% - 40px) / 3);
+  max-width: calc((100% - 40px) / 3);
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}
+
+body.page-healthcare .owl_testimonials .div_testimonials.hc-testimonial-card,
+body.page-healthcare section.hpt120px ~ main#main .owl_testimonials .div_testimonials.hc-testimonial-card {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  height: 100% !important;
+  min-height: 351px !important;
+  max-height: none !important;
+  padding: 36px !important;
+  border-radius: 20px !important;
+  background: #fff7e6 !important;
+  background-image: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 15px !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+}
+
+body.page-healthcare .owl_testimonials .hc-testimonial-header {
+  display: flex !important;
+  align-items: center !important;
+  gap: 15px !important;
+  min-height: 80px !important;
+  width: 100% !important;
+  flex-shrink: 0 !important;
+}
+
+body.page-healthcare .owl_testimonials .hc-testimonial-avatar {
+  width: 80px !important;
+  height: 80px !important;
+  min-width: 80px !important;
+  max-width: 80px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  display: block !important;
+}
+
+body.page-healthcare .owl_testimonials .hc-testimonial-meta {
+  display: flex !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+  text-align: left !important;
+}
+
+body.page-healthcare .owl_testimonials .owl-carousel:not(.hc-testimonials-native) .owl-stage {
+  display: flex !important;
+  align-items: stretch !important;
+}
+
+body.page-healthcare .owl_testimonials .owl-carousel:not(.hc-testimonials-native) .owl-item {
+  display: flex !important;
+}
+
+body.page-healthcare .owl_testimonials .owl-carousel:not(.hc-testimonials-native) .owl-item .item,
+body.page-healthcare section.hpt120px ~ main#main .owl_testimonials .owl-carousel:not(.hc-testimonials-native) .owl-item .item {
+  display: flex !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 351px !important;
+}
+
+body.page-healthcare .owl_testimonials .owl-carousel .owl-item {
+  margin-right: 20px !important;
+}
+
+body.page-healthcare .owl_testimonials .hc-testimonial-name {
+  font-family: Poppins, sans-serif !important;
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+  margin: 0 0 3px !important;
+  color: #000 !important;
+}
+
+body.page-healthcare .owl_testimonials .hc-testimonial-role {
+  font-family: Poppins, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  margin: 0 !important;
+  color: #000 !important;
+}
+
+body.page-healthcare .owl_testimonials .hc-testimonial-quote {
+  font-family: Poppins, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  font-style: italic !important;
+  line-height: 1.5 !important;
+  color: #000 !important;
+  overflow: visible !important;
+}
+
+body.page-healthcare .owl_testimonials .hc-testimonials-footer {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  min-height: 40px;
+  width: 100%;
+}
+
+/* ---------- 8. Human skills (cards 313×355 / 324, gap 20, pad 36) ---------- */
+body.page-healthcare .hc-skills-section {
+  padding-top: 100px;
+}
+
+body.page-healthcare .hc-skills-grid {
+  width: 100%;
+  max-width: 980px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 313px));
+  justify-content: space-between;
+  gap: 20px;
+}
+
+body.page-healthcare .hc-skill-card {
+  background: #fff7e6;
+  border-radius: 20px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 324px;
+}
+
+body.page-healthcare .hc-skills-grid > .hc-skill-card:nth-child(-n+3) {
+  min-height: 355px;
+}
+
+body.page-healthcare .hc-skill-icon {
+  display: block;
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+body.page-healthcare .hc-skill-title {
+  margin: 0 0 9px;
+  font-family: Poppins, sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #000;
+}
+
+body.page-healthcare .hc-skill-text {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #000;
+}
+
+/* ---------- 9. Measure wellbeing
+   Figma 13522:12630: cream banner 1440×400; image ~503×630 overflows top+bottom (~115 each) ---------- */
+body.page-healthcare .hc-measure {
+  margin-top: 100px;
+  padding: 0;
+  position: relative;
+  height: 630px;
+  overflow: visible;
+}
+
+body.page-healthcare .hc-measure-band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 115px;
+  height: 400px;
+  background: #fff7e6;
+  padding: 0;
+  z-index: 0;
+  box-sizing: border-box;
+}
+
+body.page-healthcare .hc-measure-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 980px;
+  height: 630px;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  box-sizing: border-box;
+}
+
+body.page-healthcare .hc-measure-media {
+  flex: 0 0 auto;
+  max-width: 503px;
+  width: 503px;
+  height: 630px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.page-healthcare .hc-measure-media img {
+  width: 463px;
+  max-width: 100%;
+  height: 600px;
+  display: block;
+  transform: rotate(-3.88deg);
+  box-shadow: none;
+  object-fit: contain;
+}
+
+body.page-healthcare .hc-measure-copy {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+  width: 417px;
+  max-width: 417px;
+  min-width: 417px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-sizing: border-box;
+}
+
+body.page-healthcare .hc-measure-copy h2,
+body.page-healthcare .hc-measure-copy h2.hc-section-title {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  font-family: Poppins, sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #000;
+  text-align: left;
+  white-space: normal;
+}
+
+body.page-healthcare .hc-measure-copy p {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #000;
+}
+
+@media (max-width: 1100px) and (min-width: 768px) {
+  body.page-healthcare .hc-measure-inner {
+    max-width: 100%;
+    padding: 0 40px;
+    gap: 40px;
   }
-  .pb_15px{
-    padding-bottom: 15px;
+
+  body.page-healthcare .hc-measure-media {
+    flex: 0 1 420px;
+    width: auto;
+    max-width: 420px;
   }
+
+  body.page-healthcare .hc-measure-copy {
+    flex: 1 1 auto;
+    width: auto;
+    min-width: min(417px, 100%);
+    max-width: 417px;
+    height: auto;
+  }
+}
+
+/* ---------- 10. Demo form (Figma 13522:12643 — title 36/1.2, CTAs 47, gap 10) ---------- */
+body.page-healthcare #bring_happierme {
+  margin-top: 100px;
+  scroll-margin-top: 180px;
+}
+
 @media (max-width: 767px) {
-  /* Hero section – center the block with equal padding on both sides */
-  .absolute_desc_m {
-    justify-content: center !important;
-    padding-left: 20px !important;
-    padding-right: 20px !important;
+  body.page-healthcare #bring_happierme {
+    scroll-margin-top: 80px;
+  }
+}
+
+body.page-healthcare #bring_happierme .work-demo-band,
+body.page-healthcare #bring_happierme .div_subscription.work-demo-band {
+  padding: 80px 20px !important;
+}
+
+body.page-healthcare #bring_happierme .work-demo-copy {
+  gap: 15px !important;
+}
+
+body.page-healthcare #bring_happierme .work-demo-title,
+body.page-healthcare section.hpt120px ~ main#main #bring_happierme .work-demo-title {
+  font-size: 36px !important;
+  line-height: 1.2 !important;
+  max-width: none !important;
+}
+
+body.page-healthcare #bring_happierme .work-demo-subtitle,
+body.page-healthcare section.hpt120px ~ main#main #bring_happierme .work-demo-subtitle {
+  max-width: 680px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+body.page-healthcare #bring_happierme .work-demo-col {
+  gap: 16px !important;
+}
+
+body.page-healthcare #bring_happierme .work-demo-cta {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  gap: 10px !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: auto !important;
+  max-width: 100%;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+body.page-healthcare #bring_happierme .work-demo-cta #Request-Demo,
+body.page-healthcare #bring_happierme .work-demo-cta #Request-Demo:focus,
+body.page-healthcare #bring_happierme .work-demo-cta .work-demo-btn,
+body.page-healthcare #bring_happierme .work-demo-cta .work-demo-btn-secondary {
+  background: linear-gradient(180deg, #ed7d6f 0%, #d7586b 100%) !important;
+  border: 0 !important;
+  border-radius: 24px !important;
+  height: 47px !important;
+  padding: 13px 40px !important;
+  margin: 0 !important;
+  color: #fff !important;
+  font-family: Poppins, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  box-sizing: border-box !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 auto !important;
+  white-space: nowrap;
+  text-decoration: none !important;
+  transition: background 0.3s;
+}
+
+body.page-healthcare #bring_happierme .work-demo-cta #Request-Demo:hover,
+body.page-healthcare #bring_happierme .work-demo-cta #Request-Demo:focus:hover,
+body.page-healthcare #bring_happierme .work-demo-cta #Request-Demo:active,
+body.page-healthcare #bring_happierme .work-demo-cta .work-demo-btn:hover,
+body.page-healthcare #bring_happierme .work-demo-cta .work-demo-btn:active,
+body.page-healthcare #bring_happierme .work-demo-cta .work-demo-btn-secondary:hover,
+body.page-healthcare #bring_happierme .work-demo-cta .work-demo-btn-secondary:focus:hover,
+body.page-healthcare #bring_happierme .work-demo-cta .work-demo-btn-secondary:active {
+  background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
+  color: #fff !important;
+  text-decoration: none !important;
+}
+
+body.page-healthcare #bring_happierme .work-demo-cta #Request-Demo,
+body.page-healthcare #bring_happierme .work-demo-cta .work-demo-btn {
+  width: 205px !important;
+  max-width: 205px !important;
+}
+
+body.page-healthcare #bring_happierme .work-demo-cta .work-demo-btn-secondary {
+  width: auto !important;
+  max-width: none !important;
+  text-decoration: none !important;
+}
+
+/* ---------- 11. Blog section ---------- */
+body.page-healthcare .hc-blog-section {
+  margin-top: 100px;
+  padding: 0 50px 100px;
+  box-sizing: border-box;
+}
+
+body.page-healthcare .hc-blog-section .hc-blog-header {
+  margin: 0 0 40px !important;
+  padding: 0 !important;
+}
+
+body.page-healthcare .hc-blog-title,
+body.page-healthcare section.hpt120px ~ main#main .hc-blog-header h2.hc-blog-title {
+  font-family: Poppins, sans-serif !important;
+  font-size: 36px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  color: #000 !important;
+}
+
+body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
+  display: none !important;
+}
+
+/* ---------- Responsive (tablet / small desktop) ---------- */
+@media (max-width: 1200px) {
+  body.page-healthcare .hc-pillars,
+  body.page-healthcare .hc-diff-cards,
+  body.page-healthcare .hc-challenge-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-content: stretch;
+    column-gap: 20px;
   }
 
-  /* Hero heading – center on mobile */
-  .absolute_desc_m h1 {
-    text-align: center !important;
+  body.page-healthcare .hc-pillar,
+  body.page-healthcare .hc-diff-card,
+  body.page-healthcare .hc-challenge-card {
+    max-width: none;
   }
 
-  /* Description section – Figma: phones first, then title + copy */
-  .w-1245px.gap_40px {
-    flex-direction: column !important;
-  }
-  .mt0px{
-    margin-top: 0px;
-  }
-  .mb0px{
-    margin-bottom: 0px !important;
+  body.page-healthcare .hc-skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-content: stretch;
   }
 
-
-  .hc-desc-heading-mobile h2 {
-    font-size: 18px !important;
+  body.page-healthcare .hc-measure {
+    height: auto;
   }
 
-  /* Hero subtext – Figma 10473-7222: 12px / 150% / center */
-  .absolute_desc_m h2,
-  .absolute_desc_m h5,
-  .absolute_desc_m p {
-    text-align: center !important;
+  body.page-healthcare .hc-measure-band {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    height: auto;
   }
-  .d-contents{
-    display: contents;
-    text-align: center !important;
-  }
-  .gap_m24px{
+
+  body.page-healthcare .hc-measure-inner {
+    flex-direction: column;
+    align-items: center;
     gap: 24px;
+    height: auto;
+    min-height: 0;
+    padding: 40px 20px;
   }
-  .m-tcenter{
+
+  body.page-healthcare .hc-measure-copy {
+    flex: 0 0 auto;
+    min-width: 0;
+    width: 100%;
+    max-width: 417px;
+    height: auto;
+    order: -1;
     text-align: center;
   }
 
-  /* Packages section – mobile */
-  .div_price.w-980px {
+  body.page-healthcare .hc-measure-copy h2,
+  body.page-healthcare .hc-measure-copy h2.hc-section-title {
+    text-align: center;
+  }
+
+  body.page-healthcare .hc-measure-media {
+    flex: none;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+  }
+
+  body.page-healthcare .hc-measure-media img {
+    width: 100%;
+    height: auto;
+  }
+
+  body.page-healthcare .hc-video-section .hc-section-title {
+    white-space: normal;
+  }
+}
+
+/* ---------- Mobile — Figma 13522:15737 (375px) ---------- */
+@media (max-width: 767px) {
+  body.page-healthcare .hc-copy-desktop.display_m_none,
+  body.page-healthcare main#main .hc-copy-desktop.display_m_none {
+    display: none !important;
+  }
+
+  body.page-healthcare .hc-copy-mobile.display_d_none,
+  body.page-healthcare main#main h2 .hc-copy-mobile.display_d_none,
+  body.page-healthcare main#main p .hc-copy-mobile.display_d_none,
+  body.page-healthcare main#main h4 .hc-copy-mobile.display_d_none {
+    display: inline !important;
+  }
+
+  body.page-healthcare section.hpt120px {
+    padding-top: 70px !important;
+    padding-bottom: 0 !important;
+  }
+
+  body.page-healthcare main#main {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    margin-top: 60px;
+  }
+
+  body.page-healthcare main#main > section,
+  body.page-healthcare main#main > .hc-measure,
+  body.page-healthcare #bring_happierme {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+  }
+
+  /* ----- 1. Hero — Figma 13522:15760 (375×730) ----- */
+  body.page-healthcare .healthcare-hero-shell {
+    height: auto !important;
+    max-height: none !important;
+    min-height: 730px !important;
+    overflow: hidden !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell .prelative,
+  body.page-healthcare .healthcare-hero-shell .mt3rem {
+    height: 100% !important;
+    max-height: none !important;
+    min-height: 730px !important;
+    overflow: hidden !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell img.img-responsive.w100p.display_d_none,
+  body.page-healthcare .healthcare-hero-shell img.display_d_none {
     width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    min-height: 730px !important;
+    object-fit: cover !important;
+    object-position: center bottom !important;
+    display: block !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell .h-800,
+  body.page-healthcare .healthcare-hero-shell .wide-screen-only,
+  body.page-healthcare .healthcare-hero-shell img.img-responsive.w100p.display_m_none,
+  body.page-healthcare .healthcare-hero-shell img.img-responsive.w100p.h-800,
+  body.page-healthcare .h-800 {
+    display: none !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    max-height: 0 !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell .absolute_desc,
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m {
+    position: absolute !important;
+    top: 50px !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    padding: 0 20px !important;
+    margin: 0 !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+    box-sizing: border-box !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell .absolute_desc > .hc-hero-stack,
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m > .hc-hero-stack,
+  body.page-healthcare .healthcare-hero-shell .hc-hero-stack {
+    width: 335px !important;
+    max-width: 335px !important;
+    margin: 0 auto !important;
     display: flex !important;
     flex-direction: column !important;
     align-items: center !important;
-    gap: 12px !important;
+    gap: 15px !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
   }
 
-  /* Each card: centered, auto height, no asymmetric desktop padding */
-  .div_price .card,
-  .div_price .card.pr20px,
-  .div_price .card.plr20px,
-  .div_price .card.pl20px {
-    width: 85% !important;
-    max-width: 335px !important;
-    height: auto !important;
-    padding: 16px !important;
-    margin: 0 auto !important;
-    float: none !important;
-  }
-
-  /* Card title and description both left-aligned */
-  .div_price .card h4,
-  .div_price .card h6 {
-    text-align: left !important;
-  }
-
-  /* Request a demo – Figma: 335px, 18px, r30, py 15px */
-  .req_button {
+  /* Figma 13522:15763 — 27px SemiBold lh 1.4 black */
+  body.page-healthcare .hc-hero-stack h1,
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m h1,
+  body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h1 {
     width: 335px !important;
     max-width: 335px !important;
-    height: auto !important;
-    min-height: 0 !important;
+    margin: 0 !important;
+    font-family: Poppins, sans-serif !important;
+    font-size: 27px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    letter-spacing: 0 !important;
+    color: #000 !important;
+    text-align: center !important;
+  }
+
+  /* Figma 13522:15764 — 15px Regular lh 1.5 rgba(0,0,0,0.76) */
+  body.page-healthcare .hc-hero-stack h5,
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m h5,
+  body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h5 {
+    width: 335px !important;
+    max-width: 335px !important;
+    margin: 0 !important;
+    font-family: Poppins, sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0 !important;
+    color: rgba(0, 0, 0, 0.76) !important;
+    -webkit-text-fill-color: rgba(0, 0, 0, 0.76);
+    text-align: center !important;
+  }
+
+  /* Figma 13522:15765 — 24px from subtitle (15 gap + 9 margin-top), 9px gap between try-block and demo link */
+  body.page-healthcare .hc-hero-ctas,
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas {
+    display: flex !important;
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 9px !important;
+    margin-top: 9px !important;
+    width: 335px !important;
+    max-width: 335px !important;
+  }
+
+  body.page-healthcare .hc-hero-try {
+    width: 335px !important;
+    max-width: 335px !important;
+    align-items: center !important;
+    gap: 12px !important;
+    order: 1;
+  }
+
+  body.page-healthcare .hc-hero-note,
+  body.page-healthcare .hc-hero-note:hover,
+  body.page-healthcare .hc-hero-try:hover .hc-hero-note,
+  body.page-healthcare .hc-hero-try a:hover + .hc-hero-note {
+    display: block !important;
+    color: rgba(0, 0, 0, 0.75) !important;
+    -webkit-text-fill-color: rgba(0, 0, 0, 0.75) !important;
+    text-decoration: none !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+    white-space: normal !important;
+  }
+
+  body.page-healthcare .hc-hero-try > a {
+    width: 335px !important;
+    max-width: 335px !important;
+    flex: 0 0 auto !important;
+  }
+
+  body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline),
+  body.page-healthcare .hc-hero-try > a.hc-hero-btn {
+    width: 335px !important;
+    max-width: 335px !important;
+    min-width: 0 !important;
+    height: 55px !important;
     padding: 15px 30px !important;
     border-radius: 30px !important;
     font-size: 18px !important;
     font-weight: 600 !important;
-    line-height: 140% !important;
-    display: block !important;
+    line-height: 1.4 !important;
+    background: linear-gradient(180deg, #ed7d6f 0%, #d7586b 100%) !important;
+    border: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Figma 13522:15767 — underlined black link + chevron */
+  body.page-healthcare .hc-hero-ctas #requestDemoForHealthcare,
+  body.page-healthcare .hc-hero-ctas #requestDemoForHealthcare.hc-hero-btn--outline,
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas #requestDemoForHealthcare {
+    order: 2;
+    width: auto !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 10px 0 !important;
+    background: none !important;
+    background-image: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 9px !important;
+    font-family: Poppins, sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    color: #000 !important;
+    -webkit-text-fill-color: #000;
+    text-decoration: none !important;
+  }
+
+  body.page-healthcare .hc-hero-ctas #requestDemoForHealthcare .hc-hero-link-label {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  body.page-healthcare .hc-hero-ctas #requestDemoForHealthcare:hover,
+  body.page-healthcare .hc-hero-ctas #requestDemoForHealthcare:focus,
+  body.page-healthcare .hc-hero-ctas #requestDemoForHealthcare:active {
+    background: none !important;
+    background-image: none !important;
+    color: #000 !important;
+    -webkit-text-fill-color: #000;
+    text-decoration: none !important;
+  }
+
+  body.page-healthcare .hc-hero-ctas #requestDemoForHealthcare .hc-hero-link-chevron {
+    display: block;
+    width: 8px;
+    height: 13px;
+    flex: 0 0 auto;
+    color: #000;
+  }
+
+  /* ----- 2. Trust bar — Figma 13522:15772 ----- */
+  body.page-healthcare .hc-trust {
+    height: auto !important;
+    padding: 40px 20px !important;
+    margin: 0 !important;
+  }
+
+  body.page-healthcare .hc-trust-inner {
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    gap: 30px !important;
+    max-width: 335px;
+  }
+
+  body.page-healthcare .hc-trust-item {
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    width: 100%;
+    text-align: center;
+  }
+
+  body.page-healthcare .hc-trust-item:first-child img {
+    width: 80px !important;
+    height: 60px !important;
+  }
+
+  body.page-healthcare .hc-trust-item--macmillan img {
+    width: 120px !important;
+    height: 28px !important;
+  }
+
+  body.page-healthcare .hc-trust-item:last-child img {
+    width: 120px !important;
+    height: 51.736px !important;
+  }
+
+  body.page-healthcare .hc-trust-item span {
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+  }
+
+  /* ----- Shared section shell ----- */
+  body.page-healthcare .hc-section,
+  body.page-healthcare .hc-section.hc-perf-section,
+  body.page-healthcare .hc-section.hc-video-section,
+  body.page-healthcare .hc-section.hc-diff-section,
+  body.page-healthcare .hc-section.hc-challenge-section,
+  body.page-healthcare .hc-section.hc-skills-section {
+    padding: 0 20px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.page-healthcare .hc-section-inner {
+    max-width: 335px !important;
+    width: 100% !important;
+    gap: 24px !important;
+    padding: 0 !important;
+  }
+
+  body.page-healthcare .hc-section-head {
+    max-width: 335px !important;
+    width: 100% !important;
+    gap: 15px !important;
+  }
+
+  body.page-healthcare .hc-section-title,
+  body.page-healthcare .hc-measure-copy h2,
+  body.page-healthcare .hc-testimonials-title,
+  body.page-healthcare .hc-blog-title,
+  body.page-healthcare #bring_happierme .work-demo-title {
+    font-family: Poppins, sans-serif !important;
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    letter-spacing: 0 !important;
+    color: #000 !important;
+    text-align: center !important;
+    width: 335px !important;
+    max-width: 335px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    white-space: normal !important;
+  }
+
+  body.page-healthcare .hc-diff-section .hc-section-title,
+  body.page-healthcare .hc-blog-title {
+    line-height: 1.2 !important;
+  }
+
+  body.page-healthcare .hc-testimonials-title {
+    line-height: 1.5 !important;
+  }
+
+  body.page-healthcare #bring_happierme .work-demo-title {
+    color: #fff !important;
+    line-height: 1.5 !important;
+  }
+
+  body.page-healthcare .hc-section-title br,
+  body.page-healthcare .hc-testimonials-title br {
+    display: none !important;
+  }
+
+  body.page-healthcare .hc-section-sub {
+    font-family: Poppins, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    color: #000 !important;
+    text-align: center !important;
+    max-width: 335px !important;
     margin: 0 auto !important;
   }
 
-  /* Hide prev/next nav buttons on mobile */
-  .hc-slider-footer {
-    display: none !important;
+  body.page-healthcare .hc-diff-section .hc-section-sub {
+    font-size: 15px !important;
   }
 
-  .hc-desc-heading-mobile {
-    display: none !important;
+  body.page-healthcare .hc-diff-section .hc-section-head {
+    gap: 9px !important;
   }
 
-  .hc-desc-title.display_m_none {
-    display: block !important;
+  /* ----- 3. Challenge cards — horizontal scroll ----- */
+  body.page-healthcare .hc-challenge-section .hc-section-inner {
+    max-width: none !important;
+    width: 100% !important;
+    align-items: stretch !important;
+    gap: 24px !important;
   }
 
-  .hc-inspire-leadership-d,
-  .hc-blog-more-d {
-    display: none !important;
+  body.page-healthcare .hc-challenge-section .hc-section-head {
+    padding: 0 !important;
+    margin: 0 auto !important;
   }
 
-  .hc-inspire-leadership-m,
-  .hc-blog-more-m {
-    display: inline !important;
-  }
-
-  /* Section titles: Figma 24px / 335px so they wrap to 2 lines (not 3) */
-  body.page-healthcare main#main .hc-dyk-title,
-  body.page-healthcare main#main .work-testimonials-title,
-  body.page-healthcare main#main .hc-inspire-title,
-  body.page-healthcare main#main .work-blog-title,
-  body.page-healthcare main#main #bring_happierme .work-demo-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.hc-dyk-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.work-testimonials-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.hc-inspire-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.work-blog-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.work-demo-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.hc-dyk-title.fs_30px,
-  body.page-healthcare section.hpt120px ~ main#main h2.work-testimonials-title.fs_30px,
-  body.page-healthcare section.hpt120px ~ main#main h2.hc-inspire-title.fs_30px,
-  body.page-healthcare section.hpt120px ~ main#main h2.work-blog-title.fs_30px,
-  body.page-healthcare section.hpt120px ~ main#main h2.work-demo-title.fs_30px {
-    font-family: 'Poppins', sans-serif !important;
-    font-size: 24px !important;
-    font-weight: 600 !important;
-    color: rgba(0, 0, 0, 1) !important;
-    text-align: center !important;
-    max-width: 335px !important;
-    width: 335px !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
+  body.page-healthcare .hc-challenge-cards {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    grid-template-columns: none !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+    overflow-x: auto !important;
+    width: calc(100% + 40px) !important;
+    margin-left: -20px !important;
+    padding: 0 20px !important;
+    justify-content: flex-start !important;
+    -webkit-overflow-scrolling: touch;
     box-sizing: border-box !important;
   }
 
-  body.page-healthcare main#main .work-testimonials-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.work-testimonials-title {
-    line-height: 150% !important;
+  body.page-healthcare .hc-challenge-card {
+    width: 215px !important;
+    min-width: 215px !important;
+    max-width: 215px !important;
+    height: auto !important;
+    min-height: 174px !important;
+    padding: 24px !important;
+    border-radius: 20px !important;
+    gap: 9px !important;
+    flex: 0 0 215px !important;
   }
 
-  body.page-healthcare main#main .hc-dyk-title,
-  body.page-healthcare main#main .hc-inspire-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.hc-dyk-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.hc-inspire-title {
-    line-height: 140% !important;
+  body.page-healthcare .hc-challenge-stat {
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    line-height: 1.2 !important;
   }
 
-  body.page-healthcare main#main .work-blog-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.work-blog-title {
-    line-height: 120% !important;
+  body.page-healthcare .hc-challenge-text,
+  body.page-healthcare .hc-challenge-cite {
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+  }
+
+  /* ----- 4. Video — title→player 18px, 335×214 ----- */
+  body.page-healthcare .hc-video-section,
+  body.page-healthcare section.hc-video-section {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 18px !important;
+  }
+
+  body.page-healthcare .hc-video-section .section-header-teen {
+    gap: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 335px !important;
+    max-width: 335px !important;
+  }
+
+  body.page-healthcare .hc-video-section .row.center_flex {
+    margin: 0 !important;
+    width: 100% !important;
+  }
+
+  body.page-healthcare .hc-video-section .hc-video-wrap {
+    width: 335px !important;
+    max-width: 335px !important;
+    flex: 0 0 335px !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+  }
+
+  body.page-healthcare .hc-video-wrap,
+  body.page-healthcare .hc-video-section .hc-youtube-player,
+  body.page-healthcare .hc-video-section .youtube-player {
+    width: 335px !important;
+    height: 214px !important;
+    max-width: 335px !important;
+    aspect-ratio: auto !important;
+    overflow: hidden !important;
+    border-radius: 0 !important;
+  }
+
+  body.page-healthcare .hc-video-section .youtube-player iframe,
+  body.page-healthcare .hc-video-section .youtube-player .yt-embed,
+  body.page-healthcare .hc-video-section .youtube-player img,
+  body.page-healthcare .hc-video-section .youtube-player button {
+    width: 100% !important;
+    height: 214px !important;
+    object-fit: cover !important;
+  }
+
+  /* ----- 5. Pillars — centered stack, gap 30 ----- */
+  body.page-healthcare .hc-perf-section .hc-section-inner {
+    gap: 24px !important;
+  }
+
+  body.page-healthcare .hc-pillars {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: none !important;
+    gap: 30px !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  body.page-healthcare .hc-pillar {
+    max-width: none !important;
+    width: 100% !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 12px !important;
+  }
+
+  body.page-healthcare .hc-pillar-icon {
+    align-self: center !important;
     width: auto !important;
+    height: 46px !important;
+    max-width: 60px !important;
+    object-fit: contain !important;
+    margin: 0 auto !important;
   }
 
-  body.page-healthcare main#main #bring_happierme .work-demo-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.work-demo-title {
-    color: rgba(255, 255, 255, 1) !important;
-    line-height: 150% !important;
+  body.page-healthcare .hc-pillar-copy {
+    align-items: center !important;
+    gap: 6px !important;
+    width: 100% !important;
   }
 
-  body.page-healthcare .work-testimonials-header .work-testimonials-title br.display_d_none {
-    display: block !important;
+  body.page-healthcare .hc-pillar-title {
+    font-size: 18px !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
   }
 
-  body.page-healthcare main#main .section-header [class*="col-10"] {
+  body.page-healthcare .hc-pillar-text {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+  }
+
+  /* ----- 6. How different — full-colour cards, gap 10 ----- */
+  body.page-healthcare .hc-diff-section .hc-section-inner {
+    gap: 30px !important;
+  }
+
+  body.page-healthcare .hc-diff-cards {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: none !important;
+    gap: 10px !important;
+    width: 335px !important;
+    max-width: 335px !important;
+  }
+
+  body.page-healthcare .hc-diff-card {
+    max-width: none !important;
+    min-height: 0 !important;
+    height: auto !important;
+    width: 100% !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding: 15px 18px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.page-healthcare .hc-diff-card:nth-child(1) { background: #eea170 !important; }
+  body.page-healthcare .hc-diff-card:nth-child(2) { background: #ed7d6f !important; }
+  body.page-healthcare .hc-diff-card:nth-child(3) { background: #d75b68 !important; }
+  body.page-healthcare .hc-diff-card:nth-child(4) { background: #803358 !important; }
+
+  body.page-healthcare .hc-diff-card-top {
+    height: auto !important;
+    background: transparent !important;
+    padding: 0 !important;
+  }
+
+  body.page-healthcare .hc-diff-card-top .hc-diff-icon {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  body.page-healthcare .hc-diff-card-body,
+  body.page-healthcare .hc-diff-card-top--prevention + .hc-diff-card-body,
+  body.page-healthcare .hc-diff-card-top--root + .hc-diff-card-body,
+  body.page-healthcare .hc-diff-card-top--skills + .hc-diff-card-body,
+  body.page-healthcare .hc-diff-card-top--challenges + .hc-diff-card-body {
+    background: transparent !important;
+    padding: 0 !important;
+    width: 299px !important;
+    max-width: 100% !important;
+  }
+
+  body.page-healthcare .hc-diff-card-title,
+  body.page-healthcare .hc-diff-card-title:hover,
+  body.page-healthcare .hc-diff-card:hover .hc-diff-card-title {
+    margin: 0 !important;
+    font-size: 21px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+    color: #fff !important;
+  }
+
+  body.page-healthcare .hc-diff-card-text,
+  body.page-healthcare .hc-diff-card-text:hover,
+  body.page-healthcare .hc-diff-card:hover .hc-diff-card-text {
+    margin: 0 !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    color: #fff !important;
+  }
+
+  body.page-healthcare .hc-diff-card:nth-child(n+3) .hc-diff-card-text {
+    line-height: 1.4 !important;
+  }
+
+  /* ----- 7. Testimonials — 315 cards, pad 24, quote 12 ----- */
+  body.page-healthcare section.hc-testimonials-section,
+  body.page-healthcare .hc-testimonials-section {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  body.page-healthcare .hc-testimonials-section .hc-testimonials-header,
+  body.page-healthcare main#main .section-header.hc-testimonials-header {
+    margin: 0 0 24px !important;
+    padding: 0 !important;
+  }
+
+  body.page-healthcare .hc-testimonials-header .row.center_flex,
+  body.page-healthcare .hc-blog-header .row.center_flex {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    width: 100% !important;
+    justify-content: center !important;
+  }
+
+  body.page-healthcare .hc-testimonials-header [class*="col-"],
+  body.page-healthcare .hc-blog-header [class*="col-"] {
+    width: 335px !important;
+    max-width: 335px !important;
+    flex: 0 0 335px !important;
+    padding: 0 !important;
+    float: none !important;
+    margin: 0 auto !important;
+  }
+
+  body.page-healthcare .owl_testimonials .hc-testimonial-avatar {
+    width: 60px !important;
+    height: 60px !important;
+    min-width: 60px !important;
+  }
+
+  body.page-healthcare .owl_testimonials .owl-carousel.hc-testimonials-native {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    gap: 20px !important;
+    padding: 0 20px !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body.page-healthcare .owl_testimonials .owl-carousel.hc-testimonials-native > .item,
+  body.page-healthcare .owl_testimonials .owl-carousel.hc-testimonials-native .owl-item {
+    width: 315px !important;
+    min-width: 315px !important;
+    max-width: 315px !important;
+    flex: 0 0 315px !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+
+  body.page-healthcare .owl_testimonials .div_testimonials.hc-testimonial-card,
+  body.page-healthcare section.hpt120px ~ main#main .owl_testimonials .div_testimonials.hc-testimonial-card {
+    width: 315px !important;
+    min-width: 315px !important;
+    max-width: 315px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    padding: 24px !important;
+    border-radius: 20px !important;
+    background: #fff7e6 !important;
+    gap: 15px !important;
+  }
+
+  body.page-healthcare .owl_testimonials .hc-testimonial-name {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    line-height: 1.3 !important;
+    margin-bottom: 3px !important;
+    opacity: 0.75;
+  }
+
+  body.page-healthcare .owl_testimonials .hc-testimonial-role {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    opacity: 0.75;
+  }
+
+  body.page-healthcare .owl_testimonials .hc-testimonial-quote {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    font-style: italic !important;
+    line-height: 1.5 !important;
+    opacity: 0.75;
+  }
+
+  body.page-healthcare .hc-testimonials-footer {
+    display: none !important;
+  }
+
+  /* ----- 8. Human skills — flat list ----- */
+  body.page-healthcare .hc-skills-section .hc-section-inner {
+    gap: 24px !important;
+  }
+
+  body.page-healthcare .hc-skills-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: none !important;
+    gap: 30px !important;
+    max-width: 335px !important;
+    padding: 0 !important;
+  }
+
+  body.page-healthcare .hc-skill-card,
+  body.page-healthcare .hc-skills-grid > .hc-skill-card:nth-child(-n+3) {
+    background: transparent !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    max-width: none !important;
+    gap: 12px !important;
+    box-shadow: none !important;
+  }
+
+  body.page-healthcare .hc-skill-title {
+    margin: 0 0 6px !important;
+    font-size: 18px !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+  }
+
+  body.page-healthcare .hc-skill-text {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+  }
+
+  /* ----- 9. Measure wellbeing — no cream band, stacked ----- */
+  body.page-healthcare .hc-measure {
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 20px !important;
+    overflow: visible !important;
+  }
+
+  body.page-healthcare .hc-measure-band {
+    display: none !important;
+  }
+
+  body.page-healthcare .hc-measure-inner {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 18px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    max-width: 335px !important;
+    margin: 0 auto !important;
+  }
+
+  body.page-healthcare .hc-measure-copy {
+    order: -1;
+    flex: 0 0 auto !important;
+    min-width: 0 !important;
+    max-width: 335px !important;
+    width: 100% !important;
+    height: auto !important;
+    text-align: center !important;
+    gap: 15px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body.page-healthcare .hc-measure-copy h2 {
+    margin: 0 !important;
+  }
+
+  body.page-healthcare .hc-measure-copy p {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+  }
+
+  body.page-healthcare .hc-measure-media {
+    flex: 0 0 auto !important;
+    min-width: 0 !important;
+    width: 320px !important;
+    max-width: 320px !important;
+    height: 401px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  body.page-healthcare .hc-measure-media img {
+    width: 295px !important;
+    height: 382px !important;
+    max-width: none !important;
+    object-fit: contain !important;
+    transform: rotate(-3.88deg) !important;
+    box-shadow: none !important;
+  }
+
+  /* ----- 10. Demo form — py 40, gaps 40, full-width CTA ----- */
+  body.page-healthcare #bring_happierme .work-demo-band,
+  body.page-healthcare #bring_happierme .div_subscription.work-demo-band,
+  body.page-healthcare #bring_happierme .row.work-demo-band {
+    padding: 40px 20px !important;
+  }
+
+  body.page-healthcare #bring_happierme .work-demo-inner,
+  body.page-healthcare #bring_happierme .email-w980px.work-demo-inner,
+  body.page-healthcare #bring_happierme .col-10.work-demo-inner {
+    max-width: 335px !important;
+    width: 335px !important;
+    flex: 0 0 335px !important;
+    gap: 40px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  body.page-healthcare #bring_happierme .work-demo-copy {
+    gap: 15px !important;
+  }
+
+  body.page-healthcare #bring_happierme .work-demo-title,
+  body.page-healthcare section.hpt120px ~ main#main #bring_happierme .work-demo-title {
+    color: #fff !important;
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    line-height: 1.5 !important;
+  }
+
+  body.page-healthcare #bring_happierme .work-demo-subtitle {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    color: #fff !important;
+  }
+
+  body.page-healthcare #bring_happierme .work-demo-fields {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 335px !important;
+    max-width: 100% !important;
+  }
+
+  body.page-healthcare #bring_happierme .work-demo-col {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  body.page-healthcare #bring_happierme .div_input,
+  body.page-healthcare #bring_happierme .form-control.fc_01,
+  body.page-healthcare #bring_happierme .fc_select_01 {
+    width: 100% !important;
+    max-width: 335px !important;
+    height: 50px !important;
+    border-radius: 12px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.page-healthcare #bring_happierme .form-control.fc_01 {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    padding: 10px 16px !important;
+  }
+
+  body.page-healthcare #bring_happierme .work-demo-form-wrap,
+  body.page-healthcare #bring_happierme .work-demo-form-wrap form {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 40px !important;
+    width: 100% !important;
+    max-width: 335px !important;
+    align-items: stretch !important;
+  }
+
+  body.page-healthcare #bring_happierme .work-demo-cta {
+    flex-direction: column !important;
+    gap: 0 !important;
+    width: 335px !important;
+    max-width: 100% !important;
+  }
+
+  body.page-healthcare #bring_happierme .work-demo-cta #Request-Demo,
+  body.page-healthcare #bring_happierme .work-demo-cta .work-demo-btn {
+    width: 335px !important;
+    max-width: 100% !important;
+    height: 55px !important;
+    padding: 15px 30px !important;
+    border-radius: 30px !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+  }
+
+  body.page-healthcare #bring_happierme .work-demo-cta .work-demo-btn-secondary {
+    display: none !important;
+  }
+
+  /* ----- 11. Blog — native horizontal strip (306px cards + peek) ----- */
+  body.page-healthcare .hc-blog-section,
+  body.page-healthcare section.hc-blog-section {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 24px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow-x: hidden !important;
+  }
+
+  body.page-healthcare .hc-blog-section .hc-blog-header,
+  body.page-healthcare main#main .section-header.hc-blog-header {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 20px !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
+  }
+
+  body.page-healthcare .hc-blog-header .row.center_flex,
+  body.page-healthcare .hc-blog-section .hc-blog-header .row {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    text-align: center !important;
+  }
+
+  body.page-healthcare .hc-blog-header [class*="col-"],
+  body.page-healthcare .hc-blog-section .hc-blog-header [class*="col-"] {
+    float: none !important;
     width: 100% !important;
     max-width: 100% !important;
     flex: 0 0 100% !important;
-    padding-left: 20px !important;
-    padding-right: 20px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    text-align: center !important;
+  }
+
+  body.page-healthcare .hc-blog-wrap,
+  body.page-healthcare .hc-blog-section .owl_blog {
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    overflow: visible !important;
+  }
+
+  body.page-healthcare .owl_blog > .owl-carousel.hc-blog-native,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    gap: 14px !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 0 0 20px !important;
+    box-sizing: border-box !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pan-y;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native::-webkit-scrollbar {
+    display: none !important;
+    height: 0 !important;
+  }
+
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .owl-stage-outer,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .owl-stage {
+    display: contents !important;
+    width: auto !important;
+    transform: none !important;
+  }
+
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native > .item,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .owl-item,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .owl-item > .item {
+    flex: 0 0 306px !important;
+    width: 306px !important;
+    max-width: 306px !important;
+    margin: 0 !important;
+    float: none !important;
+  }
+
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native::after {
+    content: "";
+    flex: 0 0 20px;
+  }
+
+  body.page-healthcare .owl_blog .div_blog,
+  body.page-healthcare section.hpt120px ~ main#main .owl_blog .div_blog,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .div_blog {
+    width: 306px !important;
+    max-width: 306px !important;
+    height: 242.54px !important;
+    min-height: 242.54px !important;
+    max-height: 242.54px !important;
+    border-radius: 10px !important;
+    background: #fff7e6 !important;
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 0 !important;
+    margin: 0 !important;
     box-sizing: border-box !important;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main .work-testimonials-footer .sap.work-testimonials-more h4,
-  body.page-healthcare section.hpt120px ~ main#main .work-testimonials-more h4.fs_18px,
-  body.page-healthcare main#main .work-testimonials-more h4 {
-    font-size: 15px !important;
-    line-height: 150% !important;
+  body.page-healthcare section.hpt120px ~ main#main .owl_blog .div_blog img,
+  body.page-healthcare .owl_blog .div_blog img,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .div_blog img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 156.26px !important;
+    min-height: 156.26px !important;
+    max-height: 156.26px !important;
+    object-fit: cover !important;
+    border-radius: 10px 10px 0 0 !important;
+    display: block !important;
+  }
+
+  body.page-healthcare .owl_blog .div_blog > .row:last-child,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .div_blog > .row:last-child {
+    height: 86.28px !important;
+    min-height: 86.28px !important;
+    max-height: 86.28px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff7e6 !important;
+  }
+
+  body.page-healthcare .owl_blog .div_blog > .row:last-child [class^="col-"],
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .div_blog > .row:last-child [class^="col-"] {
+    padding: 10px 20px 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    text-align: left !important;
   }
 
   body.page-healthcare section.hpt120px ~ main#main .owl_blog .div_blog h4,
-  body.page-healthcare section.hpt120px ~ main#main .owl_blog .div_blog h4.fs_18px,
-  body.page-healthcare main#main .owl_blog .div_blog h4 {
+  body.page-healthcare .owl_blog .div_blog h4,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .div_blog h4 {
+    font-family: Poppins, sans-serif !important;
     font-size: 15px !important;
-    line-height: 140% !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    min-height: 0 !important;
+    max-width: 265px !important;
+    color: #000 !important;
+    text-align: left !important;
   }
 
-  body.page-healthcare .flex_block .hc-desc-title,
-  body.page-healthcare section.hpt120px ~ main#main .flex_block h2.hc-desc-title,
-  body.page-healthcare section.hpt120px ~ main#main .flex_block h2.hc-desc-title.fs_30px {
-    font-size: 24px !important;
-    font-weight: 600 !important;
-    line-height: 150% !important;
-    max-width: 335px !important;
-    width: 335px !important;
+  body.page-healthcare .owl_blog {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 24px !important;
   }
 
-  /* Hide scrollbars in "Did you know?" section on mobile */
-  .div_dyk {
-    overflow-x: auto;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-  }
-  .div_dyk::-webkit-scrollbar {
-    display: none;
+  body.page-healthcare .hc-blog-footer {
+    display: flex !important;
+    justify-content: center !important;
+    margin-top: 0 !important;
+    padding: 0 20px !important;
   }
 
-  /* Hide scrollbars in testimonials and blog owl carousel sections on mobile */
-  .owl_testimonials .owl-stage-outer,
-  .owl_blog .owl-stage-outer {
-    scrollbar-width: none;
-    -ms-overflow-style: none;
+  body.page-healthcare .hc-blog-footer .hc-blog-more {
+    justify-content: center !important;
   }
-  .owl_testimonials .owl-stage-outer::-webkit-scrollbar,
-  .owl_blog .owl-stage-outer::-webkit-scrollbar {
-    display: none;
-  }
-}
 
-/* Wide screen (1400px+): 3 full testimonial cards, no clipped peeks */
-@media (min-width: 1400px) {
-  .hc-testimonials-footer {
+  body.page-healthcare .hc-blog-footer .hc-blog-more h4 {
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+    color: #d7586b !important;
+    text-decoration: underline !important;
+  }
+
+  body.page-healthcare .hc-blog-nav,
+  body.page-healthcare .hc-blog-footer .hc-blog-nav {
     display: none !important;
+    margin: 0 !important;
   }
-
-  .work-testimonials-wrap {
-    overflow: hidden;
-  }
-
-  .owl_testimonials {
-    overflow: visible;
-  }
-
-  .owl_testimonials > .owl-carousel > .owl-stage-outer {
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-    overflow: hidden !important;
-    display: block;
-  }
-
-  .owl_testimonials .owl-carousel .owl-stage {
-    left: 0 !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-  }
-
-  /* Blog: show all cards, hide arrows / scrollbar — match index.php */
-  .work-blog-footer .work-blog-nav,
-  .owl_blog .work-blog-footer .owl-nav,
-  .owl_blog .work-blog-footer .owl-controls {
-    display: none !important;
-    visibility: hidden !important;
-  }
-
-  .owl_blog .owl-carousel.hc-blog-wide {
-    display: flex;
-    flex-wrap: nowrap;
-    justify-content: center;
-    overflow: visible;
-  }
-}
-
-@media screen and (min-width: 1600px) {
-    .row.center_flex .col-sm-10.div_inspire,
-    .row.center_flex .col-xs-10.div_inspire,
-    .row.center_flex .col-10.div_inspire {
-    width: 980px !important;
-}
- .row.center_flex .col-sm-10 .email-w980px, .row.center_flex .col-xs-10 .email-w980px, .row.center_flex .col-10.email-w980px{
-    width: 980px !important;
-}
-#Request-Demo{
-    width: 205px;
-}
-.absolute_desc{
-    width: 980px !important;
-    top: 3rem;
-    left: 6px;
-
-}
-.h-800{
-    height: 800px;
-}
 }

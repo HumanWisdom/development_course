@@ -1,0 +1,2305 @@
+/* HappierMe for Education — Figma 13522:12353 (desktop) / 13522:15737 (mobile)
+   Section rhythm: 100px between desktop blocks; content max 1340 / 980 */
+
+/* ---------- 1. Hero banner — Figma 1440×610 ---------- */
+/* Fixed header is 120px + 50px audience bar = 170px. */
+body.page-education section.hpt120px {
+  margin: 0;
+  padding: 0;
+  padding-top: 170px;
+}
+
+body.page-education .healthcare-hero-shell .mt3rem {
+  margin-top: 0 !important;
+}
+
+body.page-education .healthcare-hero-shell {
+  position: relative;
+  height: 610px;
+  max-height: 610px;
+  overflow: hidden;
+}
+
+body.page-education .healthcare-hero-shell .prelative,
+body.page-education .healthcare-hero-shell .mt3rem {
+  height: 610px;
+  max-height: 610px;
+  margin: 0 !important;
+  overflow: hidden;
+}
+
+body.page-education .healthcare-hero-shell .h-800,
+body.page-education .healthcare-hero-shell .wide-screen-only,
+body.page-education .healthcare-hero-shell img.img-responsive.w100p.display_m_none,
+body.page-education .healthcare-hero-shell img.img-responsive.w100p.h-800 {
+  width: 100% !important;
+  height: 610px !important;
+  max-height: 610px !important;
+  min-height: 610px !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  display: block;
+}
+
+/* Figma 13522:12359 — copy at left 230 / top 135, width 507 */
+body.page-education .healthcare-hero-shell .absolute_desc,
+body.page-education .healthcare-hero-shell .absolute_desc_m {
+  position: absolute !important;
+  top: 135px !important;
+  /* 230px inside a centered 1440 frame: 50% - 720 + 230 */
+  left: max(20px, calc(50% - 490px)) !important;
+  right: auto !important;
+  bottom: auto !important;
+  height: auto !important;
+  max-height: none !important;
+  width: 507px !important;
+  max-width: calc(100% - 250px) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  box-sizing: border-box !important;
+  z-index: 2 !important;
+}
+
+body.page-education .healthcare-hero-shell .absolute_desc > .edu-hero-stack,
+body.page-education .healthcare-hero-shell .absolute_desc_m > .edu-hero-stack {
+  margin-left: 0 !important;
+  width: 507px !important;
+  max-width: 100% !important;
+  text-align: left !important;
+}
+
+@media (min-width: 768px) {
+  body.page-education .healthcare-hero-shell,
+  body.page-education .healthcare-hero-shell .prelative,
+  body.page-education .healthcare-hero-shell .mt3rem {
+    height: 610px !important;
+    max-height: 610px !important;
+    min-height: 610px !important;
+    overflow: hidden;
+    background: #f5ece3;
+  }
+
+  body.page-education .healthcare-hero-shell img.img-responsive.w100p.display_m_none.h-800 {
+    display: block !important;
+    width: min(1440px, 100%) !important;
+    max-width: 1440px !important;
+    height: 610px !important;
+    max-height: 610px !important;
+    min-height: 610px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    aspect-ratio: auto !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+
+  body.page-education .healthcare-hero-shell img.img-responsive.w100p.display_m_none.wide-screen-only {
+    display: none !important;
+  }
+
+  body.page-education .healthcare-hero-shell .absolute_desc,
+  body.page-education .healthcare-hero-shell .absolute_desc_m {
+    top: 135px !important;
+    left: max(20px, calc(50% - 490px)) !important;
+    width: 507px !important;
+    max-width: calc(100% - 40px) !important;
+    transform: none !important;
+    z-index: 2 !important;
+  }
+}
+
+@media (min-width: 1441px) {
+  body.page-education .healthcare-hero-shell,
+  body.page-education .healthcare-hero-shell .prelative,
+  body.page-education .healthcare-hero-shell .mt3rem {
+    height: max(610px, calc(100vw * 1906 / 6000)) !important;
+    max-height: none !important;
+    min-height: 610px !important;
+  }
+
+  body.page-education .healthcare-hero-shell img.img-responsive.w100p.display_m_none.h-800 {
+    display: none !important;
+  }
+
+  body.page-education .healthcare-hero-shell img.img-responsive.w100p.display_m_none.wide-screen-only {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: 100% !important;
+    max-height: none !important;
+    min-height: 610px !important;
+    margin: 0 !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+}
+
+@media screen and (max-width: 1599px) {
+  body.page-education .healthcare-hero-shell .h-800,
+  body.page-education .h-800 {
+    height: 610px !important;
+    max-height: 610px !important;
+  }
+}
+
+body.page-education .healthcare-hero-shell .edu-hero-stack {
+  width: 507px !important;
+  max-width: 100%;
+}
+
+/* Figma 13522:12361 — Poppins 600 / 42px / 1.2 / black */
+body.page-education .edu-hero-stack h1,
+body.page-education section.hpt120px .absolute_desc_m .edu-hero-stack h1 {
+  font-family: Poppins, sans-serif !important;
+  font-size: 42px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  color: #000000 !important;
+  text-align: left !important;
+  margin: 0 !important;
+}
+
+/* Figma 13522:12362 — Poppins 400 / 18px / 1.6 / rgba(0,0,0,0.75) */
+body.page-education .edu-hero-stack h5,
+body.page-education section.hpt120px .absolute_desc_m .edu-hero-stack h5 {
+  font-family: Poppins, sans-serif !important;
+  font-size: 18px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+  color: rgba(0, 0, 0, 0.75) !important;
+  -webkit-text-fill-color: rgba(0, 0, 0, 0.75);
+  text-align: left !important;
+  margin: 18px 0 0 !important;
+}
+
+body.page-education .edu-hero-link-chevron {
+  display: none;
+}
+
+body.page-education .edu-hero-ctas {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 30px;
+  width: auto !important;
+  max-width: 100%;
+}
+
+body.page-education .edu-hero-try {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  flex: 0 0 auto;
+}
+
+body.page-education .edu-hero-note,
+body.page-education .edu-hero-note:hover,
+body.page-education .edu-hero-try:hover .edu-hero-note,
+body.page-education .edu-hero-try a:hover + .edu-hero-note {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  text-decoration: none !important;
+  text-align: center;
+  white-space: nowrap;
+}
+
+body.page-education .edu-hero-ctas > a,
+body.page-education .healthcare-hero-shell .edu-hero-ctas > a,
+body.page-education .healthcare-hero-shell .absolute_desc_m .edu-hero-ctas > a,
+body.page-education .healthcare-hero-shell .absolute_desc_m a[href="#bring_happierme"] {
+  display: inline-flex !important;
+  width: auto !important;
+  max-width: none !important;
+  flex: 0 0 auto !important;
+  justify-content: center !important;
+  text-decoration: none;
+}
+
+body.page-education .edu-hero-ctas .btn_tff:not(.edu-hero-btn--outline),
+body.page-education .edu-hero-ctas .req_button:not(.edu-hero-btn--outline),
+body.page-education .healthcare-hero-shell .absolute_desc_m .edu-hero-ctas .btn_tff:not(.edu-hero-btn--outline),
+body.page-education .healthcare-hero-shell .absolute_desc_m .edu-hero-ctas .req_button:not(.edu-hero-btn--outline),
+body.page-education .req_button.edu-hero-btn:not(.edu-hero-btn--outline) {
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: auto !important;
+  min-height: 51px;
+  margin: 0 !important;
+  padding: 13px 24px !important;
+  border-radius: 24px !important;
+  background: linear-gradient(180deg, #ed7d6f 0%, #d7586b 100%) !important;
+  border: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  white-space: nowrap;
+  box-sizing: border-box;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+body.page-education .edu-hero-ctas a.edu-hero-btn--outline,
+body.page-education .edu-hero-ctas #requestDemoForEducation.edu-hero-btn--outline {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  width: auto !important;
+  height: auto !important;
+  min-height: 51px;
+  padding: 12px 24px !important;
+  box-sizing: border-box !important;
+  line-height: 1.4 !important;
+  border-radius: 24px !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  background: #fff !important;
+  background-image: none !important;
+  border: 1px solid #d7586b !important;
+  color: #d7586b !important;
+  -webkit-text-fill-color: #d7586b;
+  white-space: nowrap;
+  text-decoration: none !important;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+body.page-education .edu-hero-ctas #requestDemoForEducation .edu-hero-link-label {
+  display: block;
+  height: auto;
+  line-height: 1.4;
+}
+
+body.page-education .edu-hero-ctas .btn_tff:not(.edu-hero-btn--outline):hover,
+body.page-education .edu-hero-ctas .btn_tff:not(.edu-hero-btn--outline):focus:hover,
+body.page-education .edu-hero-ctas .btn_tff:not(.edu-hero-btn--outline):active,
+body.page-education .edu-hero-ctas a.edu-hero-btn:not(.edu-hero-btn--outline):hover,
+body.page-education .edu-hero-ctas a.edu-hero-btn:not(.edu-hero-btn--outline):active {
+  background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
+  color: #fff !important;
+  text-decoration: none !important;
+}
+
+body.page-education .edu-hero-ctas a.edu-hero-btn--outline:hover,
+body.page-education .edu-hero-ctas a.edu-hero-btn--outline:focus:hover,
+body.page-education .edu-hero-ctas a.edu-hero-btn--outline:active,
+body.page-education .edu-hero-ctas #requestDemoForEducation.edu-hero-btn--outline:hover,
+body.page-education .edu-hero-ctas #requestDemoForEducation.edu-hero-btn--outline:active {
+  background: #fff !important;
+  background-image: none !important;
+  border-color: #bf5061 !important;
+  color: #bf5061 !important;
+  -webkit-text-fill-color: #bf5061;
+}
+
+/* ---------- 2. Trust bar (1440×105) ---------- */
+body.page-education .edu-trust {
+  background: #fff7e6;
+  height: 105px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+body.page-education .edu-trust-inner {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+
+body.page-education .edu-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+body.page-education .edu-trust-item img {
+  display: block;
+  height: 45px;
+  width: auto;
+  object-fit: contain;
+}
+
+body.page-education .edu-trust-item span {
+  font-family: Poppins, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #000;
+}
+
+/* ---------- Shared section shell (100px rhythm, 40px head→content) ---------- */
+body.page-education .edu-section {
+  padding: 100px 50px 0;
+  box-sizing: border-box;
+}
+
+body.page-education .edu-challenge-section {
+  padding-top: 100px;
+}
+
+body.page-education .edu-section-inner {
+  max-width: 1340px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Figma 13522:12435 — title height 50, pillar row starts at y=110 → 60px gap */
+body.page-education .edu-perf-section .edu-section-inner {
+  gap: 60px;
+}
+
+body.page-education .edu-section-head {
+  max-width: 980px;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+body.page-education .edu-section-title {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #000;
+}
+
+body.page-education .edu-section-sub {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #000;
+}
+
+/* ---------- 3. Student challenge cards (320×244) ---------- */
+body.page-education .edu-challenge-cards {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 320px));
+  justify-content: space-between;
+  gap: 20px;
+}
+
+body.page-education .edu-challenge-card {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  min-height: 244px;
+  border-radius: 20px;
+  padding: 36px;
+  text-align: center;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+body.page-education .edu-challenge-card--1 { background: #eea170; }
+body.page-education .edu-challenge-card--2 { background: #ed7d6f; }
+body.page-education .edu-challenge-card--3 { background: #d75b68; }
+body.page-education .edu-challenge-card--4 { background: #803358; }
+
+body.page-education .edu-challenge-stat-group {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 100%;
+}
+
+body.page-education .edu-challenge-stat {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+body.page-education .edu-challenge-text {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #ffffff;
+}
+
+body.page-education .edu-challenge-cite {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #ffffff;
+}
+
+/* Keep white text on hover */
+body.page-education .edu-challenge-card p,
+body.page-education .edu-challenge-card p:hover,
+body.page-education .edu-challenge-card:hover p,
+body.page-education .edu-challenge-stat,
+body.page-education .edu-challenge-stat:hover,
+body.page-education .edu-challenge-text,
+body.page-education .edu-challenge-text:hover,
+body.page-education .edu-challenge-cite,
+body.page-education .edu-challenge-cite:hover {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff;
+  text-decoration: none !important;
+}
+
+/* ---------- 4. Video (title lh 1.2, gap 60, player 810×456, centered) ---------- */
+body.page-education .edu-video-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+}
+
+body.page-education .edu-video-section .edu-section-inner,
+body.page-education .edu-video-section .section-header-teen {
+  width: 100%;
+  max-width: 810px;
+}
+
+body.page-education .edu-video-section .edu-section-title {
+  line-height: 1.2;
+  white-space: nowrap;
+  text-align: center;
+}
+
+body.page-education .edu-video-section > .row.center_flex {
+  width: 100%;
+  justify-content: center !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+body.page-education .edu-video-wrap {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  max-width: min(810px, calc(100% - 40px)) !important;
+  flex: 0 1 810px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  float: none !important;
+  padding: 0 !important;
+}
+
+body.page-education .edu-video-wrap .edu-youtube-player,
+body.page-education .edu-video-wrap .youtube-player {
+  position: relative;
+  width: 100%;
+  max-width: 810px;
+  height: 455.625px;
+  aspect-ratio: auto;
+  border-radius: 0;
+  overflow: hidden;
+  background: #111;
+}
+
+body.page-education .edu-video-wrap .youtube-player .yt-embed,
+body.page-education .edu-video-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  border: 0;
+  display: block;
+}
+
+body.page-education #eduYoutubeCover {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  cursor: pointer;
+  z-index: 2;
+}
+
+body.page-education #eduYoutubeCover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---------- 5. HappierMe helps students thrive (pillars) ---------- */
+body.page-education .edu-pillars {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 266px));
+  justify-content: space-between;
+  column-gap: 72px;
+  row-gap: 40px;
+  padding: 0 30px;
+  box-sizing: border-box;
+}
+
+body.page-education .edu-pillar {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+  width: 100%;
+  max-width: 266px;
+}
+
+body.page-education .edu-pillar-icon {
+  display: block;
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+  align-self: flex-start;
+}
+
+body.page-education .edu-pillar-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+body.page-education .edu-pillar-title {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #000;
+}
+
+body.page-education .edu-pillar-text {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #000;
+}
+
+/* ---------- 6. How HappierMe is different (cards 320×408, top 150) ---------- */
+body.page-education .edu-diff-section .edu-section-title {
+  line-height: 1.2;
+}
+
+body.page-education .edu-diff-section .edu-section-title,
+body.page-education .edu-diff-section .edu-section-title:hover,
+body.page-education .edu-diff-section .edu-section-sub,
+body.page-education .edu-diff-section .edu-section-sub:hover,
+body.page-education .edu-diff-card-title,
+body.page-education .edu-diff-card-title:hover,
+body.page-education .edu-diff-card-text,
+body.page-education .edu-diff-card-text:hover,
+body.page-education .edu-diff-card:hover .edu-diff-card-title,
+body.page-education .edu-diff-card:hover .edu-diff-card-text {
+  color: #000 !important;
+  text-decoration: none !important;
+}
+
+body.page-education .edu-diff-cards {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 320px));
+  justify-content: space-between;
+  gap: 20px;
+}
+
+body.page-education .edu-diff-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 320px;
+  min-height: 408px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+body.page-education .edu-diff-card-top {
+  height: 150px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.page-education .edu-diff-card-top--prevention { background: #eea170 !important; }
+body.page-education .edu-diff-card-top--root { background: #ed7d6f !important; }
+body.page-education .edu-diff-card-top--skills { background: #d75b68 !important; }
+body.page-education .edu-diff-card-top--challenges { background: #803358 !important; }
+
+body.page-education .edu-diff-card-top .edu-diff-icon {
+  width: 66px;
+  height: 66px;
+  object-fit: contain;
+  display: block;
+}
+
+body.page-education .edu-diff-card-body {
+  flex: 1;
+  background: #fff7e6;
+  padding: 36px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+body.page-education .edu-diff-card-top--prevention + .edu-diff-card-body { background: rgba(238, 161, 112, 0.1) !important; }
+body.page-education .edu-diff-card-top--root + .edu-diff-card-body { background: rgba(237, 125, 111, 0.1) !important; }
+body.page-education .edu-diff-card-top--skills + .edu-diff-card-body { background: rgba(215, 91, 104, 0.1) !important; }
+body.page-education .edu-diff-card-top--challenges + .edu-diff-card-body { background: rgba(128, 51, 88, 0.1) !important; }
+
+body.page-education .edu-diff-card-title {
+  margin: 0 0 9px;
+  font-family: Poppins, sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #000;
+}
+
+/* Figma 13522:12506 — 15px regular lh 1.5 */
+body.page-education .edu-diff-card-text {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #000;
+}
+
+/* ---------- 7. Testimonials (Figma 13522:12541: 1340 row, gap 20, cards ~433×305, title 36) ---------- */
+body.page-education .edu-testimonials-section {
+  margin-top: 100px;
+  padding: 0 50px;
+  box-sizing: border-box;
+}
+
+body.page-education .edu-testimonials-section .edu-testimonials-header,
+body.page-education main#main .section-header.edu-testimonials-header {
+  margin: 0 0 40px !important;
+  padding: 0 !important;
+}
+
+body.page-education .edu-testimonials-title,
+body.page-education main#main .edu-testimonials-header .edu-testimonials-title,
+body.page-education section.hpt120px ~ main#main .edu-testimonials-header h2.edu-testimonials-title {
+  font-family: Poppins, sans-serif !important;
+  font-size: 36px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  color: #000 !important;
+  max-width: 676px !important;
+  text-align: center !important;
+}
+
+body.page-education .edu-testimonials-wrap {
+  max-width: 1340px !important;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+body.page-education .owl_testimonials {
+  --edu-testimonial-gap: 20px !important;
+}
+
+body.page-education .owl_testimonials > .owl-carousel {
+  padding-bottom: 0;
+}
+
+body.page-education .owl_testimonials > .owl-carousel:not(.owl-loaded):not(.edu-testimonials-native) {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  gap: 20px;
+  overflow: hidden;
+  width: 100%;
+}
+
+body.page-education .owl_testimonials > .owl-carousel:not(.owl-loaded):not(.edu-testimonials-native) > .item {
+  flex: 0 0 calc((100% - 40px) / 3);
+  max-width: calc((100% - 40px) / 3);
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}
+
+body.page-education .owl_testimonials .div_testimonials.edu-testimonial-card,
+body.page-education section.hpt120px ~ main#main .owl_testimonials .div_testimonials.edu-testimonial-card {
+  height: 305px !important;
+  min-height: 305px !important;
+  max-height: none !important;
+  padding: 36px !important;
+  border-radius: 20px !important;
+  background: #fff7e6 !important;
+  gap: 15px !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+}
+
+body.page-education .owl_testimonials .owl-carousel:not(.edu-testimonials-native) .owl-item .item,
+body.page-education section.hpt120px ~ main#main .owl_testimonials .owl-carousel:not(.edu-testimonials-native) .owl-item .item {
+  height: auto !important;
+  min-height: 305px !important;
+}
+
+body.page-education .owl_testimonials .owl-carousel .owl-item {
+  margin-right: 20px !important;
+}
+
+body.page-education .owl_testimonials .edu-testimonial-name {
+  font-family: Poppins, sans-serif !important;
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+  margin: 0 0 3px !important;
+  color: #000 !important;
+}
+
+body.page-education .owl_testimonials .edu-testimonial-role {
+  font-family: Poppins, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  margin: 0 !important;
+  color: #000 !important;
+}
+
+body.page-education .owl_testimonials .edu-testimonial-quote {
+  font-family: Poppins, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  font-style: italic !important;
+  line-height: 1.5 !important;
+  color: #000 !important;
+  overflow: visible !important;
+}
+
+body.page-education .owl_testimonials .edu-testimonials-footer {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  min-height: 40px;
+  width: 100%;
+}
+
+/* ---------- 8. Human skills (cards 313×355 / 324, gap 20, pad 36) ---------- */
+body.page-education .edu-skills-section {
+  padding-top: 100px;
+}
+
+body.page-education .edu-skills-grid {
+  width: 100%;
+  max-width: 980px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 313px));
+  justify-content: space-between;
+  gap: 20px;
+}
+
+body.page-education .edu-skill-card {
+  background: #fff7e6;
+  border-radius: 20px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 324px;
+}
+
+body.page-education .edu-skills-grid > .edu-skill-card:nth-child(-n+3) {
+  min-height: 355px;
+}
+
+body.page-education .edu-skill-icon {
+  display: block;
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+body.page-education .edu-skill-title {
+  margin: 0 0 9px;
+  font-family: Poppins, sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #000;
+}
+
+body.page-education .edu-skill-text {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #000;
+}
+
+/* ---------- 9. Measure wellbeing
+   Figma 13522:12630: cream banner 1440×400; image ~503×630 overflows top+bottom (~115 each) ---------- */
+body.page-education .edu-measure {
+  margin-top: 100px;
+  padding: 0;
+  position: relative;
+  height: 630px;
+  overflow: visible;
+}
+
+body.page-education .edu-measure-band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 115px;
+  height: 400px;
+  background: #fff7e6;
+  padding: 0;
+  z-index: 0;
+  box-sizing: border-box;
+}
+
+body.page-education .edu-measure-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 980px;
+  height: 630px;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  box-sizing: border-box;
+}
+
+body.page-education .edu-measure-media {
+  flex: 0 0 auto;
+  max-width: 503px;
+  width: 503px;
+  height: 630px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.page-education .edu-measure-media img {
+  width: 463px;
+  max-width: 100%;
+  height: 600px;
+  display: block;
+  transform: rotate(-3.88deg);
+  box-shadow: none;
+  object-fit: contain;
+}
+
+body.page-education .edu-measure-copy {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+  width: 417px;
+  max-width: 417px;
+  min-width: 417px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-sizing: border-box;
+}
+
+body.page-education .edu-measure-copy h2,
+body.page-education .edu-measure-copy h2.edu-section-title {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  font-family: Poppins, sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #000;
+  text-align: left;
+  white-space: normal;
+}
+
+body.page-education .edu-measure-copy p {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #000;
+}
+
+@media (max-width: 1100px) and (min-width: 768px) {
+  body.page-education .edu-measure-inner {
+    max-width: 100%;
+    padding: 0 40px;
+    gap: 40px;
+  }
+
+  body.page-education .edu-measure-media {
+    flex: 0 1 420px;
+    width: auto;
+    max-width: 420px;
+  }
+
+  body.page-education .edu-measure-copy {
+    flex: 1 1 auto;
+    width: auto;
+    min-width: min(417px, 100%);
+    max-width: 417px;
+    height: auto;
+  }
+}
+
+/* ---------- 10. Demo form (Figma 13522:12643 — title 36/1.2, CTAs 47, gap 10) ---------- */
+body.page-education #bring_happierme {
+  margin-top: 100px;
+  scroll-margin-top: 180px;
+}
+
+@media (max-width: 767px) {
+  body.page-education #bring_happierme {
+    scroll-margin-top: 80px;
+  }
+}
+
+body.page-education #bring_happierme .work-demo-band,
+body.page-education #bring_happierme .div_subscription.work-demo-band {
+  padding: 80px 20px !important;
+}
+
+body.page-education #bring_happierme .work-demo-copy {
+  gap: 15px !important;
+}
+
+body.page-education #bring_happierme .work-demo-title,
+body.page-education section.hpt120px ~ main#main #bring_happierme .work-demo-title {
+  font-size: 36px !important;
+  line-height: 1.2 !important;
+  max-width: none !important;
+}
+
+body.page-education #bring_happierme .work-demo-col {
+  gap: 16px !important;
+}
+
+body.page-education #bring_happierme .work-demo-cta {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  gap: 10px !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: auto !important;
+  max-width: 100%;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+body.page-education #bring_happierme .work-demo-cta #Request-Demo,
+body.page-education #bring_happierme .work-demo-cta #Request-Demo:focus,
+body.page-education #bring_happierme .work-demo-cta .work-demo-btn,
+body.page-education #bring_happierme .work-demo-cta .work-demo-btn-secondary {
+  background: linear-gradient(180deg, #ed7d6f 0%, #d7586b 100%) !important;
+  border: 0 !important;
+  border-radius: 24px !important;
+  height: 47px !important;
+  padding: 13px 40px !important;
+  margin: 0 !important;
+  color: #fff !important;
+  font-family: Poppins, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  box-sizing: border-box !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 auto !important;
+  white-space: nowrap;
+  text-decoration: none !important;
+  transition: background 0.3s;
+}
+
+body.page-education #bring_happierme .work-demo-cta #Request-Demo:hover,
+body.page-education #bring_happierme .work-demo-cta #Request-Demo:focus:hover,
+body.page-education #bring_happierme .work-demo-cta #Request-Demo:active,
+body.page-education #bring_happierme .work-demo-cta .work-demo-btn:hover,
+body.page-education #bring_happierme .work-demo-cta .work-demo-btn:active,
+body.page-education #bring_happierme .work-demo-cta .work-demo-btn-secondary:hover,
+body.page-education #bring_happierme .work-demo-cta .work-demo-btn-secondary:focus:hover,
+body.page-education #bring_happierme .work-demo-cta .work-demo-btn-secondary:active {
+  background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
+  color: #fff !important;
+  text-decoration: none !important;
+}
+
+body.page-education #bring_happierme .work-demo-cta #Request-Demo,
+body.page-education #bring_happierme .work-demo-cta .work-demo-btn {
+  width: 205px !important;
+  max-width: 205px !important;
+}
+
+body.page-education #bring_happierme .work-demo-cta .work-demo-btn-secondary {
+  width: auto !important;
+  max-width: none !important;
+  text-decoration: none !important;
+}
+
+/* ---------- 11. Blog section ---------- */
+body.page-education .edu-blog-section {
+  margin-top: 100px;
+  padding: 0 50px 100px;
+  box-sizing: border-box;
+}
+
+body.page-education .edu-blog-section .edu-blog-header {
+  margin: 0 0 40px !important;
+  padding: 0 !important;
+}
+
+body.page-education .edu-blog-title,
+body.page-education section.hpt120px ~ main#main .edu-blog-header h2.edu-blog-title {
+  font-family: Poppins, sans-serif !important;
+  font-size: 36px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  color: #000 !important;
+}
+
+body.page-education .edu-copy-mobile:not(.display_d_none) {
+  display: none !important;
+}
+
+/* ---------- Responsive (tablet / small desktop) ---------- */
+@media (max-width: 1200px) {
+  body.page-education .edu-pillars,
+  body.page-education .edu-diff-cards,
+  body.page-education .edu-challenge-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-content: stretch;
+    column-gap: 20px;
+  }
+
+  body.page-education .edu-pillar,
+  body.page-education .edu-diff-card,
+  body.page-education .edu-challenge-card {
+    max-width: none;
+  }
+
+  body.page-education .edu-skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-content: stretch;
+  }
+
+  body.page-education .edu-measure {
+    height: auto;
+  }
+
+  body.page-education .edu-measure-band {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    height: auto;
+  }
+
+  body.page-education .edu-measure-inner {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    height: auto;
+    min-height: 0;
+    padding: 40px 20px;
+  }
+
+  body.page-education .edu-measure-copy {
+    flex: 0 0 auto;
+    min-width: 0;
+    width: 100%;
+    max-width: 417px;
+    height: auto;
+    order: -1;
+    text-align: center;
+  }
+
+  body.page-education .edu-measure-copy h2,
+  body.page-education .edu-measure-copy h2.edu-section-title {
+    text-align: center;
+  }
+
+  body.page-education .edu-measure-media {
+    flex: none;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+  }
+
+  body.page-education .edu-measure-media img {
+    width: 100%;
+    height: auto;
+  }
+
+  body.page-education .edu-video-section .edu-section-title {
+    white-space: normal;
+  }
+}
+
+/* ---------- Mobile — Figma 13522:15737 (375px) ---------- */
+@media (max-width: 767px) {
+  body.page-education .edu-copy-desktop.display_m_none,
+  body.page-education main#main .edu-copy-desktop.display_m_none {
+    display: none !important;
+  }
+
+  body.page-education .edu-copy-mobile.display_d_none,
+  body.page-education main#main h2 .edu-copy-mobile.display_d_none,
+  body.page-education main#main p .edu-copy-mobile.display_d_none,
+  body.page-education main#main h4 .edu-copy-mobile.display_d_none {
+    display: inline !important;
+  }
+
+  body.page-education section.hpt120px {
+    padding-top: 70px !important;
+    padding-bottom: 0 !important;
+  }
+
+  body.page-education main#main {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    margin-top: 60px;
+  }
+
+  body.page-education main#main > section,
+  body.page-education main#main > .edu-measure,
+  body.page-education #bring_happierme {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+  }
+
+  /* ----- 1. Hero — Figma 13522:15760 (375×730) ----- */
+  body.page-education .healthcare-hero-shell {
+    height: auto !important;
+    max-height: none !important;
+    min-height: 730px !important;
+    overflow: hidden !important;
+  }
+
+  body.page-education .healthcare-hero-shell .prelative,
+  body.page-education .healthcare-hero-shell .mt3rem {
+    height: 100% !important;
+    max-height: none !important;
+    min-height: 730px !important;
+    overflow: hidden !important;
+  }
+
+  body.page-education .healthcare-hero-shell img.img-responsive.w100p.display_d_none,
+  body.page-education .healthcare-hero-shell img.display_d_none {
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    min-height: 730px !important;
+    object-fit: cover !important;
+    object-position: center bottom !important;
+    display: block !important;
+  }
+
+  body.page-education .healthcare-hero-shell .h-800,
+  body.page-education .healthcare-hero-shell .wide-screen-only,
+  body.page-education .healthcare-hero-shell img.img-responsive.w100p.display_m_none,
+  body.page-education .healthcare-hero-shell img.img-responsive.w100p.h-800,
+  body.page-education .h-800 {
+    display: none !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    max-height: 0 !important;
+  }
+
+  body.page-education .healthcare-hero-shell .absolute_desc,
+  body.page-education .healthcare-hero-shell .absolute_desc_m {
+    position: absolute !important;
+    top: 50px !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    padding: 0 20px !important;
+    margin: 0 !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+    box-sizing: border-box !important;
+  }
+
+  body.page-education .healthcare-hero-shell .absolute_desc > .edu-hero-stack,
+  body.page-education .healthcare-hero-shell .absolute_desc_m > .edu-hero-stack,
+  body.page-education .healthcare-hero-shell .edu-hero-stack {
+    width: 335px !important;
+    max-width: 335px !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 15px !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
+  }
+
+  /* Figma 13522:15763 — 27px SemiBold lh 1.4 black */
+  body.page-education .edu-hero-stack h1,
+  body.page-education .healthcare-hero-shell .absolute_desc_m h1,
+  body.page-education section.hpt120px .absolute_desc_m .edu-hero-stack h1 {
+    width: 335px !important;
+    max-width: 335px !important;
+    margin: 0 !important;
+    font-family: Poppins, sans-serif !important;
+    font-size: 27px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    letter-spacing: 0 !important;
+    color: #000 !important;
+    text-align: center !important;
+  }
+
+  /* Figma 13522:15764 — 15px Regular lh 1.5 rgba(0,0,0,0.76) */
+  body.page-education .edu-hero-stack h5,
+  body.page-education .healthcare-hero-shell .absolute_desc_m h5,
+  body.page-education section.hpt120px .absolute_desc_m .edu-hero-stack h5 {
+    width: 335px !important;
+    max-width: 335px !important;
+    margin: 0 !important;
+    font-family: Poppins, sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0 !important;
+    color: rgba(0, 0, 0, 0.76) !important;
+    -webkit-text-fill-color: rgba(0, 0, 0, 0.76);
+    text-align: center !important;
+  }
+
+  /* Figma 13522:15765 — 24px from subtitle (15 gap + 9 margin-top), 9px gap between try-block and demo link */
+  body.page-education .edu-hero-ctas,
+  body.page-education .healthcare-hero-shell .absolute_desc_m .edu-hero-ctas {
+    display: flex !important;
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 9px !important;
+    margin-top: 9px !important;
+    width: 335px !important;
+    max-width: 335px !important;
+  }
+
+  body.page-education .edu-hero-try {
+    width: 335px !important;
+    max-width: 335px !important;
+    align-items: center !important;
+    gap: 12px !important;
+    order: 1;
+  }
+
+  body.page-education .edu-hero-note,
+  body.page-education .edu-hero-note:hover,
+  body.page-education .edu-hero-try:hover .edu-hero-note,
+  body.page-education .edu-hero-try a:hover + .edu-hero-note {
+    display: block !important;
+    color: rgba(0, 0, 0, 0.75) !important;
+    -webkit-text-fill-color: rgba(0, 0, 0, 0.75) !important;
+    text-decoration: none !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+    white-space: normal !important;
+  }
+
+  body.page-education .edu-hero-try > a {
+    width: 335px !important;
+    max-width: 335px !important;
+    flex: 0 0 auto !important;
+  }
+
+  body.page-education .edu-hero-ctas .btn_tff:not(.edu-hero-btn--outline),
+  body.page-education .edu-hero-try > a.edu-hero-btn {
+    width: 335px !important;
+    max-width: 335px !important;
+    min-width: 0 !important;
+    height: 55px !important;
+    padding: 15px 30px !important;
+    border-radius: 30px !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    background: linear-gradient(180deg, #ed7d6f 0%, #d7586b 100%) !important;
+    border: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Figma 13522:15767 — underlined black link + chevron */
+  body.page-education .edu-hero-ctas #requestDemoForEducation,
+  body.page-education .edu-hero-ctas #requestDemoForEducation.edu-hero-btn--outline,
+  body.page-education .healthcare-hero-shell .absolute_desc_m .edu-hero-ctas #requestDemoForEducation {
+    order: 2;
+    width: auto !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 10px 0 !important;
+    background: none !important;
+    background-image: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 9px !important;
+    font-family: Poppins, sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    color: #000 !important;
+    -webkit-text-fill-color: #000;
+    text-decoration: none !important;
+  }
+
+  body.page-education .edu-hero-ctas #requestDemoForEducation .edu-hero-link-label {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  body.page-education .edu-hero-ctas #requestDemoForEducation:hover,
+  body.page-education .edu-hero-ctas #requestDemoForEducation:focus,
+  body.page-education .edu-hero-ctas #requestDemoForEducation:active {
+    background: none !important;
+    background-image: none !important;
+    color: #000 !important;
+    -webkit-text-fill-color: #000;
+    text-decoration: none !important;
+  }
+
+  body.page-education .edu-hero-ctas #requestDemoForEducation .edu-hero-link-chevron {
+    display: block;
+    width: 8px;
+    height: 13px;
+    flex: 0 0 auto;
+    color: #000;
+  }
+
+  /* ----- 2. Trust bar — Figma 13522:15772 ----- */
+  body.page-education .edu-trust {
+    height: auto !important;
+    padding: 40px 20px !important;
+    margin: 0 !important;
+  }
+
+  body.page-education .edu-trust-inner {
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    gap: 30px !important;
+    max-width: 335px;
+  }
+
+  body.page-education .edu-trust-item {
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    width: 100%;
+    text-align: center;
+  }
+
+  body.page-education .edu-trust-item:first-child img {
+    width: 80px !important;
+    height: 60px !important;
+  }
+
+  body.page-education .edu-trust-item:last-child img {
+    width: 120px !important;
+    height: 51.736px !important;
+  }
+
+  body.page-education .edu-trust-item span {
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+  }
+
+  /* ----- Shared section shell ----- */
+  body.page-education .edu-section,
+  body.page-education .edu-section.edu-perf-section,
+  body.page-education .edu-section.edu-video-section,
+  body.page-education .edu-section.edu-diff-section,
+  body.page-education .edu-section.edu-challenge-section,
+  body.page-education .edu-section.edu-skills-section {
+    padding: 0 20px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.page-education .edu-section-inner {
+    max-width: 335px !important;
+    width: 100% !important;
+    gap: 24px !important;
+    padding: 0 !important;
+  }
+
+  body.page-education .edu-section-head {
+    max-width: 335px !important;
+    width: 100% !important;
+    gap: 15px !important;
+  }
+
+  body.page-education .edu-section-title,
+  body.page-education .edu-measure-copy h2,
+  body.page-education .edu-testimonials-title,
+  body.page-education .edu-blog-title,
+  body.page-education #bring_happierme .work-demo-title {
+    font-family: Poppins, sans-serif !important;
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    letter-spacing: 0 !important;
+    color: #000 !important;
+    text-align: center !important;
+    width: 335px !important;
+    max-width: 335px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    white-space: normal !important;
+  }
+
+  body.page-education .edu-diff-section .edu-section-title,
+  body.page-education .edu-blog-title {
+    line-height: 1.2 !important;
+  }
+
+  body.page-education .edu-testimonials-title {
+    line-height: 1.5 !important;
+  }
+
+  body.page-education #bring_happierme .work-demo-title {
+    color: #fff !important;
+    line-height: 1.5 !important;
+  }
+
+  body.page-education .edu-section-title br,
+  body.page-education .edu-testimonials-title br {
+    display: none !important;
+  }
+
+  body.page-education .edu-section-sub {
+    font-family: Poppins, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    color: #000 !important;
+    text-align: center !important;
+    max-width: 335px !important;
+    margin: 0 auto !important;
+  }
+
+  body.page-education .edu-diff-section .edu-section-sub {
+    font-size: 15px !important;
+  }
+
+  body.page-education .edu-diff-section .edu-section-head {
+    gap: 9px !important;
+  }
+
+  /* ----- 3. Challenge cards — horizontal scroll ----- */
+  body.page-education .edu-challenge-section .edu-section-inner {
+    max-width: none !important;
+    width: 100% !important;
+    align-items: stretch !important;
+    gap: 24px !important;
+  }
+
+  body.page-education .edu-challenge-section .edu-section-head {
+    padding: 0 !important;
+    margin: 0 auto !important;
+  }
+
+  body.page-education .edu-challenge-cards {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    grid-template-columns: none !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+    overflow-x: auto !important;
+    width: calc(100% + 40px) !important;
+    margin-left: -20px !important;
+    padding: 0 20px !important;
+    justify-content: flex-start !important;
+    -webkit-overflow-scrolling: touch;
+    box-sizing: border-box !important;
+  }
+
+  body.page-education .edu-challenge-card {
+    width: 215px !important;
+    min-width: 215px !important;
+    max-width: 215px !important;
+    height: auto !important;
+    min-height: 174px !important;
+    padding: 24px !important;
+    border-radius: 20px !important;
+    gap: 9px !important;
+    flex: 0 0 215px !important;
+  }
+
+  body.page-education .edu-challenge-stat {
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    line-height: 1.2 !important;
+  }
+
+  body.page-education .edu-challenge-text,
+  body.page-education .edu-challenge-cite {
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+  }
+
+  /* ----- 4. Video — title→player 18px, 335×214 ----- */
+  body.page-education .edu-video-section,
+  body.page-education section.edu-video-section {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 18px !important;
+  }
+
+  body.page-education .edu-video-section .section-header-teen {
+    gap: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 335px !important;
+    max-width: 335px !important;
+  }
+
+  body.page-education .edu-video-section .row.center_flex {
+    margin: 0 !important;
+    width: 100% !important;
+  }
+
+  body.page-education .edu-video-section .edu-video-wrap {
+    width: 335px !important;
+    max-width: 335px !important;
+    flex: 0 0 335px !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+  }
+
+  body.page-education .edu-video-wrap,
+  body.page-education .edu-video-section .edu-youtube-player,
+  body.page-education .edu-video-section .youtube-player {
+    width: 335px !important;
+    height: 214px !important;
+    max-width: 335px !important;
+    aspect-ratio: auto !important;
+    overflow: hidden !important;
+    border-radius: 0 !important;
+  }
+
+  body.page-education .edu-video-section .youtube-player iframe,
+  body.page-education .edu-video-section .youtube-player .yt-embed,
+  body.page-education .edu-video-section .youtube-player img,
+  body.page-education .edu-video-section .youtube-player button {
+    width: 100% !important;
+    height: 214px !important;
+    object-fit: cover !important;
+  }
+
+  /* ----- 5. Pillars — centered stack, gap 30 ----- */
+  body.page-education .edu-perf-section .edu-section-inner {
+    gap: 24px !important;
+  }
+
+  body.page-education .edu-pillars {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: none !important;
+    gap: 30px !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  body.page-education .edu-pillar {
+    max-width: none !important;
+    width: 100% !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 12px !important;
+  }
+
+  body.page-education .edu-pillar-icon {
+    align-self: center !important;
+    width: auto !important;
+    height: 46px !important;
+    max-width: 60px !important;
+    object-fit: contain !important;
+    margin: 0 auto !important;
+  }
+
+  body.page-education .edu-pillar-copy {
+    align-items: center !important;
+    gap: 6px !important;
+    width: 100% !important;
+  }
+
+  body.page-education .edu-pillar-title {
+    font-size: 18px !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+  }
+
+  body.page-education .edu-pillar-text {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+  }
+
+  /* ----- 6. How different — full-colour cards, gap 10 ----- */
+  body.page-education .edu-diff-section .edu-section-inner {
+    gap: 30px !important;
+  }
+
+  body.page-education .edu-diff-cards {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: none !important;
+    gap: 10px !important;
+    width: 335px !important;
+    max-width: 335px !important;
+  }
+
+  body.page-education .edu-diff-card {
+    max-width: none !important;
+    min-height: 0 !important;
+    height: auto !important;
+    width: 100% !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding: 15px 18px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.page-education .edu-diff-card:nth-child(1) { background: #eea170 !important; }
+  body.page-education .edu-diff-card:nth-child(2) { background: #ed7d6f !important; }
+  body.page-education .edu-diff-card:nth-child(3) { background: #d75b68 !important; }
+  body.page-education .edu-diff-card:nth-child(4) { background: #803358 !important; }
+
+  body.page-education .edu-diff-card-top {
+    height: auto !important;
+    background: transparent !important;
+    padding: 0 !important;
+  }
+
+  body.page-education .edu-diff-card-top .edu-diff-icon {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  body.page-education .edu-diff-card-body,
+  body.page-education .edu-diff-card-top--prevention + .edu-diff-card-body,
+  body.page-education .edu-diff-card-top--root + .edu-diff-card-body,
+  body.page-education .edu-diff-card-top--skills + .edu-diff-card-body,
+  body.page-education .edu-diff-card-top--challenges + .edu-diff-card-body {
+    background: transparent !important;
+    padding: 0 !important;
+    width: 299px !important;
+    max-width: 100% !important;
+  }
+
+  body.page-education .edu-diff-card-title,
+  body.page-education .edu-diff-card-title:hover,
+  body.page-education .edu-diff-card:hover .edu-diff-card-title {
+    margin: 0 !important;
+    font-size: 21px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+    color: #fff !important;
+  }
+
+  body.page-education .edu-diff-card-text,
+  body.page-education .edu-diff-card-text:hover,
+  body.page-education .edu-diff-card:hover .edu-diff-card-text {
+    margin: 0 !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    color: #fff !important;
+  }
+
+  body.page-education .edu-diff-card:nth-child(n+3) .edu-diff-card-text {
+    line-height: 1.4 !important;
+  }
+
+  /* ----- 7. Testimonials — 315 cards, pad 24, quote 12 ----- */
+  body.page-education section.edu-testimonials-section,
+  body.page-education .edu-testimonials-section {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  body.page-education .edu-testimonials-section .edu-testimonials-header,
+  body.page-education main#main .section-header.edu-testimonials-header {
+    margin: 0 0 24px !important;
+    padding: 0 !important;
+  }
+
+  body.page-education .edu-testimonials-header .row.center_flex,
+  body.page-education .edu-blog-header .row.center_flex {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    width: 100% !important;
+    justify-content: center !important;
+  }
+
+  body.page-education .edu-testimonials-header [class*="col-"],
+  body.page-education .edu-blog-header [class*="col-"] {
+    width: 335px !important;
+    max-width: 335px !important;
+    flex: 0 0 335px !important;
+    padding: 0 !important;
+    float: none !important;
+    margin: 0 auto !important;
+  }
+
+  body.page-education .owl_testimonials .edu-testimonial-avatar {
+    width: 60px !important;
+    height: 60px !important;
+    min-width: 60px !important;
+  }
+
+  body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    gap: 20px !important;
+    padding: 0 20px !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native > .item,
+  body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native .owl-item {
+    width: 315px !important;
+    min-width: 315px !important;
+    max-width: 315px !important;
+    flex: 0 0 315px !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+
+  body.page-education .owl_testimonials .div_testimonials.edu-testimonial-card,
+  body.page-education section.hpt120px ~ main#main .owl_testimonials .div_testimonials.edu-testimonial-card {
+    width: 315px !important;
+    min-width: 315px !important;
+    max-width: 315px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    padding: 24px !important;
+    border-radius: 20px !important;
+    background: #fff7e6 !important;
+    gap: 15px !important;
+  }
+
+  body.page-education .owl_testimonials .edu-testimonial-name {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    line-height: 1.3 !important;
+    margin-bottom: 3px !important;
+    opacity: 0.75;
+  }
+
+  body.page-education .owl_testimonials .edu-testimonial-role {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    opacity: 0.75;
+  }
+
+  body.page-education .owl_testimonials .edu-testimonial-quote {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    font-style: italic !important;
+    line-height: 1.5 !important;
+    opacity: 0.75;
+  }
+
+  body.page-education .edu-testimonials-footer {
+    display: none !important;
+  }
+
+  /* ----- 8. Human skills — flat list ----- */
+  body.page-education .edu-skills-section .edu-section-inner {
+    gap: 24px !important;
+  }
+
+  body.page-education .edu-skills-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: none !important;
+    gap: 30px !important;
+    max-width: 335px !important;
+    padding: 0 !important;
+  }
+
+  body.page-education .edu-skill-card,
+  body.page-education .edu-skills-grid > .edu-skill-card:nth-child(-n+3) {
+    background: transparent !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    max-width: none !important;
+    gap: 12px !important;
+    box-shadow: none !important;
+  }
+
+  body.page-education .edu-skill-title {
+    margin: 0 0 6px !important;
+    font-size: 18px !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+  }
+
+  body.page-education .edu-skill-text {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+  }
+
+  /* ----- 9. Measure wellbeing — no cream band, stacked ----- */
+  body.page-education .edu-measure {
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 20px !important;
+    overflow: visible !important;
+  }
+
+  body.page-education .edu-measure-band {
+    display: none !important;
+  }
+
+  body.page-education .edu-measure-inner {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 18px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    max-width: 335px !important;
+    margin: 0 auto !important;
+  }
+
+  body.page-education .edu-measure-copy {
+    order: -1;
+    flex: 0 0 auto !important;
+    min-width: 0 !important;
+    max-width: 335px !important;
+    width: 100% !important;
+    height: auto !important;
+    text-align: center !important;
+    gap: 15px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body.page-education .edu-measure-copy h2 {
+    margin: 0 !important;
+  }
+
+  body.page-education .edu-measure-copy p {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+  }
+
+  body.page-education .edu-measure-media {
+    flex: 0 0 auto !important;
+    min-width: 0 !important;
+    width: 320px !important;
+    max-width: 320px !important;
+    height: 401px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  body.page-education .edu-measure-media img {
+    width: 295px !important;
+    height: 382px !important;
+    max-width: none !important;
+    object-fit: contain !important;
+    transform: rotate(-3.88deg) !important;
+    box-shadow: none !important;
+  }
+
+  /* ----- 10. Demo form — py 40, gaps 40, full-width CTA ----- */
+  body.page-education #bring_happierme .work-demo-band,
+  body.page-education #bring_happierme .div_subscription.work-demo-band,
+  body.page-education #bring_happierme .row.work-demo-band {
+    padding: 40px 20px !important;
+  }
+
+  body.page-education #bring_happierme .work-demo-inner,
+  body.page-education #bring_happierme .email-w980px.work-demo-inner,
+  body.page-education #bring_happierme .col-10.work-demo-inner {
+    max-width: 335px !important;
+    width: 335px !important;
+    flex: 0 0 335px !important;
+    gap: 40px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  body.page-education #bring_happierme .work-demo-copy {
+    gap: 15px !important;
+  }
+
+  body.page-education #bring_happierme .work-demo-title,
+  body.page-education section.hpt120px ~ main#main #bring_happierme .work-demo-title {
+    color: #fff !important;
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    line-height: 1.5 !important;
+  }
+
+  body.page-education #bring_happierme .work-demo-subtitle {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    color: #fff !important;
+  }
+
+  body.page-education #bring_happierme .work-demo-fields {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 335px !important;
+    max-width: 100% !important;
+  }
+
+  body.page-education #bring_happierme .work-demo-col {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  body.page-education #bring_happierme .div_input,
+  body.page-education #bring_happierme .form-control.fc_01,
+  body.page-education #bring_happierme .fc_select_01 {
+    width: 100% !important;
+    max-width: 335px !important;
+    height: 50px !important;
+    border-radius: 12px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.page-education #bring_happierme .form-control.fc_01 {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    padding: 10px 16px !important;
+  }
+
+  body.page-education #bring_happierme .work-demo-form-wrap,
+  body.page-education #bring_happierme .work-demo-form-wrap form {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 40px !important;
+    width: 100% !important;
+    max-width: 335px !important;
+    align-items: stretch !important;
+  }
+
+  body.page-education #bring_happierme .work-demo-cta {
+    flex-direction: column !important;
+    gap: 0 !important;
+    width: 335px !important;
+    max-width: 100% !important;
+  }
+
+  body.page-education #bring_happierme .work-demo-cta #Request-Demo,
+  body.page-education #bring_happierme .work-demo-cta .work-demo-btn {
+    width: 335px !important;
+    max-width: 100% !important;
+    height: 55px !important;
+    padding: 15px 30px !important;
+    border-radius: 30px !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+  }
+
+  body.page-education #bring_happierme .work-demo-cta .work-demo-btn-secondary {
+    display: none !important;
+  }
+
+  /* ----- 11. Blog — native horizontal strip (306px cards + peek) ----- */
+  body.page-education .edu-blog-section,
+  body.page-education section.edu-blog-section {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 24px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow-x: hidden !important;
+  }
+
+  body.page-education .edu-blog-section .edu-blog-header,
+  body.page-education main#main .section-header.edu-blog-header {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 20px !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
+  }
+
+  body.page-education .edu-blog-header .row.center_flex,
+  body.page-education .edu-blog-section .edu-blog-header .row {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    text-align: center !important;
+  }
+
+  body.page-education .edu-blog-header [class*="col-"],
+  body.page-education .edu-blog-section .edu-blog-header [class*="col-"] {
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    text-align: center !important;
+  }
+
+  body.page-education .edu-blog-wrap,
+  body.page-education .edu-blog-section .owl_blog {
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    overflow: visible !important;
+  }
+
+  body.page-education .owl_blog > .owl-carousel.edu-blog-native,
+  body.page-education .owl_blog .owl-carousel.edu-blog-native {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    gap: 14px !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 0 0 20px !important;
+    box-sizing: border-box !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pan-y;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+
+  body.page-education .owl_blog .owl-carousel.edu-blog-native::-webkit-scrollbar {
+    display: none !important;
+    height: 0 !important;
+  }
+
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .owl-stage-outer,
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .owl-stage {
+    display: contents !important;
+    width: auto !important;
+    transform: none !important;
+  }
+
+  body.page-education .owl_blog .owl-carousel.edu-blog-native > .item,
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .owl-item,
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .owl-item > .item {
+    flex: 0 0 306px !important;
+    width: 306px !important;
+    max-width: 306px !important;
+    margin: 0 !important;
+    float: none !important;
+  }
+
+  body.page-education .owl_blog .owl-carousel.edu-blog-native::after {
+    content: "";
+    flex: 0 0 20px;
+  }
+
+  body.page-education .owl_blog .div_blog,
+  body.page-education section.hpt120px ~ main#main .owl_blog .div_blog,
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .div_blog {
+    width: 306px !important;
+    max-width: 306px !important;
+    height: 242.54px !important;
+    min-height: 242.54px !important;
+    max-height: 242.54px !important;
+    border-radius: 10px !important;
+    background: #fff7e6 !important;
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.page-education section.hpt120px ~ main#main .owl_blog .div_blog img,
+  body.page-education .owl_blog .div_blog img,
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .div_blog img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 156.26px !important;
+    min-height: 156.26px !important;
+    max-height: 156.26px !important;
+    object-fit: cover !important;
+    border-radius: 10px 10px 0 0 !important;
+    display: block !important;
+  }
+
+  body.page-education .owl_blog .div_blog > .row:last-child,
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .div_blog > .row:last-child {
+    height: 86.28px !important;
+    min-height: 86.28px !important;
+    max-height: 86.28px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff7e6 !important;
+  }
+
+  body.page-education .owl_blog .div_blog > .row:last-child [class^="col-"],
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .div_blog > .row:last-child [class^="col-"] {
+    padding: 10px 20px 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    text-align: left !important;
+  }
+
+  body.page-education section.hpt120px ~ main#main .owl_blog .div_blog h4,
+  body.page-education .owl_blog .div_blog h4,
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .div_blog h4 {
+    font-family: Poppins, sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    min-height: 0 !important;
+    max-width: 265px !important;
+    color: #000 !important;
+    text-align: left !important;
+  }
+
+  body.page-education .owl_blog {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 24px !important;
+  }
+
+  body.page-education .edu-blog-footer {
+    display: flex !important;
+    justify-content: center !important;
+    margin-top: 0 !important;
+    padding: 0 20px !important;
+  }
+
+  body.page-education .edu-blog-footer .edu-blog-more {
+    justify-content: center !important;
+  }
+
+  body.page-education .edu-blog-footer .edu-blog-more h4 {
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+    color: #d7586b !important;
+    text-decoration: underline !important;
+  }
+
+  body.page-education .edu-blog-nav,
+  body.page-education .edu-blog-footer .edu-blog-nav {
+    display: none !important;
+    margin: 0 !important;
+  }
+}

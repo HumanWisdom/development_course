@@ -7,8 +7,8 @@ $hw_assets = hw_page_assets_get();
 ?>
 
 <!-- Favicons -->
-<link href="https://d1tenzemoxuh75.cloudfront.net/../assets/images/logo/logo_favicon_transparent.png" rel="icon">
-<link href="https://d1tenzemoxuh75.cloudfront.net/../assets/images/logo/logo_favicon_transparent.png" rel="apple-touch-icon">
+<link href="https://d1tenzemoxuh75.cloudfront.net/../assets/images/logo/logo_favicon_transparent_v3.webp" rel="icon">
+<link href="https://d1tenzemoxuh75.cloudfront.net/../assets/images/logo/logo_favicon_transparent_v3.webp" rel="apple-touch-icon">
 
 <?php
 require_once __DIR__ . '/media-config.php';
