@@ -234,7 +234,7 @@
                 aria-label="Play Tackling burnout in healthcare video"
                 style="position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer;z-index:2;display:block;">
                 <img
-                  src="https://d1tenzemoxuh75.cloudfront.net/website/webp/Youtube+player.webp"
+                  src="https://d1tenzemoxuh75.cloudfront.net/website/webp/youtube_health.webp"
                   class="img-responsive"
                   style="width:100%;height:100%;object-fit:cover;display:block;"
                   alt="Tackling burnout in healthcare" />

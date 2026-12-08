@@ -18,6 +18,7 @@ import { HomeComponent } from '../../../../shared/component/home/home.component'
 import { SelfAwarenessRedirectComponent } from './self-awareness-redirect.component';
 import { SocialLoginPage } from '../../../../shared/component/social-login/social-login.component';
 import { WellnessSurveyIntroPage } from '../../../../shared/component/wellness-survey-intro/wellness-survey-intro.page';
+import { FindAnswersCategoryGuard } from '../../../../shared/guard/find-answers-category.guard';
 const routes: Routes = [
   {
     path: '',
@@ -331,6 +332,7 @@ const routes: Routes = [
   },
   {
     path: 'find-answers/:url',
+    canActivate: [FindAnswersCategoryGuard],
     loadChildren: () => import('./find-answers/find-answers.module').then(m => m.FindAnswersModule)
   },
   {
