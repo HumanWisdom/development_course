@@ -43,7 +43,7 @@ jobs:
              path: HumanWisdom/builds/compressed/website.tgz
   
   website-deploy:
-    runs-on: self-hosted
+    runs-on: [self-hosted, production]
     needs: build-website
 
     steps:

@@ -6,7 +6,7 @@ on:
 
 jobs:
   build:
-    runs-on: self-hosted
+    runs-on: [self-hosted, staging]
 
     steps:
       - name: Checkout code
@@ -43,7 +43,7 @@ jobs:
           path: HumanWisdom/builds/compressed/website.tgz
 
   deploy:
-    runs-on: self-hosted
+    runs-on: [self-hosted, staging]
     needs: build
 
     steps:
