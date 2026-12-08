@@ -246,7 +246,7 @@
                 type="button"
                 aria-label="Play HappierMe for Education video">
                 <img
-                  src="https://d1tenzemoxuh75.cloudfront.net/website/webp/Youtube+player.webp"
+                  src="https://d1tenzemoxuh75.cloudfront.net/website/webp/youtube_edu.webp"
                   alt="Supporting students to thrive with HappierMe" />
                 <span
                   aria-hidden="true"
