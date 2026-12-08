@@ -141,7 +141,7 @@ export class AppComponent implements OnDestroy {
     }
     localStorage.setItem('curatedurl', 'F');
     SharedService.ProgramId = 9;
-    SharedService.ClientUrl = environment.clientUrl;
+    SharedService.ClientUrl = window.location.origin + '/';
     localStorage.setItem("mediaAudio", JSON.stringify(this.mediaAudio))
     localStorage.setItem("mediaVideo", JSON.stringify(this.mediaVideo))
     if (this.platform.ANDROID || this.platform.IOS) {
