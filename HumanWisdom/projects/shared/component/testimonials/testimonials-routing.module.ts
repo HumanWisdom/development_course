@@ -7,6 +7,10 @@ const routes: Routes = [
   {
     path: '',
     component: TestimonialsPage
+  },
+  {
+    path: ':id',
+    component: TestimonialsPage
   }
 ];
 
