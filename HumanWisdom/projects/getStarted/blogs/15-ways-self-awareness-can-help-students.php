@@ -185,8 +185,8 @@
 
                 <h4 class="mtb0px blog_desc">
                   For more information – please download the HappierMe app, or visit
-                  <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me">
-                    https://humanwisdom.me
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+                    Happierme.app
                   </a>
                 </h4>
 
