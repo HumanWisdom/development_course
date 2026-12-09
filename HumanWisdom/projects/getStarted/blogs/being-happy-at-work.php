@@ -43,8 +43,15 @@
                   
                 </div>
               </div>
-            </div>
+            </div>Happiness is not just a mood, it is a work ethic -Steve Anchor
 
+
+
+             <div class="row mtb20px rm80px">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/116.webp" class="img-responsive" alt="15 ways self-awareness can help students">
+              </div>
+            </div>
             <div class="row mt20px">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                 <h4 class="mtb0px blog_desc blog_highlight_black">
@@ -59,9 +66,9 @@
                   We spend a third of our time at <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" target="_blank">work</a> so it’s worth exploring what we can do to make the most of it. Is our place of <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" target="_blank">work</a> meant to make us happy, or at least not make us unhappy? Is that a reasonable expectation to have of our employers? If we are happy, we are much more productive, creative and engaged. According to a global Gallup poll, only 15% of the world’s 1 billion employees are engaged at <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" target="_blank">work</a>. A separate UK study suggested 36% of people were unhappy at <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" target="_blank">work</a>. The <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" target="_blank">module on Work</a> in the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/adult-dashboard">HappierMe</a> app explores how wisdom can make workplaces healthier.
                 </h4>
 
-                <div class="row mt20px rmb80px">
+             <div class="row mtb20px rm80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*EtJIuBWtdCOEvOjxP9ryhA.jpeg" class="img-responsive" alt="Happiness, Positive attitude, how to be happy, work — 7 ways to be happier at work">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/116_2.webp" class="img-responsive" alt="Happiness, Positive attitude, how to be happy, work — 7 ways to be happier at work">
                   </div>
                 </div>
 
@@ -85,9 +92,9 @@
                   Can we contribute to our own workplace happiness?
                 </h4>
 
-                <div class="row mt20px rmb80px">
+             <div class="row mtb20px rm80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*MBmxJmVNzsSINgaGyN1A7w.jpeg" class="img-responsive" alt="Work, Happiness, Being happier, Workplace conflict 7 ways to be happier at work">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/116_3.webp" class="img-responsive" alt="Work, Happiness, Being happier, Workplace conflict 7 ways to be happier at work">
                   </div>
                 </div>
 
@@ -103,7 +110,7 @@
                   The advantage of exploring this for ourselves is that we can be in charge of our own happiness.
                 </h4>
 
-                <div class="row mt20px rmb80px">
+             <div class="row mtb20px rm80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('YRGiIiS38H4', '5 simple ways to be happier at work', 'https://i.ytimg.com/vi/YRGiIiS38H4/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                   </div>
@@ -141,9 +148,9 @@
                   7. Am I unhappy at home, and just bring that unhappiness to work?
                 </h4>
 
-                <div class="row mt20px rmb80px">
+             <div class="row mtb20px rm80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-                    <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*GDxMVMlaH05pmtsMmcEuPA.jpeg" class="img-responsive" alt="Happiness, Work, how can I be happier, happierme -7 ways to be happier at work">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/116_4.webp" class="img-responsive" alt="Happiness, Work, how can I be happier, happierme -7 ways to be happier at work">
                   </div>
                 </div>
 
@@ -171,7 +178,7 @@
                   To find out more about being happier, at home and at work, explore the <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/happiness/s23001" target="_blank">Happiness</a> and <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" target="_blank">Work</a> modules on the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/adult-dashboard">HappierMe</a> App, or visit <a class="blog_highlight_peach td_underline" href="https://happierme.app/">happierme.app</a>
                 </h4>
 
-                <div class="row mt20px rmb80px">
+             <div class="row mtb20px rm80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('hK9BFIkf9E8', 'The HumanWisdom app | Best HumanWisdom app', 'https://i.ytimg.com/vi/hK9BFIkf9E8/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                   </div>
