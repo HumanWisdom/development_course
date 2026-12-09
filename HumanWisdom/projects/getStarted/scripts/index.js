@@ -219,7 +219,7 @@ function scrollToElement(elementId, offset = null, isFirstLoad = false) {
     if (!element) {
         // If element doesn't exist yet, wait and retry with 1000ms extra timeout
         if (isFirstLoad) {
-            setTimeout(() => scrollToElement(elementId, offset, isFirstLoad), 1300);
+            setTimeout(() => scrollToElement(elementId, offset, isFirstLoad), 300);
         }
         return false;
     }
@@ -231,7 +231,7 @@ function scrollToElement(elementId, offset = null, isFirstLoad = false) {
         if (!targetElement) {
             // Retry if element still doesn't exist (for first load) with 1000ms extra timeout
             if (isFirstLoad) {
-                setTimeout(() => scrollToElement(elementId, offset, isFirstLoad), 1300);
+                setTimeout(() => scrollToElement(elementId, offset, isFirstLoad), 300);
             }
             return false;
         }
@@ -1466,20 +1466,20 @@ requestDemoForWork &&
                     setActiveNav("pricing");
                     logevent("click_pricing", "index.php#div_subscription");
                     
-                    // Check if we're already on index.php
-                    if (window.location.pathname.includes("index.php") && !window.location.pathname.includes("blogs")) {
+                    // Check if we're already on index.php (or / or /pricing)
+                    if ((window.location.pathname === "/" || window.location.pathname === "/pricing" || window.location.pathname.includes("index.php")) && !window.location.pathname.includes("blogs")) {
                         // Update URL without reload  
-                        window.history.pushState(null, null, "#div_subscription");
+                        window.history.pushState(null, null, "/pricing");
                         // Scroll to section on same page (header height + 20px extra for better alignment)
                         // Calculate header height dynamically to avoid extra pixels
                         const header = document.querySelector('.header');
                         const headerHeight = header ? header.offsetHeight : 120;
                         setTimeout(() => {
-                            scrollToElement("div_subscription", headerHeight + 20, false);
+                            scrollToElement("div_subscription", headerHeight + 20, true);
                         }, 100);
                     } else {
-                        // Navigate to index.php with hash (this will be a first load)
-                        window.location.href = "../index.php#div_subscription";
+                        // Navigate to /pricing (this will be a first load)
+                        window.location.href = "/pricing";
                     }
                 },
                 !1
@@ -1513,7 +1513,7 @@ requestDemoForWork &&
         } else if (s.includes("education.php")) {
                setActiveNav("organisation");
             setActiveNav("education");
-        } else if (s.includes("index.php#div_subscription") || window.location.hash === "#div_subscription") {
+        } else if (s.includes("index.php#div_subscription") || window.location.hash === "#div_subscription" || window.location.pathname === "/pricing") {
             setActiveNav("pricing");
             // Scroll to subscription section after page loads (header height + 20px extra for better alignment)
             // Calculate header height dynamically to avoid extra pixels
@@ -2200,7 +2200,7 @@ function runIndexPageDomInits() {
 
     initializeToolTabs();
 
-    if (window.location.hash === "#div_subscription") {
+    if (window.location.hash === "#div_subscription" || window.location.pathname === "/pricing") {
         const header = document.querySelector('.header');
         const headerHeight = header ? header.offsetHeight : 120;
         scrollToElement("div_subscription", headerHeight + 20, true);
@@ -2211,7 +2211,7 @@ document.addEventListener("DOMContentLoaded", () => {
     runIndexPageDomInits();
     
     window.addEventListener('hashchange', function() {
-        if (window.location.hash === "#div_subscription") {
+        if (window.location.hash === "#div_subscription" || window.location.pathname === "/pricing") {
             // Check if this is a first load or just hash change
             const isFirstLoad = !document.getElementById("div_subscription") || 
                                document.getElementById("div_subscription").offsetHeight === 0;
