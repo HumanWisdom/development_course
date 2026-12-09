@@ -47,6 +47,9 @@ RewriteRule ^ - [L]
 # /free/{id} and /organisation-choose/{id} -> script.php/{id} (PATH_INFO)
 RewriteRule ^(free|organisation(?:-[A-Za-z]+)?)/([^/]+)/?$ $1.php/$2 [L,QSA]
 
+# /watch/{slug} -> watch.php?v={slug}
+RewriteRule ^watch/(.+?)/?$ watch.php?v=$1 [END,QSA]
+
 # 02.12.2026 Internally redirect /work -> pages/work.php
 RewriteCond %{DOCUMENT_ROOT}/pages/$1.php -f
 RewriteRule ^(.+?)/?$ pages/$1.php [END,QSA]
