@@ -97,7 +97,7 @@
                   What can we do to address this?
                 </h4>
 
-                <div class="row mt20px rmb80px">
+                <div class="row mtb20px rmb70px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/109_1.webp" class="img-responsive" alt="Understanding how our minds work">
                   </div>
