@@ -43,7 +43,7 @@
                   
                 </div>
               </div>
-            </div>Happiness is not just a mood, it is a work ethic -Steve Anchor
+            </div>
 
 
 

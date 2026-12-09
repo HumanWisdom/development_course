@@ -171,7 +171,7 @@
                 <h4 class="mtb0px blog_desc">
                   About 10-12% of the population in most studies suffers from addiction. A deeper understanding of the hidden drivers in our thinking that drive us to addiction can help us avoid it, and more easily overcome it – these include our conditioning, our inability to cope with, and need to escape from emotional pain, and our need for pleasure and stimulation. Listen to this podcast on the subject: 
                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~21.mp3/21/F/Avoiding%20addiction/podcast">
-                    https://happierme.app/adults/audiopage/~podcasts~21.mp3/21/F/Avoiding%20addiction/podcast
+                    https://happierme.app/adults/
                   </a>
                 </h4>
 
