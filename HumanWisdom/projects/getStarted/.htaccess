@@ -35,6 +35,10 @@ RewriteRule ^ /%1%2 [R=301,L,NE,QSA]
 # 02.12.2026 Open blog-index.php for /blogs
 RewriteRule ^blogs/?$ blogs/blog-index.php [END]
 
+# /pricing -> index.php, /work/demo -> pages/work.php
+RewriteRule ^pricing/?$ index.php [END,QSA]
+RewriteRule ^work/demo/?$ pages/work.php [END,QSA]
+
 # Real files and directories (css, js, images) are served as-is.
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d

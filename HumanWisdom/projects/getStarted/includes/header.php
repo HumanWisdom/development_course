@@ -220,7 +220,7 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
           <ul class="mobile-nav-list">
             <li><a href="../pages/about-us.php" id="AboutUs" class="nav">About us</a></li>
             <li><a href="../blogs/blog-index.php" id="blogs" class="nav">Blog</a></li>
-            <li><a id="pricing" class="nav" href="../index.php#div_subscription">Pricing</a></li>
+            <li><a id="pricing" class="nav" href="/pricing">Pricing</a></li>
             <li><a id="events" class="nav" href="https://happierme.app/adults/events" target="_self" rel="noopener noreferrer">Events</a></li>
             <li><a id="loginClick" class="nav" href="../pages/splash-options.php">Login</a></li>
             <li class="header_nav_mobile_only">

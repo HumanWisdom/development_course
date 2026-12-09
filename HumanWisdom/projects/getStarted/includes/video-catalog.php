@@ -757,7 +757,7 @@ if (!function_exists('hw_render_inline_youtube_facade')) {
         echo '      <svg width="20" height="20" viewBox="0 0 18.37 19.18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18.37 9.59L0 0V19.18L18.37 9.59Z" fill="#ffffff"/></svg>' . "\n";
         echo '    </span>' . "\n";
         echo '  </button>' . "\n";
-        echo '  <iframe class="hw-yt-facade-frame" src="about:blank" data-src="' . $safeEmbed . '" title="' . $safeTitle . '" style="position:absolute !important;inset:0 !important;width:100% !important;height:100% !important;min-width:0 !important;min-height:0 !important;max-width:none !important;max-height:none !important;aspect-ratio:unset !important;margin:0 !important;padding:0 !important;border:0 !important;display:block !important;transform:scale(1.01);transform-origin:center center;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>' . "\n";
+        echo '  <iframe class="hw-yt-facade-frame" src="about:blank" data-src="' . $safeEmbed . '" title="' . $safeTitle . '" style="position:absolute !important;inset:-1px !important;width:calc(100% + 2px) !important;height:calc(100% + 2px) !important;min-width:0 !important;min-height:0 !important;max-width:none !important;max-height:none !important;aspect-ratio:unset !important;margin:0 !important;padding:0 !important;border:0 !important;display:block !important;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>' . "\n";
         echo '</div>' . "\n";
     }
 }

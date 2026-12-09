@@ -130,7 +130,7 @@ jobs:
 
   adults-deploy:
     name: Deploy Adults
-    runs-on: self-hosted
+    runs-on: [self-hosted, staging]
     needs: [build-adults]
     steps:
       - name: Download Adults artifact
@@ -150,7 +150,7 @@ jobs:
 
   deploy-teenagers:
     name: Deploy Teenagers
-    runs-on: self-hosted
+    runs-on: [self-hosted, staging]
     needs: [build-teenagers]
     steps:
       - name: Download Teenagers artifact
