@@ -186,7 +186,24 @@ export class AppComponent implements OnDestroy {
   }
 
 
+  private updateRobotsMeta(pageUrl: string) {
+    const path = (pageUrl || '').split('?')[0].split('#')[0].toLowerCase();
+    const noindexPrefixes = [
+      '/adults/search',
+      '/adults/site-search',
+      '/adults/adult-dashboard',
+      '/adults/onboarding',
+      '/adults/redeem-subscription-landing',
+    ];
+    const shouldNoindex = noindexPrefixes.some((prefix) => path.startsWith(prefix));
+    this.meta.updateTag({
+      name: 'robots',
+      content: shouldNoindex ? 'noindex, follow' : 'index, follow',
+    });
+  }
+
   UpdateMeta(PageUrl) {
+    this.updateRobotsMeta(PageUrl);
     if (PageUrl.includes('/adults/stress')) {
       if (this.title.getTitle() !== 'Emotional Well-Being and Stress: Strategies for Life Balance') {
         this.title.setTitle('Emotional Well-Being and Stress: Strategies for Life Balance')
