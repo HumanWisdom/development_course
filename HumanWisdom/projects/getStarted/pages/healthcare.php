@@ -140,7 +140,7 @@
                   </a>
                   <p class="hc-hero-note">No credit card required</p>
                 </div>
-                <a href="#bring_happierme" id="requestDemoForHealthcare" class="fs_18px fw_600 lh_140p btn_tff req_button hc-hero-btn hc-hero-btn--outline">
+                <a href="/healthcare/demo" id="requestDemoForHealthcare" class="fs_18px fw_600 lh_140p btn_tff req_button hc-hero-btn hc-hero-btn--outline">
                   <span class="hc-hero-link-label">Request a demo</span>
                   <span class="hc-hero-link-chevron" aria-hidden="true"><svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.25 1.25L6.75 7L1.25 12.75" stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
                 </a>
@@ -1028,11 +1028,17 @@
             var top = demoSection.getBoundingClientRect().top + window.pageYOffset - offset;
             window.scrollTo({ top: top, behavior: 'smooth' });
             if (history.replaceState) {
-              history.replaceState(null, '', '#bring_happierme');
+              history.replaceState(null, '', '/healthcare/demo');
             } else {
               window.location.hash = 'bring_happierme';
             }
           });
+        }
+        if (demoSection && window.location.pathname === '/healthcare/demo') {
+          var header = document.querySelector('.header_fixed');
+          var offset = header ? header.offsetHeight + 16 : 180;
+          var top = demoSection.getBoundingClientRect().top + window.pageYOffset - offset;
+          window.scrollTo({ top: top, behavior: 'smooth' });
         }
       });
     </script>

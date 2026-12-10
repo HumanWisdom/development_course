@@ -155,7 +155,7 @@
                   </a>
                   <p class="edu-hero-note">No credit card required</p>
                 </div>
-                <a href="#bring_happierme" class="fs_18px fw_600 lh_140p btn_tff req_button edu-hero-btn edu-hero-btn--outline" id="requestDemoForEducation">
+                <a href="/education/demo" class="fs_18px fw_600 lh_140p btn_tff req_button edu-hero-btn edu-hero-btn--outline" id="requestDemoForEducation">
                   <span class="edu-hero-link-label">Request a demo</span>
                   <svg class="edu-hero-link-chevron" viewBox="0 0 9 14.73" width="8" height="13" aria-hidden="true" focusable="false">
                     <path d="M1.15 1.2L7.6 7.365L1.15 13.53" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -1025,11 +1025,17 @@
             var top = demoSection.getBoundingClientRect().top + window.pageYOffset - offset;
             window.scrollTo({ top: top, behavior: 'smooth' });
             if (history.replaceState) {
-              history.replaceState(null, '', '#bring_happierme');
+              history.replaceState(null, '', '/education/demo');
             } else {
               window.location.hash = 'bring_happierme';
             }
           });
+        }
+        if (demoSection && window.location.pathname === '/education/demo') {
+          var header = document.querySelector('.header_fixed');
+          var offset = header ? header.offsetHeight + 16 : 180;
+          var top = demoSection.getBoundingClientRect().top + window.pageYOffset - offset;
+          window.scrollTo({ top: top, behavior: 'smooth' });
         }
       });
     </script>
