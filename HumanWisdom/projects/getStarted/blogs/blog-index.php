@@ -741,7 +741,7 @@
           <div class="clearfix"></div>
 
           <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0" data-aos="fade-up" data-aos-delay="400">
-          <a class="BlogCard" href="self-Awareness-can-help-relationships-flourish.php">
+          <a class="BlogCard" href="self-awareness-can-help-relationships-flourish.php">
               <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                   <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/21.webp" class="img-responsive img_blogs"
@@ -2398,11 +2398,11 @@ Work</button>
                
               </a>
             </div>
-
+s
 
               <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="Mental-health-challenges-in-aviation.php">
+            <a class="BlogCard" href="mental-health-challenges-in-aviation.php">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/100.webp" class="img-responsive img_blogs" alt="Blog_img">
