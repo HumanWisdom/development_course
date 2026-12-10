@@ -33,8 +33,29 @@
     display: none;
 }
 
+/* Index does not load Bootstrap CSS. Without this, the fixed black
+   backdrop (z-index 1040) paints over the in-flow dialog and the popup looks black. */
 .modal.show {
-    display: block !important;
+    display: flex !important;
+    position: fixed;
+    inset: 0;
+    z-index: 1055;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    align-items: center;
+    justify-content: center;
+    outline: 0;
+}
+
+.modal-dialog {
+    position: relative;
+    z-index: 1;
+    width: auto;
+    max-width: 980px;
+    margin: 1.75rem auto;
+    pointer-events: none;
 }
 
 .modal.fade .modal-dialog {
@@ -43,7 +64,14 @@
 }
 
 .modal.show .modal-dialog {
-    transform: translate(0, 0) !important;
+    transform: none !important;
+}
+
+.modal-content1,
+.modal-content {
+    pointer-events: auto;
+    position: relative;
+    z-index: 1;
 }
 
 .modal-backdrop {
