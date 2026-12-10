@@ -1735,7 +1735,7 @@
   <div class="clearfix"></div>
            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="as-Ai-changes-work.php">
+            <a class="BlogCard" href="as-ai-changes-work.php">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/78.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -1793,7 +1793,7 @@
 
                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="human-skilss-Ai-world.php">
+            <a class="BlogCard" href="human-skilss-ai-world.php">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/blogs/79.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2398,7 +2398,7 @@ Work</button>
                
               </a>
             </div>
-s
+
 
               <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 

@@ -4,9 +4,9 @@
 
   <head>
     <title>Real success</title>
-    <meta property="title" content="Real success">
-    <meta property="description" content="Real success lies in how you are on the inside">
-    <meta property="keyword" content="success">
+    <meta property="title" content="What Is Real Success? Find Happiness Within | HappierMe">
+    <meta property="description" content="Discover what real success means beyond wealth and fame. Learn how self-awareness, inner peace and happiness can help you lead a more fulfilling life.">
+    <meta property="keyword" content="Meaning of real success | What is true success| Happiness and success| Personal fulfilment| Inner peace| Self-growth |Meaningful life">
 
     <!-- vendor_header -->
     <?php Template::vendorHeader(); ?>
