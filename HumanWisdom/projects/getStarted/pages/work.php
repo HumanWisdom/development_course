@@ -621,7 +621,7 @@
               <a class="sap work-blog-more" href="https://happierme.app/adults/blogs">
                 <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">
                   <span class="work-copy-desktop display_m_none">View all blogs</span>
-                  <span class="work-copy-mobile display_d_none">Find out more</span>
+                  <span class="work-copy-mobile display_d_none">View all blogs</span>
                 </h4>
                 <span class="chevron-pink work-copy-desktop display_m_none"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
               </a>
