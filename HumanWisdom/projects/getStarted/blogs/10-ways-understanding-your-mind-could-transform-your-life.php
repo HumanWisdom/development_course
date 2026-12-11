@@ -3,10 +3,10 @@
 <html lang="en">
 
   <head>
-    <title>#10 ways understanding your mind could transform your life </title>
+    <title>10 Benefits of Understanding Your Mind | HappierMe </title>
     <meta property="title" content="#10 ways understanding your mind could transform your life">
-    <meta property="description" content="Discover 10 powerful ways to transform your life by understanding your mind. Learn how self-awareness, mindfulness, and emotional intelligence can lead to personal growth and a happier life. Read more on HappierMe.">
-    <meta property="keyword" content="understanding your mind, mental health, self-awareness, personal growth, mindfulness, emotional intelligence, cognitive skills, mental transformation, happier life, self-improvement">
+    <meta property="description" content="Discover 10 ways understanding your mind can reduce stress and anxiety, improve relationships, manage emotions and help you live a happier life">
+    <meta property="keyword" content="Understanding your mind | Self-awareness | Understanding your thoughts |Emotional wellbeing |Personal growth |Mindfulness and self-awareness |Managing emotions">
 
     <!-- vendor_header -->
     <?php Template::vendorHeader(); ?>

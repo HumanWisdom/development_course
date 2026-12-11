@@ -3,10 +3,10 @@
 <html lang="en">
 
   <head>
-    <title>Difficult emotions: a guide to freedom</title>
-    <meta property="title" content="Difficult emotions: a guide to freedom">
-    <meta property="description" content="Feelings are an essential part of being human and enrich our lives — like falling in love or enjoying the beauty of a spring morning. They can also protect us from harm — like expressing anger when it’s appropriate. Quite often though these feeling...">
-    <meta property="keyword" content="stress, emotions">
+    <title>How to Manage Difficult Emotions: A Practical Guide</title>
+    <meta property="title" content="How to Manage Difficult Emotions: A Practical Guide">
+    <meta property="description" content="Learn practical ways to manage stress, anxiety, anger and loneliness. Explore six steps to understand your emotions and build lasting emotional wellbeing.">
+    <meta property="keyword" content=" How to manage difficult emotions | Managing negative emotions | Emotional regulation| Coping with anxiety| Managing anger| Dealing with loneliness |Emotional wellbeing">
 
     <!-- vendor_header -->
     <?php Template::vendorHeader(); ?>
