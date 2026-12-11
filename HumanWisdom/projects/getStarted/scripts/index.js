@@ -2038,26 +2038,53 @@ function initCarouselWheelPassthrough(el) {
 /** Index-only: org cards, coaches/blog, blog section view, footer/social (matches webpage event list). */
 function initIndexPageGa() {
     var ollyVideo = document.getElementById("olly-ai-video");
+    var ollyPoster = document.getElementById("olly-ai-poster");
     var ollySection = document.getElementById("olly-ai-section");
-    if (ollyVideo && ollySection && "IntersectionObserver" in window && !ollySection.dataset.hwOllyIo) {
+    if ((ollyVideo || ollyPoster) && ollySection && "IntersectionObserver" in window && !ollySection.dataset.hwOllyIo) {
         ollySection.dataset.hwOllyIo = "1";
         var ollySectionVisible = false;
         var ollyUserInteracted = false;
+        var ensureOllyVideo = function () {
+            if (ollyVideo) return ollyVideo;
+            if (!ollyPoster) return null;
+            var videoSrc = ollyPoster.getAttribute("data-video-src");
+            if (!videoSrc) return null;
+            var v = document.createElement("video");
+            v.id = "olly-ai-video";
+            v.className = ollyPoster.className || "group-3";
+            v.muted = true;
+            v.playsInline = true;
+            v.setAttribute("playsinline", "");
+            v.setAttribute("webkit-playsinline", "");
+            v.preload = "metadata";
+            v.poster = ollyPoster.src;
+            v.setAttribute("aria-label", ollyPoster.alt || "Olly AI");
+            var s = document.createElement("source");
+            s.src = videoSrc;
+            s.type = "video/mp4";
+            v.appendChild(s);
+            ollyPoster.parentNode.replaceChild(v, ollyPoster);
+            ollyVideo = v;
+            ollyPoster = null;
+            return ollyVideo;
+        };
         var playOlly = function () {
-            ollyVideo.muted = true;
+            var v = ensureOllyVideo();
+            if (!v) return;
+            v.muted = true;
             var start = function () {
-                ollyVideo.currentTime = 0;
-                var p = ollyVideo.play();
+                v.currentTime = 0;
+                var p = v.play();
                 if (p && typeof p.catch === "function") p.catch(function () {});
             };
-            ollyVideo.querySelectorAll("source[data-src]").forEach(function (source) {
+            v.querySelectorAll("source[data-src]").forEach(function (source) {
                 if (!source.src) source.src = source.getAttribute("data-src");
             });
-            if (ollyVideo.readyState >= 2) {
+            if (v.readyState >= 2) {
                 start();
             } else {
-                ollyVideo.addEventListener("canplay", start, { once: true });
-                ollyVideo.load();
+                v.addEventListener("canplay", start, { once: true });
+                v.load();
             }
         };
         var onOllyUserGesture = function () {
@@ -2065,7 +2092,7 @@ function initIndexPageGa() {
             ["wheel", "touchstart", "mousemove", "pointerdown", "keydown"].forEach(function (evt) {
                 window.removeEventListener(evt, onOllyUserGesture, true);
             });
-            if (ollySectionVisible && ollyVideo.paused) {
+            if (ollySectionVisible && (!ollyVideo || ollyVideo.paused)) {
                 playOlly();
             }
         };
@@ -2082,7 +2109,7 @@ function initIndexPageGa() {
                         }
                     } else {
                         ollySectionVisible = false;
-                        ollyVideo.pause();
+                        if (ollyVideo) ollyVideo.pause();
                     }
                 });
             },

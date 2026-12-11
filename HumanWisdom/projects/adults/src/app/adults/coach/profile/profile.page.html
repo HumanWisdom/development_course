@@ -42,9 +42,14 @@
                 </div>
               </div>
 
-              <div class="row mtb30px">
+              <div class="row mtb30px" *ngIf="coachBio && coachBio.length !== 0">
                 <div class="col-md-12 col-sm-12 col-xs-12 p0 tcenter">
-                  <video controls playinline class="cvideo_coach" controlsList="nodownload" *ngIf="coachBio && coachBio.length !== 0" preload="metadata">
+                  <div *ngIf="!showVideo" (click)="showVideo = true" role="button" tabindex="0"
+                    style="cursor:pointer;background:#1a1a1a;border-radius:12px;padding:48px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;">
+                    <span style="width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,0.9);display:flex;align-items:center;justify-content:center;font-size:22px;color:#000;">&#9654;</span>
+                    <span class="fs_15px fw_500 fc_ffffff">Watch intro video</span>
+                  </div>
+                  <video *ngIf="showVideo" controls autoplay playsinline class="cvideo_coach" controlsList="nodownload" preload="metadata">
                     <source src="{{coachBio[0]['VideoURL']}}#t=0.5" type="video/mp4">
                   </video>
                 </div>
