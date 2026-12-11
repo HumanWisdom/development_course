@@ -562,9 +562,11 @@ body.page-teenagers .teen-testimonials-wrap .owl-carousel.owl-loaded {
   display: block !important;
 }
 
-body.page-teenagers .teen-testimonials-wrap .owl-stage-outer {
+body.page-teenagers .teen-testimonials-wrap .owl-stage-outer,
+body.page-teenagers .teen-testimonials-wrap .owl_testimonials > .owl-carousel > .owl-stage-outer {
   overflow: hidden !important;
   width: 100% !important;
+  margin-left: 0 !important;
 }
 
 body.page-teenagers .teen-testimonials-wrap .owl-stage {
@@ -712,9 +714,9 @@ body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-next {
   min-width: 26px;
   min-height: 26px;
   border-radius: 50% !important;
-  background: #f5f5f5 !important;
-  border: 1px solid #d9d9d9 !important;
-  color: #000000 !important;
+  background: rgba(173, 173, 173, 1) !important;
+  border: 0 !important;
+  color: #ffffff !important;
   display: inline-flex !important;
   align-items: center;
   justify-content: center;
@@ -727,7 +729,8 @@ body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-next {
 
 body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-prev.disabled,
 body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-next.disabled {
-  opacity: 0.4;
+  background: rgba(173, 173, 173, 0.5) !important;
+  opacity: 1;
   cursor: default;
 }
 
@@ -1339,8 +1342,9 @@ body.page-teenagers .dfooter {
     line-height: 1.4;
   }
 
-  /* Trust bar mobile */
-  body.page-teenagers .teen-trust {
+  /* Trust bar mobile — Figma 13526:16473: 40px above the ORCHA icon.
+     main#main > section { padding: 0 } is more specific, so target the section. */
+  body.page-teenagers main#main > section.teen-trust {
     padding: 40px 20px !important;
     min-height: 0;
   }
