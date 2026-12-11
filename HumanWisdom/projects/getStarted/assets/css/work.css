@@ -2362,6 +2362,11 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
     margin: 0 !important;
   }
 
+  /* Figma 13522:15444 ends, footer starts ~34px later. main gap is 60px, so pull the footer up. */
+  body.page-work main#main > .dfooter {
+    margin-top: calc(34px - 60px) !important;
+  }
+
   /* Skills header title↔body already 15 via .work-section-head; ensure 24 to list */
   body.page-work .work-skills-section11 .work-section-head,
   body.page-work .work-challenge-section .work-section-head {

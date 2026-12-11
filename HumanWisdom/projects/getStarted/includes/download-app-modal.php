@@ -39,7 +39,9 @@ define('HW_DOWNLOAD_APP_MODAL', true);
   #downloadAppModal.show {
     display: block;
   }
-  body.modal-open .modal-backdrop {
+  /* Only lift the backdrop for this modal. A global 10040 backdrop covers
+     the index topic popups (z-index 1055) and turns the screen black. */
+  body.modal-open:has(#downloadAppModal.show) .modal-backdrop {
     z-index: 10040;
   }
   #downloadAppModal .download-app-modal-dialog {
