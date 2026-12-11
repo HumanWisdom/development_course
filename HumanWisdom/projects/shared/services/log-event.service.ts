@@ -52,6 +52,10 @@ export class LogEventService {
         sanitized = sanitized.replace('_Continue', '__Continue');
       }
 
+      if (!isFromApp) {
+        sanitized = sanitized.replace(/_Android(?=_|$)/gi, '_Web');
+      }
+
       // If eventName already has a program prefix (Adult_, Teen_, teen_, Teenager_, First_Open_), use it directly.
       const hasPrefix = /^(Adult_|Teen_|teen_|Teenager_|First_Open_|First Open_)/i.test(eventName.trim());
       const formattedEventName = hasPrefix ? sanitized : `${SharedService.getprogramName()}_${sanitized}`;
