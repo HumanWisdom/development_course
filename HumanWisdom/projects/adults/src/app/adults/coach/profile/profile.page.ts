@@ -17,6 +17,7 @@ export class ProfilePage implements OnInit {
   coachBio = [];
   id = '';
   baseUrl: string;
+  showVideo = false;
   path = setTimeout(() => {
     return this.router.url;
   }, 1000);
