@@ -76,6 +76,9 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
   .header_subnav_inner a:hover {
     color: #803358;
   }
+  .header_subnav_inner a:active {
+    color: #803358;
+  }
   /* Desktop/tablet: cream subnav only. Mobile: hidden — links live in hamburger menu */
   .header_nav_mobile_only {
     display: none !important;
