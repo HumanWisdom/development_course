@@ -105,7 +105,7 @@ if (!headers_sent()) {
               <span class="meetolly-rating-label"><strong>4.8</strong> App store rating</span>
             </p>
             <div class="meetolly-text">
-              <p style="color: white; font: size 18px;margin-bottom: 0px;"> YOUR COMPANION FOR</p>
+              <p style="color: #FFF7E6; font: size 18px; font-weight:600; margin-bottom: 0px;"> YOUR COMPANION FOR</p>
               <h1 class="meetolly-title">Mental wellbeing and happier relationships</h1>
               <p class="meetolly-subtitle">HappierMe helps you discover why you think, feel and react the way you do.
                 Learn to prevent problems and address their root cause for lasting change.</p>
