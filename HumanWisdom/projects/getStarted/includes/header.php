@@ -282,12 +282,12 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
       <a id="teenagersHeaderClick" class="nav" href="../pages/teenagers.php" aria-label="For Teenagers, new">
         For Teenagers
         <span class="badge_new" aria-hidden="true">
-          <span class="badge_new_text mtb0px fs_6px fw_600 lh_130p fc_ffffff">NEW</span>
+          <span class=" nav badge_new_text mtb0px fs_6px fw_600 lh_130p fc_ffffff">NEW</span>
         </span>
       </a>
-      <a id="work" href="../pages/work.php">For Work</a>
-      <a id="healthcare" href="../pages/healthcare.php">For Healthcare</a>
-      <a id="education" href="../pages/education.php">For Education</a>
+      <a id="work"  class="nav"  href="../pages/work.php">For Work</a>
+      <a id="healthcare"  class="nav" href="../pages/healthcare.php">For Healthcare</a>
+      <a id="education"   class="nav" href="../pages/education.php">For Education</a>
     </div>
   </nav>
 </div>
