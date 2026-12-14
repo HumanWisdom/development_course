@@ -1,4 +1,4 @@
-﻿<!-- footer -->
+<!-- footer -->
 <div class="dfooter">
 
   <!-- desktop -->
@@ -462,3 +462,29 @@
   </div>  
 </div>
 <!-- /sticky rating banner -->
+<script>
+(function () {
+  var footerRules = [
+    { match: 'give-the-gift-of-wisdom', event: 'Click_GiftHappierMe' },
+    { match: 'redeem-subscription', event: 'Click_RedeemAGift' },
+    { match: 'apps.apple.com', event: 'Click_AppStore' },
+    { match: 'play.google.com', event: 'Click_PlayStore' }
+  ];
+  document.addEventListener('click', function (e) {
+    var link = e.target && e.target.closest ? e.target.closest('footer a[href]') : null;
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    for (var i = 0; i < footerRules.length; i++) {
+      if (href.indexOf(footerRules[i].match) !== -1) {
+        var ev = footerRules[i].event;
+        if (typeof logevent === 'function') {
+          logevent(ev, window.location.pathname || 'footer');
+        } else if (typeof gtag === 'function') {
+          gtag('event', ev, { screen_name: window.location.pathname || 'footer' });
+        }
+        break;
+      }
+    }
+  });
+})();
+</script>

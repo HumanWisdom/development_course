@@ -293,3 +293,35 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
 </div>
 <!-- /header -->
 <?php include __DIR__ . '/download-app-modal.php'; ?>
+<script>
+(function () {
+  var headerEventMap = {
+    headerTryForFree: 'Click_GetTheApp',
+    AboutUs: 'Click_AboutUs',
+    blogs: 'Click_Blog',
+    pricing: 'Click_Pricing',
+    events: 'Click_Events',
+    loginClick: 'Click_Login',
+    teenagersHeaderClick: 'Click_ForTeenagers',
+    teenagersHeaderClick_mobile: 'Click_ForTeenagers',
+    work: 'click_ForWork',
+    work_mobile: 'click_ForWork',
+    healthcare: 'Click_ForHealthcare',
+    healthcare_mobile: 'Click_ForHealthcare',
+    education: 'Click_Education',
+    education_mobile: 'Click_Education'
+  };
+  Object.keys(headerEventMap).forEach(function (id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.addEventListener('click', function () {
+      var ev = headerEventMap[id];
+      if (typeof logevent === 'function') {
+        logevent(ev, window.location.pathname || 'header');
+      } else if (typeof gtag === 'function') {
+        gtag('event', ev, { screen_name: window.location.pathname || 'header' });
+      }
+    });
+  });
+})();
+</script>
