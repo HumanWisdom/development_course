@@ -67,7 +67,7 @@
           </div>
 
           <div class="teen-hero-cta-wrap">
-            <a id="teenagerCoverClick" class="teen-hero-cta-btn" href="javascript:void(0)">Try the app free for 10 days</a>
+            <a id="teenagerCoverClick" class="teen-hero-cta-btn" href="/organisation-choose.php/happierme">Try the app free for 10 days</a>
             <p class="teen-hero-note">No credit card required</p>
           </div>
         </div>
@@ -83,7 +83,7 @@
       <div class="teen-trust-inner">
         <div class="teen-trust-item">
           <img
-            src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/orcha_certifie.svg"
+            src="<?php echo hw_asset_url('../assets/images/orcha-certified.png'); ?>"
             class="teen-trust-orcha"
             width="60"
             height="45"
@@ -707,7 +707,7 @@
     <!-- 10. Standalone Bottom CTA -->
     <section class="teen-section teen-bottom-cta-section">
       <div class="teen-container-980 teen-bottom-cta-inner">
-        <a id="teenagerBottomCta" class="teen-bottom-cta-btn" href="javascript:void(0)">Try HappierMe free for 10 days</a>
+        <a id="teenagerBottomCta" class="teen-bottom-cta-btn" href="/organisation-choose.php/happierme">Try HappierMe free for 10 days</a>
         <p class="teen-bottom-cta-note">No credit card required</p>
       </div>
     </section>
@@ -715,55 +715,48 @@
 
     <!-- 11. Explore our blog -->
     <section class="teen-blog-section" id="teenBlogSection">
-      <div class="teen-container-980">
-        <h2 class="teen-blog-title">Explore our blog</h2>
+      <h2 class="teen-blog-title">Explore our blog</h2>
 
-        <div class="teen-blog-track" id="blog-scroll">
-          <a href="../blogs/transforming-the-lives-of-children-through-self-knowledge.php" class="teen-blog-card">
-            <img class="teen-blog-card-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/62.webp" alt="Transforming the lives of children through self-knowledge" loading="lazy" />
-            <div class="teen-blog-card-caption">
+      <div class="owl_blog">
+        <div class="owl-carousel owl-theme">
+          <a class="item" href="../blogs/transforming-the-lives-of-children-through-self-knowledge.php">
+            <div class="div_blog">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/62.webp" alt="Transforming the lives of children through self-knowledge" loading="lazy" />
               <p class="teen-blog-card-title">Transforming the lives of children through self-knowledge</p>
             </div>
           </a>
-
-          <a href="../blogs/the-future-of-education-a-happierme-survey.php" class="teen-blog-card">
-            <img class="teen-blog-card-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/63.webp" alt="The Future of Education: A HappierMe Survey" loading="lazy" />
-            <div class="teen-blog-card-caption">
+          <a class="item" href="../blogs/the-future-of-education-a-happierme-survey.php">
+            <div class="div_blog">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/63.webp" alt="The Future of Education: A HappierMe Survey" loading="lazy" />
               <p class="teen-blog-card-title">The Future of Education: A HappierMe Survey</p>
             </div>
           </a>
-
-          <a href="../blogs/transforming-education-to-meet-the-needs-of-students-and-society.php" class="teen-blog-card">
-            <img class="teen-blog-card-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/64.webp" alt="Transforming education to meet the needs of students and society" loading="lazy" />
-            <div class="teen-blog-card-caption">
+          <a class="item" href="../blogs/transforming-education-to-meet-the-needs-of-students-and-society.php">
+            <div class="div_blog">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/64.webp" alt="Transforming education to meet the needs of students and society" loading="lazy" />
               <p class="teen-blog-card-title">Transforming education to meet the needs of students and society.</p>
             </div>
           </a>
-
-          <a href="../blogs/does-education-make-us-intelligent.php" class="teen-blog-card">
-            <img class="teen-blog-card-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/60.webp" alt="Does education make us intelligent?" loading="lazy" />
-            <div class="teen-blog-card-caption">
+          <a class="item" href="../blogs/does-education-make-us-intelligent.php">
+            <div class="div_blog">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/60.webp" alt="Does education make us intelligent?" loading="lazy" />
               <p class="teen-blog-card-title">Does education make us intelligent?</p>
             </div>
           </a>
-
-          <a href="../blogs/how-to-manage-your-own-mental-health.php" class="teen-blog-card">
-            <img class="teen-blog-card-img" src="https://d1tenzemoxuh75.cloudfront.net/blogs/54.webp" alt="How to manage your own mental health" loading="lazy" />
-            <div class="teen-blog-card-caption">
+          <a class="item" href="../blogs/how-to-manage-your-own-mental-health.php">
+            <div class="div_blog">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/54.webp" alt="How to manage your own mental health" loading="lazy" />
               <p class="teen-blog-card-title">How to manage your own mental health</p>
             </div>
           </a>
         </div>
 
         <div class="teen-blog-footer">
-          <a href="https://happierme.app/blogs/blog-index.php" class="teen-blog-more">See all posts</a>
-          <div class="teen-blog-nav">
-            <button class="teen-blog-arrow" id="blog-prev" type="button" aria-label="Previous" onclick="blogScroll(-1)" disabled>
-              <i class="bi bi-chevron-left"></i>
-            </button>
-            <button class="teen-blog-arrow" id="blog-next" type="button" aria-label="Next" onclick="blogScroll(1)">
-              <i class="bi bi-chevron-right"></i>
-            </button>
+          <a href="../blogs/blog-index.php" class="teen-blog-more">View all blogs</a>
+          <div class="owl-theme teen-blog-nav">
+            <div class="owl-controls">
+              <div class="owl-nav"></div>
+            </div>
           </div>
         </div>
       </div>
@@ -777,34 +770,7 @@
   </main>
 
   <script>
-    function updateBlogNavButtons() {
-      var el = document.getElementById('blog-scroll');
-      var prevBtn = document.getElementById('blog-prev');
-      var nextBtn = document.getElementById('blog-next');
-      if (!el || !prevBtn || !nextBtn) return;
-      var atStart = el.scrollLeft <= 2;
-      var atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 2;
-      prevBtn.disabled = atStart;
-      nextBtn.disabled = atEnd;
-    }
-
-    function blogScroll(dir) {
-      var el = document.getElementById('blog-scroll');
-      if (!el) return;
-      el.scrollBy({ left: dir * 510, behavior: 'smooth' });
-      setTimeout(updateBlogNavButtons, 350);
-    }
-
     document.addEventListener('DOMContentLoaded', function () {
-      var blogScrollEl = document.getElementById('blog-scroll');
-      if (blogScrollEl) {
-        updateBlogNavButtons();
-        setTimeout(updateBlogNavButtons, 300);
-        window.addEventListener('load', updateBlogNavButtons);
-        window.addEventListener('resize', updateBlogNavButtons);
-        blogScrollEl.addEventListener('scroll', updateBlogNavButtons);
-      }
-
       var introFrame = document.getElementById('teenYoutube');
       var introCover = document.getElementById('teenYoutubeCover');
       if (introFrame && introCover) {
@@ -813,15 +779,6 @@
             introFrame.src = introFrame.getAttribute('data-src');
           }
           introCover.style.display = 'none';
-        });
-      }
-
-      var bottomCta = document.getElementById('teenagerBottomCta');
-      if (bottomCta) {
-        bottomCta.addEventListener('click', function (e) {
-          e.preventDefault();
-          var base = (typeof url !== 'undefined' && url) ? url : 'https://happierme.app';
-          window.location.href = base + '/teenagers/intro-carousel';
         });
       }
 
@@ -844,20 +801,22 @@
   <script>
     (function () {
       var teenTestimonialsMode = null;
+      var teenBlogMode = null;
 
-      function ensureTestimonialItems($tc) {
-        var $items = $tc.find('.item');
-        if (!$items.length) return $();
+      function flattenItems($el) {
+        var $ = window.jQuery;
+        var $items = $el.find('.item');
+        if (!$items.length) return;
         $items.detach();
-        $tc.children().remove();
-        $tc.append($items);
-        return $items;
+        $el.children().remove();
+        $el.append($items);
       }
 
       function initTeenTestimonialsCarousel() {
         if (typeof window.jQuery === 'undefined') return;
         var $ = window.jQuery;
         var $tc = $('body.page-teenagers .owl_testimonials .owl-carousel');
+        var $nav = $('body.page-teenagers .teen-testimonials-nav .owl-nav');
         if (!$tc.length) return;
 
         var isMobile = window.matchMedia('(max-width: 767px)').matches;
@@ -877,7 +836,7 @@
           } catch (e) {}
         }
 
-        ensureTestimonialItems($tc);
+        flattenItems($tc);
         $tc.removeClass('teen-testimonials-native owl-loaded owl-drag owl-grab');
         $tc.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '' });
 
@@ -903,7 +862,8 @@
           mouseDrag: true,
           pullDrag: true,
           navText: ['<i class="bi bi-chevron-left"></i>', '<i class="bi bi-chevron-right"></i>'],
-          navContainer: '.owl_testimonials .owl-nav-w',
+          navContainer: $nav.length ? $nav : false,
+          slideBy: 1,
           responsive: {
             0: { items: 1 },
             768: { items: 2 },
@@ -913,11 +873,79 @@
         teenTestimonialsMode = 'desktop';
       }
 
+      function initTeenBlogCarousel() {
+        if (typeof window.jQuery === 'undefined') return;
+        var $ = window.jQuery;
+        var $blog = $('body.page-teenagers .owl_blog .owl-carousel');
+        var $nav = $('body.page-teenagers .teen-blog-nav .owl-nav');
+        if (!$blog.length) return;
+
+        var isMobile = window.matchMedia('(max-width: 767px)').matches;
+        var nextMode = isMobile ? 'mobile' : 'desktop';
+
+        if (teenBlogMode === nextMode) {
+          if (nextMode === 'desktop' && !$blog.hasClass('owl-loaded') && typeof $.fn.owlCarousel === 'function') {
+            // Owl arrived after the first attempt.
+          } else {
+            return;
+          }
+        }
+
+        if ($blog.hasClass('owl-loaded')) {
+          try { $blog.trigger('destroy.owl.carousel'); } catch (e) {}
+        }
+
+        flattenItems($blog);
+        $blog.removeClass('teen-blog-native owl-loaded owl-drag owl-grab');
+        $blog.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '' });
+
+        if (isMobile) {
+          $blog.addClass('teen-blog-native');
+          teenBlogMode = 'mobile';
+          return;
+        }
+
+        if (typeof $.fn.owlCarousel !== 'function') {
+          teenBlogMode = null;
+          return;
+        }
+
+        $blog.owlCarousel({
+          stagePadding: 0,
+          loop: false,
+          margin: 40,
+          nav: true,
+          autoWidth: true,
+          dots: false,
+          touchDrag: true,
+          mouseDrag: true,
+          pullDrag: true,
+          navText: ['<i class="bi bi-chevron-left"></i>', '<i class="bi bi-chevron-right"></i>'],
+          navContainer: $nav.length ? $nav : false,
+          responsive: {
+            0: { items: 1 },
+            768: { items: 2 },
+            1200: { items: 2 }
+          }
+        });
+        teenBlogMode = 'desktop';
+      }
+
       function scheduleInit() {
         initTeenTestimonialsCarousel();
-        setTimeout(initTeenTestimonialsCarousel, 150);
-        setTimeout(initTeenTestimonialsCarousel, 600);
-        setTimeout(initTeenTestimonialsCarousel, 1500);
+        initTeenBlogCarousel();
+        setTimeout(function () {
+          initTeenTestimonialsCarousel();
+          initTeenBlogCarousel();
+        }, 150);
+        setTimeout(function () {
+          initTeenTestimonialsCarousel();
+          initTeenBlogCarousel();
+        }, 600);
+        setTimeout(function () {
+          initTeenTestimonialsCarousel();
+          initTeenBlogCarousel();
+        }, 1500);
       }
 
       if (document.readyState === 'loading') {
@@ -926,8 +954,19 @@
         scheduleInit();
       }
       window.addEventListener('load', scheduleInit);
-      document.addEventListener('hw:owl-ready', initTeenTestimonialsCarousel);
-      window.addEventListener('resize', initTeenTestimonialsCarousel);
+      document.addEventListener('hw:owl-ready', function () {
+        initTeenTestimonialsCarousel();
+        initTeenBlogCarousel();
+        /* render.js initialises .owl_blog after this event; take the carousel back */
+        setTimeout(function () {
+          teenBlogMode = null;
+          initTeenBlogCarousel();
+        }, 50);
+      });
+      window.addEventListener('resize', function () {
+        initTeenTestimonialsCarousel();
+        initTeenBlogCarousel();
+      });
     })();
   </script>
 

@@ -134,6 +134,36 @@ body.page-healthcare .healthcare-hero-shell .absolute_desc_m > .hc-hero-stack {
     object-fit: cover !important;
     object-position: center center !important;
   }
+
+  body.page-healthcare .healthcare-hero-shell .absolute_desc,
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m {
+    left: 50% !important;
+    right: auto !important;
+    width: 507px !important;
+    max-width: calc(100% - 40px) !important;
+    transform: translateX(-50%) !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell .absolute_desc > .hc-hero-stack,
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m > .hc-hero-stack,
+  body.page-healthcare .healthcare-hero-shell .hc-hero-stack {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell .hc-hero-stack h1,
+  body.page-healthcare .healthcare-hero-shell .hc-hero-stack h5,
+  body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h1,
+  body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h5 {
+    text-align: center !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell .hc-hero-ctas {
+    justify-content: center !important;
+  }
 }
 
 @media screen and (max-width: 1599px) {
@@ -177,6 +207,15 @@ body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h5 {
 
 body.page-healthcare .hc-hero-link-chevron {
   display: none;
+}
+
+@media (min-width: 1441px) {
+  body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h1,
+  body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h5,
+  body.page-healthcare .healthcare-hero-shell .hc-hero-stack h1,
+  body.page-healthcare .healthcare-hero-shell .hc-hero-stack h5 {
+    text-align: center !important;
+  }
 }
 
 body.page-healthcare .hc-hero-ctas {
@@ -290,9 +329,20 @@ body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):hover,
 body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):focus:hover,
 body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):active,
 body.page-healthcare .hc-hero-ctas a.hc-hero-btn:not(.hc-hero-btn--outline):hover,
-body.page-healthcare .hc-hero-ctas a.hc-hero-btn:not(.hc-hero-btn--outline):active {
+body.page-healthcare .hc-hero-ctas a.hc-hero-btn:not(.hc-hero-btn--outline):active,
+body.page-healthcare .hc-hero-try > a.hc-hero-btn:hover,
+body.page-healthcare .hc-hero-try > a.hc-hero-btn:focus:hover,
+body.page-healthcare .hc-hero-try > a.hc-hero-btn:active,
+body.page-healthcare .healthcare-hero-shell .absolute_desc .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):hover,
+body.page-healthcare .healthcare-hero-shell .absolute_desc .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):focus:hover,
+body.page-healthcare .healthcare-hero-shell .absolute_desc .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):active,
+body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):hover,
+body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):focus:hover,
+body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):active {
   background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
+  background-image: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
   color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
   text-decoration: none !important;
 }
 
@@ -875,6 +925,139 @@ body.page-healthcare .owl_testimonials .hc-testimonials-footer {
   width: 100%;
 }
 
+body.page-healthcare a.hc-testimonials-more,
+body.page-healthcare a.hc-blog-more {
+  position: static !important;
+  right: auto !important;
+  left: auto !important;
+  width: auto !important;
+  margin: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px;
+  text-decoration: none !important;
+  color: #d7586b !important;
+}
+
+body.page-healthcare a.hc-testimonials-more h4,
+body.page-healthcare a.hc-blog-more h4 {
+  color: #d7586b !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+  margin: 0 !important;
+  width: auto !important;
+  max-width: none !important;
+  display: inline !important;
+  font-family: Poppins, sans-serif !important;
+  font-size: 18px !important;
+  font-weight: 500 !important;
+  line-height: 1 !important;
+  text-align: left !important;
+}
+
+body.page-healthcare a.hc-testimonials-more .chevron-pink,
+body.page-healthcare a.hc-blog-more .chevron-pink,
+body.page-healthcare a.hc-testimonials-more .chevron-pink .bi,
+body.page-healthcare a.hc-blog-more .chevron-pink .bi {
+  color: #d7586b !important;
+  text-decoration: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 2px 0 0 !important;
+  position: static !important;
+  line-height: 1 !important;
+  font-size: 12px !important;
+  transform: none !important;
+  -webkit-text-stroke: 0.6px;
+}
+
+body.page-healthcare a.hc-testimonials-more:hover,
+body.page-healthcare a.hc-testimonials-more:hover h4,
+body.page-healthcare a.hc-testimonials-more:hover .chevron-pink,
+body.page-healthcare a.hc-testimonials-more:hover .chevron-pink .bi,
+body.page-healthcare a.hc-blog-more:hover,
+body.page-healthcare a.hc-blog-more:hover h4,
+body.page-healthcare a.hc-blog-more:hover .chevron-pink,
+body.page-healthcare a.hc-blog-more:hover .chevron-pink .bi {
+  color: #803358 !important;
+}
+
+body.page-healthcare .hc-blog-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: relative !important;
+  margin: 20px auto 0 !important;
+  min-height: 26px;
+  width: min(980px, calc(100% - 40px));
+}
+
+body.page-healthcare .hc-blog-footer .hc-blog-nav {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: auto !important;
+  margin: 0 !important;
+}
+
+body.page-healthcare .hc-blog-footer .owl-controls,
+body.page-healthcare .hc-blog-footer .owl-nav,
+body.page-healthcare .hc-blog-footer .owl-nav.owl-nav-w {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  position: static !important;
+  width: auto !important;
+  float: none !important;
+  gap: 12px;
+  margin: 0 !important;
+  justify-content: flex-end !important;
+  transform: none !important;
+}
+
+body.page-healthcare .hc-blog-footer .owl-nav .owl-prev,
+body.page-healthcare .hc-blog-footer .owl-nav .owl-next {
+  width: 26px !important;
+  height: 26px !important;
+  border-radius: 50% !important;
+  background: rgba(173, 173, 173, 1) !important;
+  color: #fff !important;
+  margin: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  pointer-events: auto !important;
+}
+
+body.page-healthcare .hc-blog-footer .owl-nav .owl-prev.disabled,
+body.page-healthcare .hc-blog-footer .owl-nav .owl-next.disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+@media (min-width: 768px) {
+  body.page-healthcare .hc-blog-section .owl_blog .owl-carousel .owl-stage-outer {
+    margin-left: max(20px, calc((100% - 980px) / 2)) !important;
+    overflow: hidden !important;
+  }
+
+  body.page-healthcare .hc-blog-section .owl_blog .owl-carousel .owl-stage {
+    left: 0 !important;
+  }
+
+  body.page-healthcare .hc-blog-section .owl_blog .owl-carousel .owl-item {
+    margin-right: 40px !important;
+    padding: 0 !important;
+  }
+}
+
 /* ---------- 8. Human skills (cards 313×355 / 324, gap 20, pad 36) ---------- */
 body.page-healthcare .hc-skills-section {
   padding-top: 100px;
@@ -937,9 +1120,10 @@ body.page-healthcare .hc-skill-text {
    Figma 13522:12630: cream banner 1440×400; image ~503×630 overflows top+bottom (~115 each) ---------- */
 body.page-healthcare .hc-measure {
   margin-top: 100px;
+  margin-bottom: 0;
   padding: 0;
   position: relative;
-  height: 630px;
+  height: 520px;
   overflow: visible;
 }
 
@@ -947,8 +1131,9 @@ body.page-healthcare .hc-measure-band {
   position: absolute;
   left: 0;
   right: 0;
-  top: 115px;
-  height: 400px;
+  top: 60px;
+  bottom: 0;
+  height: auto;
   background: #fff7e6;
   padding: 0;
   z-index: 0;
@@ -960,7 +1145,7 @@ body.page-healthcare .hc-measure-inner {
   z-index: 1;
   width: 100%;
   max-width: 980px;
-  height: 630px;
+  height: 520px;
   margin: 0 auto;
   padding: 0;
   display: flex;
@@ -973,7 +1158,7 @@ body.page-healthcare .hc-measure-media {
   flex: 0 0 auto;
   max-width: 503px;
   width: 503px;
-  height: 630px;
+  height: 520px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -982,11 +1167,13 @@ body.page-healthcare .hc-measure-media {
 body.page-healthcare .hc-measure-media img {
   width: 463px;
   max-width: 100%;
-  height: 600px;
+  height: 480px;
+  max-height: 480px;
   display: block;
+  object-fit: contain;
+  object-position: center bottom;
   transform: rotate(-3.88deg);
   box-shadow: none;
-  object-fit: contain;
 }
 
 body.page-healthcare .hc-measure-copy {
@@ -1050,7 +1237,9 @@ body.page-healthcare .hc-measure-copy p {
 
 /* ---------- 10. Demo form (Figma 13522:12643 — title 36/1.2, CTAs 47, gap 10) ---------- */
 body.page-healthcare #bring_happierme {
-  margin-top: 100px;
+  margin-top: 0;
+  padding-top: 0 !important;
+  padding-bottom: 0;
   scroll-margin-top: 180px;
 }
 
@@ -1271,7 +1460,8 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     display: flex;
     flex-direction: column;
     gap: 60px;
-    margin-top: 60px;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
   }
 
   body.page-healthcare main#main > section,
@@ -1441,6 +1631,17 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     background: linear-gradient(180deg, #ed7d6f 0%, #d7586b 100%) !important;
     border: 0 !important;
     box-sizing: border-box !important;
+  }
+
+  body.page-healthcare .hc-hero-try > a.hc-hero-btn:hover,
+  body.page-healthcare .hc-hero-try > a.hc-hero-btn:focus:hover,
+  body.page-healthcare .hc-hero-try > a.hc-hero-btn:active,
+  body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):hover,
+  body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):active {
+    background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
+    background-image: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
   }
 
   /* Figma 13522:15767 — underlined black link + chevron */
@@ -1899,6 +2100,7 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
+    align-items: stretch !important;
     overflow-x: auto !important;
     gap: 20px !important;
     padding: 0 20px !important;
@@ -1911,7 +2113,8 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     min-width: 315px !important;
     max-width: 315px !important;
     flex: 0 0 315px !important;
-    height: auto !important;
+    align-self: stretch !important;
+    display: flex !important;
     margin: 0 !important;
   }
 
@@ -1920,13 +2123,14 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     width: 315px !important;
     min-width: 315px !important;
     max-width: 315px !important;
-    height: auto !important;
-    min-height: 0 !important;
+    height: 100% !important;
+    min-height: 280px !important;
     max-height: none !important;
     padding: 24px !important;
     border-radius: 20px !important;
     background: #fff7e6 !important;
     gap: 15px !important;
+    box-sizing: border-box !important;
   }
 
   body.page-healthcare .owl_testimonials .hc-testimonial-name {
@@ -1953,7 +2157,18 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
   }
 
   body.page-healthcare .hc-testimonials-footer {
-    display: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 16px 0 0 !important;
+    padding: 0 20px !important;
+    min-height: 0 !important;
+  }
+
+  body.page-healthcare .hc-testimonials-footer a.hc-testimonials-more h4 {
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
   }
 
   /* ----- 8. Human skills — flat list ----- */
@@ -2364,5 +2579,13 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
   body.page-healthcare .hc-blog-footer .hc-blog-nav {
     display: none !important;
     margin: 0 !important;
+  }
+
+  body.page-healthcare .hc-blog-footer .hc-blog-more h4 {
+    font-size: 15px !important;
+  }
+
+  body.page-healthcare main#main > .dfooter {
+    margin-top: -28px !important;
   }
 }

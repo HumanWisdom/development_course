@@ -4328,8 +4328,21 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   .modal-dialog {
     margin: 0 auto !important;
     padding: 0 !important;
-    width: 90% !important;
-    max-width: 90% !important;
+    width: calc(100% - 32px) !important;
+    max-width: calc(100% - 32px) !important;
+    min-height: 0 !important;
+    height: auto !important;
+    max-height: calc(100dvh - 104px);
+  }
+
+  .modal-dialog-centered {
+    min-height: 0 !important;
+    height: auto !important;
+  }
+
+  .modal-content1 {
+    max-height: calc(100dvh - 104px);
+    overflow-y: auto;
   }
 
   .modal-content1 {

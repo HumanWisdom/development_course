@@ -185,7 +185,7 @@ body.page-teenagers .teen-hero-note {
 }
 
 /* ---------- 2. Trust bar — Figma 13522:13110 (#eff8f9, 105px, 2 badges) ---------- */
-body.page-teenagers .teen-trust {
+body.page-teenagers main#main > section.teen-trust {
   width: 100%;
   background: #eff8f9;
   padding: 30px 20px !important;
@@ -567,6 +567,11 @@ body.page-teenagers .teen-testimonials-wrap .owl_testimonials > .owl-carousel > 
   overflow: hidden !important;
   width: 100% !important;
   margin-left: 0 !important;
+  scrollbar-width: none;
+}
+
+body.page-teenagers .teen-testimonials-wrap .owl-stage-outer::-webkit-scrollbar {
+  display: none;
 }
 
 body.page-teenagers .teen-testimonials-wrap .owl-stage {
@@ -696,15 +701,26 @@ body.page-teenagers .teen-testimonials-nav {
   right: 0;
   top: 50%;
   transform: translateY(-50%);
-  display: flex;
-  align-items: center;
-}
-
-body.page-teenagers .teen-testimonials-nav .owl-nav {
   display: flex !important;
   align-items: center;
-  gap: 12px;
+  width: auto !important;
   margin: 0 !important;
+  z-index: 2;
+}
+
+body.page-teenagers .teen-testimonials-nav .owl-controls,
+body.page-teenagers .teen-testimonials-nav .owl-nav,
+body.page-teenagers .teen-testimonials-nav .owl-nav-w {
+  position: static !important;
+  transform: none !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-end !important;
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  gap: 12px;
+  float: none !important;
 }
 
 body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-prev,
@@ -1059,17 +1075,19 @@ body.page-teenagers .teen-bottom-cta-note {
   text-align: center !important;
 }
 
-/* ---------- 11. Explore our blog — Figma 13522:13396 ---------- */
+/* ---------- 11. Explore our blog — Figma 13522:13396 (470px tiles, 40px gap, 2 visible + peek) ---------- */
 body.page-teenagers main#main .teen-blog-section {
   margin-top: 100px !important;
-  margin-bottom: 100px !important;
-  padding-left: 50px !important;
-  padding-right: 50px !important;
-  overflow: visible;
+  margin-bottom: 40px !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  padding-bottom: 96px !important;
+  overflow: hidden;
 }
 
 body.page-teenagers .teen-blog-title {
-  margin: 0 0 40px !important;
+  margin: 0 auto 40px !important;
+  max-width: 980px;
   font-family: 'Poppins', sans-serif !important;
   font-size: 30px !important;
   font-weight: 600 !important;
@@ -1078,66 +1096,96 @@ body.page-teenagers .teen-blog-title {
   text-align: center !important;
 }
 
-body.page-teenagers .teen-blog-track {
+body.page-teenagers .teen-blog-section .owl_blog {
+  width: 100%;
+  overflow: visible;
+}
+
+body.page-teenagers .teen-blog-section .owl_blog > .owl-carousel {
+  width: 100%;
+}
+
+body.page-teenagers .teen-blog-section .owl-carousel {
+  padding-bottom: 0 !important;
+}
+
+body.page-teenagers .teen-blog-section .owl_blog .owl-stage-outer {
+  overflow: hidden !important;
+  margin-left: max(50px, calc((100% - 980px) / 2));
+}
+
+body.page-teenagers .teen-blog-section .owl_blog .owl-stage {
+  left: 0 !important;
   display: flex;
-  flex-direction: row;
+  align-items: stretch;
+}
+
+body.page-teenagers .teen-blog-section .owl_blog .owl-carousel .owl-stage-outer .owl-item {
+  margin-right: 40px !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+body.page-teenagers .teen-blog-section a.item {
+  display: block !important;
+  width: 470px !important;
+  margin: 0 !important;
+  text-decoration: none !important;
+}
+
+body.page-teenagers .teen-blog-section .owl_blog .owl-item,
+body.page-teenagers .teen-blog-section .owl_blog .owl-item > .item,
+body.page-teenagers .teen-blog-section .owl_blog > .owl-carousel:not(.owl-loaded) > .item {
+  width: 470px !important;
+  max-width: 470px !important;
+  flex: 0 0 470px !important;
+}
+
+body.page-teenagers .teen-blog-section .owl_blog > .owl-carousel:not(.owl-loaded) {
+  display: flex;
   flex-wrap: nowrap;
   gap: 40px;
-  overflow-x: auto;
-  overflow-y: hidden;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-  width: 100%;
-  box-sizing: border-box;
-}
-
-body.page-teenagers .teen-blog-track::-webkit-scrollbar {
-  display: none;
-}
-
-body.page-teenagers a.teen-blog-card {
-  flex: 0 0 calc((100% - 40px) / 2);
-  width: calc((100% - 40px) / 2);
-  max-width: 470px;
-  min-width: 0;
-  border-radius: 10px;
   overflow: hidden;
-  display: flex;
-  flex-direction: column;
+  padding-left: max(50px, calc((100% - 980px) / 2));
+}
+
+body.page-teenagers .teen-blog-section .div_blog {
+  width: 470px !important;
+  height: 370px !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  background: #eff8f9 !important;
+  display: flex !important;
+  flex-direction: column !important;
   text-decoration: none !important;
-  scroll-snap-align: start;
-  background: #eff8f9;
 }
 
-body.page-teenagers .teen-blog-card-img {
-  width: 100%;
-  height: 240px;
-  object-fit: cover;
-  display: block;
-}
-
-body.page-teenagers .teen-blog-card-caption {
-  flex: 1 1 auto;
-  min-height: 130px;
-  background: #eff8f9;
-  padding: 24px 40px;
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
+body.page-teenagers .teen-blog-section .div_blog img {
+  width: 100% !important;
+  height: 240px !important;
+  max-height: 240px !important;
+  object-fit: cover !important;
+  display: block !important;
+  border-radius: 10px 10px 0 0 !important;
 }
 
 body.page-teenagers .teen-blog-card-title {
   margin: 0 !important;
+  height: 130px;
+  box-sizing: border-box;
+  padding: 24px 40px;
+  background: #eff8f9;
   font-family: 'Poppins', sans-serif !important;
   font-size: 18px !important;
   font-weight: 500 !important;
   line-height: 1.5 !important;
   color: #000000 !important;
   text-align: left !important;
+  display: flex !important;
+  align-items: center;
 }
 
-body.page-teenagers a.teen-blog-card:hover .teen-blog-card-title {
+body.page-teenagers .teen-blog-section a.item:hover .teen-blog-card-title {
   color: #183c79 !important;
 }
 
@@ -1146,9 +1194,10 @@ body.page-teenagers .teen-blog-footer {
   align-items: center;
   justify-content: center;
   position: relative;
-  margin-top: 20px;
-  min-height: 27px;
-  width: 100%;
+  margin: 20px auto 0;
+  min-height: 32px;
+  width: 980px;
+  max-width: calc(100% - 100px);
 }
 
 body.page-teenagers a.teen-blog-more {
@@ -1172,31 +1221,52 @@ body.page-teenagers .teen-blog-nav {
   right: 0;
   top: 50%;
   transform: translateY(-50%);
-  display: flex;
+  display: flex !important;
   align-items: center;
-  gap: 12px;
+  width: auto !important;
+  margin: 0 !important;
 }
 
-body.page-teenagers .teen-blog-arrow {
-  width: 26px;
-  height: 26px;
-  min-width: 26px;
-  min-height: 26px;
-  border-radius: 50%;
-  border: 1px solid #d9d9d9;
-  background: #f5f5f5;
-  color: #000000;
-  display: inline-flex;
+body.page-teenagers .teen-blog-nav .owl-controls,
+body.page-teenagers .teen-blog-nav .owl-nav {
+  position: static !important;
+  transform: none !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-end !important;
+  width: auto !important;
+  margin: 0 !important;
+  gap: 12px;
+  float: none !important;
+}
+
+body.page-teenagers .teen-blog-nav .owl-nav .owl-prev,
+body.page-teenagers .teen-blog-nav .owl-nav .owl-next {
+  width: 26px !important;
+  height: 26px !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  background: #adadad !important;
+  color: #ffffff !important;
+  display: inline-flex !important;
   align-items: center;
   justify-content: center;
-  padding: 0;
-  font-size: 13px;
-  cursor: pointer;
+  font-size: 13px !important;
+  line-height: 1 !important;
 }
 
-body.page-teenagers .teen-blog-arrow:disabled {
-  opacity: 0.4;
-  cursor: default;
+body.page-teenagers .teen-blog-nav .owl-nav .owl-prev.disabled,
+body.page-teenagers .teen-blog-nav .owl-nav .owl-next.disabled {
+  opacity: 0.45;
+}
+
+/* Scroll-to-top sits lower so the blog arrows are not flush against it */
+@media (min-width: 768px) {
+  body.page-teenagers #scrollTopArrow.scroll-top,
+  body.page-teenagers #scrollTopArrow.scroll-top.mb15px {
+    bottom: 16px !important;
+    margin-bottom: 0 !important;
+  }
 }
 
 body.page-teenagers main#main .dfooter,
@@ -1644,12 +1714,13 @@ body.page-teenagers .dfooter {
     font-size: 12px !important;
   }
 
-  /* Blog mobile */
+  /* Blog mobile — one card plus a peek, same swipe strip as the other audience pages */
   body.page-teenagers main#main .teen-blog-section {
     margin-top: 60px !important;
-    margin-bottom: 40px !important;
+    margin-bottom: 24px !important;
     padding-left: 0 !important;
     padding-right: 0 !important;
+    padding-bottom: 24px !important;
   }
 
   body.page-teenagers .teen-blog-title {
@@ -1659,30 +1730,68 @@ body.page-teenagers .dfooter {
     padding: 0 20px;
   }
 
-  body.page-teenagers .teen-blog-track {
-    gap: 14px;
-    padding: 0 20px;
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native,
+  body.page-teenagers .teen-blog-section .owl_blog > .owl-carousel:not(.owl-loaded) {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 14px !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 0 0 20px !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none !important;
   }
 
-  body.page-teenagers a.teen-blog-card {
-    flex: 0 0 290px;
-    width: 290px;
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native .owl-stage-outer,
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native .owl-stage {
+    display: contents !important;
+    transform: none !important;
+    width: auto !important;
+    margin: 0 !important;
   }
 
-  body.page-teenagers .teen-blog-card-img {
-    height: 170px;
+  body.page-teenagers .teen-blog-section .owl_blog .owl-item,
+  body.page-teenagers .teen-blog-section .owl_blog .owl-item > .item,
+  body.page-teenagers .teen-blog-section .owl_blog > .owl-carousel:not(.owl-loaded) > .item,
+  body.page-teenagers .teen-blog-section .div_blog {
+    flex: 0 0 290px !important;
+    width: 290px !important;
+    max-width: 290px !important;
+    height: auto !important;
   }
 
-  body.page-teenagers .teen-blog-card-caption {
-    min-height: 96px;
-    padding: 16px 20px;
+  body.page-teenagers .teen-blog-section .div_blog img {
+    height: 170px !important;
+    max-height: 170px !important;
   }
 
   body.page-teenagers .teen-blog-card-title {
+    height: auto;
+    min-height: 96px;
+    padding: 16px 20px;
     font-size: 15px !important;
+  }
+
+  body.page-teenagers .teen-blog-footer {
+    width: 100%;
+    max-width: none;
+    margin-top: 24px;
+    padding: 0 20px;
   }
 
   body.page-teenagers .teen-blog-nav {
     display: none !important;
+  }
+
+  body.page-teenagers a.teen-blog-more {
+    font-size: 15px;
+  }
+
+  body.page-teenagers #scrollTopArrow.scroll-top {
+    bottom: 92px !important;
+    margin-bottom: 0 !important;
   }
 }
