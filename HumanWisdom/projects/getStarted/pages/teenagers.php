@@ -83,7 +83,7 @@
       <div class="teen-trust-inner">
         <div class="teen-trust-item">
           <img
-            src="<?php echo hw_asset_url('../assets/images/orcha-certified.png'); ?>"
+            src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/orcha_certifie.svg"
             class="teen-trust-orcha"
             width="60"
             height="45"
