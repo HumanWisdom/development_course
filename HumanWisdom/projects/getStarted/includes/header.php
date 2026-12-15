@@ -73,11 +73,11 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
     gap: 6px;
     font-size: 15px;;
   }
-  .header_subnav_inner a:hover {
+  .header_subnav_inner a:hover :active {
     color: #803358;
   }
   .header_subnav_inner a:active {
-    color: #803358;
+    color: #803358 !important;
   }
   /* Desktop/tablet: cream subnav only. Mobile: hidden — links live in hamburger menu */
   .header_nav_mobile_only {

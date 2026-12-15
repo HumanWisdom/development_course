@@ -11,15 +11,15 @@
     <meta property="og:title" id="tag1" content="Student Wellbeing and Life Skills | HappierMe">
     <meta property="og:description" content="Improve student wellbeing and build life skills with HappierMe. Develop emotional intelligence, confidence and stronger relationships.">
    
-    <meta property="og:image" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
-    <meta property="og:image:alt" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
+    <meta property="og:image" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
+    <meta property="og:image:alt" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
     <meta property="og:image:width" content="414" />   
     <meta property="og:image:height" content="232" />
   
     <meta property="og:site_name" content=HappierMe>
     <meta property="og:url" content=https://happierme.app/>
     <meta property="og:type" content="Website">
-    <!-- <meta property="og:image" content=https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_app.webp> -->
+    <!-- <meta property="og:image" content=https://d1tenzemoxuh75.cloudfront.net/website/webp/education_app.webp> -->
     <!--Schema tag for Organization :-->
     <script type="application/ld+json">
   [
@@ -130,11 +130,11 @@
 
           <div class="row prelative" data-aos="fade-up" data-aos-delay="100">
             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 mt3rem">
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_landing.webp" class="img-responsive w100p display_m_none h-800" alt="Build life skills for wellbeing, relationships and work">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/education_landing.webp" class="img-responsive w100p display_m_none h-800" alt="Build life skills for wellbeing, relationships and work">
 
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_mobile.webp" class="img-responsive w100p display_d_none" alt="Build life skills for wellbeing, relationships and work">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/education_mobile.webp" class="img-responsive w100p display_d_none" alt="Build life skills for wellbeing, relationships and work">
 
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_widescreen.webp" class="img-responsive w100p display_m_none wide-screen-only" loading="lazy" alt="Build life skills for wellbeing, relationships and work">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/education_widescreen.webp" class="img-responsive w100p display_m_none wide-screen-only" loading="lazy" alt="Build life skills for wellbeing, relationships and work">
             </div>
           </div>
 
@@ -383,7 +383,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_adam_beagley.webp" class="edu-testimonial-avatar" alt="Adam Beagley" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_adam_beagley.webp" class="edu-testimonial-avatar" alt="Adam Beagley" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Adam Beagley</p>
                         <p class="edu-testimonial-role">Student, UK</p>
@@ -396,7 +396,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_samaira_giri.webp" class="edu-testimonial-avatar" alt="Samaira" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_samaira_giri.webp" class="edu-testimonial-avatar" alt="Samaira" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Samaira</p>
                         <p class="edu-testimonial-role">Student, India</p>
@@ -409,7 +409,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_rahul_bagale.webp" class="edu-testimonial-avatar" alt="Dr Rahul Bagale" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_rahul_bagale.webp" class="edu-testimonial-avatar" alt="Dr Rahul Bagale" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Dr Rahul Bagale</p>
                         <p class="edu-testimonial-role">Psychiatrist, Symbiosis University, India</p>
@@ -422,7 +422,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_anthony_seldon.webp" class="edu-testimonial-avatar" alt="Sir Anthony Seldon" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_anthony_seldon.webp" class="edu-testimonial-avatar" alt="Sir Anthony Seldon" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Sir Anthony Seldon</p>
                         <p class="edu-testimonial-role">Vice Chancellor, UK</p>
@@ -435,7 +435,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_roshal_sebastian.webp" class="edu-testimonial-avatar" alt="Roshal Sebastian" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_roshal_sebastian.webp" class="edu-testimonial-avatar" alt="Roshal Sebastian" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Roshal Sebastian</p>
                         <p class="edu-testimonial-role">Texas, USA</p>
@@ -448,7 +448,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_dominic_curran.webp" class="edu-testimonial-avatar" alt="Dominic Curran" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_dominic_curran.webp" class="edu-testimonial-avatar" alt="Dominic Curran" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Dominic Curran</p>
                         <p class="edu-testimonial-role">England</p>
@@ -461,7 +461,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_swati_nair.webp" class="edu-testimonial-avatar" alt="Swati" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_swati_nair.webp" class="edu-testimonial-avatar" alt="Swati" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Swati</p>
                         <p class="edu-testimonial-role">Student, UAE</p>
@@ -474,7 +474,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_camille_hoffheinz.webp" class="edu-testimonial-avatar" alt="Camille" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_camille_hoffheinz.webp" class="edu-testimonial-avatar" alt="Camille" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Camille</p>
                         <p class="edu-testimonial-role">USA</p>
@@ -487,7 +487,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_leah_christensen.webp" class="edu-testimonial-avatar" alt="Leah Christensen" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_leah_christensen.webp" class="edu-testimonial-avatar" alt="Leah Christensen" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Leah Christensen</p>
                         <p class="edu-testimonial-role">Student, USA</p>
@@ -674,7 +674,7 @@
                 <a class="sap edu-blog-more" href="https://happierme.app/adults/blogs">
                   <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">
                     <span class="edu-copy-desktop display_m_none">View all blogs</span>
-                    <span class="edu-copy-mobile display_d_none">Find out more</span>
+                    <span class="edu-copy-mobile display_d_none">View all blogs</span>
                   </h4>
                   <span class="chevron-pink edu-copy-desktop display_m_none"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
                 </a>
