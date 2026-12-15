@@ -999,7 +999,7 @@ body.page-education .edu-measure-copy p {
 
 /* ---------- 10. Demo form (Figma 13522:12643 — title 36/1.2, CTAs 47, gap 10) ---------- */
 body.page-education #bring_happierme {
-  margin-top: 100px;
+  margin-top: 10px;
   scroll-margin-top: 180px;
 }
 
@@ -1095,7 +1095,7 @@ body.page-education #bring_happierme .work-demo-cta .work-demo-btn-secondary {
 /* ---------- 11. Blog section ---------- */
 body.page-education .edu-blog-section {
   margin-top: 100px;
-  padding: 0 50px 100px;
+  /* padding: 0 50px 100px; */
   box-sizing: border-box;
 }
 

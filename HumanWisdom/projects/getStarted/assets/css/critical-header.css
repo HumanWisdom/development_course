@@ -64,7 +64,7 @@
     gap: 6px;
     font-size: 15px;;
   }
-  .header_subnav_inner a:hover {
+  .header_subnav_inner a:hover:active {
     color: #803358;
   }
   /* Desktop/tablet: cream subnav only. Mobile: hidden — links live in hamburger menu */
