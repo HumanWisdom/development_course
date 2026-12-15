@@ -238,7 +238,7 @@ body.page-education .req_button.edu-hero-btn:not(.edu-hero-btn--outline) {
   margin: 0 !important;
   padding: 13px 24px !important;
   border-radius: 24px !important;
-  background: linear-gradient(180deg, #ed7d6f 0%, #d7586b 100%) !important;
+  background: linear-gradient(180deg, #ed7d6f 0%, #d7586b 100%) ;
   border: 0 !important;
   display: inline-flex !important;
   align-items: center !important;
@@ -288,7 +288,7 @@ body.page-education .edu-hero-ctas #requestDemoForEducation .edu-hero-link-label
 body.page-education .edu-hero-ctas .btn_tff:not(.edu-hero-btn--outline):hover,
 body.page-education .edu-hero-ctas .btn_tff:not(.edu-hero-btn--outline):focus:hover,
 body.page-education .edu-hero-ctas .btn_tff:not(.edu-hero-btn--outline):active,
-body.page-education .edu-hero-ctas a.edu-hero-btn:not(.edu-hero-btn--outline):hover,
+body.page-education .edu-hero-ctas a.edu-hero-btn:not(.edu-hero-btn--outline):hover
 body.page-education .edu-hero-ctas a.edu-hero-btn:not(.edu-hero-btn--outline):active {
   background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
   color: #fff !important;
@@ -1909,9 +1909,9 @@ body.page-education .edu-copy-mobile:not(.display_d_none) {
 
   body.page-education .edu-skill-card,
   body.page-education .edu-skills-grid > .edu-skill-card:nth-child(-n+3) {
-    background: transparent !important;
+    background: #fff7e6 !important;
     border-radius: 0 !important;
-    padding: 0 !important;
+    padding: 36px !important;
     min-height: 0 !important;
     height: auto !important;
     max-width: none !important;
