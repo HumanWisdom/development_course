@@ -71,6 +71,30 @@ export class AppComponent implements OnDestroy {
 
   @ViewChild('enablepopup') enablepopup: ElementRef;
   userdetail:any;
+  private initGoogleAnalytics(): void {
+    try {
+      const measurementId = environment.gaMeasurementId;
+      if (!measurementId || typeof document === 'undefined') {
+        return;
+      }
+      const w = window as any;
+      w.dataLayer = w.dataLayer || [];
+      if (typeof w.gtag !== 'function') {
+        w.gtag = function () { w.dataLayer.push(arguments); };
+        w.gtag('js', new Date());
+      }
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(measurementId)}`;
+      script.onload = () => {
+        try {
+          w.gtag('config', measurementId);
+        } catch (_) {}
+      };
+      document.head.appendChild(script);
+    } catch (_) {}
+  }
+
   constructor(
     private platform: Platform,
     private router: Router,
@@ -86,6 +110,7 @@ export class AppComponent implements OnDestroy {
     // public moengageService: MoengageService,
     private navigationService:NavigationService
   ) {
+    this.initGoogleAnalytics();
     this.logeventservice.logEvent('first_open');
     // IMPORTANT: Reset owl state to clear any previous localStorage data
     // Comment this line back after first successful run

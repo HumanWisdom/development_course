@@ -26,7 +26,7 @@ function hwApiUrl(path) {
 
 (window.dataLayer = window.dataLayer || []),
     gtag("js", new Date()),
-    gtag("config", "G-1WBHRGL7VH"),
+    (window.HW_GA_MEASUREMENT_ID ? gtag("config", window.HW_GA_MEASUREMENT_ID) : void 0),
     (type = "Desktop"),
     /Mobi|Android/i.test(userAgent) ? (type = "Mobile") : /Tablet|iPad|PlayBook/i.test(userAgent) || (/Android/i.test(userAgent) && !/Mobile/i.test(userAgent)) ? (type = "Tablet") : (type = "Desktop");
 
