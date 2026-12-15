@@ -46,3 +46,12 @@ if (!function_exists('hw_api_config')) {
         return $cfg;
     }
 }
+
+if (!function_exists('hw_ga_measurement_id')) {
+    function hw_ga_measurement_id()
+    {
+        $cfg = hw_api_config();
+        $isStaging = isset($cfg['apiBase']) && strpos($cfg['apiBase'], 'staging.') !== false;
+        return $isStaging ? 'G-9FKDYH1CRQ' : 'G-MYN4WY7MGL';
+    }
+}
