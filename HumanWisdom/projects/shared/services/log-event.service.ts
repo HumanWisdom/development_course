@@ -1,6 +1,7 @@
 import { AngularFireAnalytics } from '@angular/fire/analytics';
 import { DeviceDetectorService } from 'ngx-device-detector';
 import { Injectable } from '@angular/core';
+import { environment } from '../../environments/environment';
 import { SharedService } from './shared.service';
 import { AnalyticsEvents } from './analytics-events';
 declare const gtag: Function;
@@ -12,6 +13,7 @@ export class LogEventService {
 
   private lastAppliedUserId: string | null = null;
   private lastAppliedDomain: string | null = null;
+  private gaConfigured = false;
 
   constructor(
     private analytics: AngularFireAnalytics,
@@ -78,11 +80,15 @@ export class LogEventService {
         ...params
       };
 
-      console.log('📊 [GA4 Event Fired]:', formattedEventName, payload);
+      console.log('[GA4 Event Fired]:', formattedEventName, payload);
 
       if (typeof gtag === 'function') {
+        if (!this.gaConfigured && environment.gaMeasurementId) {
+          gtag('config', environment.gaMeasurementId);
+          this.gaConfigured = true;
+        }
         gtag('event', formattedEventName, {
-          send_to: 'G-9FKDYH1CRQ',
+          send_to: environment.gaMeasurementId,
           ...payload
         });
       }

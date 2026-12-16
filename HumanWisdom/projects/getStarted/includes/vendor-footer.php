@@ -38,9 +38,12 @@ window.addEventListener("load", function () {
   s.onload = function () {
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    window.gtag = gtag;
-    gtag("js", new Date());
-    gtag("config", gaId);
+    window.gtag = window.gtag || gtag;
+    if (!window.__hwGtagConfigured) {
+      window.__hwGtagConfigured = true;
+      gtag("js", new Date());
+      gtag("config", gaId);
+    }
   };
 });
 </script>

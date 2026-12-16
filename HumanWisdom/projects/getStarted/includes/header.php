@@ -359,18 +359,21 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
     education: 'Click_Education',
     education_mobile: 'Click_Education'
   };
-  Object.keys(headerEventMap).forEach(function (id) {
-    var el = document.getElementById(id);
-    if (!el) return;
-    el.addEventListener('click', function () {
-      var ev = headerEventMap[id];
-      if (typeof logevent === 'function') {
-        logevent(ev, window.location.pathname || 'header');
-      } else if (typeof gtag === 'function') {
-        var evWeb = /_Web$/i.test(ev) ? ev : ev + '_Web';
-        gtag('event', evWeb, { screen_name: window.location.pathname || 'header' });
+  document.addEventListener('click', function (e) {
+    var el = e.target;
+    while (el && el !== document) {
+      if (el.id && Object.prototype.hasOwnProperty.call(headerEventMap, el.id)) {
+        var ev = headerEventMap[el.id];
+        if (typeof logevent === 'function') {
+          logevent(ev, window.location.pathname || 'header');
+        } else if (typeof gtag === 'function') {
+          var evWeb = /_Web$/i.test(ev) ? ev : ev + '_Web';
+          gtag('event', evWeb, { screen_name: window.location.pathname || 'header' });
+        }
+        break;
       }
-    });
-  });
+      el = el.parentElement;
+    }
+  }, true);
 })();
 </script>
