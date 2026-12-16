@@ -53,7 +53,17 @@ export class LogEventService {
       }
 
       if (!isFromApp) {
-        sanitized = sanitized.replace(/_Android(?=_|$)/gi, '_Web');
+        sanitized = /_Android(?=_|$)/i.test(sanitized)
+          ? sanitized.replace(/_Android(?=_|$)/gi, '_Web')
+          : (/_Web$/i.test(sanitized) ? sanitized : `${sanitized}_Web`);
+      } else if (/ios/i.test(deviceInfo?.os || '')) {
+        sanitized = /_Android(?=_|$)/i.test(sanitized)
+          ? sanitized.replace(/_Android(?=_|$)/gi, '_Ios')
+          : (/_Ios$/i.test(sanitized) ? sanitized : `${sanitized}_Ios`);
+      } else {
+        sanitized = /_Android(?=_|$)/i.test(sanitized)
+          ? sanitized
+          : `${sanitized}_Android`;
       }
 
       // If eventName already has a program prefix (Adult_, Teen_, teen_, Teenager_, First_Open_), use it directly.

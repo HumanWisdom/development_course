@@ -6333,7 +6333,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   .healthcare-hero-shell .absolute_desc > [class*="col-"] {
-    flex: 0 0 440px;
+    /* flex: 0 0 440px; */
     max-width: 440px;
     width: 440px;
     margin-left: 34px;
