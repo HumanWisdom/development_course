@@ -985,6 +985,10 @@ body.page-healthcare a.hc-blog-more:hover .chevron-pink .bi {
   color: #803358 !important;
 }
 
+body.page-healthcare a.hc-blog-more h4 {
+  line-height: 1.5 !important;
+}
+
 body.page-healthcare .hc-blog-footer {
   display: flex !important;
   align-items: center !important;

@@ -752,7 +752,7 @@
         </div>
 
         <div class="teen-blog-footer">
-          <a href="../blogs/blog-index.php" class="teen-blog-more">View all blogs</a>
+          <a href="../blogs/blog-index.php" class="teen-blog-more">See all posts</a>
           <div class="owl-theme teen-blog-nav">
             <div class="owl-controls">
               <div class="owl-nav"></div>

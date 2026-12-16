@@ -675,8 +675,7 @@
 
               <div class="hc-blog-footer">
                 <a class="sap hc-blog-more" href="https://happierme.app/adults/blogs">
-                  <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">View all blogs</h4>
-                  <span class="chevron-pink"><span class="bi bi-chevron-right"></span></span>
+                  <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">See all posts</h4>
                 </a>
                 <div class="owl-theme mt10px hc-blog-nav">
                   <div class="owl-controls">
