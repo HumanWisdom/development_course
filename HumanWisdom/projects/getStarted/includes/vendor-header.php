@@ -78,8 +78,11 @@ $hwGaId = htmlspecialchars(hw_ga_measurement_id(), ENT_QUOTES, 'UTF-8');
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 window.gtag = window.gtag || gtag;
-gtag("js", new Date());
-gtag("config", "<?= $hwGaId ?>");
+if (!window.__hwGtagConfigured) {
+  window.__hwGtagConfigured = true;
+  gtag("js", new Date());
+  gtag("config", "<?= $hwGaId ?>");
+}
 </script>
 <?php endif; ?>
 
