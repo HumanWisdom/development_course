@@ -322,7 +322,8 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
       if (typeof logevent === 'function') {
         logevent(ev, window.location.pathname || 'header');
       } else if (typeof gtag === 'function') {
-        gtag('event', ev, { screen_name: window.location.pathname || 'header' });
+        var evWeb = /_Web$/i.test(ev) ? ev : ev + '_Web';
+        gtag('event', evWeb, { screen_name: window.location.pathname || 'header' });
       }
     });
   });

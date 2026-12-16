@@ -74,6 +74,13 @@ $hwGaId = htmlspecialchars(hw_ga_measurement_id(), ENT_QUOTES, 'UTF-8');
 <?php if (hw_page_assets_flag('js', 'gtag_head')) : ?>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=<?= $hwGaId ?>"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window.gtag = window.gtag || gtag;
+gtag("js", new Date());
+gtag("config", "<?= $hwGaId ?>");
+</script>
 <?php endif; ?>
 
 <?php if (hw_page_assets_flag('css', 'vendor_debug_inline')) : ?>

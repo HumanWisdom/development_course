@@ -480,7 +480,8 @@
         if (typeof logevent === 'function') {
           logevent(ev, window.location.pathname || 'footer');
         } else if (typeof gtag === 'function') {
-          gtag('event', ev, { screen_name: window.location.pathname || 'footer' });
+          var evWeb = /_Web$/i.test(ev) ? ev : ev + '_Web';
+          gtag('event', evWeb, { screen_name: window.location.pathname || 'footer' });
         }
         break;
       }
