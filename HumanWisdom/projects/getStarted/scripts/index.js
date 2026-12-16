@@ -34,13 +34,14 @@ function gtag() {
     dataLayer.push(arguments);
 }
 function logevent(e, t, extra) {
+    var evName = /_Web$/i.test(e) ? e : e + "_Web";
     var p = { screen_name: t };
     if (extra && typeof extra === "object") {
         for (var k in extra) {
             if (Object.prototype.hasOwnProperty.call(extra, k)) p[k] = extra[k];
         }
     }
-    gtag("event", e, p);
+    gtag("event", evName, p);
 }
 
 /** Defer full-page navigation so GA4/gtag can send the event before unload (tabs work because they do not navigate). */
