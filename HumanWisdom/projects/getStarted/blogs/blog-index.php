@@ -607,7 +607,7 @@
   <!-- /header -->
 
   <section class="hpt120px blog-index-hero">
-    <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/blog_landing.png"
+    <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/blog_landing.png"
       class="blog-index-hero-bg img-responsive img_bl" alt="Insightful articles with practical tips to be happier">
     <div class="blog-index-hero-copy">
       <h1 class="mt0px mb20px fs_36px fw_600 lh_140p fc_ffffff">
@@ -1766,7 +1766,7 @@
             <a class="BlogCard" href="skills-ai-world.php">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                    <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/blogs/80.webp" class="img-responsive img_blogs" alt="Blog_img">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/80.webp" class="img-responsive img_blogs" alt="Blog_img">
                   </div>
                 </div>
 
@@ -1796,7 +1796,7 @@
             <a class="BlogCard" href="human-skills-ai-world.php">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                    <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/blogs/79.webp" class="img-responsive img_blogs" alt="Blog_img">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/79.webp" class="img-responsive img_blogs" alt="Blog_img">
                   </div>
                 </div>
 

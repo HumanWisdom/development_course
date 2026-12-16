@@ -4,8 +4,8 @@
     <meta property="og:title" id="tag1" content="HappierMe:For Teens & Adults" />
     <meta property="og:type" content="website" />
     <meta property="og:description" content="Master your mind and be happier" />
-    <meta property="og:image" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
-    <meta property="og:image:alt" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
+    <meta property="og:image" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
+    <meta property="og:image:alt" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
     <meta property="og:image:width" content="414" />
     <meta property="og:image:height" content="232" />
     <meta property="og:title" content="HappierMe:For Teens & Adults">
@@ -40,7 +40,7 @@
     <!-- <div class="row center_flex"><div class="col-xl-4 col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"> -->
     <!-- header --> <?php include('../includes/header.php'); ?>
     <!-- /header -->
-    <!-- <section class="hpt120px"><div class="row" data-aos="fade-up" data-aos-delay="100"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><div class="row prelative" data-aos="fade-up" data-aos-delay="100"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/work_landing.webp" class="img-responsive w100p display_m_none" alt="Boost workplace wellbeing, performance and productivity"><img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/work_mobile.webp" class="img-responsive w100p display_d_none" alt="Boost workplace wellbeing, performance and productivity"></div></div><div class="row center_flex absolute_desc absolute_desc_m" data-aos="fade-up" data-aos-delay="500"><div class="col-lg-4 col-md-4 col-sm-10 col-xs-10 p0 tleft"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 mt20px"><h1 class="mtb0px fs_36px fw_600 lh_140p fc_ffffff">
+    <!-- <section class="hpt120px"><div class="row" data-aos="fade-up" data-aos-delay="100"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><div class="row prelative" data-aos="fade-up" data-aos-delay="100"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/work_landing.webp" class="img-responsive w100p display_m_none" alt="Boost workplace wellbeing, performance and productivity"><img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/work_mobile.webp" class="img-responsive w100p display_d_none" alt="Boost workplace wellbeing, performance and productivity"></div></div><div class="row center_flex absolute_desc absolute_desc_m" data-aos="fade-up" data-aos-delay="500"><div class="col-lg-4 col-md-4 col-sm-10 col-xs-10 p0 tleft"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 mt20px"><h1 class="mtb0px fs_36px fw_600 lh_140p fc_ffffff">
                       Boost workplace wellbeing, performance and productivity
                     </h1></div><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 mtb20px"><h5 class="mt20px mb30px fs_15px fw_400 lh_160p fc_ffffff">
                       Upskill your staff to be happier, emotionally intelligent and make better decisions. An all-in-one app for mental health, relationships, better decision-making and soft skills.
@@ -124,7 +124,7 @@
       <!-- inspiring -->
       <!-- <section><div class="section-header"><div class="row center_flex tcenter" data-aos="fade-up" data-aos-delay="100"><div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0"><h2 class="mtb0px fs_24px fw_600 lh_120p fc_834b66">
                     Inspiring fresh ways of thinking
-                  </h2></div></div></div><div class="row center_flex"><div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0 tcenter div_inspire"><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="200"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_productivity.svg" class="img-responsive" alt="Improved productivity"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
+                  </h2></div></div></div><div class="row center_flex"><div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0 tcenter div_inspire"><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="200"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_productivity.svg" class="img-responsive" alt="Improved productivity"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
                         Improved productivity
                       </h3></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
                         Boost productivity by helping staff feel 
@@ -136,7 +136,7 @@
                           stressed.
                         </a>
                         Reduce interpersonal friction and boost collaboration through healthier relationships.
-                      </h5></div></div></div><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="300"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_intelligence.svg" class="img-responsive" alt="Emotional intelligence"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
+                      </h5></div></div></div><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="300"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_intelligence.svg" class="img-responsive" alt="Emotional intelligence"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
                         Emotional intelligence
                       </h3></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
                         Understanding your 
@@ -144,11 +144,11 @@
                           emotions 
                         </a>
                         boosts your EQ, and this can help staff manage their mental health and have happier relationships.
-                      </h5></div></div></div><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="400"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_well_being.svg" class="img-responsive" alt="Well-being"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
+                      </h5></div></div></div><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="400"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_well_being.svg" class="img-responsive" alt="Well-being"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
                         Well-being
                       </h3></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
                         Emotional intelligence can prevent problems before they arise, and supports staff to be happy and have a positive attitude. This is infectious.
-                      </h5></div></div></div></div></div><div class="row center_flex"><div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0 tcenter div_inspire"><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="500"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_leadership.svg" class="img-responsive" alt="Leadership skills"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
+                      </h5></div></div></div></div></div><div class="row center_flex"><div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0 tcenter div_inspire"><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="500"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_leadership.svg" class="img-responsive" alt="Leadership skills"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
                         Leadership skills
                       </h3></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
                         Leadership skills are a by-product of self-awareness, and emotional intelligence. Our 
@@ -156,13 +156,13 @@
                           leadership 
                         </a>
                         section helps people learn these skills and flourish at work.
-                      </h5></div></div></div><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="600"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_critical_thinking.svg" class="img-responsive" alt="Critical thinking"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
+                      </h5></div></div></div><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="600"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_critical_thinking.svg" class="img-responsive" alt="Critical thinking"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
                         Critical thinking
                       </h3></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000"><a class="fc_cb6171" href="https://happierme.app/adults/awareness">
                           Self-awareness 
                         </a>
                         helps you to think clearly, understand your emotions, and make better decisions.
-                      </h5></div></div></div><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="700"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_diversity.svg" class="img-responsive" alt="Diversity & inclusion"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
+                      </h5></div></div></div><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="700"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_diversity.svg" class="img-responsive" alt="Diversity & inclusion"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
                         Diversity & inclusion
                       </h3></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
                         Our modules on 
@@ -174,7 +174,7 @@
                           Diversity & Inclusion
                         </a>
                         help people explore and overcome their prejudices to enhance inclusion and reduce conflict.
-                      </h5></div></div></div></div></div><div class="row center_flex"><div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0 tcenter div_inspire"><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="800"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_workplace.svg" class="img-responsive" alt="Workplace relationships"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
+                      </h5></div></div></div></div></div><div class="row center_flex"><div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0 tcenter div_inspire"><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="800"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_workplace.svg" class="img-responsive" alt="Workplace relationships"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
                         Workplace relationships
                       </h3></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
                         Less friction between people and departments improves collaboration. We have detailed modules on 
@@ -188,11 +188,11 @@
                           Communication
                         </a>
                         to enable this.
-                      </h5></div></div></div><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="900"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_attract.svg" class="img-responsive" alt="Attract and retain talent"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
+                      </h5></div></div></div><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="900"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_attract.svg" class="img-responsive" alt="Attract and retain talent"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
                         Attract and retain talent
                       </h3></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
                         The app enables everyone to live with a positive attitude. This can change the culture of an organisation making it an attractive place to work.
-                      </h5></div></div></div><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="1000"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/inspire_dealing_criticism.svg" class="img-responsive" alt="Dealing with criticism"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
+                      </h5></div></div></div><div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p0" data-aos="fade-up" data-aos-delay="1000"><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/inspire_dealing_criticism.svg" class="img-responsive" alt="Dealing with criticism"></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h3 class="mt20px mb5px fs_21px fw_500 lh_150p fc_000000">
                         Dealing with criticism 
                       </h3></div></div><div class="row"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0"><h5 class="mtb0px fs_15px fw_400 lh_140p fc_000000">
                         Our module on 
@@ -206,8 +206,8 @@
         <div class="newsletter-card">
           <a href="../index.php" class="newsletter-card-close" aria-label="Close newsletter">&times;</a>
           <div class="newsletter-card-visual">
-            <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/Isolation_Mode.webp" class="newsletter-visual-desktop" alt="Ideas for a happier life">
-            <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/Isolation_Mobile.svg" class="newsletter-visual-mobile" alt="Ideas for a happier life">
+            <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/Isolation_Mode.webp" class="newsletter-visual-desktop" alt="Ideas for a happier life">
+            <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/Isolation_Mobile.svg" class="newsletter-visual-mobile" alt="Ideas for a happier life">
           </div>
           <div class="newsletter-card-form">
             <h1 id="newsletter-title">Subscribe to our newsletter!</h1>
@@ -216,13 +216,13 @@
               <div class="div_input">
                 <input type="text" class="form-control fc_01" id="page-news-name" name="newsname" placeholder="Your Name" autocomplete="name">
                 <div class="fc_icons">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/web_form_user.svg" alt="">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/web_form_user.svg" alt="">
                 </div>
               </div>
               <div class="div_input">
                 <input type="email" class="form-control fc_01" id="page-news-email" name="news-email" placeholder="Your email" autocomplete="email">
                 <div class="fc_icons">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/web_form_mail.svg" alt="">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/web_form_mail.svg" alt="">
                 </div>
               </div>
               <button type="button" id="page-news-contact-form" class="fs_15px fw_600 lh_140p fc_ffffff btn_tff">Subscribe</button>
