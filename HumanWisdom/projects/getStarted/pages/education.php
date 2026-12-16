@@ -150,12 +150,13 @@
 
               <div class="edu-hero-ctas">
                 <div class="edu-hero-try">
-                  <a href="../organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff edu-hero-btn">
+                  <a href="../organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff edu-hero-btn" aria-label="Try free for 10 days
+">
                     Try free for 10 days
                   </a>
                   <p class="edu-hero-note">No credit card required</p>
                 </div>
-                <a href="/education/demo" class="fs_18px fw_600 lh_140p btn_tff req_button edu-hero-btn edu-hero-btn--outline" id="requestDemoForEducation">
+                <a href="/education/demo" class="fs_18px fw_600 lh_140p btn_tff req_button edu-hero-btn edu-hero-btn--outline" id="requestDemoForEducation" aria-label="Request a demo">
                   <span class="edu-hero-link-label">Request a demo</span>
                   <svg class="edu-hero-link-chevron" viewBox="0 0 9 14.73" width="8" height="13" aria-hidden="true" focusable="false">
                     <path d="M1.15 1.2L7.6 7.365L1.15 13.53" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -500,7 +501,7 @@
               </div>
 
               <div class="edu-testimonials-footer">
-                <a class="sap edu-testimonials-more" href="https://happierme.app/adults/testimonials">
+                <a class="sap edu-testimonials-more" href="https://happierme.app/adults/testimonials" aria-label="View all success stories">
                   <h4 class="mtb0px fs_18px fw_500 lh_150p fc_cb6171 td_underline">
                     View all success stories
                   </h4>
@@ -615,7 +616,7 @@
 
             <div class="owl_blog">
               <div class="owl-carousel owl-theme">
-                <a class="item" data-aos="fade-up" data-aos-delay="200" href="../blogs/15-ways-self-awareness-can-help-students.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="200" href="../blogs/15-ways-self-awareness-can-help-students.php" aria-label="15 ways self-awareness can help students">
                   <div class="div_blog">
                     <div class="row">
                       <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
@@ -633,7 +634,7 @@
                   </div>
                 </a>
 
-                <a class="item" data-aos="fade-up" data-aos-delay="300" href="../blogs/the-purpose-of-education.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="300" href="../blogs/the-purpose-of-education.php" aria-lael=" The purpose of education">
                   <div class="div_blog">
                     <div class="row">
                       <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
@@ -651,7 +652,7 @@
                   </div>
                 </a>
 
-                <a class="item" data-aos="fade-up" data-aos-delay="400" href="../blogs/responding-to-criticism.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="400" href="../blogs/responding-to-criticism.php" aria-label="Responding to criticism">
                   <div class="div_blog">
                     <div class="row">
                       <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
@@ -671,7 +672,7 @@
               </div>
 
               <div class="edu-blog-footer">
-                <a class="sap edu-blog-more" href="https://happierme.app/adults/blogs">
+                <a class="sap edu-blog-more" href="https://happierme.app/adults/blogs" aria-label="View all blogs">
                   <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">
                     <span class="edu-copy-desktop display_m_none">View all blogs</span>
                     <span class="edu-copy-mobile display_d_none">View all blogs</span>

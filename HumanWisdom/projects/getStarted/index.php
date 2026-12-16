@@ -112,7 +112,7 @@ if (!headers_sent()) {
             </div>
           </div>
           <div class="meetolly-cta">
-            <a class="meetolly-cta-btn" id="happiermeTryForFree" href="/organisation-choose.php/happierme">Try the app
+            <a class="meetolly-cta-btn" id="happiermeTryForFree" aria-label="meetolly" href="/organisation-choose.php/happierme">Try the app
               free for 10 days</a>
             <p class="meetolly-cta-note">No credit card required</p>
           </div>
@@ -173,7 +173,7 @@ if (!headers_sent()) {
 
                     </div>
                     <p class="text-wrapper-4" id="hw-website-subtitle">
-                      Feel calmer. Strengthen your relationships.<br class="subtitle-br-d"> Build <a href="#"
+                      Feel calmer. Strengthen your relationships.<br class="subtitle-br-d"> Build <a href="#"aria-label="these skills"
                         class="human-skills-link" data-bs-toggle="modal" data-bs-target="#humanSkillsModal" role="button"
                         aria-haspopup="dialog" id="lifeskills">these skills</a><br class="subtitle-br-m"> and live a
                       happier life.
@@ -181,7 +181,7 @@ if (!headers_sent()) {
                   </div>
                 </div>
                 <div class="hero-try-free-block">
-                  <a class="hero-try-free-link" id="happiermeTryForFree" href="/organisation-choose.php/happierme">
+                  <a class="hero-try-free-link" id="happiermeTryForFree" href="/organisation-choose.php/happierme" aria-label="Try HappierMe for free">
                     <div class="start-your-free-wrapper">
                       <div class="text-wrapper-5">Try HappierMe for free</div>
                     </div>
