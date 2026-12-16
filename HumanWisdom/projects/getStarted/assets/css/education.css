@@ -134,6 +134,39 @@ body.page-education .healthcare-hero-shell .absolute_desc_m > .edu-hero-stack {
     object-fit: cover !important;
     object-position: center center !important;
   }
+
+  /* Vertically center copy in the taller wide banner (not a fixed top offset) */
+  body.page-education .healthcare-hero-shell .absolute_desc,
+  body.page-education .healthcare-hero-shell .absolute_desc_m {
+    top: 50% !important;
+    bottom: auto !important;
+    left: max(20px, calc(50% - 490px)) !important;
+    right: auto !important;
+    width: 507px !important;
+    max-width: calc(100% - 40px) !important;
+    transform: translateY(-50%) !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+  }
+
+  body.page-education .healthcare-hero-shell .absolute_desc > .edu-hero-stack,
+  body.page-education .healthcare-hero-shell .absolute_desc_m > .edu-hero-stack,
+  body.page-education .healthcare-hero-shell .edu-hero-stack {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    text-align: left !important;
+  }
+
+  body.page-education .healthcare-hero-shell .edu-hero-stack h1,
+  body.page-education .healthcare-hero-shell .edu-hero-stack h5,
+  body.page-education section.hpt120px .absolute_desc_m .edu-hero-stack h1,
+  body.page-education section.hpt120px .absolute_desc_m .edu-hero-stack h5 {
+    text-align: left !important;
+  }
+
+  body.page-education .healthcare-hero-shell .edu-hero-ctas {
+    justify-content: flex-start !important;
+  }
 }
 
 @media screen and (max-width: 1599px) {
@@ -173,6 +206,7 @@ body.page-education section.hpt120px .absolute_desc_m .edu-hero-stack h5 {
   text-align: left !important;
   margin: 18px 0 0 !important;
 }
+
 
 body.page-education .edu-hero-link-chevron {
   display: none;
@@ -1100,7 +1134,7 @@ body.page-education .edu-blog-section {
 }
 
 body.page-education .edu-blog-section .edu-blog-header {
-  margin: 0 0 40px !important;
+  margin: 0 !important;
   padding: 0 !important;
 }
 
@@ -1111,6 +1145,115 @@ body.page-education section.hpt120px ~ main#main .edu-blog-header h2.edu-blog-ti
   font-weight: 600 !important;
   line-height: 1.2 !important;
   color: #000 !important;
+}
+
+body.page-education .edu-blog-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: relative !important;
+  margin: 20px auto 0 !important;
+  min-height: 32px;
+  width: min(980px, calc(100% - 100px));
+}
+
+body.page-education .edu-blog-footer .edu-blog-nav.coaches-nav-btns {
+  position: absolute !important;
+  right: 0 !important;
+  left: auto !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin: 0 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 2;
+  pointer-events: auto !important;
+}
+
+body.page-education .edu-blog-footer .edu-blog-nav .coach-arrow {
+  width: 26px !important;
+  height: 26px !important;
+  min-width: 26px !important;
+  min-height: 26px !important;
+  border-radius: 50% !important;
+  border: 0 !important;
+  background: rgba(173, 173, 173, 1) !important;
+  color: #fff !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  cursor: pointer;
+}
+
+body.page-education .edu-blog-footer .edu-blog-nav .coach-arrow:disabled {
+  opacity: 0.5 !important;
+  cursor: default;
+}
+
+/* Desktop native scroll — same behaviour as index #blog-scroll */
+@media (min-width: 768px) {
+  body.page-education .owl_blog > .owl-carousel.edu-blog-native,
+  body.page-education .owl_blog .owl-carousel.edu-blog-native {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    gap: 40px !important;
+    width: 100vw !important;
+    max-width: none !important;
+    margin: 0 0 0 calc(50% - 50vw) !important;
+    padding: 0 !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-behavior: smooth;
+    overscroll-behavior-x: contain;
+    overscroll-behavior-y: auto;
+    touch-action: pan-x pan-y;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body.page-education .owl_blog .owl-carousel.edu-blog-native::-webkit-scrollbar {
+    display: none !important;
+    height: 0 !important;
+  }
+
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .owl-stage-outer,
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .owl-stage {
+    display: contents !important;
+    width: auto !important;
+    transform: none !important;
+  }
+
+  body.page-education .owl_blog .owl-carousel.edu-blog-native > .item:first-child {
+    margin-left: max(50px, calc((100vw - 980px) / 2)) !important;
+  }
+
+  body.page-education .owl_blog .owl-carousel.edu-blog-native > .item,
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .owl-item,
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .owl-item > .item {
+    flex: 0 0 470px !important;
+    width: 470px !important;
+    max-width: 470px !important;
+    margin: 0 !important;
+    float: none !important;
+  }
+
+  body.page-education .owl_blog .owl-carousel.edu-blog-native::after {
+    content: "";
+    flex: 0 0 max(50px, calc((100vw - 980px) / 2));
+  }
+
+  body.page-education .owl_blog .owl-carousel.edu-blog-native .div_blog {
+    width: 470px !important;
+    max-width: 470px !important;
+    height: 370px !important;
+  }
 }
 
 body.page-education .edu-copy-mobile:not(.display_d_none) {
