@@ -25,8 +25,6 @@ function hwApiUrl(path) {
 }
 
 (window.dataLayer = window.dataLayer || []),
-    gtag("js", new Date()),
-    (window.HW_GA_MEASUREMENT_ID ? gtag("config", window.HW_GA_MEASUREMENT_ID) : void 0),
     (type = "Desktop"),
     /Mobi|Android/i.test(userAgent) ? (type = "Mobile") : /Tablet|iPad|PlayBook/i.test(userAgent) || (/Android/i.test(userAgent) && !/Mobile/i.test(userAgent)) ? (type = "Tablet") : (type = "Desktop");
 
@@ -1176,13 +1174,6 @@ function updateNewsletterConfig(newConfig) {
     }
 }
 
-const headerTryForFree = document.getElementById("headerTryForFree");
-if (headerTryForFree) {
-    headerTryForFree.addEventListener("click", function () {
-        logevent("click_tryforfree", "index.php");
-    });
-}
-
 const lifeskills = document.getElementById("lifeskills");
 if (lifeskills) {
     lifeskills.addEventListener("click", function () {
@@ -1402,19 +1393,8 @@ requestDemoForWork &&
             e.addEventListener(
                 "click",
                 function (e) {
-                    logevent("click_aboutus", "index.php");
                     setActiveNav("AboutUs");
                     localStorage.setItem("activeTab", "aboutUs"), (window.location.href = "../pages/about-us.php");
-                },
-                !1
-            );
-             var b = document.getElementById("events");
-        b &&
-            b.addEventListener(
-                "click",
-                function (e) {
-                    logevent("click_events", "index.php");
-                   
                 },
                 !1
             );
@@ -1423,7 +1403,6 @@ requestDemoForWork &&
             t.addEventListener(
                 "click",
                 function (e) {
-                    logevent("click_blog", "index.php");
                     setActiveNav("blogs");
                     localStorage.setItem("activeTab", "blogs"), (window.location.href = "../blogs/blog-index.php");
                 },
