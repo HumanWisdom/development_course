@@ -11,8 +11,8 @@
   <meta property="og:site_name" content="HappierMe">
   <meta property="og:url" content="https://happierme.app/">
   <meta property="og:type" content="Website">
-  <meta property="og:image" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg">
-  <!-- <meta property="og:image" content=https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg> -->
+  <meta property="og:image" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg">
+  <!-- <meta property="og:image" content=https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg> -->
   <meta property="og:image:width" content="414" />
   <meta property="og:image:height" content="232" />
 
@@ -43,13 +43,13 @@
       <div class="teen-hero-inner">
         <div class="teen-hero-media">
           <img
-            src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/teenagers_landing.webp"
+            src="https://d1tenzemoxuh75.cloudfront.net/website/webp/teenagers_landing.webp"
             class="teen-hero-img-desktop"
             width="600"
             height="450"
             alt="HappierMe for Teenagers">
           <img
-            src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/teen_mobile.webp"
+            src="https://d1tenzemoxuh75.cloudfront.net/website/webp/teen_mobile.webp"
             class="teen-hero-img-mobile"
             width="335"
             height="251"
@@ -367,7 +367,7 @@
               <div class="teen-testimonial-card">
                 <div class="teen-testimonial-header">
                   <img
-                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_sree.webp"
+                    src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_sree.webp"
                     class="teen-testimonial-avatar"
                     width="80"
                     height="80"
@@ -405,7 +405,7 @@
               <div class="teen-testimonial-card">
                 <div class="teen-testimonial-header">
                   <img
-                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_adam_beagley.webp"
+                    src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_adam_beagley.webp"
                     class="teen-testimonial-avatar"
                     width="80"
                     height="80"
@@ -424,7 +424,7 @@
               <div class="teen-testimonial-card">
                 <div class="teen-testimonial-header">
                   <img
-                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_samaira_giri.webp"
+                    src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_samaira_giri.webp"
                     class="teen-testimonial-avatar"
                     width="80"
                     height="80"
@@ -443,7 +443,7 @@
               <div class="teen-testimonial-card">
                 <div class="teen-testimonial-header">
                   <img
-                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_rahul_bagale.webp"
+                    src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_rahul_bagale.webp"
                     class="teen-testimonial-avatar"
                     width="80"
                     height="80"
@@ -462,7 +462,7 @@
               <div class="teen-testimonial-card">
                 <div class="teen-testimonial-header">
                   <img
-                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_dominic_curran.webp"
+                    src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_dominic_curran.webp"
                     class="teen-testimonial-avatar"
                     width="80"
                     height="80"
@@ -481,7 +481,7 @@
               <div class="teen-testimonial-card">
                 <div class="teen-testimonial-header">
                   <img
-                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_swati_nair.webp"
+                    src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_swati_nair.webp"
                     class="teen-testimonial-avatar"
                     width="80"
                     height="80"
@@ -500,7 +500,7 @@
               <div class="teen-testimonial-card">
                 <div class="teen-testimonial-header">
                   <img
-                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_camille_hoffheinz.webp"
+                    src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_camille_hoffheinz.webp"
                     class="teen-testimonial-avatar"
                     width="80"
                     height="80"
@@ -519,7 +519,7 @@
               <div class="teen-testimonial-card">
                 <div class="teen-testimonial-header">
                   <img
-                    src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_leah_christensen.webp"
+                    src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_leah_christensen.webp"
                     class="teen-testimonial-avatar"
                     width="80"
                     height="80"
@@ -562,7 +562,7 @@
         <div class="teen-skills-grid">
           <div class="teen-skill-card">
             <img
-              src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_manage_your_emotions.svg"
+              src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/teens_manage_your_emotions.svg"
               class="teen-skill-icon"
               width="46"
               height="46"
@@ -576,7 +576,7 @@
 
           <div class="teen-skill-card">
             <img
-              src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_overcome_stress_and_anxiety.svg"
+              src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/teens_overcome_stress_and_anxiety.svg"
               class="teen-skill-icon"
               width="46"
               height="46"
@@ -590,7 +590,7 @@
 
           <div class="teen-skill-card">
             <img
-              src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_communication.svg"
+              src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/teens_communication.svg"
               class="teen-skill-icon"
               width="46"
               height="46"
@@ -604,7 +604,7 @@
 
           <div class="teen-skill-card">
             <img
-              src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_critical_thinking.svg"
+              src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/teens_critical_thinking.svg"
               class="teen-skill-icon"
               width="46"
               height="46"
@@ -618,7 +618,7 @@
 
           <div class="teen-skill-card">
             <img
-              src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_success_and_failure.svg"
+              src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/teens_success_and_failure.svg"
               class="teen-skill-icon"
               width="46"
               height="46"
@@ -632,7 +632,7 @@
 
           <div class="teen-skill-card">
             <img
-              src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/teens_relationships.svg"
+              src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/teens_relationships.svg"
               class="teen-skill-icon"
               width="46"
               height="46"

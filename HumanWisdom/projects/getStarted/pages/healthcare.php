@@ -11,8 +11,8 @@
     <meta property="og:type" content="website" />
     <meta property="og:description" content="Support healthier staff and patients with HappierMe. ORCHA approved, our prevention-first approach builds self-awareness, stronger relationships and resilience.">
 
-    <meta property="og:image" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
-    <meta property="og:image:alt" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
+    <meta property="og:image" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
+    <meta property="og:image:alt" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
     <meta property="og:image:width" content="414" />
     <meta property="og:image:height" content="232" />
 
@@ -121,11 +121,11 @@
 
           <div class="row prelative" data-aos="fade-up" data-aos-delay="100">
             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 mt3rem">
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/healthcare_landing.webp" class="img-responsive w100p display_m_none h-800" alt="Help staff and patients to be happier and healthier.">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/healthcare_landing.webp" class="img-responsive w100p display_m_none h-800" alt="Help staff and patients to be happier and healthier.">
 
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/healthcare_mobile.webp" class="img-responsive w100p display_d_none" alt="Help staff and patients to be happier and healthier.">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/healthcare_mobile.webp" class="img-responsive w100p display_d_none" alt="Help staff and patients to be happier and healthier.">
 
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/health_widescreen.webp" class="img-responsive w100p display_m_none wide-screen-only" loading="lazy" alt="Help staff and patients to be happier and healthier.">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/health_widescreen.webp" class="img-responsive w100p display_m_none wide-screen-only" loading="lazy" alt="Help staff and patients to be happier and healthier.">
             </div>
           </div>
 
@@ -399,7 +399,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_saakshi_singla.webp" class="hc-testimonial-avatar" alt="Sakshi Singla" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_saakshi_singla.webp" class="hc-testimonial-avatar" alt="Sakshi Singla" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Sakshi Singla</p>
                         <p class="hc-testimonial-role">Psychotherapist, India</p>
@@ -412,7 +412,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_jondi_whitis.webp" class="hc-testimonial-avatar" alt="Jondi Whitis" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_jondi_whitis.webp" class="hc-testimonial-avatar" alt="Jondi Whitis" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Jondi Whitis</p>
                         <p class="hc-testimonial-role">EFT trainer and coach, USA</p>
@@ -425,7 +425,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_garry_prigg.webp" class="hc-testimonial-avatar" alt="Garry Prigg" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_garry_prigg.webp" class="hc-testimonial-avatar" alt="Garry Prigg" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Garry Prigg</p>
                         <p class="hc-testimonial-role">CEO, Australia</p>
@@ -438,7 +438,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_tim_merrick.webp" class="hc-testimonial-avatar" alt="Dr Tim Merrick" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_tim_merrick.webp" class="hc-testimonial-avatar" alt="Dr Tim Merrick" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Dr Tim Merrick</p>
                         <p class="hc-testimonial-role">Executive Coach, USA</p>
@@ -451,7 +451,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_dominic_curran.webp" class="hc-testimonial-avatar" alt="Dominic Curran" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_dominic_curran.webp" class="hc-testimonial-avatar" alt="Dominic Curran" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Dominic Curran</p>
                         <p class="hc-testimonial-role">England</p>
@@ -464,7 +464,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_anthony_seldon.webp" class="hc-testimonial-avatar" alt="Sir Anthony Seldon" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_anthony_seldon.webp" class="hc-testimonial-avatar" alt="Sir Anthony Seldon" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Sir Anthony Seldon</p>
                         <p class="hc-testimonial-role">Vice Chancellor, UK</p>
@@ -477,7 +477,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_suzanne_oades.webp" class="hc-testimonial-avatar" alt="Suzanne Oades" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_suzanne_oades.webp" class="hc-testimonial-avatar" alt="Suzanne Oades" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Suzanne Oades</p>
                         <p class="hc-testimonial-role">Psychotherapist, UK</p>
@@ -490,7 +490,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_laura_toop.webp" class="hc-testimonial-avatar" alt="Laura Toop" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_laura_toop.webp" class="hc-testimonial-avatar" alt="Laura Toop" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Laura Toop</p>
                         <p class="hc-testimonial-role">Leadership consultant, London</p>
