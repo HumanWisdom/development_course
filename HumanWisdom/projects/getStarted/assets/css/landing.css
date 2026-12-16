@@ -323,7 +323,8 @@ h3 {
     position: relative;
     display: flex;
     flex-direction: column;
-    width: 980px;
+    width: 100%;
+    max-width: 800px;
     color: var(--bs-modal-color);
     pointer-events: auto;
     background: linear-gradient(180deg, #FFF9EE 0%, #FFF4E1 100%);
@@ -356,9 +357,8 @@ h3 {
 
 
 @media (min-width: 576px) {
-    .modal-dialog {
-        max-width: 980px;
-        /* margin-right: 84px;
-        margin-left: 207px; */
+    .modal-dialog:has(.modal-content1) {
+        max-width: 800px;
+        width: min(800px, calc(100% - 32px));
     }
 }

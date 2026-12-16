@@ -1337,12 +1337,29 @@ if (teenagersClick) {
     });
 }
 
+function goTeenTryFree(anchor, e) {
+    e.preventDefault();
+    localStorage.setItem('login', true);
+    localStorage.setItem('pricing', false);
+    localStorage.setItem('hw_org_program', 'teenagers');
+    logevent("click_try_happierme_for_free", "teenagers.php");
+    var dest = (anchor && anchor.getAttribute("href")) || "/organisation-choose.php/happierme";
+    afterLogNavigate(function () {
+        window.location.href = dest;
+    });
+}
+
 const teenagerCoverClick = document.getElementById('teenagerCoverClick');
 if (teenagerCoverClick) {
-    logevent("click_teenagers", "splash-options.php");
-    teenagerCoverClick.addEventListener('click', function () {
-        //    window.location.href = url+"/teenagers/onboarding/login/";
-        window.location.href = url+"/teenagers/intro-carousel";
+    teenagerCoverClick.addEventListener('click', function (e) {
+        goTeenTryFree(teenagerCoverClick, e);
+    });
+}
+
+const teenagerBottomCta = document.getElementById('teenagerBottomCta');
+if (teenagerBottomCta) {
+    teenagerBottomCta.addEventListener('click', function (e) {
+        goTeenTryFree(teenagerBottomCta, e);
     });
 }
 
@@ -1441,20 +1458,18 @@ requestDemoForWork &&
             localStorage.setItem("activeTab", "org-work"),
             logevent("click_workplace", "index.php", { source: "header_nav", direction: direction }),
             setActiveNav("work");
-            setActiveNav("organisation");
             (window.location.href = "../pages/work.php");
         });
         attachSubnavClick("education", function (e, direction) {
             localStorage.setItem("activeTab", "org-work"), 
             setActiveNav("education");
-            setActiveNav("organisation");
             logevent("click_education", "index.php", { source: "header_nav", direction: direction }),
             (window.location.href = "../pages/education.php");
         });
         attachSubnavClick("healthcare", function (e, direction) {
             localStorage.setItem("activeTab", "org-healthcare"),
             logevent("click_healthcare", "index.php", { source: "header_nav", direction: direction }),
-            setActiveNav("organisation");
+            setActiveNav("healthcare");
             (window.location.href = "../pages/healthcare.php");
         });
         var c = document.getElementById("pricing");
@@ -1502,17 +1517,23 @@ requestDemoForWork &&
             });
             
         var s = window.location.href;
+        var navPath = window.location.pathname.replace(/\/+$/, "").toLowerCase();
+        // Public URLs drop .php (/pages/teenagers, /work, /healthcare, /education).
+        function audiencePath(slug) {
+            return navPath === "/" + slug ||
+                navPath === "/" + slug + ".php" ||
+                navPath === "/pages/" + slug ||
+                navPath === "/pages/" + slug + ".php" ||
+                navPath.indexOf("/" + slug + "/demo") !== -1;
+        }
         // Set active state based on current URL
         if (s.includes("blogs")) {
             setActiveNav("blogs");
-        } else if (s.includes("work.php")) {
-               setActiveNav("organisation");
+        } else if (audiencePath("work")) {
             setActiveNav("work");
-        } else if (s.includes("healthcare.php")) {
-               setActiveNav("organisation");
+        } else if (audiencePath("healthcare")) {
             setActiveNav("healthcare");
-        } else if (s.includes("education.php")) {
-               setActiveNav("organisation");
+        } else if (audiencePath("education")) {
             setActiveNav("education");
         } else if (s.includes("index.php#div_subscription") || window.location.hash === "#div_subscription" || window.location.pathname === "/pricing") {
             setActiveNav("pricing");
@@ -1526,9 +1547,9 @@ requestDemoForWork &&
             scrollToElement("div_subscription", headerHeight + 20, isFirstLoad);
         } else if (s.includes("about")) {
             setActiveNav("AboutUs");
-        } else if (s.includes("pages/teenagers.php")) {
+        } else if (audiencePath("teenagers")) {
             setActiveNav("teenagersHeaderClick");
-        } else if (s.includes("partnership.php")) {
+        } else if (s.includes("partnership.php") || audiencePath("partnership")) {
             setActiveNav("partnership");
         }
     }, 200),

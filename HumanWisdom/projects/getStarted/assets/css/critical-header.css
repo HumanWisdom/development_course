@@ -64,8 +64,13 @@
     gap: 6px;
     font-size: 15px;;
   }
-  .header_subnav_inner a:hover:active {
-    color: #803358;
+  .header_subnav_inner a:hover,
+  .header_subnav_inner a:focus,
+  .header_subnav_inner a:active,
+  .header_subnav_inner a.active_nav,
+  .header_subnav_inner a.active_nav:hover,
+  .header_subnav_inner a.active_nav:focus {
+    color: #803358 !important;
   }
   /* Desktop/tablet: cream subnav only. Mobile: hidden — links live in hamburger menu */
   .header_nav_mobile_only {
@@ -118,6 +123,12 @@
     .header_main_inner .mobile-nav-show {
       margin: 0 !important;
       flex-shrink: 0;
+    }
+  }
+  @media (min-width: 1025px) {
+    .mobile-nav-show,
+    .mobile-nav-hide {
+      display: none !important;
     }
   }
   @media (min-width: 768px) {
