@@ -11,8 +11,8 @@
   <meta property="og:title" id="tag1" content="About HappierMe | Reduce suffering and build happier lives">
   <meta property="og:type" content="website" />
   <meta property="og:description" content="Learn about HappierMe's mission to reduce suffering and help people lead happier lives. Founded by former surgeon Dr Manoj Krishna and selected by Mind.">
-  <!-- <meta property="og:image" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" /> -->
-  <!-- <meta property="og:image:alt" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" /> -->
+  <!-- <meta property="og:image" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" /> -->
+  <!-- <meta property="og:image:alt" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" /> -->
   <meta property="og:image:width" content="414" />
   <meta property="og:image:height" content="232" />
   <meta property="og:title" content="HappierMe: For a happier life">
@@ -72,10 +72,10 @@
   <section class="hpt120px">
     <div class="row" data-aos="fade-up" data-aos-delay="100">
       <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-        <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/au_landing.webp"
+        <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/au_landing.webp"
           class="img-responsive w100p display_m_none au-hero-banner" alt="About Us">
 
-        <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/au_mobile.webp"
+        <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/au_mobile.webp"
           class="img-responsive w100p display_d_none au-hero-banner" alt="About Us">
       </div>
     </div>
@@ -494,7 +494,7 @@
           <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="1000">
             <div class="row">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/au_journal.svg"
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/au_journal.svg"
                   class="img-responsive img_aspects inspiring_img" alt="Journal & Guided journaling">
               </div>
             </div>
@@ -519,7 +519,7 @@
           <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="1100">
             <div class="row">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/au_happiness_survey.svg"
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/au_happiness_survey.svg"
                   class="img-responsive img_aspects inspiring_img" alt="Happiness survey">
               </div>
             </div>
@@ -544,7 +544,7 @@
           <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="1200">
             <div class="row">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/au_find_answers.svg"
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/au_find_answers.svg"
                   class="img-responsive img_aspects inspiring_img" alt="Find answers">
               </div>
             </div>
@@ -570,7 +570,7 @@
           <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="1300">
             <div class="row">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/au_partner_program.svg"
+                <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/au_partner_program.svg"
                   class="img-responsive img_aspects inspiring_img" alt="Partner program">
               </div>
             </div>
@@ -670,7 +670,7 @@ We gratefully acknowledge the contributions of the following content experts, an
           <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="200">
             <!-- <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/au_pathway.svg" class="img-responsive img_aspects" alt="PATHWAY">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/au_pathway.svg" class="img-responsive img_aspects" alt="PATHWAY">
                 </div>
               </div> -->
             <a href="https://www.linkedin.com/in/livingbeyondwithmarthavandam/
@@ -696,7 +696,7 @@ We gratefully acknowledge the contributions of the following content experts, an
           <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="300">
             <!-- <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/au_daily_practice.svg" class="img-responsive img_aspects" alt="Daily practice">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/au_daily_practice.svg" class="img-responsive img_aspects" alt="Daily practice">
                 </div>
               </div> -->
             <a href="https://www.linkedin.com/in/jondi-whitis-7250505/">
@@ -720,7 +720,7 @@ We gratefully acknowledge the contributions of the following content experts, an
           <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="400">
             <!-- <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/au_trained_coaches.svg" class="img-responsive img_aspects" alt="Trained coaches">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/au_trained_coaches.svg" class="img-responsive img_aspects" alt="Trained coaches">
                 </div>
               </div> -->
             <a href="https://www.linkedin.com/in/johnosullivanuk/">
@@ -744,7 +744,7 @@ We gratefully acknowledge the contributions of the following content experts, an
         <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="500">
           <!-- <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/au_podcasts.svg" class="img-responsive img_aspects" alt="Podcasts">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/au_podcasts.svg" class="img-responsive img_aspects" alt="Podcasts">
                 </div>
               </div> -->
           <a href="https://www.linkedin.com/in/saakshisingla-parenting-counselling/">
@@ -774,7 +774,7 @@ We gratefully acknowledge the contributions of the following content experts, an
           <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="600">
             <!-- <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/au_mindfulness.svg" class="img-responsive img_aspects" alt="Mindfulness">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/au_mindfulness.svg" class="img-responsive img_aspects" alt="Mindfulness">
                 </div>
               </div> -->
             <a href="https://www.linkedin.com/in/hilarynorth/">
@@ -798,7 +798,7 @@ We gratefully acknowledge the contributions of the following content experts, an
           <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="700">
             <!-- <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/au_awareness_exercises.svg" class="img-responsive img_aspects" alt="Awareness exercises">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/au_awareness_exercises.svg" class="img-responsive img_aspects" alt="Awareness exercises">
                 </div>
               </div> -->
             <a href="https://www.linkedin.com/in/dan-reidenberg-9264864/">
@@ -822,7 +822,7 @@ We gratefully acknowledge the contributions of the following content experts, an
           <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="800">
             <!-- <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/au_online_forum.svg" class="img-responsive img_aspects" alt="Online forum">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/au_online_forum.svg" class="img-responsive img_aspects" alt="Online forum">
                 </div>
               </div> -->
             <a href="https://www.linkedin.com/in/tanamacphersonsmith/">
@@ -847,7 +847,7 @@ We gratefully acknowledge the contributions of the following content experts, an
           <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 col-12 p0" data-aos="fade-up" data-aos-delay="900">
             <!-- <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/au_life_stories.svg" class="img-responsive img_aspects" alt="Life stories">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/au_life_stories.svg" class="img-responsive img_aspects" alt="Life stories">
                 </div>
               </div> -->
             <a href="https://www.linkedin.com/in/nicolerunyonlmsw/">
