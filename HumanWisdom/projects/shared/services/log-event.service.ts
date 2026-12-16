@@ -53,7 +53,9 @@ export class LogEventService {
       }
 
       if (!isFromApp) {
-        sanitized = sanitized.replace(/_Android(?=_|$)/gi, '_Web');
+        sanitized = /_Android(?=_|$)/i.test(sanitized)
+          ? sanitized.replace(/_Android(?=_|$)/gi, '_Web')
+          : (/_Web$/i.test(sanitized) ? sanitized : `${sanitized}_Web`);
       } else if (/ios/i.test(deviceInfo?.os || '')) {
         sanitized = /_Android(?=_|$)/i.test(sanitized)
           ? sanitized.replace(/_Android(?=_|$)/gi, '_Ios')

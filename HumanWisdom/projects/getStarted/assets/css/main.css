@@ -635,7 +635,7 @@ label>input[type="checkbox"]+*::before {
   }
 }
 
-@media (min-width: 1280px) {
+@media (min-width: 1025px) {
 
   .mobile-nav-social,
   .mobile-nav-close {
@@ -644,7 +644,7 @@ label>input[type="checkbox"]+*::before {
 
   .mobile-nav-show,
   .mobile-nav-hide {
-    display: none;
+    display: none !important;
   }
 }
 
@@ -878,12 +878,6 @@ label>input[type="checkbox"]+*::before {
   }
 }
 
-@media (min-width: 1025px) {
-  .mobile-nav-social,
-  .mobile-nav-close {
-    display: none !important;
-  }
-}
 
 /*--------------------------------------------------------------
 # About Section

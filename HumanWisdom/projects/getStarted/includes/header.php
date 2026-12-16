@@ -3,6 +3,43 @@
 if (!function_exists('hw_page_assets_flag')) {
     require_once __DIR__ . '/page-assets.php';
 }
+if (!function_exists('hw_nav_active_class')) {
+    /**
+     * Purple active state for the audience bar (Teenagers, Work, Healthcare, Education).
+     * Public URLs drop .php (/pages/teenagers, /work), so match both forms.
+     */
+    function hw_nav_active_class($id) {
+        static $active = null;
+        if ($active === null) {
+            $path = strtolower(parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH) ?: '');
+            $path = rtrim($path, '/');
+            $script = strtolower($_SERVER['SCRIPT_NAME'] ?? '');
+            $active = '';
+            $map = [
+                'teenagers' => 'teenagersHeaderClick',
+                'work' => 'work',
+                'healthcare' => 'healthcare',
+                'education' => 'education',
+            ];
+            foreach ($map as $slug => $navId) {
+                $exact = [
+                    '/' . $slug,
+                    '/' . $slug . '.php',
+                    '/pages/' . $slug,
+                    '/pages/' . $slug . '.php',
+                ];
+                $matched = in_array($path, $exact, true)
+                    || strpos($path, '/' . $slug . '/demo') !== false
+                    || ($script !== '' && substr($script, -strlen('/' . $slug . '.php')) === '/' . $slug . '.php');
+                if ($matched) {
+                    $active = $navId;
+                    break;
+                }
+            }
+        }
+        return $id === $active ? ' active_nav' : '';
+    }
+}
 if (!hw_page_assets_flag('css', 'header_in_critical')) :
 ?>
 <style>
@@ -73,10 +110,12 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
     gap: 6px;
     font-size: 15px;;
   }
-  .header_subnav_inner a:hover :active {
-    color: #803358;
-  }
-  .header_subnav_inner a:active {
+  .header_subnav_inner a:hover,
+  .header_subnav_inner a:focus,
+  .header_subnav_inner a:active,
+  .header_subnav_inner a.active_nav,
+  .header_subnav_inner a.active_nav:hover,
+  .header_subnav_inner a.active_nav:focus {
     color: #803358 !important;
   }
   /* Desktop/tablet: cream subnav only. Mobile: hidden — links live in hamburger menu */
@@ -130,6 +169,12 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
     .header_main_inner .mobile-nav-show {
       margin: 0 !important;
       flex-shrink: 0;
+    }
+  }
+  @media (min-width: 1025px) {
+    .mobile-nav-show,
+    .mobile-nav-hide {
+      display: none !important;
     }
   }
   @media (min-width: 768px) {
@@ -227,11 +272,11 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
             <li><a id="events" class="nav" href="https://happierme.app/adults/events" target="_self" rel="noopener noreferrer">Events</a></li>
             <li><a id="loginClick" class="nav" href="../pages/splash-options.php">Login</a></li>
             <li class="header_nav_mobile_only">
-              <a id="teenagersHeaderClick_mobile" class="nav" href="../pages/teenagers.php">For Teenagers</a>
+              <a id="teenagersHeaderClick_mobile" class="nav<?php echo hw_nav_active_class('teenagersHeaderClick'); ?>" href="../pages/teenagers.php">For Teenagers</a>
             </li>
-            <li class="header_nav_mobile_only"><a id="work_mobile" class="nav" href="../pages/work.php">For Work</a></li>
-            <li class="header_nav_mobile_only"><a id="healthcare_mobile" class="nav" href="../pages/healthcare.php">For Healthcare</a></li>
-            <li class="header_nav_mobile_only"><a id="education_mobile" class="nav" href="../pages/education.php">For Education</a></li>
+            <li class="header_nav_mobile_only"><a id="work_mobile" class="nav<?php echo hw_nav_active_class('work'); ?>" href="../pages/work.php">For Work</a></li>
+            <li class="header_nav_mobile_only"><a id="healthcare_mobile" class="nav<?php echo hw_nav_active_class('healthcare'); ?>" href="../pages/healthcare.php">For Healthcare</a></li>
+            <li class="header_nav_mobile_only"><a id="education_mobile" class="nav<?php echo hw_nav_active_class('education'); ?>" href="../pages/education.php">For Education</a></li>
           </ul>
           <div class="mobile-nav-social" aria-label="Social media">
             <a href="https://facebook.com/happiermeapp/" class="mobile-nav-social-link" target="_blank" rel="noopener noreferrer">
@@ -282,15 +327,15 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
 
   <nav class="header_subnav" aria-label="HappierMe for">
     <div class="header_subnav_inner">
-      <a id="teenagersHeaderClick" class="nav" href="../pages/teenagers.php" aria-label="For Teenagers, new">
+      <a id="teenagersHeaderClick" class="nav<?php echo hw_nav_active_class('teenagersHeaderClick'); ?>" href="../pages/teenagers.php" aria-label="For Teenagers, new">
         For Teenagers
         <span class="badge_new" aria-hidden="true">
           <span class=" nav badge_new_text mtb0px fs_6px fw_600 lh_130p fc_ffffff">NEW</span>
         </span>
       </a>
-      <a id="work"  class="nav"  href="../pages/work.php">For Work</a>
-      <a id="healthcare"  class="nav" href="../pages/healthcare.php">For Healthcare</a>
-      <a id="education"   class="nav" href="../pages/education.php">For Education</a>
+      <a id="work"  class="nav<?php echo hw_nav_active_class('work'); ?>"  href="../pages/work.php">For Work</a>
+      <a id="healthcare"  class="nav<?php echo hw_nav_active_class('healthcare'); ?>" href="../pages/healthcare.php">For Healthcare</a>
+      <a id="education"   class="nav<?php echo hw_nav_active_class('education'); ?>" href="../pages/education.php">For Education</a>
     </div>
   </nav>
 </div>
@@ -322,7 +367,8 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
       if (typeof logevent === 'function') {
         logevent(ev, window.location.pathname || 'header');
       } else if (typeof gtag === 'function') {
-        gtag('event', ev, { screen_name: window.location.pathname || 'header' });
+        var evWeb = /_Web$/i.test(ev) ? ev : ev + '_Web';
+        gtag('event', evWeb, { screen_name: window.location.pathname || 'header' });
       }
     });
   });

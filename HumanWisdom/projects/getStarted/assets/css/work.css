@@ -150,6 +150,36 @@ body.page-work .healthcare-hero-shell .absolute_desc_m > .work-hero-stack {
     object-fit: cover !important;
     object-position: center center !important;
   }
+
+  body.page-work .healthcare-hero-shell .absolute_desc,
+  body.page-work .healthcare-hero-shell .absolute_desc_m {
+    left: 50% !important;
+    right: auto !important;
+    width: 480px !important;
+    max-width: calc(100% - 40px) !important;
+    transform: translateX(-50%) !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  body.page-work .healthcare-hero-shell .absolute_desc > .work-hero-stack,
+  body.page-work .healthcare-hero-shell .absolute_desc_m > .work-hero-stack,
+  body.page-work .healthcare-hero-shell .work-hero-stack {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+  }
+
+  body.page-work .healthcare-hero-shell .work-hero-stack h1,
+  body.page-work .healthcare-hero-shell .work-hero-stack h5,
+  body.page-work section.hpt120px .absolute_desc_m .work-hero-stack h1,
+  body.page-work section.hpt120px .absolute_desc_m .work-hero-stack h5 {
+    text-align: center !important;
+  }
+
+  body.page-work .healthcare-hero-shell .work-hero-ctas {
+    justify-content: center !important;
+  }
 }
 
 @media screen and (max-width: 1599px) {

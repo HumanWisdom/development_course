@@ -675,11 +675,7 @@
 
               <div class="hc-blog-footer">
                 <a class="sap hc-blog-more" href="https://happierme.app/adults/blogs">
-                  <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">
-                    <span class="hc-copy-desktop display_m_none">See all posts</span>
-                    <span class="hc-copy-mobile display_d_none">Find out more</span>
-                  </h4>
-                  <span class="chevron-pink hc-copy-desktop display_m_none"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
+                  <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">See all posts</h4>
                 </a>
                 <div class="owl-theme mt10px hc-blog-nav">
                   <div class="owl-controls">
@@ -894,7 +890,7 @@
           var $ = $jq();
           if (!$) return false;
           var $blog = $('body.page-healthcare .owl_blog .owl-carousel');
-          var $nav = $('body.page-healthcare .hc-blog-nav .owl-nav, body.page-healthcare .owl_blog .owl-nav');
+          var $nav = $('body.page-healthcare .hc-blog-nav .owl-nav');
           if (!$blog.length) return true;
 
           var isMobile = window.matchMedia('(max-width: 767px)').matches;
@@ -931,13 +927,15 @@
             return false;
           }
 
+          if ($nav.length) $nav.empty();
           $blog.owlCarousel({
-            stagePadding: 50,
+            stagePadding: 0,
             loop: false,
             margin: 40,
             nav: true,
             autoWidth: true,
             dots: false,
+            slideBy: 1,
             touchDrag: true,
             mouseDrag: true,
             pullDrag: true,
@@ -948,8 +946,8 @@
             navContainer: $nav.length ? $nav : false,
             responsive: {
               0: { items: 1 },
-              600: { items: 3 },
-              1000: { items: 3 }
+              768: { items: 2 },
+              1100: { items: 2 }
             }
           });
           hcBlogMode = 'desktop';
@@ -993,6 +991,14 @@
           waitForOwlAndInit();
         }
         window.addEventListener('load', waitForOwlAndInit);
+        document.addEventListener('hw:owl-ready', function () {
+          [50, 400, 1200].forEach(function (delay) {
+            setTimeout(function () {
+              hcBlogMode = null;
+              initHealthcareBlogCarousel();
+            }, delay);
+          });
+        });
         window.addEventListener('resize', function () {
           hcTestimonialsMode = null;
           hcBlogMode = null;
