@@ -13,6 +13,7 @@ export class LogEventService {
 
   private lastAppliedUserId: string | null = null;
   private lastAppliedDomain: string | null = null;
+  private gaConfigured = false;
 
   constructor(
     private analytics: AngularFireAnalytics,
@@ -82,6 +83,10 @@ export class LogEventService {
       console.log('[GA4 Event Fired]:', formattedEventName, payload);
 
       if (typeof gtag === 'function') {
+        if (!this.gaConfigured && environment.gaMeasurementId) {
+          gtag('config', environment.gaMeasurementId);
+          this.gaConfigured = true;
+        }
         gtag('event', formattedEventName, {
           send_to: environment.gaMeasurementId,
           ...payload
