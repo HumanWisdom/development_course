@@ -1851,11 +1851,13 @@ body.page-healthcare main#main .section-header.work-blog-header {
 }
 
 body.page-healthcare .work-blog-title,
-body.page-healthcare main#main .work-blog-header .work-blog-title {
+body.page-healthcare main#main .work-blog-header .work-blog-title,
+body.page-healthcare .hc-blog-title,
+body.page-healthcare main#main .hc-blog-header .hc-blog-title {
   font-family: 'Poppins', sans-serif !important;
-  font-size: 30px !important;
+  font-size: 36px !important;
   font-weight: 600 !important;
-  line-height: 120% !important;
+  line-height: 1.2 !important;
   color: rgba(0, 0, 0, 1) !important;
   text-align: center !important;
   margin: 0 auto !important;
@@ -2960,12 +2962,12 @@ body.page-healthcare #bring_happierme #Request-Demo:active {
   }
 }
 
-/* Work — Explore our blog (Figma: black title 30/600/120%, gap 50px; link #d7586b → hover #803358) */
+/* Work — Explore our blog (Figma 13522:13063: title 36/600/120%, 60px to cards; link #d7586b → hover #803358) */
 body.page-work .work-blog-section {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 50px;
+  gap: 60px;
   padding-bottom: 80px !important;
 }
 
@@ -2992,9 +2994,9 @@ body.page-work .work-blog-title,
 body.page-work main#main .work-blog-header .work-blog-title,
 body.page-work section.hpt120px ~ main#main .work-blog-header h2.work-blog-title {
   font-family: 'Poppins', sans-serif !important;
-  font-size: 30px !important;
+  font-size: 36px !important;
   font-weight: 600 !important;
-  line-height: 120% !important;
+  line-height: 1.2 !important;
   color: rgba(0, 0, 0, 1) !important;
   text-align: center !important;
   margin: 0 auto !important;
@@ -3005,13 +3007,59 @@ body.page-work .work-blog-section > .row.center_flex {
   margin: 0 !important;
 }
 
-/* Keep original carousel width so 3 cards show (do not constrain to 980px) */
+/* Figma: 470×370 tiles, 40px gap, 2 visible + peek */
 body.page-work .work-blog-wrap,
 body.page-work .work-blog-section .owl_blog {
   width: 100%;
   max-width: none;
   margin-left: auto;
   margin-right: auto;
+  overflow: visible;
+  position: relative;
+}
+
+body.page-work .owl_blog > .owl-carousel > .owl-nav,
+body.page-work .owl_blog > .owl-carousel > .owl-dots {
+  display: none !important;
+}
+
+@media (min-width: 768px) {
+  body.page-work .owl_blog > .owl-carousel > .owl-stage-outer,
+  body.page-work .owl_blog .owl-carousel .owl-stage-outer {
+    margin-left: max(50px, calc((100% - 980px) / 2)) !important;
+    overflow: hidden !important;
+  }
+
+  body.page-work .owl_blog .owl-carousel .owl-stage {
+    left: 0 !important;
+    display: flex;
+    align-items: stretch;
+  }
+
+  body.page-work .owl_blog .owl-carousel .owl-item,
+  body.page-work .owl_blog .owl-carousel .owl-item .item,
+  body.page-work .owl_blog a.item {
+    width: 470px !important;
+    max-width: 470px !important;
+    flex: 0 0 470px !important;
+  }
+
+  body.page-work .owl_blog .owl-carousel .owl-item {
+    margin-right: 40px !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  body.page-work .owl_blog .div_blog {
+    width: 470px !important;
+    max-width: 470px !important;
+    height: 370px !important;
+    min-height: 370px !important;
+    max-height: 370px !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
 }
 
 /* Footer: "View all blogs" centered; arrows aligned to end of 2nd card (470+40+470) */
@@ -3085,32 +3133,26 @@ body.page-work .owl_blog .work-blog-footer .owl-nav-w {
   opacity: 1 !important;
 }
 
-/* Wide screen (1400px+): 3 blog cards visible — hide carousel arrows */
+/* Wide screen: keep blog carousel arrows (match index / Figma 26px circles) */
 @media (min-width: 1400px) {
   body.page-work .work-blog-footer .work-blog-nav,
   body.page-work .work-blog-footer .work-blog-nav .owl-controls,
   body.page-work .work-blog-footer .work-blog-nav .owl-nav,
-  body.page-work .work-blog-footer .work-blog-nav .owl-nav-w,
   body.page-work .owl_blog .work-blog-footer .owl-controls,
   body.page-work .owl_blog .work-blog-footer .owl-nav,
-  body.page-work .owl_blog .work-blog-footer .owl-nav-w {
-    display: none !important;
-    visibility: hidden !important;
-    opacity: 0 !important;
-    pointer-events: none !important;
-  }
-
   body.page-education .edu-blog-footer .edu-blog-nav,
   body.page-education .edu-blog-footer .edu-blog-nav .owl-controls,
   body.page-education .edu-blog-footer .edu-blog-nav .owl-nav,
-  body.page-education .edu-blog-footer .edu-blog-nav .owl-nav-w,
   body.page-education .owl_blog .edu-blog-footer .owl-controls,
   body.page-education .owl_blog .edu-blog-footer .owl-nav,
-  body.page-education .owl_blog .edu-blog-footer .owl-nav-w {
-    display: none !important;
-    visibility: hidden !important;
-    opacity: 0 !important;
-    pointer-events: none !important;
+  body.page-healthcare .hc-blog-footer .hc-blog-nav,
+  body.page-healthcare .hc-blog-footer .owl-controls,
+  body.page-healthcare .hc-blog-footer .owl-nav,
+  body.page-teenagers .teen-blog-footer .teen-blog-nav {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
   }
 }
 
@@ -3297,12 +3339,12 @@ body.page-work .work-blog-more:active h4 {
   }
 }
 
-/* Education — Explore our blog (Figma: black title 30/600/120%, gap 50px; link #d7586b → hover #803358) */
+/* Education — Explore our blog (Figma 13522:13063: title 36/600/120%, 60px to cards; link #d7586b → hover #803358) */
 body.page-education .edu-blog-section {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 50px;
+  gap: 60px;
 }
 
 body.page-education .edu-blog-section .edu-blog-header,
@@ -3316,9 +3358,9 @@ body.page-education .edu-blog-title,
 body.page-education main#main .edu-blog-header .edu-blog-title,
 body.page-education section.hpt120px ~ main#main .edu-blog-header h2.edu-blog-title {
   font-family: 'Poppins', sans-serif !important;
-  font-size: 30px !important;
+  font-size: 36px !important;
   font-weight: 600 !important;
-  line-height: 120% !important;
+  line-height: 1.2 !important;
   color: rgba(0, 0, 0, 1) !important;
   text-align: center !important;
   margin: 0 auto !important;
@@ -3329,12 +3371,59 @@ body.page-education .edu-blog-section > .row.center_flex {
   margin: 0 !important;
 }
 
+/* Figma: 470×370 tiles, 40px gap, 2 visible + peek */
 body.page-education .edu-blog-wrap,
 body.page-education .edu-blog-section .owl_blog {
   width: 100%;
   max-width: none;
   margin-left: auto;
   margin-right: auto;
+  overflow: visible;
+  position: relative;
+}
+
+body.page-education .owl_blog > .owl-carousel > .owl-nav,
+body.page-education .owl_blog > .owl-carousel > .owl-dots {
+  display: none !important;
+}
+
+@media (min-width: 768px) {
+  body.page-education .owl_blog > .owl-carousel > .owl-stage-outer,
+  body.page-education .owl_blog .owl-carousel .owl-stage-outer {
+    margin-left: max(50px, calc((100% - 980px) / 2)) !important;
+    overflow: hidden !important;
+  }
+
+  body.page-education .owl_blog .owl-carousel .owl-stage {
+    left: 0 !important;
+    display: flex;
+    align-items: stretch;
+  }
+
+  body.page-education .owl_blog .owl-carousel .owl-item,
+  body.page-education .owl_blog .owl-carousel .owl-item .item,
+  body.page-education .owl_blog a.item {
+    width: 470px !important;
+    max-width: 470px !important;
+    flex: 0 0 470px !important;
+  }
+
+  body.page-education .owl_blog .owl-carousel .owl-item {
+    margin-right: 40px !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  body.page-education .owl_blog .div_blog {
+    width: 470px !important;
+    max-width: 470px !important;
+    height: 370px !important;
+    min-height: 370px !important;
+    max-height: 370px !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
 }
 
 body.page-education .edu-blog-footer {
@@ -3379,10 +3468,10 @@ body.page-education .edu-blog-footer .edu-blog-more:active .chevron-pink .bi {
 
 body.page-education .edu-blog-footer .edu-blog-nav {
   position: absolute;
-  left: calc(50px + 980px + 80px);
-  right: auto;
+  right: 0;
+  left: auto;
   top: 50%;
-  transform: translate(-100%, -50%);
+  transform: translateY(-50%);
   z-index: 2;
 }
 
@@ -5527,11 +5616,11 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin: 0 auto !important;
   }
 
-  /* Healthcare mobile — Figma 10473-7222 (375px, 60px section gaps) */
+  /* Healthcare mobile — section rhythm owned by healthcare.css (flex gap 60, Figma 13522:15110) */
   body.page-healthcare main#main {
     display: flex;
     flex-direction: column;
-    padding-top: 60px;
+    padding-top: 0;
   }
 
   body.page-healthcare main#main > section {
@@ -5542,7 +5631,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   body.page-healthcare main#main > section + section {
-    margin-top: 60px !important;
+    margin-top: 0 !important;
   }
 
   body.page-healthcare .healthcare-hero-shell img.display_d_none {
@@ -6264,31 +6353,16 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 }
 
-/* Landing blog (education, teenagers, work): compact cards on all desktop (≥768px) — matches staging. */
+/* Landing blog (education, teenagers, work): Figma 40px gap between 470px tiles */
 @media screen and (min-width: 768px) {
   body.page-education .owl_blog .owl-carousel .owl-stage-outer .owl-item,
   body.page-teenagers .owl_blog .owl-carousel .owl-stage-outer .owl-item,
   body.page-work .owl_blog .owl-carousel .owl-stage-outer .owl-item {
-    margin-right: 0 !important;
-    padding-left: 16px !important;
-    padding-right: 16px !important;
+    margin-right: 40px !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
     box-sizing: border-box !important;
   }
-
-  body.page-education .owl_blog .owl-carousel .owl-stage-outer .owl-item:first-child,
-  body.page-teenagers .owl_blog .owl-carousel .owl-stage-outer .owl-item:first-child,
-  body.page-work .owl_blog .owl-carousel .owl-stage-outer .owl-item:first-child {
-    padding-left: 0 !important;
-  }
-
-  body.page-education .owl_blog .owl-carousel .owl-stage-outer .owl-item:last-child,
-  body.page-teenagers .owl_blog .owl-carousel .owl-stage-outer .owl-item:last-child,
-  body.page-work .owl_blog .owl-carousel .owl-stage-outer .owl-item:last-child {
-    padding-right: 0 !important;
-  }
-
-
-
 }
 
 @media screen and (min-width: 1600px) {
@@ -6372,38 +6446,36 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin-left: auto !important;
     margin-right: auto !important;
   }
-  .owl-controls{
-    visibility: hidden;
-  }
-
+  /* Keep audience-page blog arrows visible (do not inherit global .owl-controls hide) */
   body.page-work .owl_blog .work-blog-footer .owl-controls,
   body.page-work .work-blog-footer .work-blog-nav .owl-controls,
   body.page-work .work-blog-footer .work-blog-nav,
   body.page-work .work-blog-footer .work-blog-nav .owl-nav,
-  body.page-work .work-blog-footer .work-blog-nav .owl-nav-w {
-    display: none !important;
-    visibility: hidden !important;
-    opacity: 0 !important;
-    pointer-events: none !important;
-  }
-
   body.page-education .owl_blog .edu-blog-footer .owl-controls,
-  body.page-education .edu-blog-footer .edu-blog-nav .owl-controls {
+  body.page-education .edu-blog-footer .edu-blog-nav .owl-controls,
+  body.page-education .edu-blog-footer .edu-blog-nav,
+  body.page-healthcare .hc-blog-footer .owl-controls,
+  body.page-healthcare .hc-blog-footer .hc-blog-nav,
+  body.page-teenagers .teen-blog-footer .teen-blog-nav {
+    display: flex !important;
     visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
   }
 
+  /* Keep Figma 2+peek inset on wide screens (do not zero margin-left) */
   body.page-work .owl_blog > .owl-carousel > .owl-stage-outer,
   body.page-education .owl_blog > .owl-carousel > .owl-stage-outer,
   body.page-teenagers .owl_blog > .owl-carousel > .owl-stage-outer {
-    margin-left: 0 !important;
+    margin-left: max(50px, calc((100% - 980px) / 2)) !important;
   }
 
   body.page-work .owl_blog .owl-carousel .owl-stage,
   body.page-education .owl_blog .owl-carousel .owl-stage,
   body.page-teenagers .owl_blog .owl-carousel .owl-stage {
     left: 0 !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
   }
 
   body.page-work #bring_happierme #Request-Demo,

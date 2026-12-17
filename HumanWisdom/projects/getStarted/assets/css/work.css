@@ -151,34 +151,37 @@ body.page-work .healthcare-hero-shell .absolute_desc_m > .work-hero-stack {
     object-position: center center !important;
   }
 
+  /* Vertically center copy in the taller wide banner (not a fixed top offset) */
   body.page-work .healthcare-hero-shell .absolute_desc,
   body.page-work .healthcare-hero-shell .absolute_desc_m {
-    left: 50% !important;
+    top: 50% !important;
+    bottom: auto !important;
+    left: max(20px, calc(50% - 490px)) !important;
     right: auto !important;
     width: 480px !important;
     max-width: calc(100% - 40px) !important;
-    transform: translateX(-50%) !important;
-    align-items: center !important;
+    transform: translateY(-50%) !important;
+    align-items: flex-start !important;
     justify-content: center !important;
   }
 
   body.page-work .healthcare-hero-shell .absolute_desc > .work-hero-stack,
   body.page-work .healthcare-hero-shell .absolute_desc_m > .work-hero-stack,
   body.page-work .healthcare-hero-shell .work-hero-stack {
-    margin-left: auto !important;
-    margin-right: auto !important;
-    text-align: center !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    text-align: left !important;
   }
 
   body.page-work .healthcare-hero-shell .work-hero-stack h1,
   body.page-work .healthcare-hero-shell .work-hero-stack h5,
   body.page-work section.hpt120px .absolute_desc_m .work-hero-stack h1,
   body.page-work section.hpt120px .absolute_desc_m .work-hero-stack h5 {
-    text-align: center !important;
+    text-align: left !important;
   }
 
   body.page-work .healthcare-hero-shell .work-hero-ctas {
-    justify-content: center !important;
+    justify-content: flex-start !important;
   }
 }
 
@@ -1099,7 +1102,7 @@ body.page-work .work-blog-section {
 }
 
 body.page-work .work-blog-section .work-blog-header {
-  margin: 0 0 40px !important;
+  margin: 0 !important;
   padding: 0 !important;
 }
 

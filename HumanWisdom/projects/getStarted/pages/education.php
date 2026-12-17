@@ -679,10 +679,13 @@
                   </h4>
                   <span class="chevron-pink edu-copy-desktop display_m_none"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
                 </a>
-                <div class="owl-theme mt10px edu-blog-nav">
-                  <div class="owl-controls">
-                    <div class="owl-nav owl-nav-w"></div>
-                  </div>
+                <div class="edu-blog-nav coaches-nav-btns" aria-label="Blog carousel controls">
+                  <button type="button" class="coach-arrow coach-arrow-left" id="edu-blog-prev" aria-label="Previous">
+                    <i class="bi bi-chevron-left"></i>
+                  </button>
+                  <button type="button" class="coach-arrow coach-arrow-right" id="edu-blog-next" aria-label="Next">
+                    <i class="bi bi-chevron-right"></i>
+                  </button>
                 </div>
               </div>
             </div>
@@ -888,69 +891,76 @@
           return true;
         }
 
+        /* Native horizontal scroll — match index Explore our blog */
+        function eduBlogStep(el) {
+          var card = el.querySelector('a.item, .item');
+          if (!card) return 510;
+          var width = card.getBoundingClientRect().width;
+          var styles = window.getComputedStyle(el);
+          var gap = parseFloat(styles.columnGap || styles.gap) || 40;
+          return Math.round((width || 470) + gap);
+        }
+
+        function syncEduBlogArrows(el) {
+          var prev = document.getElementById('edu-blog-prev');
+          var next = document.getElementById('edu-blog-next');
+          if (!el || !prev || !next) return;
+          var max = el.scrollWidth - el.clientWidth;
+          prev.disabled = el.scrollLeft <= 1;
+          next.disabled = max > 1 && el.scrollLeft >= max - 1;
+        }
+
+        function eduBlogWheelPassthrough(el) {
+          if (!el || el.getAttribute('data-wheel-passthrough') === '1') return;
+          el.setAttribute('data-wheel-passthrough', '1');
+          el.addEventListener('wheel', function (e) {
+            if (e.shiftKey || Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+            if (!e.deltaY) return;
+            e.preventDefault();
+            var dy = e.deltaY;
+            if (e.deltaMode === 1) dy *= 16;
+            else if (e.deltaMode === 2) dy *= window.innerHeight || 800;
+            var root = document.scrollingElement || document.documentElement;
+            var html = document.documentElement;
+            html.style.scrollBehavior = 'auto';
+            root.scrollTop += dy;
+            requestAnimationFrame(function () { html.style.scrollBehavior = ''; });
+          }, { passive: false, capture: true });
+        }
+
         function initEducationBlogCarousel() {
           var $ = $jq();
           if (!$) return false;
           var $blog = $('body.page-education .owl_blog .owl-carousel');
-          var $nav = $('body.page-education .edu-blog-nav .owl-nav, body.page-education .owl_blog .owl-nav');
           if (!$blog.length) return true;
-
-          var isMobile = window.matchMedia('(max-width: 767px)').matches;
-          var nextMode = isMobile ? 'mobile' : 'desktop';
-
-          if (eduBlogMode === nextMode) {
-            if (nextMode === 'desktop' && !$blog.hasClass('owl-loaded') && hasOwl()) {
-              // fall through
-            } else if (nextMode === 'mobile' && !$blog.hasClass('edu-blog-native')) {
-              // fall through
-            } else {
-              return true;
-            }
-          }
+          var el = $blog[0];
 
           if ($blog.hasClass('owl-loaded')) {
-            try {
-              $blog.trigger('destroy.owl.carousel');
-            } catch (e) {}
+            try { $blog.trigger('destroy.owl.carousel'); } catch (e) {}
           }
 
           flattenCarouselItems($blog);
-          $blog.removeClass('edu-blog-native owl-loaded owl-drag owl-grab');
-          $blog.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '' });
+          $blog.removeClass('owl-loaded owl-drag owl-grab');
+          $blog.addClass('edu-blog-native');
+          $blog.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '', transform: '' });
 
-          if (isMobile) {
-            $blog.addClass('edu-blog-native');
-            eduBlogMode = 'mobile';
-            return true;
+          eduBlogWheelPassthrough(el);
+          syncEduBlogArrows(el);
+          if (!el.dataset.hwNavInit) {
+            el.dataset.hwNavInit = '1';
+            el.addEventListener('scroll', function () { syncEduBlogArrows(el); }, { passive: true });
+            window.addEventListener('resize', function () { syncEduBlogArrows(el); });
           }
 
-          if (!hasOwl()) {
-            eduBlogMode = null;
-            return false;
-          }
-
-          $blog.owlCarousel({
-            stagePadding: 50,
-            loop: false,
-            margin: 40,
-            nav: true,
-            autoWidth: true,
-            dots: false,
-            touchDrag: true,
-            mouseDrag: true,
-            pullDrag: true,
-            navText: [
-              '<span class="bi bi-chevron-left"></span>',
-              '<span class="bi bi-chevron-right"></span>'
-            ],
-            navContainer: $nav.length ? $nav : false,
-            responsive: {
-              0: { items: 1 },
-              600: { items: 3 },
-              1000: { items: 3 }
-            }
+          $('#edu-blog-prev').off('click.eduBlog').on('click.eduBlog', function () {
+            el.scrollBy({ left: -eduBlogStep(el), behavior: 'smooth' });
+            setTimeout(function () { syncEduBlogArrows(el); }, 120);
           });
-          eduBlogMode = 'desktop';
+          $('#edu-blog-next').off('click.eduBlog').on('click.eduBlog', function () {
+            el.scrollBy({ left: eduBlogStep(el), behavior: 'smooth' });
+            setTimeout(function () { syncEduBlogArrows(el); }, 120);
+          });
+          eduBlogMode = 'native';
           return true;
         }
 

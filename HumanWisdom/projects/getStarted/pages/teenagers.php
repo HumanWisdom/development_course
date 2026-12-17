@@ -648,60 +648,69 @@
     </section>
     <!-- /Building human skills -->
 
-    <!-- 9. Simple, transparent pricing -->
-    <section class="teen-pricing-section" id="div_subscription">
-      <div class="teen-pricing-inner">
-        <div class="teen-pricing-header">
-          <div class="teen-pricing-titles">
-            <h2 class="teen-pricing-title">Simple, transparent pricing</h2>
-            <p class="teen-pricing-sub">Start free. Upgrade anytime. Cancel anytime.</p>
+    <!-- 9. Simple, transparent pricing — same layout as index -->
+    <div class="frame-wrapper-9" id="div_subscription">
+      <div class="div-39">
+        <div class="div-40">
+          <div class="div-wrapper-6">
+            <div class="text-wrapper-25">Simple, transparent pricing</div>
+            <span class="div-subs">Start free. Upgrade anytime. Cancel anytime.</span>
           </div>
 
-          <div class="teen-pricing-perks">
-            <div class="teen-pricing-perk">
-              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/star.svg" width="26" height="24" alt="" loading="lazy">
-              <span>Expert guidance</span>
+          <div class="div-41">
+            <div class="div-42">
+              <img class="group-6" src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/star.svg" alt="" loading="lazy" />
+              <div class="text-wrapper-26">Expert guidance</div>
             </div>
-            <div class="teen-pricing-perk">
-              <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/goals.svg" width="24" height="23" alt="" loading="lazy">
-              <span>Personalised content to meet your goals</span>
+            <div class="div-43">
+              <img class="vector-6" src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/goals.svg" alt="" loading="lazy" />
+              <p class="text-wrapper-27">Personalised content to meet your goals</p>
             </div>
-            <div class="teen-pricing-perk">
-              <span class="teen-pricing-dot" aria-hidden="true"></span>
-              <span>Daily practices that fit your life</span>
+            <div class="div-42">
+              <div class="ellipse"></div>
+              <p class="text-wrapper-26">Daily practices that fit your life</p>
             </div>
           </div>
         </div>
 
-        <div class="teen-pricing-plans-wrap">
-          <div class="teen-pricing-plans">
-            <div class="teen-plan-card teen-plan-card--monthly" id="sub-plan-monthly">
-              <div class="teen-plan-info">
-                <p class="teen-plan-name">Monthly</p>
-                <p class="teen-plan-trial">7-day free trial</p>
-                <p class="teen-plan-price" id="monthlyPricingModelHeading">INR 300/mo.</p>
+        <div class="frame-wrapper-10">
+          <div class="div-44">
+            <div class="div-45">
+              <div class="group-7" id="sub-plan-yearly">
+                <div class="rectangle-2"></div>
+                <div class="div-wrapper-7"><div class="text-wrapper-28">10-day free trial</div></div>
+                <div class="div-46">
+                  <div class="text-wrapper-29">Yearly</div>
+                  <p class="INR-yr-INR">
+                    <span class="text-wrapper-31" id="annualPricingModelHeading">INR 1,020/yr</span>
+                  </p>
+                </div>
+                <div class="text-wrapper-32" id="spanAnnualLabel">INR 85/mo.</div>
               </div>
-              <a class="teen-plan-btn teen-plan-btn--outline teen-pricing-cta-monthly" href="javascript:void(0)" aria-label="Start free trial">Start free trial</a>
+              <div class="group-8" id="sub-plan-monthly">
+                <div class="rectangle-3"></div>
+                <div class="div-47">
+                  <div class="text-wrapper-29">Monthly</div>
+                  <div class="text-wrapper-33">10-day free trial</div>
+                </div>
+                <div class="text-wrapper-34" id="monthlyPricingModelHeading">INR 300/mo.</div>
+              </div>
             </div>
-
-            <div class="teen-plan-card teen-plan-card--yearly" id="sub-plan-yearly">
-              <div class="teen-plan-info">
-                <p class="teen-plan-name">Yearly</p>
-                <p class="teen-plan-trial">14-day free trial</p>
-                <p class="teen-plan-price" id="annualPricingModelHeading">INR 1,020/yr</p>
-                <span id="spanAnnualLabel" class="visually-hidden">INR 85/mo.</span>
+            <p class="after-your-free">
+              <span class="text-wrapper-35" id="totalAnnualPricingModelHeading">After your free trial, the yearly subscription is INR 1,020/yr and automatically renews each year until cancelled.</span>
+              <br>Cancel anytime. &nbsp;<a class="text-wrapper-36" href="../pages/terms-conditions.php">Terms &amp; Conditions</a>
+            </p>
+            <div id="AnnualTypebtn">
+              <div id="teenagers-AnnualType">
+                <a id="teenagersPricing" href="javascript:void(0)">
+                  <div class="div-wrapper-4"><div class="text-wrapper-5">Subscribe now</div></div>
+                </a>
               </div>
-              <a id="teenagersPricing" class="teen-plan-btn teen-plan-btn--primary" href="javascript:void(0)" aria-label="Start free trial">Start free trial</a>
             </div>
           </div>
-
-          <p class="teen-pricing-disclaimer">
-            <span id="totalAnnualPricingModelHeading">After your free trial, the yearly subscription is INR 1,020 and automatically renews each year until cancelled.</span><br>
-            Cancel anytime. &nbsp;<a href="../pages/terms-conditions.php">Terms &amp; Conditions</a>
-          </p>
         </div>
       </div>
-    </section>
+    </div>
     <!-- /pricing -->
 
     <!-- 10. Standalone Bottom CTA -->
@@ -752,11 +761,17 @@
         </div>
 
         <div class="teen-blog-footer">
-          <a href="../blogs/blog-index.php" class="teen-blog-more" aria-label="See all posts">See all posts</a>
-          <div class="owl-theme teen-blog-nav">
-            <div class="owl-controls">
-              <div class="owl-nav"></div>
-            </div>
+          <a href="../blogs/blog-index.php" class="teen-blog-more">
+            <span>View all blogs</span>
+            <span class="chevron-pink"><span style="margin-left:6px;-webkit-text-stroke:1px;" class="bi bi-chevron-right"></span></span>
+          </a>
+          <div class="teen-blog-nav coaches-nav-btns" aria-label="Blog carousel controls">
+            <button type="button" class="coach-arrow coach-arrow-left" id="teen-blog-prev" aria-label="Previous">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <button type="button" class="coach-arrow coach-arrow-right" id="teen-blog-next" aria-label="Next">
+              <i class="bi bi-chevron-right"></i>
+            </button>
           </div>
         </div>
       </div>
@@ -782,9 +797,37 @@
         });
       }
 
-      var monthlyBtn = document.querySelector('.teen-pricing-cta-monthly');
-      if (monthlyBtn) {
-        monthlyBtn.addEventListener('click', function (e) {
+      var y = document.getElementById('sub-plan-yearly');
+      var m = document.getElementById('sub-plan-monthly');
+      var d = document.getElementById('totalAnnualPricingModelHeading');
+      if (y && m && d) {
+        function yearlyDisclaimer() {
+          var annual = document.getElementById('annualPricingModelHeading');
+          var price = annual ? annual.textContent.trim() : '';
+          return 'After your free trial, the yearly subscription is ' + price + ' and automatically renews each year until cancelled.';
+        }
+        function monthlyDisclaimer() {
+          var monthly = document.getElementById('monthlyPricingModelHeading');
+          var price = monthly ? monthly.textContent.trim() : '';
+          return 'After your free trial, the monthly subscription is ' + price + ' and automatically renews each month until cancelled.';
+        }
+        function pickMonthly() {
+          y.classList.add('sub-plan-off');
+          m.classList.add('sub-plan-on');
+          d.textContent = monthlyDisclaimer();
+        }
+        function pickYearly() {
+          y.classList.remove('sub-plan-off');
+          m.classList.remove('sub-plan-on');
+          d.textContent = yearlyDisclaimer();
+        }
+        y.addEventListener('click', pickYearly);
+        m.addEventListener('click', pickMonthly);
+      }
+
+      var teenPricingBtn = document.getElementById('teenagersPricing');
+      if (teenPricingBtn) {
+        teenPricingBtn.addEventListener('click', function (e) {
           e.preventDefault();
           localStorage.setItem('pricing', true);
           var base = (typeof url !== 'undefined' && url) ? url : 'https://happierme.app';
@@ -873,62 +916,76 @@
         teenTestimonialsMode = 'desktop';
       }
 
+      /* Native horizontal scroll — match index Explore our blog */
+      function teenBlogStep(el) {
+        var card = el.querySelector('a.item, .item');
+        if (!card) return 510;
+        var width = card.getBoundingClientRect().width;
+        var styles = window.getComputedStyle(el);
+        var gap = parseFloat(styles.columnGap || styles.gap) || 40;
+        return Math.round((width || 470) + gap);
+      }
+
+      function syncTeenBlogArrows(el) {
+        var prev = document.getElementById('teen-blog-prev');
+        var next = document.getElementById('teen-blog-next');
+        if (!el || !prev || !next) return;
+        var max = el.scrollWidth - el.clientWidth;
+        prev.disabled = el.scrollLeft <= 1;
+        next.disabled = max > 1 && el.scrollLeft >= max - 1;
+      }
+
+      function teenBlogWheelPassthrough(el) {
+        if (!el || el.getAttribute('data-wheel-passthrough') === '1') return;
+        el.setAttribute('data-wheel-passthrough', '1');
+        el.addEventListener('wheel', function (e) {
+          if (e.shiftKey || Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+          if (!e.deltaY) return;
+          e.preventDefault();
+          var dy = e.deltaY;
+          if (e.deltaMode === 1) dy *= 16;
+          else if (e.deltaMode === 2) dy *= window.innerHeight || 800;
+          var root = document.scrollingElement || document.documentElement;
+          var html = document.documentElement;
+          html.style.scrollBehavior = 'auto';
+          root.scrollTop += dy;
+          requestAnimationFrame(function () { html.style.scrollBehavior = ''; });
+        }, { passive: false, capture: true });
+      }
+
       function initTeenBlogCarousel() {
         if (typeof window.jQuery === 'undefined') return;
         var $ = window.jQuery;
         var $blog = $('body.page-teenagers .owl_blog .owl-carousel');
-        var $nav = $('body.page-teenagers .teen-blog-nav .owl-nav');
         if (!$blog.length) return;
-
-        var isMobile = window.matchMedia('(max-width: 767px)').matches;
-        var nextMode = isMobile ? 'mobile' : 'desktop';
-
-        if (teenBlogMode === nextMode) {
-          if (nextMode === 'desktop' && !$blog.hasClass('owl-loaded') && typeof $.fn.owlCarousel === 'function') {
-            // Owl arrived after the first attempt.
-          } else {
-            return;
-          }
-        }
+        var el = $blog[0];
 
         if ($blog.hasClass('owl-loaded')) {
           try { $blog.trigger('destroy.owl.carousel'); } catch (e) {}
         }
 
         flattenItems($blog);
-        $blog.removeClass('teen-blog-native owl-loaded owl-drag owl-grab');
-        $blog.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '' });
+        $blog.removeClass('owl-loaded owl-drag owl-grab');
+        $blog.addClass('teen-blog-native');
+        $blog.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '', transform: '' });
 
-        if (isMobile) {
-          $blog.addClass('teen-blog-native');
-          teenBlogMode = 'mobile';
-          return;
+        teenBlogWheelPassthrough(el);
+        syncTeenBlogArrows(el);
+        if (!el.dataset.hwNavInit) {
+          el.dataset.hwNavInit = '1';
+          el.addEventListener('scroll', function () { syncTeenBlogArrows(el); }, { passive: true });
+          window.addEventListener('resize', function () { syncTeenBlogArrows(el); });
         }
 
-        if (typeof $.fn.owlCarousel !== 'function') {
-          teenBlogMode = null;
-          return;
-        }
-
-        $blog.owlCarousel({
-          stagePadding: 0,
-          loop: false,
-          margin: 40,
-          nav: true,
-          autoWidth: true,
-          dots: false,
-          touchDrag: true,
-          mouseDrag: true,
-          pullDrag: true,
-          navText: ['<i class="bi bi-chevron-left"></i>', '<i class="bi bi-chevron-right"></i>'],
-          navContainer: $nav.length ? $nav : false,
-          responsive: {
-            0: { items: 1 },
-            768: { items: 2 },
-            1200: { items: 2 }
-          }
+        $('#teen-blog-prev').off('click.teenBlog').on('click.teenBlog', function () {
+          el.scrollBy({ left: -teenBlogStep(el), behavior: 'smooth' });
+          setTimeout(function () { syncTeenBlogArrows(el); }, 120);
         });
-        teenBlogMode = 'desktop';
+        $('#teen-blog-next').off('click.teenBlog').on('click.teenBlog', function () {
+          el.scrollBy({ left: teenBlogStep(el), behavior: 'smooth' });
+          setTimeout(function () { syncTeenBlogArrows(el); }, 120);
+        });
+        teenBlogMode = 'native';
       }
 
       function scheduleInit() {

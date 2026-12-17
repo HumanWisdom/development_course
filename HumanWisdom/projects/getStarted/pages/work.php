@@ -903,13 +903,15 @@
             return false;
           }
 
+          if ($nav.length) $nav.empty();
           $blog.owlCarousel({
-            stagePadding: 50,
+            stagePadding: 0,
             loop: false,
             margin: 40,
             nav: true,
             autoWidth: true,
             dots: false,
+            slideBy: 1,
             touchDrag: true,
             mouseDrag: true,
             pullDrag: true,
@@ -920,8 +922,8 @@
             navContainer: $nav.length ? $nav : false,
             responsive: {
               0: { items: 1 },
-              600: { items: 3 },
-              1000: { items: 3 }
+              768: { items: 2 },
+              1100: { items: 2 }
             }
           });
           workBlogMode = 'desktop';

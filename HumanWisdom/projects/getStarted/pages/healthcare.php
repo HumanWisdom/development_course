@@ -234,10 +234,10 @@
                 aria-label="Play Tackling burnout in healthcare video"
                 style="position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer;z-index:2;display:block;">
                 <img
-                  src="https://d1tenzemoxuh75.cloudfront.net/website/webp/youtube_health.webp"
+                  src="https://i.ytimg.com/vi/IHN_l8_YHTo/maxresdefault.jpg"
                   class="img-responsive"
                   style="width:100%;height:100%;object-fit:cover;display:block;"
-                  alt="Tackling burnout in healthcare" />
+                  alt="Healthcare Burnout Is at Crisis Point — What Actually Helps" />
                 <span
                   aria-hidden="true"
                   style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,0.25);">
@@ -250,8 +250,8 @@
                 id="hcYoutube"
                 class="yt-embed"
                 src="about:blank"
-                data-src="https://www.youtube-nocookie.com/embed/9xMbiLx7y1g?autoplay=1&rel=0&modestbranding=1&playsinline=1"
-                title="Tackling burnout in healthcare"
+                data-src="https://www.youtube-nocookie.com/embed/IHN_l8_YHTo?autoplay=1&rel=0&modestbranding=1&playsinline=1"
+                title="Healthcare Burnout Is at Crisis Point — What Actually Helps"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
                 allowfullscreen></iframe>
             </div>
@@ -677,10 +677,13 @@
                 <a class="sap hc-blog-more" href="https://happierme.app/adults/blogs" aria-label="See all posts">
                   <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">See all posts</h4>
                 </a>
-                <div class="owl-theme mt10px hc-blog-nav">
-                  <div class="owl-controls">
-                    <div class="owl-nav owl-nav-w"></div>
-                  </div>
+                <div class="hc-blog-nav coaches-nav-btns" aria-label="Blog carousel controls">
+                  <button type="button" class="coach-arrow coach-arrow-left" id="hc-blog-prev" aria-label="Previous">
+                    <i class="bi bi-chevron-left"></i>
+                  </button>
+                  <button type="button" class="coach-arrow coach-arrow-right" id="hc-blog-next" aria-label="Next">
+                    <i class="bi bi-chevron-right"></i>
+                  </button>
                 </div>
               </div>
             </div>
@@ -736,6 +739,9 @@
           flex: 0 0 auto !important;
           margin: 0 !important;
           padding: 0 !important;
+        }
+        body.page-healthcare main#main > .hc-measure + #bring_happierme {
+          margin-top: 0 !important;
         }
         body.page-healthcare main#main h2.hc-testimonials-title,
         body.page-healthcare main#main h2.hc-section-title,
@@ -886,71 +892,76 @@
           return true;
         }
 
+        /* Native horizontal scroll — match index Explore our blog */
+        function hcBlogStep(el) {
+          var card = el.querySelector('a.item, .item');
+          if (!card) return 510;
+          var width = card.getBoundingClientRect().width;
+          var styles = window.getComputedStyle(el);
+          var gap = parseFloat(styles.columnGap || styles.gap) || 40;
+          return Math.round((width || 470) + gap);
+        }
+
+        function syncHcBlogArrows(el) {
+          var prev = document.getElementById('hc-blog-prev');
+          var next = document.getElementById('hc-blog-next');
+          if (!el || !prev || !next) return;
+          var max = el.scrollWidth - el.clientWidth;
+          prev.disabled = el.scrollLeft <= 1;
+          next.disabled = max > 1 && el.scrollLeft >= max - 1;
+        }
+
+        function hcBlogWheelPassthrough(el) {
+          if (!el || el.getAttribute('data-wheel-passthrough') === '1') return;
+          el.setAttribute('data-wheel-passthrough', '1');
+          el.addEventListener('wheel', function (e) {
+            if (e.shiftKey || Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+            if (!e.deltaY) return;
+            e.preventDefault();
+            var dy = e.deltaY;
+            if (e.deltaMode === 1) dy *= 16;
+            else if (e.deltaMode === 2) dy *= window.innerHeight || 800;
+            var root = document.scrollingElement || document.documentElement;
+            var html = document.documentElement;
+            html.style.scrollBehavior = 'auto';
+            root.scrollTop += dy;
+            requestAnimationFrame(function () { html.style.scrollBehavior = ''; });
+          }, { passive: false, capture: true });
+        }
+
         function initHealthcareBlogCarousel() {
           var $ = $jq();
           if (!$) return false;
           var $blog = $('body.page-healthcare .owl_blog .owl-carousel');
-          var $nav = $('body.page-healthcare .hc-blog-nav .owl-nav');
           if (!$blog.length) return true;
-
-          var isMobile = window.matchMedia('(max-width: 767px)').matches;
-          var nextMode = isMobile ? 'mobile' : 'desktop';
-
-          if (hcBlogMode === nextMode) {
-            if (nextMode === 'desktop' && !$blog.hasClass('owl-loaded') && hasOwl()) {
-              // fall through
-            } else if (nextMode === 'mobile' && !$blog.hasClass('hc-blog-native')) {
-              // fall through
-            } else {
-              return true;
-            }
-          }
+          var el = $blog[0];
 
           if ($blog.hasClass('owl-loaded')) {
-            try {
-              $blog.trigger('destroy.owl.carousel');
-            } catch (e) {}
+            try { $blog.trigger('destroy.owl.carousel'); } catch (e) {}
           }
 
           flattenCarouselItems($blog);
-          $blog.removeClass('hc-blog-native owl-loaded owl-drag owl-grab');
-          $blog.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '' });
+          $blog.removeClass('owl-loaded owl-drag owl-grab');
+          $blog.addClass('hc-blog-native');
+          $blog.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '', transform: '' });
 
-          if (isMobile) {
-            $blog.addClass('hc-blog-native');
-            hcBlogMode = 'mobile';
-            return true;
+          hcBlogWheelPassthrough(el);
+          syncHcBlogArrows(el);
+          if (!el.dataset.hwNavInit) {
+            el.dataset.hwNavInit = '1';
+            el.addEventListener('scroll', function () { syncHcBlogArrows(el); }, { passive: true });
+            window.addEventListener('resize', function () { syncHcBlogArrows(el); });
           }
 
-          if (!hasOwl()) {
-            hcBlogMode = null;
-            return false;
-          }
-
-          if ($nav.length) $nav.empty();
-          $blog.owlCarousel({
-            stagePadding: 0,
-            loop: false,
-            margin: 40,
-            nav: true,
-            autoWidth: true,
-            dots: false,
-            slideBy: 1,
-            touchDrag: true,
-            mouseDrag: true,
-            pullDrag: true,
-            navText: [
-              '<span class="bi bi-chevron-left"></span>',
-              '<span class="bi bi-chevron-right"></span>'
-            ],
-            navContainer: $nav.length ? $nav : false,
-            responsive: {
-              0: { items: 1 },
-              768: { items: 2 },
-              1100: { items: 2 }
-            }
+          $('#hc-blog-prev').off('click.hcBlog').on('click.hcBlog', function () {
+            el.scrollBy({ left: -hcBlogStep(el), behavior: 'smooth' });
+            setTimeout(function () { syncHcBlogArrows(el); }, 120);
           });
-          hcBlogMode = 'desktop';
+          $('#hc-blog-next').off('click.hcBlog').on('click.hcBlog', function () {
+            el.scrollBy({ left: hcBlogStep(el), behavior: 'smooth' });
+            setTimeout(function () { syncHcBlogArrows(el); }, 120);
+          });
+          hcBlogMode = 'native';
           return true;
         }
 
