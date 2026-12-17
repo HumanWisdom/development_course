@@ -67,7 +67,7 @@
           </div>
 
           <div class="teen-hero-cta-wrap">
-            <a id="teenagerCoverClick" class="teen-hero-cta-btn" href="/organisation-choose.php/happierme">Try the app free for 10 days</a>
+            <a id="teenagerCoverClick" class="teen-hero-cta-btn" href="/organisation-choose.php/happierme" aria-label="Try the app free for 10 days">Try the app free for 10 days</a>
             <p class="teen-hero-note">No credit card required</p>
           </div>
         </div>
@@ -536,7 +536,7 @@
           </div>
 
           <div class="teen-testimonials-footer">
-            <a class="teen-testimonials-more" href="https://happierme.app/teenagers/testimonials">
+            <a class="teen-testimonials-more" href="https://happierme.app/teenagers/testimonials" aria-label="View all success stories">
               <span class="teen-link-text">View all success stories</span>
               <span class="chevron-pink"><span style="-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
             </a>
@@ -728,31 +728,31 @@
 
       <div class="owl_blog">
         <div class="owl-carousel owl-theme">
-          <a class="item" href="../blogs/transforming-the-lives-of-children-through-self-knowledge.php">
+          <a class="item" href="../blogs/transforming-the-lives-of-children-through-self-knowledge.php" aria-label="Transforming the lives of children through self-knowledge">
             <div class="div_blog">
               <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/62.webp" alt="Transforming the lives of children through self-knowledge" loading="lazy" />
               <p class="teen-blog-card-title">Transforming the lives of children through self-knowledge</p>
             </div>
           </a>
-          <a class="item" href="../blogs/the-future-of-education-a-happierme-survey.php">
+          <a class="item" href="../blogs/the-future-of-education-a-happierme-survey.php" aria-label="The Future of Education: A HappierMe Survey">
             <div class="div_blog">
               <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/63.webp" alt="The Future of Education: A HappierMe Survey" loading="lazy" />
               <p class="teen-blog-card-title">The Future of Education: A HappierMe Survey</p>
             </div>
           </a>
-          <a class="item" href="../blogs/transforming-education-to-meet-the-needs-of-students-and-society.php">
+          <a class="item" href="../blogs/transforming-education-to-meet-the-needs-of-students-and-society.php" aria-label="Transforming education to meet the needs of students and society">
             <div class="div_blog">
               <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/64.webp" alt="Transforming education to meet the needs of students and society" loading="lazy" />
               <p class="teen-blog-card-title">Transforming education to meet the needs of students and society.</p>
             </div>
           </a>
-          <a class="item" href="../blogs/does-education-make-us-intelligent.php">
+          <a class="item" href="../blogs/does-education-make-us-intelligent.php" aria-label="Does education make us intelligent">
             <div class="div_blog">
               <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/60.webp" alt="Does education make us intelligent?" loading="lazy" />
               <p class="teen-blog-card-title">Does education make us intelligent?</p>
             </div>
           </a>
-          <a class="item" href="../blogs/how-to-manage-your-own-mental-health.php">
+          <a class="item" href="../blogs/how-to-manage-your-own-mental-health.php" aria-label="How to manage your own mental health">
             <div class="div_blog">
               <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/54.webp" alt="How to manage your own mental health" loading="lazy" />
               <p class="teen-blog-card-title">How to manage your own mental health</p>
