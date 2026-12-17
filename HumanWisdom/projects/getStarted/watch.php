@@ -244,7 +244,7 @@ if ($mode === 'video' && $video) {
                   View <?= htmlspecialchars($video['sourceLabel'], ENT_QUOTES, 'UTF-8'); ?>
                 </a>
               <?php endif; ?>
-              <a class="watch-secondary-link"
+              <a class="watch-secondary-link" aria-label="Browse all videos"
                 href="<?= htmlspecialchars(hw_watch_url('', $basePath, $usePrettyUrls), ENT_QUOTES, 'UTF-8'); ?>">
                 Browse all videos
               </a>
@@ -327,7 +327,7 @@ if ($mode === 'video' && $video) {
           <h1 class="watch-title">Video not found</h1>
           <p class="watch-description" style="margin: 0 auto 24px;">We could not find a video at that path. Explore our
             full collection of HappierMe videos below.</p>
-          <a class="watch-cta-btn"
+          <a class="watch-cta-btn" aria-label="Browse all videos"
             href="<?= htmlspecialchars(hw_watch_url('', $basePath, $usePrettyUrls), ENT_QUOTES, 'UTF-8'); ?>">
             Browse all videos
           </a>
