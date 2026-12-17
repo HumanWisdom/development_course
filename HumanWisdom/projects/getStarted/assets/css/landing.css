@@ -324,7 +324,7 @@ h3 {
     display: flex;
     flex-direction: column;
     width: 100%;
-    max-width: 800px;
+    max-width: 940px;
     color: var(--bs-modal-color);
     pointer-events: auto;
     background: linear-gradient(180deg, #FFF9EE 0%, #FFF4E1 100%);
@@ -342,7 +342,7 @@ h3 {
 }
 
 .exampleModal .modal-dialog {
-    max-width: 800px;
+    max-width: 940px;
     width: 100%;
 }
 
@@ -356,9 +356,9 @@ h3 {
 }
 
 
-@media (min-width: 576px) {
+@media (min-width: 768px) {
     .modal-dialog:has(.modal-content1) {
-        max-width: 800px;
-        width: min(800px, calc(100% - 32px));
+        max-width: 940px;
+        width: min(940px, calc(100% - 40px));
     }
 }
