@@ -653,7 +653,8 @@
        
 
           <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0" data-aos="fade-up" data-aos-delay="200">
-          <a class="BlogCard" href="10-ways-understanding-your-mind-could-transform-your-life.php">
+          <a class="BlogCard" href="10-ways-understanding-your-mind-could-transform-your-life.php" aria-label="                    10 ways understanding your mind could transform your life
+">
               <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                   <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/58.webp" class="img-responsive img_blogs"
@@ -1793,7 +1794,7 @@
 
                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="human-skills-ai-world.php">
+            <a class="BlogCard" href="human-skills-ai-world.php" aria-label="human skills">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/79.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -1823,7 +1824,7 @@ Work</button>
   <div class="clearfix"></div>
            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="preventing-suicide.php">
+            <a class="BlogCard" href="preventing-suicide.php" aria-label="preventing suicide">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/82.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -1851,7 +1852,7 @@ Work</button>
 
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="live-with-less-stress.php">
+            <a class="BlogCard" href="live-with-less-stress.php" aria-label="live with stress">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/84.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -1860,6 +1861,7 @@ Work</button>
 
                 <div class="row mt20px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
+
                     <button class="mtb0px fs_12px fw_400 lh_150p fc_834b66 btn_blogp">Mental Health</button>
 
 
@@ -1880,7 +1882,7 @@ Work</button>
 
                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="3-in-4-employees-say-interpersonal-conflict-impacts-performance.php">
+            <a class="BlogCard" href="3-in-4-employees-say-interpersonal-conflict-impacts-performance.php" aria-label="3 in 4 employees say interpersonal conflict impacts performance">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/85.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -1914,7 +1916,7 @@ Work</button>
 
                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="worker-says.php">
+            <a class="BlogCard" href="worker-says.php" aria-label="66% of workers say their kids’ mental health impacts work performance">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/86.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -1946,7 +1948,7 @@ Work</button>
 
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="healthy-relationship.php">
+            <a class="BlogCard" href="healthy-relationship.php" aria-label="10 proven tips for a healthy relationship ">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/87.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -1977,7 +1979,7 @@ Work</button>
 
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="highly-effective.php">
+            <a class="BlogCard" href="highly-effective.php" aria-label="7 Highly effective habits">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/88.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2010,7 +2012,7 @@ Work</button>
 
               <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="community-and-mentalhealth.php">
+            <a class="BlogCard" href="community-and-mentalhealth.php" aria-label="Community and mental health: Building resilience and emotional intelligence">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/89.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2042,7 +2044,7 @@ Work</button>
             
                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="unlock-your-potential.php">
+              <a class="BlogCard" href="unlock-your-potential.php" aria-label="Unlock Your Potential This New Year: A Journey of Reflection, Resilience, and Emotional Intelligence">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/90.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2075,7 +2077,7 @@ Work</button>
 
                 <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="depression-post-vacation.php">
+              <a class="BlogCard" href="depression-post-vacation.php" aria-label="Why Does Depression Post Vacation Happen and How to Overcome It?">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/83.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2113,7 +2115,7 @@ Work</button>
 
               <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="5-tips-happier.php">
+            <a class="BlogCard" href="5-tips-happier.php" aria-label="5 Tips to Be Happier ">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/91.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2145,7 +2147,7 @@ Work</button>
 
                 <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="better-doctor.php">
+            <a class="BlogCard" href="better-doctor.php" aria-label="Self-knowledge can make you a better doctor">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/92.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2180,7 +2182,7 @@ Work</button>
 
  <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="power-emotional-intelligence.php">
+            <a class="BlogCard" href="power-emotional-intelligence.php" aria-label="The power of emotional intelligence">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/93.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2214,7 +2216,7 @@ Work</button>
 
 <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="corporate-employees.php">
+            <a class="BlogCard" href="corporate-employees.php" aria-label="Mental health struggles among corporate employees">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/94.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2248,7 +2250,7 @@ Work</button>
             </div>
             <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="supporting-educators.php">
+            <a class="BlogCard" href="supporting-educators.php" aria-label="Supporting educators: Addressing the mental health crisis in education">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/95.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2287,7 +2289,7 @@ Work</button>
 
               <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="legal-minds.php">
+            <a class="BlogCard" href="legal-minds.php" aria-label="Legal minds under pressure: The mental health crisis among lawyers">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/96.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2324,7 +2326,7 @@ Work</button>
 
               <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="along-side-ai-are-we-investing-enough-in-human-intelligence">
+            <a class="BlogCard" href="along-side-ai-are-we-investing-enough-in-human-intelligence" aria-label="Alongside AI, are we investing enough in HI (Human Intelligence)?">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/97.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2363,7 +2365,7 @@ Work</button>
 
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="healing-the-healers.php">
+            <a class="BlogCard" href="healing-the-healers.php" aria-label="Healing the healers: Addressing the mental health crisis in healthcare">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/98.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2402,7 +2404,7 @@ Work</button>
 
               <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="mental-health-challenges-in-aviation.php">
+            <a class="BlogCard" href="mental-health-challenges-in-aviation.php" aria-label="Mental health challenges in the aviation industry">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/100.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2443,7 +2445,7 @@ Work</button>
             
               <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="students-flourish.php">
+            <a class="BlogCard" href="students-flourish.php" aria-label="15 ways to help students flourish">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/102.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2487,7 +2489,7 @@ Work</button>
 
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="empowering-students.php">
+            <a class="BlogCard" href="empowering-students.php" aria-label="Empowering students to manage their own mental health">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/101.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2531,7 +2533,7 @@ Work</button>
 
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="stress-impacts-performance-at-work.php">
+            <a class="BlogCard" href="stress-impacts-performance-at-work.php" aria-label="77% say stress impacts performance at work — new survey.">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/103.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2574,7 +2576,7 @@ Work</button>
 
                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="the-hidden-link-between-social-media-and-mental-health.php">
+            <a class="BlogCard" href="the-hidden-link-between-social-media-and-mental-health.php" aria-label="The hidden link between social media and mental health">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/67.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2609,7 +2611,7 @@ Work</button>
             </div>
                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="mental-health-struggles-among-single-parents.php">
+            <a class="BlogCard" href="mental-health-struggles-among-single-parents.php" aria-label="The overlooked crisis: mental health struggles among single parents">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/99.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2642,7 +2644,7 @@ Work</button>
 
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="mental-health-crisis-hospitality-industry.php">
+            <a class="BlogCard" href="mental-health-crisis-hospitality-industry.php" aria-label="The mental health crisis in the hospitality industry: Addressing an overlooked issue">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/104.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2675,7 +2677,7 @@ Work</button>
 
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="how-does-mood-tracking-improve-mental-health.php">
+            <a class="BlogCard" href="how-does-mood-tracking-improve-mental-health.php" aria-label="How does mood tracking improve mental health?">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/66.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2708,7 +2710,7 @@ Work</button>
             </div>
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="rethinking-obesity-addressing-the-root-cause.php">
+            <a class="BlogCard" href="rethinking-obesity-addressing-the-root-cause.php" aria-label="Rethinking obesity: addressing the root cause">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/105.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2741,7 +2743,7 @@ Work</button>
             </div>
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="understand-our-hidden-prejudices.php">
+            <a class="BlogCard" href="understand-our-hidden-prejudices.php" aria-label="To be more inclusive, we need to understand our hidden prejudices">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/106.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2774,7 +2776,7 @@ Work</button>
             </div>
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="5-ways-to-renew-your-spirit.php">
+            <a class="BlogCard" href="5-ways-to-renew-your-spirit.php" aria-label="5 ways to renew your spirit ">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/107.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2809,7 +2811,7 @@ Work</button>
 
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-            <a class="BlogCard" href="healing-a-strained-relationship.php">
+            <a class="BlogCard" href="healing-a-strained-relationship.php" aria-label="Healing a strained relationship">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/108.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2845,7 +2847,7 @@ Work</button>
             
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="to-regulate-ai-we-need-to-improve-human-intelligence.php">
+              <a class="BlogCard" href="to-regulate-ai-we-need-to-improve-human-intelligence.php" aria-label="To manage AI, we need to improve human intelligence">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/109.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2880,7 +2882,7 @@ Work</button>
 
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="vital-life-skills-we-need-to-teach-children.php">
+              <a class="BlogCard" href="vital-life-skills-we-need-to-teach-children.php" aria-label="Vital life skills we need to teach children">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/110.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2915,7 +2917,7 @@ Work</button>
             </div>   
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="5-ways-to-stay-happy-motivated-at-work.php">
+              <a class="BlogCard" href="5-ways-to-stay-happy-motivated-at-work.php" aria-label="5 Ways to Stay Happy & Motivated at Work">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/28.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2950,7 +2952,7 @@ Work</button>
             </div>   
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="how-can-organizations-reduce-workplace-conflict-and-boost-collaboration.php">
+              <a class="BlogCard" href="how-can-organizations-reduce-workplace-conflict-and-boost-collaboration.php" aria-label="How can organizations reduce conflict and boost collaboration?">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/112.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -2988,7 +2990,7 @@ Work</button>
             </div>   
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="what-is-quiet-quitting-how-can-wisdom-help-retain-employees.php">
+              <a class="BlogCard" href="what-is-quiet-quitting-how-can-wisdom-help-retain-employees.php" aria-label="What is Quiet Quitting & How Can Wisdom Help Retain Employees?">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/113.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -3024,7 +3026,7 @@ Work</button>
             </div>   
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="wisdom-comes-from-understanding-yourself-not-from-experience.php">
+              <a class="BlogCard" href="wisdom-comes-from-understanding-yourself-not-from-experience.php" aria-label="Wisdom comes from Understanding Yourself, not from Experience">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/25.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -3060,7 +3062,7 @@ Work</button>
             </div>   
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="wisdom-provides-a-path-to-peace-in-ourselves.php">
+              <a class="BlogCard" href="wisdom-provides-a-path-to-peace-in-ourselves.php" aria-label="Self-awareness provides a path to peace — in ourselves, in our relationships, and in the world.">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/29.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -3096,7 +3098,7 @@ Work</button>
             </div>   
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="15-ways-self-awareness-can-help-students.php">
+              <a class="BlogCard" href="15-ways-self-awareness-can-help-students.php" aria-label="15 ways self-awareness can help students">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/19.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -3134,7 +3136,7 @@ Work</button>
             </div>    
               <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="being-happy-at-work.php">
+              <a class="BlogCard" href="being-happy-at-work.php" aria-label="7 ways to be happier at work">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/116.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -3171,7 +3173,7 @@ Work</button>
             </div>    
               <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="we-all-feel-hurt-why.php">
+              <a class="BlogCard" href="we-all-feel-hurt-why.php" aria-label="We all feel hurt — Why?">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/117.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -3208,7 +3210,7 @@ Work</button>
             </div>    
               <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="to-be-mentally-healthy-we-need-self-awareness.php">
+              <a class="BlogCard" href="to-be-mentally-healthy-we-need-self-awareness.php" aria-label="To be mentally healthy, we need self-awareness">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/23.webp" class="img-responsive img_blogs" alt="Blog_img">
@@ -3246,7 +3248,8 @@ Work</button>
 
              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 col-12 rp0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="1100">
 
-              <a class="BlogCard" href="self-awareness-can-help-prevent-addiction.php">
+              <a class="BlogCard" href="self-awareness-can-help-prevent-addiction.php" aria-label="Self-Awareness can help prevent addiction
+">
                 <div class="row">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/blogs/30.webp" class="img-responsive img_blogs" alt="Blog_img">

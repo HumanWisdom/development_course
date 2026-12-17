@@ -698,11 +698,11 @@
             </div>
             <p class="after-your-free">
               <span class="text-wrapper-35" id="totalAnnualPricingModelHeading">After your free trial, the yearly subscription is INR 1,020/yr and automatically renews each year until cancelled.</span>
-              <br>Cancel anytime. &nbsp;<a class="text-wrapper-36" href="../pages/terms-conditions.php">Terms &amp; Conditions</a>
+              <br>Cancel anytime. &nbsp;<a class="text-wrapper-36" href="../pages/terms-conditions.php" aria-label="terms & condition">Terms &amp; Conditions</a>
             </p>
             <div id="AnnualTypebtn">
               <div id="teenagers-AnnualType">
-                <a id="teenagersPricing" href="javascript:void(0)">
+                <a id="teenagersPricing" href="javascript:void(0)" aria-label="subscribe now">
                   <div class="div-wrapper-4"><div class="text-wrapper-5">Subscribe now</div></div>
                 </a>
               </div>
@@ -716,7 +716,7 @@
     <!-- 10. Standalone Bottom CTA -->
     <section class="teen-section teen-bottom-cta-section">
       <div class="teen-container-980 teen-bottom-cta-inner">
-        <a id="teenagerBottomCta" class="teen-bottom-cta-btn" href="/organisation-choose.php/happierme">Try HappierMe free for 10 days</a>
+        <a id="teenagerBottomCta" class="teen-bottom-cta-btn" href="/organisation-choose.php/happierme" aria-label="Try">Try HappierMe free for 10 days</a>
         <p class="teen-bottom-cta-note">No credit card required</p>
       </div>
     </section>
