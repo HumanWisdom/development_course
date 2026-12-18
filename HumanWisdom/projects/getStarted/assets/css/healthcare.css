@@ -9,6 +9,13 @@ body.page-healthcare section.hpt120px {
   padding-top: 170px;
 }
 
+/* ≤1024px: cream subnav hidden with hamburger — header is 120px only */
+@media (max-width: 1024px) {
+  body.page-healthcare section.hpt120px {
+    padding-top: 120px;
+  }
+}
+
 body.page-healthcare .healthcare-hero-shell .mt3rem {
   margin-top: 0 !important;
 }
@@ -1038,13 +1045,14 @@ body.page-healthcare .hc-blog-footer .hc-blog-nav .coach-arrow:disabled {
   cursor: default;
 }
 
-/* Desktop native scroll — same behaviour as index #blog-scroll */
+/* Desktop native scroll — same behaviour as index #blog-scroll (full L→R) */
 @media (min-width: 768px) {
   body.page-healthcare .owl_blog > .owl-carousel.hc-blog-native,
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
     align-items: stretch !important;
     gap: 40px !important;
     width: 100vw !important;
@@ -1074,8 +1082,9 @@ body.page-healthcare .hc-blog-footer .hc-blog-nav .coach-arrow:disabled {
     transform: none !important;
   }
 
+  /* Match index #blog-scroll first-card inset */
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native > .item:first-child {
-    margin-left: max(50px, calc((100vw - 980px) / 2)) !important;
+    margin-left: max(20px, calc((100vw - 980px) / 2)) !important;
   }
 
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native > .item,
@@ -1088,9 +1097,11 @@ body.page-healthcare .hc-blog-footer .hc-blog-nav .coach-arrow:disabled {
     float: none !important;
   }
 
+  /* No trailing spacer — last tile can scroll fully to the right edge (index behaviour) */
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native::after {
-    content: "";
-    flex: 0 0 max(50px, calc((100vw - 980px) / 2));
+    content: none !important;
+    display: none !important;
+    flex: 0 0 0 !important;
   }
 
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .div_blog {
@@ -1215,7 +1226,8 @@ body.page-healthcare .hc-measure-media img {
   object-fit: contain;
   object-position: center center;
   transform: rotate(-3.88deg);
-  box-shadow: 4px 4px 4px 0 #00000040;
+  /* Match work/education — box-shadow on the rotated rect draws a slanted white edge */
+  box-shadow: none;
 }
 
 body.page-healthcare .hc-measure-copy {
@@ -1899,6 +1911,13 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     justify-content: flex-start !important;
     -webkit-overflow-scrolling: touch;
     box-sizing: border-box !important;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+
+  body.page-healthcare .hc-challenge-cards::-webkit-scrollbar {
+    display: none !important;
+    height: 0 !important;
   }
 
   body.page-healthcare .hc-challenge-card {
@@ -2152,6 +2171,13 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     gap: 20px !important;
     padding: 0 20px !important;
     -webkit-overflow-scrolling: touch;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+
+  body.page-healthcare .owl_testimonials .owl-carousel.hc-testimonials-native::-webkit-scrollbar {
+    display: none !important;
+    height: 0 !important;
   }
 
   body.page-healthcare .owl_testimonials .owl-carousel.hc-testimonials-native > .item,
@@ -2627,10 +2653,14 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     text-decoration: underline !important;
   }
 
+  /* Beat desktop .coaches-nav-btns { display:flex !important } specificity */
   body.page-healthcare .hc-blog-nav,
-  body.page-healthcare .hc-blog-footer .hc-blog-nav {
+  body.page-healthcare .hc-blog-footer .hc-blog-nav,
+  body.page-healthcare .hc-blog-footer .hc-blog-nav.coaches-nav-btns {
     display: none !important;
     margin: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
   }
 
   body.page-healthcare .hc-blog-footer .hc-blog-more h4 {
