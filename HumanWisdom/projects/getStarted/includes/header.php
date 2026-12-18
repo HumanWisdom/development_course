@@ -118,9 +118,17 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
   .header_subnav_inner a.active_nav:focus {
     color: #803358 !important;
   }
-  /* Desktop/tablet: cream subnav only. Mobile: hidden — links live in hamburger menu */
+  /* Desktop (≥1025px): cream subnav. ≤1024px: hamburger visible — hide subnav; links live in drawer */
   .header_nav_mobile_only {
     display: none !important;
+  }
+  @media (max-width: 1024px) {
+    .header_subnav {
+      display: none !important;
+    }
+    .header_nav_mobile_only {
+      display: list-item !important;
+    }
   }
   @media (max-width: 767px) {
     .header_fixed.header_site_stack {
@@ -136,12 +144,6 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
       padding: 12px 0;
       height: auto !important;
       min-height: 0;
-    }
-    .header_subnav {
-      display: none !important;
-    }
-    .header_nav_mobile_only {
-      display: list-item !important;
     }
     /* Top row: logo | compact CTA + menu — avoid oversized button crowding the bar */
     .header_main_inner > .dflex_end {

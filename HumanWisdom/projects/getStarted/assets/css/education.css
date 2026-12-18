@@ -9,6 +9,13 @@ body.page-education section.hpt120px {
   padding-top: 170px;
 }
 
+/* ≤1024px: cream subnav hidden with hamburger — header is 120px only */
+@media (max-width: 1024px) {
+  body.page-education section.hpt120px {
+    padding-top: 120px;
+  }
+}
+
 body.page-education .healthcare-hero-shell .mt3rem {
   margin-top: 0 !important;
 }
@@ -1731,6 +1738,13 @@ body.page-education .edu-copy-mobile:not(.display_d_none) {
     justify-content: flex-start !important;
     -webkit-overflow-scrolling: touch;
     box-sizing: border-box !important;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+
+  body.page-education .edu-challenge-cards::-webkit-scrollbar {
+    display: none !important;
+    height: 0 !important;
   }
 
   body.page-education .edu-challenge-card {
@@ -2036,7 +2050,7 @@ body.page-education .edu-copy-mobile:not(.display_d_none) {
     display: none !important;
   }
 
-  /* ----- 8. Human skills — flat list ----- */
+  /* ----- 8. Human skills — cream cards (20px radius, match Figma / healthcare) ----- */
   body.page-education .edu-skills-section .edu-section-inner {
     gap: 24px !important;
   }
@@ -2053,8 +2067,8 @@ body.page-education .edu-copy-mobile:not(.display_d_none) {
   body.page-education .edu-skill-card,
   body.page-education .edu-skills-grid > .edu-skill-card:nth-child(-n+3) {
     background: #fff7e6 !important;
-    border-radius: 0 !important;
-    padding: 36px !important;
+    border-radius: 20px !important;
+    padding: 24px !important;
     min-height: 0 !important;
     height: auto !important;
     max-width: none !important;
@@ -2440,9 +2454,13 @@ body.page-education .edu-copy-mobile:not(.display_d_none) {
     text-decoration: underline !important;
   }
 
+  /* Beat desktop .coaches-nav-btns { display:flex !important } specificity */
   body.page-education .edu-blog-nav,
-  body.page-education .edu-blog-footer .edu-blog-nav {
+  body.page-education .edu-blog-footer .edu-blog-nav,
+  body.page-education .edu-blog-footer .edu-blog-nav.coaches-nav-btns {
     display: none !important;
     margin: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
   }
 }

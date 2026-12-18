@@ -675,7 +675,7 @@
 
               <div class="hc-blog-footer">
                 <a class="sap hc-blog-more" href="https://happierme.app/adults/blogs">
-                  <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">See all posts</h4>
+                  <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">View all blogs</h4>
                 </a>
                 <div class="hc-blog-nav coaches-nav-btns" aria-label="Blog carousel controls">
                   <button type="button" class="coach-arrow coach-arrow-left" id="hc-blog-prev" aria-label="Previous">

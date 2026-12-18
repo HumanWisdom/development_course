@@ -25,6 +25,13 @@ body.page-teenagers .teen-hero {
   padding: 170px 0 0 !important;
 }
 
+/* ≤1024px: cream subnav hidden with hamburger — header is 120px only */
+@media (max-width: 1024px) {
+  body.page-teenagers .teen-hero {
+    padding: 120px 0 0 !important;
+  }
+}
+
 body.page-teenagers .teen-hero-band {
   width: 100%;
   background: linear-gradient(180deg, #4267a5 0%, #183c79 100%);
@@ -829,9 +836,23 @@ body.page-teenagers #teenagersPricing {
   text-decoration: none !important;
 }
 
+/* Match index .div-wrapper-4 / .text-wrapper-5 Subscribe now sizing */
+body.page-teenagers #teenagersPricing .div-wrapper-4 {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 18px 54px !important;
+  border-radius: 36px !important;
+  box-sizing: border-box !important;
+}
+
 body.page-teenagers #teenagersPricing .text-wrapper-5 {
   color: #ffffff !important;
   -webkit-text-fill-color: #ffffff;
+  font-size: 21px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important; /* match index Subscribe now (~61px tall) */
+  white-space: nowrap !important;
 }
 
 body.page-teenagers #div_subscription .after-your-free a,
@@ -886,12 +907,13 @@ body.page-teenagers .teen-bottom-cta-note {
 }
 
 /* ---------- 11. Explore our blog — Figma 13522:13396 (470px tiles, 40px gap, 2 visible + peek) ---------- */
+/* Page frame 13522:13089 uses gap-[100px] after blog → site footer; no extra section pad */
 body.page-teenagers main#main .teen-blog-section {
   margin-top: 100px !important;
-  margin-bottom: 40px !important;
+  margin-bottom: 100px !important;
   padding-left: 0 !important;
   padding-right: 0 !important;
-  padding-bottom: 96px !important;
+  padding-bottom: 0 !important;
   overflow-x: hidden;
   overflow-y: visible;
 }
@@ -1534,7 +1556,7 @@ body.page-teenagers .dfooter {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
-    gap: 14px !important;
+    gap: 20px !important;
     width: 100% !important;
     margin: 0 !important;
     padding: 0 0 0 20px !important;
@@ -1555,23 +1577,27 @@ body.page-teenagers .dfooter {
   body.page-teenagers .teen-blog-section .owl_blog .owl-item,
   body.page-teenagers .teen-blog-section .owl_blog .owl-item > .item,
   body.page-teenagers .teen-blog-section .owl_blog > .owl-carousel:not(.owl-loaded) > .item,
+  body.page-teenagers .teen-blog-section a.item,
   body.page-teenagers .teen-blog-section .div_blog {
-    flex: 0 0 290px !important;
-    width: 290px !important;
-    max-width: 290px !important;
+    flex: 0 0 306px !important;
+    width: 306px !important;
+    max-width: 306px !important;
     height: auto !important;
   }
 
   body.page-teenagers .teen-blog-section .div_blog img {
-    height: 170px !important;
-    max-height: 170px !important;
+    height: 156px !important;
+    min-height: 156px !important;
+    max-height: 156px !important;
   }
 
   body.page-teenagers .teen-blog-card-title {
-    height: auto;
-    min-height: 96px;
-    padding: 16px 20px;
+    height: 86px;
+    min-height: 0;
+    padding: 12px 20px;
+    align-items: flex-start;
     font-size: 15px !important;
+    line-height: 1.4 !important;
   }
 
   body.page-teenagers .teen-blog-footer {
@@ -1579,9 +1605,10 @@ body.page-teenagers .dfooter {
     max-width: none;
     margin-top: 24px;
     padding: 0 20px;
+    box-sizing: border-box;
   }
 
-  body.page-teenagers .teen-blog-nav {
+  body.page-teenagers .teen-blog-footer .teen-blog-nav.coaches-nav-btns {
     display: none !important;
   }
 
