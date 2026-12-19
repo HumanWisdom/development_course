@@ -11,15 +11,15 @@
     <meta property="og:title" id="tag1" content="Student Wellbeing and Life Skills | HappierMe">
     <meta property="og:description" content="Improve student wellbeing and build life skills with HappierMe. Develop emotional intelligence, confidence and stronger relationships.">
    
-    <meta property="og:image" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
-    <meta property="og:image:alt" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
+    <meta property="og:image" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
+    <meta property="og:image:alt" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
     <meta property="og:image:width" content="414" />   
     <meta property="og:image:height" content="232" />
   
     <meta property="og:site_name" content=HappierMe>
     <meta property="og:url" content=https://happierme.app/>
     <meta property="og:type" content="Website">
-    <!-- <meta property="og:image" content=https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_app.webp> -->
+    <!-- <meta property="og:image" content=https://d1tenzemoxuh75.cloudfront.net/website/webp/education_app.webp> -->
     <!--Schema tag for Organization :-->
     <script type="application/ld+json">
   [
@@ -130,11 +130,11 @@
 
           <div class="row prelative" data-aos="fade-up" data-aos-delay="100">
             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 mt3rem">
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_landing.webp" class="img-responsive w100p display_m_none h-800" alt="Build life skills for wellbeing, relationships and work">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/education_landing.webp" class="img-responsive w100p display_m_none h-800" alt="Build life skills for wellbeing, relationships and work">
 
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_mobile.webp" class="img-responsive w100p display_d_none" alt="Build life skills for wellbeing, relationships and work">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/education_mobile.webp" class="img-responsive w100p display_d_none" alt="Build life skills for wellbeing, relationships and work">
 
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/education_widescreen.webp" class="img-responsive w100p display_m_none wide-screen-only" loading="lazy" alt="Build life skills for wellbeing, relationships and work">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/education_widescreen.webp" class="img-responsive w100p display_m_none wide-screen-only" loading="lazy" alt="Build life skills for wellbeing, relationships and work">
             </div>
           </div>
 
@@ -150,12 +150,13 @@
 
               <div class="edu-hero-ctas">
                 <div class="edu-hero-try">
-                  <a href="../organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff edu-hero-btn">
+                  <a href="../organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff edu-hero-btn" aria-label="Try free for 10 days
+">
                     Try free for 10 days
                   </a>
                   <p class="edu-hero-note">No credit card required</p>
                 </div>
-                <a href="#bring_happierme" class="fs_18px fw_600 lh_140p btn_tff req_button edu-hero-btn edu-hero-btn--outline" id="requestDemoForEducation">
+                <a href="/education/demo" class="fs_18px fw_600 lh_140p btn_tff req_button edu-hero-btn edu-hero-btn--outline" id="requestDemoForEducation" aria-label="Request a demo">
                   <span class="edu-hero-link-label">Request a demo</span>
                   <svg class="edu-hero-link-chevron" viewBox="0 0 9 14.73" width="8" height="13" aria-hidden="true" focusable="false">
                     <path d="M1.15 1.2L7.6 7.365L1.15 13.53" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -246,7 +247,7 @@
                 type="button"
                 aria-label="Play HappierMe for Education video">
                 <img
-                  src="https://d1tenzemoxuh75.cloudfront.net/website/webp/Youtube+player.webp"
+                  src="https://d1tenzemoxuh75.cloudfront.net/website/webp/youtube_edu.webp"
                   alt="Supporting students to thrive with HappierMe" />
                 <span
                   aria-hidden="true"
@@ -383,7 +384,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_adam_beagley.webp" class="edu-testimonial-avatar" alt="Adam Beagley" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_adam_beagley.webp" class="edu-testimonial-avatar" alt="Adam Beagley" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Adam Beagley</p>
                         <p class="edu-testimonial-role">Student, UK</p>
@@ -396,7 +397,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_samaira_giri.webp" class="edu-testimonial-avatar" alt="Samaira" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_samaira_giri.webp" class="edu-testimonial-avatar" alt="Samaira" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Samaira</p>
                         <p class="edu-testimonial-role">Student, India</p>
@@ -409,7 +410,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_rahul_bagale.webp" class="edu-testimonial-avatar" alt="Dr Rahul Bagale" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_rahul_bagale.webp" class="edu-testimonial-avatar" alt="Dr Rahul Bagale" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Dr Rahul Bagale</p>
                         <p class="edu-testimonial-role">Psychiatrist, Symbiosis University, India</p>
@@ -422,7 +423,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_anthony_seldon.webp" class="edu-testimonial-avatar" alt="Sir Anthony Seldon" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_anthony_seldon.webp" class="edu-testimonial-avatar" alt="Sir Anthony Seldon" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Sir Anthony Seldon</p>
                         <p class="edu-testimonial-role">Vice Chancellor, UK</p>
@@ -435,7 +436,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_roshal_sebastian.webp" class="edu-testimonial-avatar" alt="Roshal Sebastian" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_roshal_sebastian.webp" class="edu-testimonial-avatar" alt="Roshal Sebastian" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Roshal Sebastian</p>
                         <p class="edu-testimonial-role">Texas, USA</p>
@@ -448,7 +449,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_dominic_curran.webp" class="edu-testimonial-avatar" alt="Dominic Curran" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_dominic_curran.webp" class="edu-testimonial-avatar" alt="Dominic Curran" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Dominic Curran</p>
                         <p class="edu-testimonial-role">England</p>
@@ -461,7 +462,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_swati_nair.webp" class="edu-testimonial-avatar" alt="Swati" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_swati_nair.webp" class="edu-testimonial-avatar" alt="Swati" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Swati</p>
                         <p class="edu-testimonial-role">Student, UAE</p>
@@ -474,7 +475,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_camille_hoffheinz.webp" class="edu-testimonial-avatar" alt="Camille" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_camille_hoffheinz.webp" class="edu-testimonial-avatar" alt="Camille" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Camille</p>
                         <p class="edu-testimonial-role">USA</p>
@@ -487,7 +488,7 @@
                 <div class="item">
                   <div class="div_testimonials edu-testimonial-card">
                     <div class="edu-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_leah_christensen.webp" class="edu-testimonial-avatar" alt="Leah Christensen" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_leah_christensen.webp" class="edu-testimonial-avatar" alt="Leah Christensen" loading="lazy">
                       <div class="edu-testimonial-meta">
                         <p class="edu-testimonial-name">Leah Christensen</p>
                         <p class="edu-testimonial-role">Student, USA</p>
@@ -500,7 +501,7 @@
               </div>
 
               <div class="edu-testimonials-footer">
-                <a class="sap edu-testimonials-more" href="https://happierme.app/adults/testimonials">
+                <a class="sap edu-testimonials-more" href="https://happierme.app/adults/testimonials" aria-label="View all success stories">
                   <h4 class="mtb0px fs_18px fw_500 lh_150p fc_cb6171 td_underline">
                     View all success stories
                   </h4>
@@ -615,7 +616,7 @@
 
             <div class="owl_blog">
               <div class="owl-carousel owl-theme">
-                <a class="item" data-aos="fade-up" data-aos-delay="200" href="../blogs/15-ways-self-awareness-can-help-students.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="200" href="../blogs/15-ways-self-awareness-can-help-students.php" aria-label="15 ways self-awareness can help students">
                   <div class="div_blog">
                     <div class="row">
                       <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
@@ -633,7 +634,7 @@
                   </div>
                 </a>
 
-                <a class="item" data-aos="fade-up" data-aos-delay="300" href="../blogs/the-purpose-of-education.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="300" href="../blogs/the-purpose-of-education.php" aria-lael=" The purpose of education">
                   <div class="div_blog">
                     <div class="row">
                       <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
@@ -651,7 +652,7 @@
                   </div>
                 </a>
 
-                <a class="item" data-aos="fade-up" data-aos-delay="400" href="../blogs/responding-to-criticism.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="400" href="../blogs/responding-to-criticism.php" aria-label="Responding to criticism">
                   <div class="div_blog">
                     <div class="row">
                       <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
@@ -671,17 +672,20 @@
               </div>
 
               <div class="edu-blog-footer">
-                <a class="sap edu-blog-more" href="https://happierme.app/adults/blogs">
+                <a class="sap edu-blog-more" href="https://happierme.app/adults/blogs" aria-label="View all blogs">
                   <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">
                     <span class="edu-copy-desktop display_m_none">View all blogs</span>
-                    <span class="edu-copy-mobile display_d_none">Find out more</span>
+                    <span class="edu-copy-mobile display_d_none">View all blogs</span>
                   </h4>
                   <span class="chevron-pink edu-copy-desktop display_m_none"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
                 </a>
-                <div class="owl-theme mt10px edu-blog-nav">
-                  <div class="owl-controls">
-                    <div class="owl-nav owl-nav-w"></div>
-                  </div>
+                <div class="edu-blog-nav coaches-nav-btns" aria-label="Blog carousel controls">
+                  <button type="button" class="coach-arrow coach-arrow-left" id="edu-blog-prev" aria-label="Previous">
+                    <i class="bi bi-chevron-left"></i>
+                  </button>
+                  <button type="button" class="coach-arrow coach-arrow-right" id="edu-blog-next" aria-label="Next">
+                    <i class="bi bi-chevron-right"></i>
+                  </button>
                 </div>
               </div>
             </div>
@@ -887,69 +891,76 @@
           return true;
         }
 
+        /* Native horizontal scroll — match index Explore our blog */
+        function eduBlogStep(el) {
+          var card = el.querySelector('a.item, .item');
+          if (!card) return 510;
+          var width = card.getBoundingClientRect().width;
+          var styles = window.getComputedStyle(el);
+          var gap = parseFloat(styles.columnGap || styles.gap) || 40;
+          return Math.round((width || 470) + gap);
+        }
+
+        function syncEduBlogArrows(el) {
+          var prev = document.getElementById('edu-blog-prev');
+          var next = document.getElementById('edu-blog-next');
+          if (!el || !prev || !next) return;
+          var max = el.scrollWidth - el.clientWidth;
+          prev.disabled = el.scrollLeft <= 1;
+          next.disabled = max > 1 && el.scrollLeft >= max - 1;
+        }
+
+        function eduBlogWheelPassthrough(el) {
+          if (!el || el.getAttribute('data-wheel-passthrough') === '1') return;
+          el.setAttribute('data-wheel-passthrough', '1');
+          el.addEventListener('wheel', function (e) {
+            if (e.shiftKey || Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+            if (!e.deltaY) return;
+            e.preventDefault();
+            var dy = e.deltaY;
+            if (e.deltaMode === 1) dy *= 16;
+            else if (e.deltaMode === 2) dy *= window.innerHeight || 800;
+            var root = document.scrollingElement || document.documentElement;
+            var html = document.documentElement;
+            html.style.scrollBehavior = 'auto';
+            root.scrollTop += dy;
+            requestAnimationFrame(function () { html.style.scrollBehavior = ''; });
+          }, { passive: false, capture: true });
+        }
+
         function initEducationBlogCarousel() {
           var $ = $jq();
           if (!$) return false;
           var $blog = $('body.page-education .owl_blog .owl-carousel');
-          var $nav = $('body.page-education .edu-blog-nav .owl-nav, body.page-education .owl_blog .owl-nav');
           if (!$blog.length) return true;
-
-          var isMobile = window.matchMedia('(max-width: 767px)').matches;
-          var nextMode = isMobile ? 'mobile' : 'desktop';
-
-          if (eduBlogMode === nextMode) {
-            if (nextMode === 'desktop' && !$blog.hasClass('owl-loaded') && hasOwl()) {
-              // fall through
-            } else if (nextMode === 'mobile' && !$blog.hasClass('edu-blog-native')) {
-              // fall through
-            } else {
-              return true;
-            }
-          }
+          var el = $blog[0];
 
           if ($blog.hasClass('owl-loaded')) {
-            try {
-              $blog.trigger('destroy.owl.carousel');
-            } catch (e) {}
+            try { $blog.trigger('destroy.owl.carousel'); } catch (e) {}
           }
 
           flattenCarouselItems($blog);
-          $blog.removeClass('edu-blog-native owl-loaded owl-drag owl-grab');
-          $blog.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '' });
+          $blog.removeClass('owl-loaded owl-drag owl-grab');
+          $blog.addClass('edu-blog-native');
+          $blog.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '', transform: '' });
 
-          if (isMobile) {
-            $blog.addClass('edu-blog-native');
-            eduBlogMode = 'mobile';
-            return true;
+          eduBlogWheelPassthrough(el);
+          syncEduBlogArrows(el);
+          if (!el.dataset.hwNavInit) {
+            el.dataset.hwNavInit = '1';
+            el.addEventListener('scroll', function () { syncEduBlogArrows(el); }, { passive: true });
+            window.addEventListener('resize', function () { syncEduBlogArrows(el); });
           }
 
-          if (!hasOwl()) {
-            eduBlogMode = null;
-            return false;
-          }
-
-          $blog.owlCarousel({
-            stagePadding: 50,
-            loop: false,
-            margin: 40,
-            nav: true,
-            autoWidth: true,
-            dots: false,
-            touchDrag: true,
-            mouseDrag: true,
-            pullDrag: true,
-            navText: [
-              '<span class="bi bi-chevron-left"></span>',
-              '<span class="bi bi-chevron-right"></span>'
-            ],
-            navContainer: $nav.length ? $nav : false,
-            responsive: {
-              0: { items: 1 },
-              600: { items: 3 },
-              1000: { items: 3 }
-            }
+          $('#edu-blog-prev').off('click.eduBlog').on('click.eduBlog', function () {
+            el.scrollBy({ left: -eduBlogStep(el), behavior: 'smooth' });
+            setTimeout(function () { syncEduBlogArrows(el); }, 120);
           });
-          eduBlogMode = 'desktop';
+          $('#edu-blog-next').off('click.eduBlog').on('click.eduBlog', function () {
+            el.scrollBy({ left: eduBlogStep(el), behavior: 'smooth' });
+            setTimeout(function () { syncEduBlogArrows(el); }, 120);
+          });
+          eduBlogMode = 'native';
           return true;
         }
 
@@ -1025,11 +1036,17 @@
             var top = demoSection.getBoundingClientRect().top + window.pageYOffset - offset;
             window.scrollTo({ top: top, behavior: 'smooth' });
             if (history.replaceState) {
-              history.replaceState(null, '', '#bring_happierme');
+              history.replaceState(null, '', '/education/demo');
             } else {
               window.location.hash = 'bring_happierme';
             }
           });
+        }
+        if (demoSection && window.location.pathname === '/education/demo') {
+          var header = document.querySelector('.header_fixed');
+          var offset = header ? header.offsetHeight + 16 : 180;
+          var top = demoSection.getBoundingClientRect().top + window.pageYOffset - offset;
+          window.scrollTo({ top: top, behavior: 'smooth' });
         }
       });
     </script>

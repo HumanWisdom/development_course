@@ -1,5 +1,6 @@
 export const environment = {
   production: true,
+  gaMeasurementId: "G-BHP8TVFETM",
   apiURL: "https://www.humanwisdom.info/api",
   clientUrl: "https://happierme.app/",
   appleSignInAPIAdults: "https://www.humanwisdom.info/api/verifyAppleToken_htmlAdults",
@@ -28,7 +29,7 @@ export const environment = {
     storageBucket: "human-wisdom-program-303708.appspot.com",
     messagingSenderId: "907009432190",
     appId: "1:907009432190:web:5855b9c076f6d0ff86d62f",
-    measurementId: "G-1WBHRGL7VH"
+    measurementId: "G-MYN4WY7MGL"
   },
   awsCognito: {
     authority: 'https://cognito-idp.eu-west-2.amazonaws.com/eu-west-2_rnYMiKepu',

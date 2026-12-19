@@ -33,8 +33,52 @@
     display: none;
 }
 
+/* Index does not load Bootstrap CSS. Without this, the fixed black
+   backdrop (z-index 1040) paints over the in-flow dialog and the popup looks black. */
 .modal.show {
-    display: block !important;
+    display: flex !important;
+    position: fixed;
+    inset: 0;
+    z-index: 1055;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    align-items: center;
+    justify-content: center;
+    outline: 0;
+}
+
+.modal-dialog {
+    position: relative;
+    z-index: 1;
+    width: auto;
+    max-width: 800px;
+    margin: 1.75rem auto;
+    pointer-events: none;
+}
+
+/* Bootstrap stretches .modal-dialog-centered to the viewport. The extra
+   area is transparent, so the black backdrop shows through as a black screen. */
+.modal-dialog-centered {
+    min-height: 0 !important;
+    height: auto !important;
+}
+
+.modal-dialog:has(.modal-content1) {
+    width: min(940px, calc(100% - 40px));
+    max-width: 940px;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 16px auto;
+}
+
+.modal-content1 {
+    width: 100%;
+    max-width: 940px;
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
+    background: linear-gradient(180deg, #FFF9EE 0%, #FFF4E1 100%);
 }
 
 .modal.fade .modal-dialog {
@@ -43,7 +87,14 @@
 }
 
 .modal.show .modal-dialog {
-    transform: translate(0, 0) !important;
+    transform: none !important;
+}
+
+.modal-content1,
+.modal-content {
+    pointer-events: auto;
+    position: relative;
+    z-index: 1;
 }
 
 .modal-backdrop {
@@ -110,7 +161,167 @@ body.modal-open {
     scrollbar-color: #ccc #f1f1f1;
 }
 
+/* Mobile topic popup — Figma 9232:1276 is 295×665 */
 @media (max-width: 767px) {
+    .modal.show {
+        align-items: flex-start;
+        padding: 16px 0 88px;
+        box-sizing: border-box;
+    }
+
+    .modal-dialog:has(.modal-content1),
+    .modal-dialog.modal-dialog-centered:has(.modal-content1) {
+        width: min(295px, calc(100% - 32px)) !important;
+        max-width: min(295px, calc(100% - 32px)) !important;
+        min-height: 0 !important;
+        height: auto !important;
+        max-height: calc(100dvh - 104px);
+        margin: 0 auto !important;
+    }
+
+    .modal-content1 {
+        width: 100% !important;
+        max-width: 100% !important;
+        max-height: calc(100dvh - 104px);
+        overflow-x: hidden;
+        overflow-y: auto;
+        padding: 12px 20px 24px !important;
+        box-sizing: border-box;
+    }
+
+    .modal-content1 .modal-header,
+    .modal-content1 .modal-body {
+        padding: 0 !important;
+    }
+
+    /* popup_w is 295px elsewhere — that overflows padded 295 modal */
+    .modal-content1 .popup_w {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-top: 8px !important;
+        margin: 0 !important;
+    }
+
+    .modal-content1 .modal-header,
+    .modal-content1 .section-header1,
+    .modal-content1 .modal-body {
+        flex-shrink: 0;
+    }
+
+    .modal-content1 .section-header1 {
+        margin-top: 0 !important;
+        margin-bottom: 20px !important;
+        padding-bottom: 0 !important;
+        width: 100% !important;
+        overflow: visible;
+        min-height: min-content;
+    }
+
+    .modal-content1 .section-header1 .row,
+    .modal-content1 .section-header1 [class*="col-"] {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .modal-content1 .popuptitle {
+        font-size: 21px !important;
+        line-height: 1.2 !important;
+        font-weight: 600 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 8px 0 0 !important;
+        padding: 0 !important;
+        box-sizing: border-box;
+    }
+
+    .modal-content1 .para {
+        font-size: 12px !important;
+        line-height: 1.5 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 6px 0 0 !important;
+        padding: 0 !important;
+        box-sizing: border-box;
+    }
+
+    .modal-content1 .modal-body h3,
+    .modal-content1 .modal-body .fs_18px {
+        font-size: 15px !important;
+        line-height: 1.3 !important;
+        margin-top: 0 !important;
+        margin-bottom: 4px !important;
+    }
+
+    .modal-content1 .review {
+        font-size: 12px !important;
+        line-height: 1.4 !important;
+        margin: 0 !important;
+        margin-top: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    /* Body width cols — avoid Bootstrap 11/12 shrink inside padded card */
+    .modal-content1 .modal-body > .row > [class*="col-lg-11"],
+    .modal-content1 .modal-body > .row > [class*="col-sm-11"] {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+    }
+
+    /* Feature tiles — Figma 9232:1276 clear vertical gaps */
+    .modal-content1 .modal-body .col-lg-4.col-md-4 {
+        margin-top: 0 !important;
+        margin-bottom: 24px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    /* Last feature in last group (before CTA) — drop trailing gap */
+    .modal-content1 .modal-body .mtb20px .col-lg-4.col-md-4:last-child {
+        margin-bottom: 0 !important;
+    }
+
+    .modal-content1 .mtb20px {
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+    }
+
+    .modal-content1 .mb-4 {
+        margin-top: 8px !important;
+        margin-bottom: 0 !important;
+    }
+
+    .modal-content1 .modal-body > .row.justify-content-center,
+    .modal-content1 .modal-body > .row.justify-content-center > [class*="col-"],
+    .modal-content1 .modal-body > .row.justify-content-center a {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .modal-content1 .btn_popup {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 55px !important;
+        border-radius: 30px !important;
+        font-size: 18px !important;
+        padding: 15px 30px !important;
+    }
+
+    .modal-content1 .cross_btn_row {
+        position: sticky;
+        top: 0;
+        bottom: auto !important;
+        left: auto !important;
+        z-index: 2;
+        background: transparent;
+    }
+
     .flex_block,
     .flex_fd_cr,
     .flex_fd_cr.flex_fd_cr,
@@ -124,5 +335,92 @@ body.modal-open {
     .flex_fd_cr > div {
         width: 100% !important;
         max-width: 100% !important;
+    }
+}
+
+/* Desktop topic popup — Figma 7839:6957 is 940 wide */
+@media (min-width: 768px) {
+    .modal-dialog:has(.modal-content1),
+    .modal-dialog.modal-dialog-centered:has(.modal-content1) {
+        width: min(940px, calc(100% - 40px)) !important;
+        max-width: 940px !important;
+    }
+
+    .modal-content1 {
+        max-width: 940px;
+        padding: 0;
+    }
+
+    .modal-content1 .modal-header {
+        padding: 0 0 12px !important;
+    }
+
+    .modal-content1 .modal-body {
+        padding: 0 40px 20px !important;
+    }
+
+    .modal-content1 .modal-header img:not(.cross_btn),
+    .modal-content1 .tcenter img {
+        width: 122px !important;
+        height: auto !important;
+        max-width: 122px !important;
+        max-height: 135px !important;
+        min-width: 0 !important;
+        min-height: 0 !important;
+    }
+
+    .modal-content1 .img_aspects,
+    .modal-content1 .modal-body .col-lg-2 img,
+    .modal-content1 .modal-body .col-md-2 img {
+        width: 32px !important;
+        height: auto !important;
+        max-width: 32px !important;
+        max-height: 32px !important;
+        min-width: 32px !important;
+    }
+
+    .modal-content1 .popuptitle {
+        font-size: 27px !important;
+        line-height: 1.2 !important;
+        font-weight: 600 !important;
+        margin: 0 !important;
+    }
+
+    .modal-content1 .para {
+        font-size: 12px !important;
+        line-height: 1.5 !important;
+        margin: 3px 0 0 !important;
+    }
+
+    .modal-content1 .modal-body h3,
+    .modal-content1 .modal-body .fs_18px {
+        font-size: 18px !important;
+        line-height: 1.3 !important;
+        margin-top: 0 !important;
+        margin-bottom: 3px !important;
+    }
+
+    .modal-content1 .review {
+        font-size: 12px !important;
+        line-height: 1.4 !important;
+        margin: 0 !important;
+    }
+
+    .modal-content1 .mtb20px {
+        margin-top: 30px !important;
+        margin-bottom: 30px !important;
+    }
+
+    .modal-content1 .mb-4 {
+        margin-bottom: 0 !important;
+    }
+
+    .modal-content1 .btn_popup {
+        width: 249px !important;
+        max-width: 249px !important;
+        height: 51px !important;
+        border-radius: 35px !important;
+        font-size: 15px !important;
+        padding: 13px 40px !important;
     }
 }

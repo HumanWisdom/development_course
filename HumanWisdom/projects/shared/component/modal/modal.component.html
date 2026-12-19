@@ -61,11 +61,11 @@
                           {{okText}}
                         </button>
 
-                        <a class="text-center fs_15px fw_400 lh_21px mt10px  hcancel" [ngClass]="isAdults ? 'fc_000000_i' : 'fc_e58d82'" *ngIf="enableCancel && modalid === 'logout'" data-bs-dismiss="modal" (click)="close('cancel')">
+                        <a class="text-center fs_15px fw_400 lh_21px mt10px  hcancel" [ngClass]="isAdults ? 'fc_000000_i' : 'fc_e58d82'" *ngIf="enableCancel && modalid === 'logout'" data-bs-dismiss="modal" (click)="close('cancel'); $event.stopPropagation()">
                           {{cancelText}}
                         </a>
 
-                        <a class="text-center fs_15px fw_400 lh_21px mt10px  hcancel" [ngClass]="isAdults ? 'fc_000000_i' : 'fc_e58d82'" *ngIf="enableCancel && modalid === 'save_changes'" data-bs-dismiss="modal" (click)="close('cancel')">
+                        <a class="text-center fs_15px fw_400 lh_21px mt10px  hcancel" [ngClass]="isAdults ? 'fc_000000_i' : 'fc_e58d82'" *ngIf="enableCancel && modalid === 'save_changes'" data-bs-dismiss="modal" (click)="close('cancel'); $event.stopPropagation()">
                           {{cancelText}}
                         </a>
                         <button type="button" class="btn btn-primary modal-btn modal_cancel_btn" [ngClass]="isAdults? 'modal-btn-adults':'modal-btn-teens'" *ngIf="enableCancel && modalid != 'save_changes' && modalid != 'logout'" data-bs-dismiss="modal" (click)="close('cancel')">

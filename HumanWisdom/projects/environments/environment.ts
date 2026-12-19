@@ -4,6 +4,7 @@
 
 export const environment = {
   production: false,
+  gaMeasurementId: "G-BHP8TVFETM",
   apiURL: "https://staging.humanwisdom.info/api",
   clientUrl: "https://staging.happierme.app/",
   appleSignInAPIAdults: "https://staging.humanwisdom.info/api/verifyAppleToken_htmlAdults",

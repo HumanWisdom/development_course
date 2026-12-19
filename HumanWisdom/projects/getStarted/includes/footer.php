@@ -1,4 +1,4 @@
-﻿<style>
+<style>
   @media screen and (min-width: 1600px) {
     .fixed_w {
       width: 980px !important;
@@ -36,7 +36,7 @@
 
         <div class="row">
           <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0  dfooter_links">
-            <a id="ourStory">
+            <a id="ourStory" href="../pages/about-us.php">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Our story
               </p>
@@ -48,7 +48,7 @@
             </p>
             </a> -->
 
-            <a id="testimonialFooter">
+            <a id="testimonialFooter" href="https://happierme.app/adults/testimonials">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Success stories
               </p>
@@ -66,7 +66,7 @@
               </p>
             </a>
 
-            <a id ="partnershipfooter">
+            <a id="partnershipfooter" href="../pages/partnership.php">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Partnership Program
 </p>
@@ -140,7 +140,7 @@
 </p>
             </a>
 
-            <a id="contactUsFooter">
+            <a id="contactUsFooter" href="https://happierme.app/adults/contact-us">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Contact us
 </p>
@@ -607,4 +607,31 @@
       });
     });
   });
+</script>
+<script>
+(function () {
+  var footerRules = [
+    { match: 'give-the-gift-of-wisdom', event: 'Click_GiftHappierMe' },
+    { match: 'redeem-subscription', event: 'Click_RedeemAGift' },
+    { match: 'apps.apple.com', event: 'Click_AppStore' },
+    { match: 'play.google.com', event: 'Click_PlayStore' }
+  ];
+  document.addEventListener('click', function (e) {
+    var link = e.target && e.target.closest ? e.target.closest('footer a[href]') : null;
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    for (var i = 0; i < footerRules.length; i++) {
+      if (href.indexOf(footerRules[i].match) !== -1) {
+        var ev = footerRules[i].event;
+        if (typeof logevent === 'function') {
+          logevent(ev, window.location.pathname || 'footer');
+        } else if (typeof gtag === 'function') {
+          var evWeb = /_Web$/i.test(ev) ? ev : ev + '_Web';
+          gtag('event', evWeb, { screen_name: window.location.pathname || 'footer' });
+        }
+        break;
+      }
+    }
+  });
+})();
 </script>

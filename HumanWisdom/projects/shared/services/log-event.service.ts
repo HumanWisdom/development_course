@@ -1,6 +1,7 @@
 import { AngularFireAnalytics } from '@angular/fire/analytics';
 import { DeviceDetectorService } from 'ngx-device-detector';
 import { Injectable } from '@angular/core';
+import { environment } from '../../environments/environment';
 import { SharedService } from './shared.service';
 import { AnalyticsEvents } from './analytics-events';
 declare const gtag: Function;
@@ -12,6 +13,7 @@ export class LogEventService {
 
   private lastAppliedUserId: string | null = null;
   private lastAppliedDomain: string | null = null;
+  private gaConfigured = false;
 
   constructor(
     private analytics: AngularFireAnalytics,
@@ -52,6 +54,20 @@ export class LogEventService {
         sanitized = sanitized.replace('_Continue', '__Continue');
       }
 
+      if (!isFromApp) {
+        sanitized = /_Android(?=_|$)/i.test(sanitized)
+          ? sanitized.replace(/_Android(?=_|$)/gi, '_Web')
+          : (/_Web$/i.test(sanitized) ? sanitized : `${sanitized}_Web`);
+      } else if (/ios/i.test(deviceInfo?.os || '')) {
+        sanitized = /_Android(?=_|$)/i.test(sanitized)
+          ? sanitized.replace(/_Android(?=_|$)/gi, '_Ios')
+          : (/_Ios$/i.test(sanitized) ? sanitized : `${sanitized}_Ios`);
+      } else {
+        sanitized = /_Android(?=_|$)/i.test(sanitized)
+          ? sanitized
+          : `${sanitized}_Android`;
+      }
+
       // If eventName already has a program prefix (Adult_, Teen_, teen_, Teenager_, First_Open_), use it directly.
       const hasPrefix = /^(Adult_|Teen_|teen_|Teenager_|First_Open_|First Open_)/i.test(eventName.trim());
       const formattedEventName = hasPrefix ? sanitized : `${SharedService.getprogramName()}_${sanitized}`;
@@ -64,11 +80,15 @@ export class LogEventService {
         ...params
       };
 
-      console.log('📊 [GA4 Event Fired]:', formattedEventName, payload);
+      console.log('[GA4 Event Fired]:', formattedEventName, payload);
 
       if (typeof gtag === 'function') {
+        if (!this.gaConfigured && environment.gaMeasurementId) {
+          gtag('config', environment.gaMeasurementId);
+          this.gaConfigured = true;
+        }
         gtag('event', formattedEventName, {
-          send_to: 'G-9FKDYH1CRQ',
+          send_to: environment.gaMeasurementId,
           ...payload
         });
       }

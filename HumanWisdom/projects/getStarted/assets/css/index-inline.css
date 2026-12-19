@@ -976,13 +976,16 @@ a:hover {
   color: #803358 !important;
   text-decoration: underline !important;
 }
-/* Blog card titles on work, education, and healthcare stay plain on hover. */
+/* Blog card titles stay black on hover (no global a:hover burgundy). */
 body.page-work .owl_blog a.item:hover,
 body.page-work .owl_blog a.item:hover h4,
 body.page-education .owl_blog a.item:hover,
 body.page-education .owl_blog a.item:hover h4,
 body.page-healthcare .owl_blog a.item:hover,
-body.page-healthcare .owl_blog a.item:hover h4 {
+body.page-healthcare .owl_blog a.item:hover h4,
+body.page-teenagers .teen-blog-section a.item:hover,
+body.page-teenagers .teen-blog-section a.item:hover .teen-blog-card-title {
+  color: #000000 !important;
   text-decoration: none !important;
 }
 /* Education inspire links: same hover as work.php (burgundy, no underline) */
@@ -2881,9 +2884,15 @@ nav a:hover {
         min-width: 20px !important;
   }
 
-  /* Popup CTA — Figma mobile: 295 fill × 55 hug */
+  /* Popup CTA — Figma mobile frame is 295 wide, button fills it at 55 tall */
+  .modal-dialog:has(.modal-content1),
+  .modal-dialog.modal-dialog-centered:has(.modal-content1) {
+    width: min(295px, calc(100% - 32px)) !important;
+    max-width: min(295px, calc(100% - 32px)) !important;
+  }
+
   .modal-content1 .btn_popup {
-    width: 295px !important;
+    width: 100% !important;
     max-width: 100% !important;
     height: 55px !important;
   }
@@ -4459,7 +4468,7 @@ nav a:hover {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 18px;
+  gap: 8px;
   width: 100%;
 }
 .meetolly-rating {
@@ -4500,7 +4509,8 @@ nav a:hover {
   width: 100%;
   font-family: Poppins, Helvetica, sans-serif;
   font-weight: 600;
-  font-size: clamp(32px, 3.26vw, 47px);
+  font-size: 45px;
+  /* font-size: clamp(32px, 3.26vw, 47px); */
   line-height: 1.3;
   color: #fff7e6;
   text-align: left;

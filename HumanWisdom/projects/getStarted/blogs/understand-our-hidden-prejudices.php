@@ -123,7 +123,7 @@
                   Our prejudices come from our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/opinions-beliefs">beliefs and opinions</a>, which in turn come from our many unconscious <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning">conditioning</a> influences we are not aware of. Our beliefs become part of our identity, and we become attached to them. The reason we need to be aware of our beliefs is because we can feel threatened when we meet people who are different to what we regard as normal. This creates an automatic negative reaction in our thinking, and this expresses itself in various ways. We must just stew internally, or be overtly critical, or even violent.
                 </h4>
 
-                <h4 class="mtb0px blog_desc">
+                <h4 class="mtb0px  blog_desc">
                   But we are all much more than our beliefs. And we have the ability and capacity to make room for different beliefs and identities. The world is varied, pulsing with people of different genders, race, professions, caste, socio-economic classes, and so on. If we cling to our singular identity and belief, we cannot have meaningful connections with others who are different, and we cannot be at peace with ourselves. We need to remind ourselves that deep down we are the same human being. Our hearts beats in the same way, and the range of emotions we feel is the same.
                 </h4>
 
@@ -132,9 +132,9 @@
                     <iframe style="width: 100%; max-width: 854px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/MgsYk1SZh-w" title="Introduction to the HappierMe app" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                   </div>
                 </div> -->
-
+<div class="row mt30px rm80px">
                 <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('MgsYk1SZh-w', 'Discover HappierMe in Just 1 Minute', 'https://d1tenzemoxuh75.cloudfront.net/website/yt_coverimg.webp', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
-
+                    </div>
                 <h4 class="mtb0px blog_sub_title">
                   How do your Prejudices Affect You?
                 </h4>

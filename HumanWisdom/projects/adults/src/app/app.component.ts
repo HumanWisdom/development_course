@@ -71,6 +71,30 @@ export class AppComponent implements OnDestroy {
 
   @ViewChild('enablepopup') enablepopup: ElementRef;
   userdetail:any;
+  private initGoogleAnalytics(): void {
+    try {
+      const measurementId = environment.gaMeasurementId;
+      if (!measurementId || typeof document === 'undefined') {
+        return;
+      }
+      const w = window as any;
+      w.dataLayer = w.dataLayer || [];
+      if (typeof w.gtag !== 'function') {
+        w.gtag = function () { w.dataLayer.push(arguments); };
+        w.gtag('js', new Date());
+      }
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(measurementId)}`;
+      script.onload = () => {
+        try {
+          w.gtag('config', measurementId);
+        } catch (_) {}
+      };
+      document.head.appendChild(script);
+    } catch (_) {}
+  }
+
   constructor(
     private platform: Platform,
     private router: Router,
@@ -86,6 +110,7 @@ export class AppComponent implements OnDestroy {
     // public moengageService: MoengageService,
     private navigationService:NavigationService
   ) {
+    this.initGoogleAnalytics();
     this.logeventservice.logEvent('first_open');
     // IMPORTANT: Reset owl state to clear any previous localStorage data
     // Comment this line back after first successful run
@@ -141,7 +166,7 @@ export class AppComponent implements OnDestroy {
     }
     localStorage.setItem('curatedurl', 'F');
     SharedService.ProgramId = 9;
-    SharedService.ClientUrl = environment.clientUrl;
+    SharedService.ClientUrl = window.location.origin + '/';
     localStorage.setItem("mediaAudio", JSON.stringify(this.mediaAudio))
     localStorage.setItem("mediaVideo", JSON.stringify(this.mediaVideo))
     if (this.platform.ANDROID || this.platform.IOS) {
@@ -186,7 +211,24 @@ export class AppComponent implements OnDestroy {
   }
 
 
+  private updateRobotsMeta(pageUrl: string) {
+    const path = (pageUrl || '').split('?')[0].split('#')[0].toLowerCase();
+    const noindexPrefixes = [
+      '/adults/search',
+      '/adults/site-search',
+      '/adults/adult-dashboard',
+      '/adults/onboarding',
+      '/adults/redeem-subscription-landing',
+    ];
+    const shouldNoindex = noindexPrefixes.some((prefix) => path.startsWith(prefix));
+    this.meta.updateTag({
+      name: 'robots',
+      content: shouldNoindex ? 'noindex, follow' : 'index, follow',
+    });
+  }
+
   UpdateMeta(PageUrl) {
+    this.updateRobotsMeta(PageUrl);
     if (PageUrl.includes('/adults/stress')) {
       if (this.title.getTitle() !== 'Emotional Well-Being and Stress: Strategies for Life Balance') {
         this.title.setTitle('Emotional Well-Being and Stress: Strategies for Life Balance')

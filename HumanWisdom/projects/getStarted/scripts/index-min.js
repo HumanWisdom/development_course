@@ -4,7 +4,7 @@ function gtag() {
     dataLayer.push(arguments);
 }
 gtag("js", new Date());
-gtag("config", "G-1WBHRGL7VH");
+window.HW_GA_MEASUREMENT_ID&&gtag("config",window.HW_GA_MEASUREMENT_ID);
 function logevent(eventname, ScreenName) {
     gtag("event", eventname, { screen_name: ScreenName });
 }

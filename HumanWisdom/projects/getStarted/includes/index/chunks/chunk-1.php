@@ -119,17 +119,12 @@
       <div class="frame-wrapper-3 index-lazy-section" id="olly-ai-section">
         <div class="div-11">
           <!-- <img class="group-3" src="https://d1tenzemoxuh75.cloudfront.net/website/secowly.svg" alt="Olly AI" /> -->
-          <video
-            id="olly-ai-video"
+          <img
+            id="olly-ai-poster"
             class="group-3"
-            muted
-            playsinline
-            webkit-playsinline
-            preload="metadata"
-            poster="https://d1tenzemoxuh75.cloudfront.net/website/meetolly.webp"
-                      aria-label="Olly AI">
-            <source data-src="https://d1tenzemoxuh75.cloudfront.net/onboarding/olly_AI.mp4" type="video/mp4">
-          </video>
+            src="https://d1tenzemoxuh75.cloudfront.net/website/meetolly.webp"
+            data-video-src="https://d1tenzemoxuh75.cloudfront.net/onboarding/olly_AI.mp4"
+            alt="Olly AI" />
           <div class="div-12">
             <div class="div-5">
               <p class="introducing-olly-AI display_m_none">Meet Olly AI,<br />your personal guide.</p>

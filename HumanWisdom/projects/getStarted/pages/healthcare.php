@@ -11,8 +11,8 @@
     <meta property="og:type" content="website" />
     <meta property="og:description" content="Support healthier staff and patients with HappierMe. ORCHA approved, our prevention-first approach builds self-awareness, stronger relationships and resilience.">
 
-    <meta property="og:image" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
-    <meta property="og:image:alt" content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg" />
+    <meta property="og:image" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
+    <meta property="og:image:alt" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
     <meta property="og:image:width" content="414" />
     <meta property="og:image:height" content="232" />
 
@@ -121,11 +121,11 @@
 
           <div class="row prelative" data-aos="fade-up" data-aos-delay="100">
             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 mt3rem">
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/healthcare_landing.webp" class="img-responsive w100p display_m_none h-800" alt="Help staff and patients to be happier and healthier.">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/healthcare_landing.webp" class="img-responsive w100p display_m_none h-800" alt="Help staff and patients to be happier and healthier.">
 
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/healthcare_mobile.webp" class="img-responsive w100p display_d_none" alt="Help staff and patients to be happier and healthier.">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/healthcare_mobile.webp" class="img-responsive w100p display_d_none" alt="Help staff and patients to be happier and healthier.">
 
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/health_widescreen.webp" class="img-responsive w100p display_m_none wide-screen-only" loading="lazy" alt="Help staff and patients to be happier and healthier.">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/health_widescreen.webp" class="img-responsive w100p display_m_none wide-screen-only" loading="lazy" alt="Help staff and patients to be happier and healthier.">
             </div>
           </div>
 
@@ -135,12 +135,12 @@
               <h5>Build self-awareness and emotional skills to manage stress, improve resilience, develop healthier habits and strengthen relationships.</h5>
               <div class="hc-hero-ctas">
                 <div class="hc-hero-try">
-                  <a href="../organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff hc-hero-btn">
+                  <a href="../organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff hc-hero-btn" aria-label="Try free for 10 days">
                     Try free for 10 days
                   </a>
                   <p class="hc-hero-note">No credit card required</p>
                 </div>
-                <a href="#bring_happierme" id="requestDemoForHealthcare" class="fs_18px fw_600 lh_140p btn_tff req_button hc-hero-btn hc-hero-btn--outline">
+                <a href="/healthcare/demo" id="requestDemoForHealthcare" class="fs_18px fw_600 lh_140p btn_tff req_button hc-hero-btn hc-hero-btn--outline" aria-label="Request a demo">
                   <span class="hc-hero-link-label">Request a demo</span>
                   <span class="hc-hero-link-chevron" aria-hidden="true"><svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.25 1.25L6.75 7L1.25 12.75" stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
                 </a>
@@ -234,10 +234,10 @@
                 aria-label="Play Tackling burnout in healthcare video"
                 style="position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer;z-index:2;display:block;">
                 <img
-                  src="https://d1tenzemoxuh75.cloudfront.net/website/webp/Youtube+player.webp"
+                  src="https://i.ytimg.com/vi/IHN_l8_YHTo/maxresdefault.jpg"
                   class="img-responsive"
                   style="width:100%;height:100%;object-fit:cover;display:block;"
-                  alt="Tackling burnout in healthcare" />
+                  alt="Healthcare Burnout Is at Crisis Point — What Actually Helps" />
                 <span
                   aria-hidden="true"
                   style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,0.25);">
@@ -250,8 +250,8 @@
                 id="hcYoutube"
                 class="yt-embed"
                 src="about:blank"
-                data-src="https://www.youtube-nocookie.com/embed/9xMbiLx7y1g?autoplay=1&rel=0&modestbranding=1&playsinline=1"
-                title="Tackling burnout in healthcare"
+                data-src="https://www.youtube-nocookie.com/embed/IHN_l8_YHTo?autoplay=1&rel=0&modestbranding=1&playsinline=1"
+                title="Healthcare Burnout Is at Crisis Point — What Actually Helps"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
                 allowfullscreen></iframe>
             </div>
@@ -399,7 +399,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_saakshi_singla.webp" class="hc-testimonial-avatar" alt="Sakshi Singla" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_saakshi_singla.webp" class="hc-testimonial-avatar" alt="Sakshi Singla" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Sakshi Singla</p>
                         <p class="hc-testimonial-role">Psychotherapist, India</p>
@@ -412,7 +412,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_jondi_whitis.webp" class="hc-testimonial-avatar" alt="Jondi Whitis" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_jondi_whitis.webp" class="hc-testimonial-avatar" alt="Jondi Whitis" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Jondi Whitis</p>
                         <p class="hc-testimonial-role">EFT trainer and coach, USA</p>
@@ -425,7 +425,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_garry_prigg.webp" class="hc-testimonial-avatar" alt="Garry Prigg" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_garry_prigg.webp" class="hc-testimonial-avatar" alt="Garry Prigg" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Garry Prigg</p>
                         <p class="hc-testimonial-role">CEO, Australia</p>
@@ -438,7 +438,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_tim_merrick.webp" class="hc-testimonial-avatar" alt="Dr Tim Merrick" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_tim_merrick.webp" class="hc-testimonial-avatar" alt="Dr Tim Merrick" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Dr Tim Merrick</p>
                         <p class="hc-testimonial-role">Executive Coach, USA</p>
@@ -451,7 +451,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_dominic_curran.webp" class="hc-testimonial-avatar" alt="Dominic Curran" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_dominic_curran.webp" class="hc-testimonial-avatar" alt="Dominic Curran" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Dominic Curran</p>
                         <p class="hc-testimonial-role">England</p>
@@ -464,7 +464,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_anthony_seldon.webp" class="hc-testimonial-avatar" alt="Sir Anthony Seldon" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_anthony_seldon.webp" class="hc-testimonial-avatar" alt="Sir Anthony Seldon" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Sir Anthony Seldon</p>
                         <p class="hc-testimonial-role">Vice Chancellor, UK</p>
@@ -477,7 +477,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_suzanne_oades.webp" class="hc-testimonial-avatar" alt="Suzanne Oades" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_suzanne_oades.webp" class="hc-testimonial-avatar" alt="Suzanne Oades" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Suzanne Oades</p>
                         <p class="hc-testimonial-role">Psychotherapist, UK</p>
@@ -490,7 +490,7 @@
                 <div class="item">
                   <div class="div_testimonials hc-testimonial-card">
                     <div class="hc-testimonial-header">
-                      <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/webp/testimonial_laura_toop.webp" class="hc-testimonial-avatar" alt="Laura Toop" loading="lazy">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/webp/testimonial_laura_toop.webp" class="hc-testimonial-avatar" alt="Laura Toop" loading="lazy">
                       <div class="hc-testimonial-meta">
                         <p class="hc-testimonial-name">Laura Toop</p>
                         <p class="hc-testimonial-role">Leadership consultant, London</p>
@@ -503,7 +503,7 @@
               </div>
 
               <div class="hc-testimonials-footer">
-                <a class="sap hc-testimonials-more" href="https://happierme.app/adults/testimonials">
+                <a class="sap hc-testimonials-more" href="https://happierme.app/adults/testimonials" aria-label="View all success stories">
                   <h4 class="mtb0px fs_18px fw_500 lh_150p fc_cb6171 td_underline">
                     View all success stories
                   </h4>
@@ -636,7 +636,7 @@
                   </div>
                 </a>
 
-                <a class="item" data-aos="fade-up" data-aos-delay="300" href="../blogs/how-to-manage-your-own-mental-health.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="300" href="../blogs/how-to-manage-your-own-mental-health.php" aria-label="Understanding the impact of loneliness on adults">
                   <div class="div_blog">
                     <div class="row">
                       <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-12 p0">
@@ -675,16 +675,15 @@
 
               <div class="hc-blog-footer">
                 <a class="sap hc-blog-more" href="https://happierme.app/adults/blogs">
-                  <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">
-                    <span class="hc-copy-desktop display_m_none">See all posts</span>
-                    <span class="hc-copy-mobile display_d_none">Find out more</span>
-                  </h4>
-                  <span class="chevron-pink hc-copy-desktop display_m_none"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
+                  <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">View all blogs</h4>
                 </a>
-                <div class="owl-theme mt10px hc-blog-nav">
-                  <div class="owl-controls">
-                    <div class="owl-nav owl-nav-w"></div>
-                  </div>
+                <div class="hc-blog-nav coaches-nav-btns" aria-label="Blog carousel controls">
+                  <button type="button" class="coach-arrow coach-arrow-left" id="hc-blog-prev" aria-label="Previous">
+                    <i class="bi bi-chevron-left"></i>
+                  </button>
+                  <button type="button" class="coach-arrow coach-arrow-right" id="hc-blog-next" aria-label="Next">
+                    <i class="bi bi-chevron-right"></i>
+                  </button>
                 </div>
               </div>
             </div>
@@ -740,6 +739,9 @@
           flex: 0 0 auto !important;
           margin: 0 !important;
           padding: 0 !important;
+        }
+        body.page-healthcare main#main > .hc-measure + #bring_happierme {
+          margin-top: 0 !important;
         }
         body.page-healthcare main#main h2.hc-testimonials-title,
         body.page-healthcare main#main h2.hc-section-title,
@@ -890,69 +892,76 @@
           return true;
         }
 
+        /* Native horizontal scroll — match index Explore our blog */
+        function hcBlogStep(el) {
+          var card = el.querySelector('a.item, .item');
+          if (!card) return 510;
+          var width = card.getBoundingClientRect().width;
+          var styles = window.getComputedStyle(el);
+          var gap = parseFloat(styles.columnGap || styles.gap) || 40;
+          return Math.round((width || 470) + gap);
+        }
+
+        function syncHcBlogArrows(el) {
+          var prev = document.getElementById('hc-blog-prev');
+          var next = document.getElementById('hc-blog-next');
+          if (!el || !prev || !next) return;
+          var max = el.scrollWidth - el.clientWidth;
+          prev.disabled = el.scrollLeft <= 1;
+          next.disabled = max > 1 && el.scrollLeft >= max - 1;
+        }
+
+        function hcBlogWheelPassthrough(el) {
+          if (!el || el.getAttribute('data-wheel-passthrough') === '1') return;
+          el.setAttribute('data-wheel-passthrough', '1');
+          el.addEventListener('wheel', function (e) {
+            if (e.shiftKey || Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+            if (!e.deltaY) return;
+            e.preventDefault();
+            var dy = e.deltaY;
+            if (e.deltaMode === 1) dy *= 16;
+            else if (e.deltaMode === 2) dy *= window.innerHeight || 800;
+            var root = document.scrollingElement || document.documentElement;
+            var html = document.documentElement;
+            html.style.scrollBehavior = 'auto';
+            root.scrollTop += dy;
+            requestAnimationFrame(function () { html.style.scrollBehavior = ''; });
+          }, { passive: false, capture: true });
+        }
+
         function initHealthcareBlogCarousel() {
           var $ = $jq();
           if (!$) return false;
           var $blog = $('body.page-healthcare .owl_blog .owl-carousel');
-          var $nav = $('body.page-healthcare .hc-blog-nav .owl-nav, body.page-healthcare .owl_blog .owl-nav');
           if (!$blog.length) return true;
-
-          var isMobile = window.matchMedia('(max-width: 767px)').matches;
-          var nextMode = isMobile ? 'mobile' : 'desktop';
-
-          if (hcBlogMode === nextMode) {
-            if (nextMode === 'desktop' && !$blog.hasClass('owl-loaded') && hasOwl()) {
-              // fall through
-            } else if (nextMode === 'mobile' && !$blog.hasClass('hc-blog-native')) {
-              // fall through
-            } else {
-              return true;
-            }
-          }
+          var el = $blog[0];
 
           if ($blog.hasClass('owl-loaded')) {
-            try {
-              $blog.trigger('destroy.owl.carousel');
-            } catch (e) {}
+            try { $blog.trigger('destroy.owl.carousel'); } catch (e) {}
           }
 
           flattenCarouselItems($blog);
-          $blog.removeClass('hc-blog-native owl-loaded owl-drag owl-grab');
-          $blog.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '' });
+          $blog.removeClass('owl-loaded owl-drag owl-grab');
+          $blog.addClass('hc-blog-native');
+          $blog.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '', transform: '' });
 
-          if (isMobile) {
-            $blog.addClass('hc-blog-native');
-            hcBlogMode = 'mobile';
-            return true;
+          hcBlogWheelPassthrough(el);
+          syncHcBlogArrows(el);
+          if (!el.dataset.hwNavInit) {
+            el.dataset.hwNavInit = '1';
+            el.addEventListener('scroll', function () { syncHcBlogArrows(el); }, { passive: true });
+            window.addEventListener('resize', function () { syncHcBlogArrows(el); });
           }
 
-          if (!hasOwl()) {
-            hcBlogMode = null;
-            return false;
-          }
-
-          $blog.owlCarousel({
-            stagePadding: 50,
-            loop: false,
-            margin: 40,
-            nav: true,
-            autoWidth: true,
-            dots: false,
-            touchDrag: true,
-            mouseDrag: true,
-            pullDrag: true,
-            navText: [
-              '<span class="bi bi-chevron-left"></span>',
-              '<span class="bi bi-chevron-right"></span>'
-            ],
-            navContainer: $nav.length ? $nav : false,
-            responsive: {
-              0: { items: 1 },
-              600: { items: 3 },
-              1000: { items: 3 }
-            }
+          $('#hc-blog-prev').off('click.hcBlog').on('click.hcBlog', function () {
+            el.scrollBy({ left: -hcBlogStep(el), behavior: 'smooth' });
+            setTimeout(function () { syncHcBlogArrows(el); }, 120);
           });
-          hcBlogMode = 'desktop';
+          $('#hc-blog-next').off('click.hcBlog').on('click.hcBlog', function () {
+            el.scrollBy({ left: hcBlogStep(el), behavior: 'smooth' });
+            setTimeout(function () { syncHcBlogArrows(el); }, 120);
+          });
+          hcBlogMode = 'native';
           return true;
         }
 
@@ -993,6 +1002,14 @@
           waitForOwlAndInit();
         }
         window.addEventListener('load', waitForOwlAndInit);
+        document.addEventListener('hw:owl-ready', function () {
+          [50, 400, 1200].forEach(function (delay) {
+            setTimeout(function () {
+              hcBlogMode = null;
+              initHealthcareBlogCarousel();
+            }, delay);
+          });
+        });
         window.addEventListener('resize', function () {
           hcTestimonialsMode = null;
           hcBlogMode = null;
@@ -1028,11 +1045,17 @@
             var top = demoSection.getBoundingClientRect().top + window.pageYOffset - offset;
             window.scrollTo({ top: top, behavior: 'smooth' });
             if (history.replaceState) {
-              history.replaceState(null, '', '#bring_happierme');
+              history.replaceState(null, '', '/healthcare/demo');
             } else {
               window.location.hash = 'bring_happierme';
             }
           });
+        }
+        if (demoSection && window.location.pathname === '/healthcare/demo') {
+          var header = document.querySelector('.header_fixed');
+          var offset = header ? header.offsetHeight + 16 : 180;
+          var top = demoSection.getBoundingClientRect().top + window.pageYOffset - offset;
+          window.scrollTo({ top: top, behavior: 'smooth' });
         }
       });
     </script>

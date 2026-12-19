@@ -25,6 +25,13 @@ body.page-teenagers .teen-hero {
   padding: 170px 0 0 !important;
 }
 
+/* ≤1024px: cream subnav hidden with hamburger — header is 120px only */
+@media (max-width: 1024px) {
+  body.page-teenagers .teen-hero {
+    padding: 120px 0 0 !important;
+  }
+}
+
 body.page-teenagers .teen-hero-band {
   width: 100%;
   background: linear-gradient(180deg, #4267a5 0%, #183c79 100%);
@@ -185,7 +192,7 @@ body.page-teenagers .teen-hero-note {
 }
 
 /* ---------- 2. Trust bar — Figma 13522:13110 (#eff8f9, 105px, 2 badges) ---------- */
-body.page-teenagers .teen-trust {
+body.page-teenagers main#main > section.teen-trust {
   width: 100%;
   background: #eff8f9;
   padding: 30px 20px !important;
@@ -562,9 +569,16 @@ body.page-teenagers .teen-testimonials-wrap .owl-carousel.owl-loaded {
   display: block !important;
 }
 
-body.page-teenagers .teen-testimonials-wrap .owl-stage-outer {
+body.page-teenagers .teen-testimonials-wrap .owl-stage-outer,
+body.page-teenagers .teen-testimonials-wrap .owl_testimonials > .owl-carousel > .owl-stage-outer {
   overflow: hidden !important;
   width: 100% !important;
+  margin-left: 0 !important;
+  scrollbar-width: none;
+}
+
+body.page-teenagers .teen-testimonials-wrap .owl-stage-outer::-webkit-scrollbar {
+  display: none;
 }
 
 body.page-teenagers .teen-testimonials-wrap .owl-stage {
@@ -662,9 +676,12 @@ body.page-teenagers .teen-testimonials-footer {
   align-items: center;
   justify-content: center;
   position: relative;
-  margin-top: 24px;
+  margin: 24px auto 0;
   min-height: 32px;
-  width: 100%;
+  /* Same column as blog footer so link + arrows align */
+  width: 980px;
+  max-width: calc(100% - 100px);
+  box-sizing: border-box;
 }
 
 body.page-teenagers a.teen-testimonials-more {
@@ -694,15 +711,26 @@ body.page-teenagers .teen-testimonials-nav {
   right: 0;
   top: 50%;
   transform: translateY(-50%);
-  display: flex;
-  align-items: center;
-}
-
-body.page-teenagers .teen-testimonials-nav .owl-nav {
   display: flex !important;
   align-items: center;
-  gap: 12px;
+  width: auto !important;
   margin: 0 !important;
+  z-index: 2;
+}
+
+body.page-teenagers .teen-testimonials-nav .owl-controls,
+body.page-teenagers .teen-testimonials-nav .owl-nav,
+body.page-teenagers .teen-testimonials-nav .owl-nav-w {
+  position: static !important;
+  transform: none !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-end !important;
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  gap: 12px;
+  float: none !important;
 }
 
 body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-prev,
@@ -712,9 +740,9 @@ body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-next {
   min-width: 26px;
   min-height: 26px;
   border-radius: 50% !important;
-  background: #f5f5f5 !important;
-  border: 1px solid #d9d9d9 !important;
-  color: #000000 !important;
+  background: rgba(173, 173, 173, 1) !important;
+  border: 0 !important;
+  color: #ffffff !important;
   display: inline-flex !important;
   align-items: center;
   justify-content: center;
@@ -727,7 +755,8 @@ body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-next {
 
 body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-prev.disabled,
 body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-next.disabled {
-  opacity: 0.4;
+  background: rgba(173, 173, 173, 0.5) !important;
+  opacity: 1;
   cursor: default;
 }
 
@@ -787,229 +816,50 @@ body.page-teenagers .teen-skill-copy p {
   text-align: center !important;
 }
 
-/* ---------- 9. Simple, transparent pricing — Figma 13522:13354 & 9232:2216 ---------- */
-body.page-teenagers main#main .teen-pricing-section {
+/* ---------- 9. Pricing — same index frame-wrapper-9 layout ---------- */
+body.page-teenagers main#main > #div_subscription.frame-wrapper-9 {
   width: 100%;
   margin-top: 100px !important;
-  padding: 60px 50px !important;
   box-sizing: border-box;
-  background: linear-gradient(180deg, #4267a5 0%, #183c79 100%);
-  color: #ffffff;
 }
 
-body.page-teenagers .teen-pricing-inner {
-  width: min(980px, 100%);
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 40px;
-}
-
-body.page-teenagers .teen-pricing-header {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 40px;
-  width: 100%;
-}
-
-body.page-teenagers .teen-pricing-titles {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  text-align: center;
-}
-
-body.page-teenagers .teen-pricing-title {
-  margin: 0 !important;
-  font-family: 'Poppins', sans-serif !important;
-  font-size: 36px !important;
-  font-weight: 600 !important;
-  line-height: 1.5 !important;
-  color: #ffffff !important;
+body.page-teenagers #teenagers-AnnualType {
+  display: block !important;
   text-align: center !important;
+  width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
 }
 
-body.page-teenagers .teen-pricing-sub {
-  margin: 0 !important;
-  font-family: 'Poppins', sans-serif !important;
-  font-size: 18px !important;
-  font-weight: 400 !important;
-  line-height: 1.5 !important;
-  color: #ffffff !important;
-  text-align: center !important;
+body.page-teenagers #teenagersPricing {
+  display: inline-flex !important;
+  text-decoration: none !important;
 }
 
-body.page-teenagers .teen-pricing-perks {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 30px;
+/* Match index .div-wrapper-4 / .text-wrapper-5 Subscribe now sizing */
+body.page-teenagers #teenagersPricing .div-wrapper-4 {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 18px 54px !important;
+  border-radius: 36px !important;
+  box-sizing: border-box !important;
 }
 
-body.page-teenagers .teen-pricing-perk {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-body.page-teenagers .teen-pricing-perk img {
-  display: block;
-  flex-shrink: 0;
-}
-
-body.page-teenagers .teen-pricing-dot {
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: #ffaca2;
-  flex-shrink: 0;
-}
-
-body.page-teenagers .teen-pricing-perk span {
-  font-family: 'Poppins', sans-serif;
-  font-size: 18px;
-  font-weight: 500;
-  line-height: 1.4;
-  color: #ffaca2;
-  white-space: nowrap;
-}
-
-body.page-teenagers .teen-pricing-plans-wrap {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 32px;
-}
-
-body.page-teenagers .teen-pricing-plans {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 40px;
-  width: 100%;
-}
-
-body.page-teenagers .teen-plan-card {
-  width: 240px;
-  box-sizing: border-box;
-  border-radius: 10px;
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 24px;
-  text-align: left;
-}
-
-body.page-teenagers .teen-plan-card--monthly {
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  min-height: 229px;
-}
-
-body.page-teenagers .teen-plan-card--yearly {
-  border: 2px solid #ffffff;
-  min-height: 266px;
-}
-
-body.page-teenagers .teen-plan-info {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 15px;
-  width: 100%;
-}
-
-body.page-teenagers .teen-plan-name {
-  margin: 0;
-  font-family: 'Poppins', sans-serif;
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.5;
-  color: #ffffff !important;
-}
-
-body.page-teenagers .teen-plan-trial {
-  margin: 0;
-  font-family: 'Poppins', sans-serif;
-  font-size: 15px;
-  font-weight: 400;
-  line-height: 1.5;
-  color: #ffffff !important;
-}
-
-body.page-teenagers .teen-plan-price {
-  margin: 0;
-  font-family: 'Poppins', sans-serif;
-  font-size: 24px;
-  font-weight: 600;
-  line-height: 1.5;
-  color: #ffffff !important;
-}
-
-body.page-teenagers a.teen-plan-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 12px 30px;
-  border-radius: 35px;
-  font-family: 'Poppins', sans-serif;
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.4;
+body.page-teenagers #teenagersPricing .text-wrapper-5 {
   color: #ffffff !important;
   -webkit-text-fill-color: #ffffff;
-  text-decoration: none !important;
-  white-space: nowrap;
-  cursor: pointer;
-  box-sizing: border-box;
-  transition: background 0.25s ease, filter 0.25s ease;
+  font-size: 21px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important; /* match index Subscribe now (~61px tall) */
+  white-space: nowrap !important;
 }
 
-body.page-teenagers a.teen-plan-btn--outline {
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid #ffffff;
-}
-
-body.page-teenagers a.teen-plan-btn--outline:hover {
-  background: rgba(255, 255, 255, 0.2);
-}
-
-body.page-teenagers a.teen-plan-btn--primary {
-  background: linear-gradient(180deg, #ed7d6f 0%, #d7586b 100%);
-  border: 0;
-}
-
-body.page-teenagers a.teen-plan-btn--primary:hover {
-  background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%);
-}
-
-body.page-teenagers .teen-pricing-disclaimer {
-  margin: 0 !important;
-  max-width: 864px;
-  font-family: 'Poppins', sans-serif !important;
-  font-size: 15px !important;
-  font-weight: 400 !important;
-  line-height: 1.5 !important;
-  color: #ffffff !important;
-  text-align: center !important;
-}
-
-body.page-teenagers .teen-pricing-disclaimer a,
-body.page-teenagers .teen-pricing-disclaimer a:visited {
+body.page-teenagers #div_subscription .after-your-free a,
+body.page-teenagers #div_subscription .after-your-free a:visited {
   color: #ffffff !important;
   text-decoration: underline !important;
 }
-
-body.page-teenagers .teen-pricing-disclaimer a:hover {
-  color: #ffaca2 !important;
-}
-
 /* ---------- 10. Standalone Bottom CTA — Figma 13522:13393 ---------- */
 body.page-teenagers .teen-bottom-cta-inner {
   display: flex;
@@ -1056,86 +906,149 @@ body.page-teenagers .teen-bottom-cta-note {
   text-align: center !important;
 }
 
-/* ---------- 11. Explore our blog — Figma 13522:13396 ---------- */
+/* ---------- 11. Explore our blog — Figma 13522:13396 (470px tiles, 40px gap, 2 visible + peek) ---------- */
+/* Page frame 13522:13089 uses gap-[100px] after blog → site footer; no extra section pad */
 body.page-teenagers main#main .teen-blog-section {
   margin-top: 100px !important;
   margin-bottom: 100px !important;
-  padding-left: 50px !important;
-  padding-right: 50px !important;
-  overflow: visible;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  padding-bottom: 0 !important;
+  overflow-x: hidden;
+  overflow-y: visible;
 }
 
+/* Figma 13522:13063 — Poppins SemiBold 36/120% (text box 293×43), 60px to cards */
 body.page-teenagers .teen-blog-title {
-  margin: 0 0 40px !important;
+  margin: 0 auto 60px !important;
+  max-width: 980px;
   font-family: 'Poppins', sans-serif !important;
-  font-size: 30px !important;
+  font-size: 36px !important;
   font-weight: 600 !important;
   line-height: 1.2 !important;
   color: #000000 !important;
   text-align: center !important;
+  white-space: nowrap;
 }
 
-body.page-teenagers .teen-blog-track {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  gap: 40px;
-  overflow-x: auto;
-  overflow-y: hidden;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
+body.page-teenagers .teen-blog-section .owl_blog {
   width: 100%;
-  box-sizing: border-box;
+  overflow: visible;
 }
 
-body.page-teenagers .teen-blog-track::-webkit-scrollbar {
-  display: none;
+body.page-teenagers .teen-blog-section .owl_blog > .owl-carousel {
+  width: 100%;
 }
 
-body.page-teenagers a.teen-blog-card {
-  flex: 0 0 calc((100% - 40px) / 2);
-  width: calc((100% - 40px) / 2);
-  max-width: 470px;
-  min-width: 0;
-  border-radius: 10px;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
+body.page-teenagers .teen-blog-section .owl-carousel {
+  padding-bottom: 0 !important;
+}
+
+/* Desktop native scroll — same behaviour as index #blog-scroll */
+@media (min-width: 768px) {
+  body.page-teenagers .teen-blog-section .owl_blog > .owl-carousel.teen-blog-native,
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    gap: 40px !important;
+    width: 100vw !important;
+    max-width: none !important;
+    margin: 0 0 0 calc(50% - 50vw) !important;
+    padding: 0 !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-behavior: smooth;
+    overscroll-behavior-x: contain;
+    overscroll-behavior-y: auto;
+    touch-action: pan-x pan-y;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native::-webkit-scrollbar {
+    display: none !important;
+    height: 0 !important;
+  }
+
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native .owl-stage-outer,
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native .owl-stage {
+    display: contents !important;
+    width: auto !important;
+    transform: none !important;
+  }
+
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native > .item:first-child {
+    margin-left: max(50px, calc((100vw - 980px) / 2)) !important;
+  }
+
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native > .item,
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native .owl-item,
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native .owl-item > .item {
+    flex: 0 0 470px !important;
+    width: 470px !important;
+    max-width: 470px !important;
+    margin: 0 !important;
+    float: none !important;
+  }
+
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native::after {
+    content: "";
+    flex: 0 0 max(50px, calc((100vw - 980px) / 2));
+  }
+}
+
+body.page-teenagers .teen-blog-section a.item {
+  display: block !important;
+  width: 470px !important;
+  margin: 0 !important;
   text-decoration: none !important;
-  scroll-snap-align: start;
-  background: #eff8f9;
 }
 
-body.page-teenagers .teen-blog-card-img {
-  width: 100%;
-  height: 240px;
-  object-fit: cover;
-  display: block;
+body.page-teenagers .teen-blog-section .div_blog {
+  width: 470px !important;
+  height: 370px !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  background: #eff8f9 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  text-decoration: none !important;
 }
 
-body.page-teenagers .teen-blog-card-caption {
-  flex: 1 1 auto;
-  min-height: 130px;
-  background: #eff8f9;
-  padding: 24px 40px;
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
+body.page-teenagers .teen-blog-section .div_blog img {
+  width: 100% !important;
+  height: 240px !important;
+  max-height: 240px !important;
+  object-fit: cover !important;
+  display: block !important;
+  border-radius: 10px 10px 0 0 !important;
 }
 
 body.page-teenagers .teen-blog-card-title {
   margin: 0 !important;
+  height: 130px;
+  box-sizing: border-box;
+  padding: 24px 40px;
+  background: #eff8f9;
   font-family: 'Poppins', sans-serif !important;
   font-size: 18px !important;
   font-weight: 500 !important;
   line-height: 1.5 !important;
   color: #000000 !important;
   text-align: left !important;
+  display: flex !important;
+  align-items: center;
 }
 
-body.page-teenagers a.teen-blog-card:hover .teen-blog-card-title {
-  color: #183c79 !important;
+body.page-teenagers .teen-blog-section a.item:hover,
+body.page-teenagers .teen-blog-section a.item:hover .teen-blog-card-title,
+body.page-teenagers .teen-blog-section a.item:focus .teen-blog-card-title,
+body.page-teenagers .teen-blog-section a.item:active .teen-blog-card-title {
+  color: #000000 !important;
+  text-decoration: none !important;
 }
 
 body.page-teenagers .teen-blog-footer {
@@ -1143,15 +1056,17 @@ body.page-teenagers .teen-blog-footer {
   align-items: center;
   justify-content: center;
   position: relative;
-  margin-top: 20px;
-  min-height: 27px;
-  width: 100%;
+  margin: 20px auto 0;
+  min-height: 32px;
+  width: 980px;
+  max-width: calc(100% - 100px);
 }
 
 body.page-teenagers a.teen-blog-more {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 0;
   font-family: 'Poppins', sans-serif;
   font-size: 18px;
   font-weight: 500;
@@ -1160,40 +1075,64 @@ body.page-teenagers a.teen-blog-more {
   text-decoration: underline !important;
 }
 
-body.page-teenagers a.teen-blog-more:hover {
+body.page-teenagers a.teen-blog-more .chevron-pink,
+body.page-teenagers a.teen-blog-more .chevron-pink .bi {
+  color: #cb6171 !important;
+  text-decoration: none !important;
+}
+
+body.page-teenagers a.teen-blog-more:hover,
+body.page-teenagers a.teen-blog-more:hover .chevron-pink,
+body.page-teenagers a.teen-blog-more:hover .chevron-pink .bi {
   color: #803358 !important;
 }
 
-body.page-teenagers .teen-blog-nav {
-  position: absolute;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
-  display: flex;
-  align-items: center;
-  gap: 12px;
+/* Index-style circular prev/next — always visible on desktop */
+body.page-teenagers .teen-blog-footer .teen-blog-nav.coaches-nav-btns {
+  position: absolute !important;
+  right: 0 !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin: 0 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 2;
+  pointer-events: auto !important;
 }
 
-body.page-teenagers .teen-blog-arrow {
-  width: 26px;
-  height: 26px;
-  min-width: 26px;
-  min-height: 26px;
-  border-radius: 50%;
-  border: 1px solid #d9d9d9;
-  background: #f5f5f5;
-  color: #000000;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  font-size: 13px;
+body.page-teenagers .teen-blog-footer .teen-blog-nav .coach-arrow {
+  width: 26px !important;
+  height: 26px !important;
+  min-width: 26px !important;
+  min-height: 26px !important;
+  border-radius: 50% !important;
+  border: 0 !important;
+  background: rgba(173, 173, 173, 1) !important;
+  color: #fff !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
   cursor: pointer;
+  visibility: visible !important;
+  opacity: 1 !important;
 }
 
-body.page-teenagers .teen-blog-arrow:disabled {
-  opacity: 0.4;
+body.page-teenagers .teen-blog-footer .teen-blog-nav .coach-arrow:disabled {
+  opacity: 0.5 !important;
   cursor: default;
+}
+
+/* Scroll-to-top sits lower so the blog arrows are not flush against it */
+@media (min-width: 768px) {
+  body.page-teenagers #scrollTopArrow.scroll-top,
+  body.page-teenagers #scrollTopArrow.scroll-top.mb15px {
+    bottom: 16px !important;
+    margin-bottom: 0 !important;
+  }
 }
 
 body.page-teenagers main#main .dfooter,
@@ -1297,18 +1236,19 @@ body.page-teenagers .dfooter {
     font-size: 12px;
   }
 
+  /* Hero copy — Figma 13522:15133/15134: title↔sub 15, block↔CTA 20 */
   body.page-teenagers .teen-hero-copy {
     flex: 0 0 auto;
     width: 100%;
     max-width: 335px;
     align-items: center;
     text-align: center;
-    gap: 18px;
+    gap: 20px;
   }
 
   body.page-teenagers .teen-hero-text {
     align-items: center;
-    gap: 12px;
+    gap: 15px;
   }
 
   body.page-teenagers .teen-hero-title {
@@ -1323,8 +1263,13 @@ body.page-teenagers .dfooter {
     text-align: center !important;
   }
 
+  /* Figma 13522:15137 — 12px between CTA and “No credit card” */
   body.page-teenagers .teen-hero-cta-wrap {
     width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
   }
 
   body.page-teenagers a.teen-hero-cta-btn {
@@ -1337,10 +1282,12 @@ body.page-teenagers .dfooter {
   body.page-teenagers .teen-hero-note {
     font-size: 12px;
     line-height: 1.4;
+    margin: 0;
   }
 
-  /* Trust bar mobile */
-  body.page-teenagers .teen-trust {
+  /* Trust bar mobile — Figma 13526:16473: 40px above the ORCHA icon.
+     main#main > section { padding: 0 } is more specific, so target the section. */
+  body.page-teenagers main#main > section.teen-trust {
     padding: 40px 20px !important;
     min-height: 0;
   }
@@ -1372,14 +1319,16 @@ body.page-teenagers .dfooter {
     white-space: normal;
   }
 
-  /* Shared mobile rhythm */
+  /* Shared mobile rhythm — Figma 13522:15110 root gap 60 */
   body.page-teenagers main#main .teen-section {
     margin-top: 60px !important;
     padding-left: 20px !important;
     padding-right: 20px !important;
   }
 
+  /* Figma 13522:15316 — title↔sub 15, head↔content 24 */
   body.page-teenagers .teen-section-head {
+    gap: 15px !important;
     margin-bottom: 24px !important;
   }
 
@@ -1393,14 +1342,14 @@ body.page-teenagers .dfooter {
     line-height: 1.5 !important;
   }
 
-  /* Stats mobile */
+  /* Stats mobile — Figma 13557:17755 card gap 10, pad 24 */
   body.page-teenagers .teen-stats-grid {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 10px;
   }
 
   body.page-teenagers .teen-stat-card {
-    padding: 28px 24px;
+    padding: 24px;
     min-height: 0;
   }
 
@@ -1412,16 +1361,26 @@ body.page-teenagers .dfooter {
     font-size: 15px;
   }
 
-  /* Pillars mobile */
+  /* Pillars mobile — Figma 13522:15168 list gap 30, icon↔copy 12, title↔body 6 */
+  body.page-teenagers .teen-pillars-section .teen-section-head {
+    margin-bottom: 24px !important;
+  }
+
   body.page-teenagers .teen-pillars-grid {
     grid-template-columns: 1fr;
-    gap: 32px;
+    gap: 30px;
     padding: 0;
   }
 
   body.page-teenagers .teen-pillar-item {
     align-items: center;
     text-align: center;
+    gap: 12px;
+  }
+
+  body.page-teenagers .teen-pillar-copy {
+    gap: 6px;
+    align-items: center;
   }
 
   body.page-teenagers .teen-pillar-copy h3,
@@ -1434,18 +1393,23 @@ body.page-teenagers .dfooter {
   }
 
   body.page-teenagers .teen-pillar-copy p {
-    font-size: 14px !important;
+    font-size: 15px !important;
   }
 
-  /* Video mobile */
+  /* Video mobile — Figma 13522:15211 title↔player 18 */
   body.page-teenagers .teen-video-section .teen-section-head {
-    margin-bottom: 24px !important;
+    margin-bottom: 18px !important;
   }
 
-  /* Diff cards mobile */
+  /* Diff cards mobile — Figma 13522:15243/15244/15247: title↔sub 9, head↔cards 30, cards 10 */
+  body.page-teenagers .teen-diff-section .teen-section-head {
+    gap: 9px !important;
+    margin-bottom: 30px !important;
+  }
+
   body.page-teenagers .teen-diff-grid {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 10px;
   }
 
   body.page-teenagers .teen-diff-top {
@@ -1461,7 +1425,7 @@ body.page-teenagers .dfooter {
   }
 
   body.page-teenagers .teen-diff-body p {
-    font-size: 14px !important;
+    font-size: 15px !important;
   }
 
   /* Testimonials mobile — native horizontal swipe strip */
@@ -1476,12 +1440,13 @@ body.page-teenagers .dfooter {
     box-sizing: border-box;
   }
 
+  /* Figma 13557:17708 — testimonial cards gap 20 */
   body.page-teenagers .teen-testimonials-wrap .owl-carousel {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
     align-items: stretch !important;
-    gap: 16px;
+    gap: 20px;
     padding: 0 20px;
     box-sizing: border-box;
     overflow-x: auto !important;
@@ -1527,14 +1492,21 @@ body.page-teenagers .dfooter {
     display: none !important;
   }
 
-  /* Skills mobile */
+  /* Skills mobile — Figma 13522:15356 list gap 30, icon↔copy 12, title↔body 6 */
   body.page-teenagers .teen-skills-grid {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 30px;
   }
 
   body.page-teenagers .teen-skill-card {
-    padding: 28px 24px;
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    gap: 12px;
+  }
+
+  body.page-teenagers .teen-skill-copy {
+    gap: 6px;
   }
 
   body.page-teenagers .teen-skill-copy h3 {
@@ -1542,89 +1514,12 @@ body.page-teenagers .dfooter {
   }
 
   body.page-teenagers .teen-skill-copy p {
-    font-size: 14px !important;
-  }
-
-  /* Pricing mobile — Figma 9232:2216 (Yearly on top, Monthly below) */
-  body.page-teenagers main#main .teen-pricing-section {
-    margin-top: 60px !important;
-    padding: 60px 20px !important;
-  }
-
-  body.page-teenagers .teen-pricing-inner {
-    gap: 30px;
-  }
-
-  body.page-teenagers .teen-pricing-header {
-    gap: 30px;
-  }
-
-  body.page-teenagers .teen-pricing-titles {
-    gap: 6px;
-  }
-
-  body.page-teenagers .teen-pricing-title {
-    font-size: 24px !important;
-    line-height: 1.4 !important;
-  }
-
-  body.page-teenagers .teen-pricing-sub {
     font-size: 15px !important;
   }
 
-  body.page-teenagers .teen-pricing-perks {
-    flex-direction: column;
-    gap: 9px;
-  }
-
-  body.page-teenagers .teen-pricing-perk {
-    gap: 8px;
-  }
-
-  body.page-teenagers .teen-pricing-perk img {
-    width: 16px;
-    height: 15px;
-  }
-
-  body.page-teenagers .teen-pricing-dot {
-    width: 15px;
-    height: 15px;
-  }
-
-  body.page-teenagers .teen-pricing-perk span {
-    font-size: 15px;
-  }
-
-  body.page-teenagers .teen-pricing-plans {
-    flex-direction: column-reverse;
-    gap: 24px;
-  }
-
-  body.page-teenagers .teen-plan-card {
-    width: 100%;
-    max-width: 280px;
-    min-height: 0;
-    align-items: center;
-    text-align: center;
-    gap: 15px;
-  }
-
-  body.page-teenagers .teen-plan-info {
-    align-items: center;
-    gap: 6px;
-  }
-
-  body.page-teenagers .teen-plan-price {
-    font-size: 18px;
-  }
-
-  body.page-teenagers a.teen-plan-btn {
-    padding: 15px 30px;
-    border-radius: 30px;
-  }
-
-  body.page-teenagers .teen-pricing-disclaimer {
-    font-size: 12px !important;
+  /* Pricing mobile — same index frame-wrapper-9 spacing */
+  body.page-teenagers main#main > #div_subscription.frame-wrapper-9 {
+    margin-top: 60px !important;
   }
 
   /* Bottom CTA mobile */
@@ -1640,12 +1535,13 @@ body.page-teenagers .dfooter {
     font-size: 12px !important;
   }
 
-  /* Blog mobile */
+  /* Blog mobile — one card plus a peek, same swipe strip as the other audience pages */
   body.page-teenagers main#main .teen-blog-section {
     margin-top: 60px !important;
-    margin-bottom: 40px !important;
+    margin-bottom: 24px !important;
     padding-left: 0 !important;
     padding-right: 0 !important;
+    padding-bottom: 24px !important;
   }
 
   body.page-teenagers .teen-blog-title {
@@ -1655,30 +1551,73 @@ body.page-teenagers .dfooter {
     padding: 0 20px;
   }
 
-  body.page-teenagers .teen-blog-track {
-    gap: 14px;
-    padding: 0 20px;
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native,
+  body.page-teenagers .teen-blog-section .owl_blog > .owl-carousel:not(.owl-loaded) {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 20px !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 0 0 20px !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none !important;
   }
 
-  body.page-teenagers a.teen-blog-card {
-    flex: 0 0 290px;
-    width: 290px;
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native .owl-stage-outer,
+  body.page-teenagers .teen-blog-section .owl_blog .owl-carousel.teen-blog-native .owl-stage {
+    display: contents !important;
+    transform: none !important;
+    width: auto !important;
+    margin: 0 !important;
   }
 
-  body.page-teenagers .teen-blog-card-img {
-    height: 170px;
+  body.page-teenagers .teen-blog-section .owl_blog .owl-item,
+  body.page-teenagers .teen-blog-section .owl_blog .owl-item > .item,
+  body.page-teenagers .teen-blog-section .owl_blog > .owl-carousel:not(.owl-loaded) > .item,
+  body.page-teenagers .teen-blog-section a.item,
+  body.page-teenagers .teen-blog-section .div_blog {
+    flex: 0 0 306px !important;
+    width: 306px !important;
+    max-width: 306px !important;
+    height: auto !important;
   }
 
-  body.page-teenagers .teen-blog-card-caption {
-    min-height: 96px;
-    padding: 16px 20px;
+  body.page-teenagers .teen-blog-section .div_blog img {
+    height: 156px !important;
+    min-height: 156px !important;
+    max-height: 156px !important;
   }
 
   body.page-teenagers .teen-blog-card-title {
+    height: 86px;
+    min-height: 0;
+    padding: 12px 20px;
+    align-items: flex-start;
     font-size: 15px !important;
+    line-height: 1.4 !important;
   }
 
-  body.page-teenagers .teen-blog-nav {
+  body.page-teenagers .teen-blog-footer {
+    width: 100%;
+    max-width: none;
+    margin-top: 24px;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+
+  body.page-teenagers .teen-blog-footer .teen-blog-nav.coaches-nav-btns {
     display: none !important;
+  }
+
+  body.page-teenagers a.teen-blog-more {
+    font-size: 15px;
+  }
+
+  body.page-teenagers #scrollTopArrow.scroll-top {
+    bottom: 92px !important;
+    margin-bottom: 0 !important;
   }
 }

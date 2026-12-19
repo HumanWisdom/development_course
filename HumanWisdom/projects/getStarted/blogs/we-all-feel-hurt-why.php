@@ -96,7 +96,7 @@
                   <span class="blog_highlight_black">#5</span> Sometimes a painful memory can trigger a feeling of being hurt and catch us by surprise and leave us unable to cope.
                 </h4>
 
-                <div class="row mt20px rmb80px">
+             <div class="row mtb20px rm80px">
                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                     <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('Wy8wQlxNGwU', 'Why do we get hurt, and how can we respond with wisdom? | Live with Mala Hemnani &amp; Manoj Krishna', 'https://i.ytimg.com/vi/Wy8wQlxNGwU/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                   </div>

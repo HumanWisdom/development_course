@@ -10,7 +10,7 @@
     <meta property="og:site_name" content="HappierMe">
     <meta property="og:url" content="https://happierme.app/">
     <meta property="og:type" content="Website">
-    <meta property="og:image" content=https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/imgs/website_share.jpg>
+    <meta property="og:image" content=https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg>
     <meta property="og:image:width" content="414" />
     <meta property="og:image:height" content="232" />
 
@@ -160,9 +160,9 @@
 
           <div class="row prelative" data-aos="fade-up" data-aos-delay="100">
             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/partnership_landing.webp" class="img-responsive w100p display_m_none" alt="Support your staff to be happier at work, and patients to lead healthier lives.">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/partnership_landing.webp" class="img-responsive w100p display_m_none" alt="Support your staff to be happier at work, and patients to lead healthier lives.">
 
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/partnership_mobile.webp" class="img-responsive w100p display_d_none" alt="Support your staff to be happier at work, and patients to lead healthier lives.">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/partnership_mobile.webp" class="img-responsive w100p display_d_none" alt="Support your staff to be happier at work, and patients to lead healthier lives.">
             </div>
           </div>
 
@@ -183,7 +183,7 @@
 
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
                 <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12  col-12 p0">
-                  <a href="https://happierme.app/adults/partnership-webpage/partnership-index">
+                  <a href="https://happierme.app/adults/partnership-webpage/partnership-index" aria-label="Become a partner">
                     <button class="fs_15px fw_600 lh_140p fc_ffffff btn_tff_a" >
                       Become a partner
                     </button>
@@ -214,7 +214,7 @@
 
           <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
             <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12  col-12 p0">
-              <a href="https://happierme.app/adults/partnership-webpage/partnership-index">
+              <a href="https://happierme.app/adults/partnership-webpage/partnership-index" aria-label="Become a partner">
                 <button class="fs_15px fw_600 lh_140p fc_ffffff btn_tff_a" >
                   Become a partner
                 </button>
@@ -260,15 +260,15 @@
 
         <div class="row center_flex" data-aos="fade-up" data-aos-delay="200">
           <div class="col-lg-6 col-md-6 col-sm-10 col-xs-10  col-10 p0">
-          <video width="100%" height="auto" controls loop data-hw-lazy-video="1" poster="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/website_partnership.webp">
-    <source data-src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/videos/partnership.mp4" type="video/mp4" />
+          <video width="100%" height="auto" controls loop data-hw-lazy-video="1" poster="https://d1tenzemoxuh75.cloudfront.net/website/webp/website_partnership.webp">
+    <source data-src="https://d1tenzemoxuh75.cloudfront.net/website/videos/partnership.mp4" type="video/mp4" />
     Your browser does not support the video tag.
 </video>  
             <!-- <video controls playinline class="w100p"
-              poster="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/website_partnership.webp"
+              poster="https://d1tenzemoxuh75.cloudfront.net/website/webp/website_partnership.webp"
               controlsList="nodownload">
               <source
-                src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/videos/partnership.mp4"
+                src="https://d1tenzemoxuh75.cloudfront.net/website/videos/partnership.mp4"
                 type="video/mp4">
             </video> -->
           </div>
@@ -294,7 +294,7 @@
             <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="200">
               <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/pw_help_others.svg" class="img-responsive" alt="Mental health">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/pw_help_others.svg" class="img-responsive" alt="Mental health">
                 </div>
               </div>
 
@@ -318,7 +318,7 @@
             <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="300">
               <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/pw_world_happier.svg" class="img-responsive" alt="Be happier">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/pw_world_happier.svg" class="img-responsive" alt="Be happier">
                 </div>
               </div>
 
@@ -342,7 +342,7 @@
             <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="400">
               <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/pw_world_greener.svg" class="img-responsive" alt="Avoid burnout">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/pw_world_greener.svg" class="img-responsive" alt="Avoid burnout">
                 </div>
               </div>
 
@@ -372,7 +372,7 @@
             <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="500">
               <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/pw_potential_income.svg" class="img-responsive" alt="Be more kind">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/pw_potential_income.svg" class="img-responsive" alt="Be more kind">
                 </div>
               </div>
 
@@ -396,7 +396,7 @@
             <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="600">
               <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/pw_events.svg" class="img-responsive" alt="A positive attitude">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/pw_events.svg" class="img-responsive" alt="A positive attitude">
                 </div>
               </div>
 
@@ -420,7 +420,7 @@
             <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12  col-12 p0" data-aos="fade-up" data-aos-delay="700">
               <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
-                  <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/pw_ebook.svg" class="img-responsive" alt="Healthy relationships">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/pw_ebook.svg" class="img-responsive" alt="Healthy relationships">
                 </div>
               </div>
 
@@ -449,7 +449,7 @@
       <div class="row center_flex mt100px">
         <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  col-10 p0 center_flex">
           <div class="col-lg-2 col-md-2 col-sm-6 col-xs-12  col-12 p0">
-            <a href="https://happierme.app/adults/partnership-webpage/partnership-index" class="btn btn_tff_a fs_15px fw_600 lh_140p fc_ffffff center_flex">
+            <a href="https://happierme.app/adults/partnership-webpage/partnership-index" class="btn btn_tff_a fs_15px fw_600 lh_140p fc_ffffff center_flex" aria-label="Become a partner">
               Become a partner
             </a>
           </div>

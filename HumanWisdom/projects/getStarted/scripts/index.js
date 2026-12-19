@@ -25,8 +25,6 @@ function hwApiUrl(path) {
 }
 
 (window.dataLayer = window.dataLayer || []),
-    gtag("js", new Date()),
-    gtag("config", "G-1WBHRGL7VH"),
     (type = "Desktop"),
     /Mobi|Android/i.test(userAgent) ? (type = "Mobile") : /Tablet|iPad|PlayBook/i.test(userAgent) || (/Android/i.test(userAgent) && !/Mobile/i.test(userAgent)) ? (type = "Tablet") : (type = "Desktop");
 
@@ -34,13 +32,14 @@ function gtag() {
     dataLayer.push(arguments);
 }
 function logevent(e, t, extra) {
+    var evName = /_Web$/i.test(e) ? e : e + "_Web";
     var p = { screen_name: t };
     if (extra && typeof extra === "object") {
         for (var k in extra) {
             if (Object.prototype.hasOwnProperty.call(extra, k)) p[k] = extra[k];
         }
     }
-    gtag("event", e, p);
+    gtag("event", evName, p);
 }
 
 /** Defer full-page navigation so GA4/gtag can send the event before unload (tabs work because they do not navigate). */
@@ -219,7 +218,7 @@ function scrollToElement(elementId, offset = null, isFirstLoad = false) {
     if (!element) {
         // If element doesn't exist yet, wait and retry with 1000ms extra timeout
         if (isFirstLoad) {
-            setTimeout(() => scrollToElement(elementId, offset, isFirstLoad), 1300);
+            setTimeout(() => scrollToElement(elementId, offset, isFirstLoad), 300);
         }
         return false;
     }
@@ -231,7 +230,7 @@ function scrollToElement(elementId, offset = null, isFirstLoad = false) {
         if (!targetElement) {
             // Retry if element still doesn't exist (for first load) with 1000ms extra timeout
             if (isFirstLoad) {
-                setTimeout(() => scrollToElement(elementId, offset, isFirstLoad), 1300);
+                setTimeout(() => scrollToElement(elementId, offset, isFirstLoad), 300);
             }
             return false;
         }
@@ -1175,13 +1174,6 @@ function updateNewsletterConfig(newConfig) {
     }
 }
 
-const headerTryForFree = document.getElementById("headerTryForFree");
-if (headerTryForFree) {
-    headerTryForFree.addEventListener("click", function () {
-        logevent("click_tryforfree", "index.php");
-    });
-}
-
 const lifeskills = document.getElementById("lifeskills");
 if (lifeskills) {
     lifeskills.addEventListener("click", function () {
@@ -1336,12 +1328,29 @@ if (teenagersClick) {
     });
 }
 
+function goTeenTryFree(anchor, e) {
+    e.preventDefault();
+    localStorage.setItem('login', true);
+    localStorage.setItem('pricing', false);
+    localStorage.setItem('hw_org_program', 'teenagers');
+    logevent("click_try_happierme_for_free", "teenagers.php");
+    var dest = (anchor && anchor.getAttribute("href")) || "/organisation-choose.php/happierme";
+    afterLogNavigate(function () {
+        window.location.href = dest;
+    });
+}
+
 const teenagerCoverClick = document.getElementById('teenagerCoverClick');
 if (teenagerCoverClick) {
-    logevent("click_teenagers", "splash-options.php");
-    teenagerCoverClick.addEventListener('click', function () {
-        //    window.location.href = url+"/teenagers/onboarding/login/";
-        window.location.href = url+"/teenagers/intro-carousel";
+    teenagerCoverClick.addEventListener('click', function (e) {
+        goTeenTryFree(teenagerCoverClick, e);
+    });
+}
+
+const teenagerBottomCta = document.getElementById('teenagerBottomCta');
+if (teenagerBottomCta) {
+    teenagerBottomCta.addEventListener('click', function (e) {
+        goTeenTryFree(teenagerBottomCta, e);
     });
 }
 
@@ -1384,19 +1393,8 @@ requestDemoForWork &&
             e.addEventListener(
                 "click",
                 function (e) {
-                    logevent("click_aboutus", "index.php");
                     setActiveNav("AboutUs");
                     localStorage.setItem("activeTab", "aboutUs"), (window.location.href = "../pages/about-us.php");
-                },
-                !1
-            );
-             var b = document.getElementById("events");
-        b &&
-            b.addEventListener(
-                "click",
-                function (e) {
-                    logevent("click_events", "index.php");
-                   
                 },
                 !1
             );
@@ -1405,7 +1403,6 @@ requestDemoForWork &&
             t.addEventListener(
                 "click",
                 function (e) {
-                    logevent("click_blog", "index.php");
                     setActiveNav("blogs");
                     localStorage.setItem("activeTab", "blogs"), (window.location.href = "../blogs/blog-index.php");
                 },
@@ -1440,20 +1437,18 @@ requestDemoForWork &&
             localStorage.setItem("activeTab", "org-work"),
             logevent("click_workplace", "index.php", { source: "header_nav", direction: direction }),
             setActiveNav("work");
-            setActiveNav("organisation");
             (window.location.href = "../pages/work.php");
         });
         attachSubnavClick("education", function (e, direction) {
             localStorage.setItem("activeTab", "org-work"), 
             setActiveNav("education");
-            setActiveNav("organisation");
             logevent("click_education", "index.php", { source: "header_nav", direction: direction }),
             (window.location.href = "../pages/education.php");
         });
         attachSubnavClick("healthcare", function (e, direction) {
             localStorage.setItem("activeTab", "org-healthcare"),
             logevent("click_healthcare", "index.php", { source: "header_nav", direction: direction }),
-            setActiveNav("organisation");
+            setActiveNav("healthcare");
             (window.location.href = "../pages/healthcare.php");
         });
         var c = document.getElementById("pricing");
@@ -1466,20 +1461,20 @@ requestDemoForWork &&
                     setActiveNav("pricing");
                     logevent("click_pricing", "index.php#div_subscription");
                     
-                    // Check if we're already on index.php
-                    if (window.location.pathname.includes("index.php") && !window.location.pathname.includes("blogs")) {
+                    // Check if we're already on index.php (or / or /pricing)
+                    if ((window.location.pathname === "/" || window.location.pathname === "/pricing" || window.location.pathname.includes("index.php")) && !window.location.pathname.includes("blogs")) {
                         // Update URL without reload  
-                        window.history.pushState(null, null, "#div_subscription");
+                        window.history.pushState(null, null, "/pricing");
                         // Scroll to section on same page (header height + 20px extra for better alignment)
                         // Calculate header height dynamically to avoid extra pixels
                         const header = document.querySelector('.header');
                         const headerHeight = header ? header.offsetHeight : 120;
                         setTimeout(() => {
-                            scrollToElement("div_subscription", headerHeight + 20, false);
+                            scrollToElement("div_subscription", headerHeight + 20, true);
                         }, 100);
                     } else {
-                        // Navigate to index.php with hash (this will be a first load)
-                        window.location.href = "../index.php#div_subscription";
+                        // Navigate to /pricing (this will be a first load)
+                        window.location.href = "/pricing";
                     }
                 },
                 !1
@@ -1501,19 +1496,25 @@ requestDemoForWork &&
             });
             
         var s = window.location.href;
+        var navPath = window.location.pathname.replace(/\/+$/, "").toLowerCase();
+        // Public URLs drop .php (/pages/teenagers, /work, /healthcare, /education).
+        function audiencePath(slug) {
+            return navPath === "/" + slug ||
+                navPath === "/" + slug + ".php" ||
+                navPath === "/pages/" + slug ||
+                navPath === "/pages/" + slug + ".php" ||
+                navPath.indexOf("/" + slug + "/demo") !== -1;
+        }
         // Set active state based on current URL
         if (s.includes("blogs")) {
             setActiveNav("blogs");
-        } else if (s.includes("work.php")) {
-               setActiveNav("organisation");
+        } else if (audiencePath("work")) {
             setActiveNav("work");
-        } else if (s.includes("healthcare.php")) {
-               setActiveNav("organisation");
+        } else if (audiencePath("healthcare")) {
             setActiveNav("healthcare");
-        } else if (s.includes("education.php")) {
-               setActiveNav("organisation");
+        } else if (audiencePath("education")) {
             setActiveNav("education");
-        } else if (s.includes("index.php#div_subscription") || window.location.hash === "#div_subscription") {
+        } else if (s.includes("index.php#div_subscription") || window.location.hash === "#div_subscription" || window.location.pathname === "/pricing") {
             setActiveNav("pricing");
             // Scroll to subscription section after page loads (header height + 20px extra for better alignment)
             // Calculate header height dynamically to avoid extra pixels
@@ -1525,9 +1526,9 @@ requestDemoForWork &&
             scrollToElement("div_subscription", headerHeight + 20, isFirstLoad);
         } else if (s.includes("about")) {
             setActiveNav("AboutUs");
-        } else if (s.includes("pages/teenagers.php")) {
+        } else if (audiencePath("teenagers")) {
             setActiveNav("teenagersHeaderClick");
-        } else if (s.includes("partnership.php")) {
+        } else if (s.includes("partnership.php") || audiencePath("partnership")) {
             setActiveNav("partnership");
         }
     }, 200),
@@ -2038,26 +2039,53 @@ function initCarouselWheelPassthrough(el) {
 /** Index-only: org cards, coaches/blog, blog section view, footer/social (matches webpage event list). */
 function initIndexPageGa() {
     var ollyVideo = document.getElementById("olly-ai-video");
+    var ollyPoster = document.getElementById("olly-ai-poster");
     var ollySection = document.getElementById("olly-ai-section");
-    if (ollyVideo && ollySection && "IntersectionObserver" in window && !ollySection.dataset.hwOllyIo) {
+    if ((ollyVideo || ollyPoster) && ollySection && "IntersectionObserver" in window && !ollySection.dataset.hwOllyIo) {
         ollySection.dataset.hwOllyIo = "1";
         var ollySectionVisible = false;
         var ollyUserInteracted = false;
+        var ensureOllyVideo = function () {
+            if (ollyVideo) return ollyVideo;
+            if (!ollyPoster) return null;
+            var videoSrc = ollyPoster.getAttribute("data-video-src");
+            if (!videoSrc) return null;
+            var v = document.createElement("video");
+            v.id = "olly-ai-video";
+            v.className = ollyPoster.className || "group-3";
+            v.muted = true;
+            v.playsInline = true;
+            v.setAttribute("playsinline", "");
+            v.setAttribute("webkit-playsinline", "");
+            v.preload = "metadata";
+            v.poster = ollyPoster.src;
+            v.setAttribute("aria-label", ollyPoster.alt || "Olly AI");
+            var s = document.createElement("source");
+            s.src = videoSrc;
+            s.type = "video/mp4";
+            v.appendChild(s);
+            ollyPoster.parentNode.replaceChild(v, ollyPoster);
+            ollyVideo = v;
+            ollyPoster = null;
+            return ollyVideo;
+        };
         var playOlly = function () {
-            ollyVideo.muted = true;
+            var v = ensureOllyVideo();
+            if (!v) return;
+            v.muted = true;
             var start = function () {
-                ollyVideo.currentTime = 0;
-                var p = ollyVideo.play();
+                v.currentTime = 0;
+                var p = v.play();
                 if (p && typeof p.catch === "function") p.catch(function () {});
             };
-            ollyVideo.querySelectorAll("source[data-src]").forEach(function (source) {
+            v.querySelectorAll("source[data-src]").forEach(function (source) {
                 if (!source.src) source.src = source.getAttribute("data-src");
             });
-            if (ollyVideo.readyState >= 2) {
+            if (v.readyState >= 2) {
                 start();
             } else {
-                ollyVideo.addEventListener("canplay", start, { once: true });
-                ollyVideo.load();
+                v.addEventListener("canplay", start, { once: true });
+                v.load();
             }
         };
         var onOllyUserGesture = function () {
@@ -2065,7 +2093,7 @@ function initIndexPageGa() {
             ["wheel", "touchstart", "mousemove", "pointerdown", "keydown"].forEach(function (evt) {
                 window.removeEventListener(evt, onOllyUserGesture, true);
             });
-            if (ollySectionVisible && ollyVideo.paused) {
+            if (ollySectionVisible && (!ollyVideo || ollyVideo.paused)) {
                 playOlly();
             }
         };
@@ -2082,7 +2110,7 @@ function initIndexPageGa() {
                         }
                     } else {
                         ollySectionVisible = false;
-                        ollyVideo.pause();
+                        if (ollyVideo) ollyVideo.pause();
                     }
                 });
             },
@@ -2200,7 +2228,7 @@ function runIndexPageDomInits() {
 
     initializeToolTabs();
 
-    if (window.location.hash === "#div_subscription") {
+    if (window.location.hash === "#div_subscription" || window.location.pathname === "/pricing") {
         const header = document.querySelector('.header');
         const headerHeight = header ? header.offsetHeight : 120;
         scrollToElement("div_subscription", headerHeight + 20, true);
@@ -2211,7 +2239,7 @@ document.addEventListener("DOMContentLoaded", () => {
     runIndexPageDomInits();
     
     window.addEventListener('hashchange', function() {
-        if (window.location.hash === "#div_subscription") {
+        if (window.location.hash === "#div_subscription" || window.location.pathname === "/pricing") {
             // Check if this is a first load or just hash change
             const isFirstLoad = !document.getElementById("div_subscription") || 
                                document.getElementById("div_subscription").offsetHeight === 0;

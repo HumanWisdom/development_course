@@ -64,10 +64,15 @@
     gap: 6px;
     font-size: 15px;;
   }
-  .header_subnav_inner a:hover {
-    color: #803358;
+  .header_subnav_inner a:hover,
+  .header_subnav_inner a:focus,
+  .header_subnav_inner a:active,
+  .header_subnav_inner a.active_nav,
+  .header_subnav_inner a.active_nav:hover,
+  .header_subnav_inner a.active_nav:focus {
+    color: #803358 !important;
   }
-  /* Desktop/tablet: cream subnav only. Mobile: hidden — links live in hamburger menu */
+  /* Desktop (≥1025px): cream subnav. ≤1024px: hamburger visible — hide subnav; links live in drawer */
   .header_nav_mobile_only {
     display: none !important;
   }
@@ -85,12 +90,6 @@
       padding: 12px 0;
       height: auto !important;
       min-height: 0;
-    }
-    .header_subnav {
-      display: none !important;
-    }
-    .header_nav_mobile_only {
-      display: list-item !important;
     }
     /* Top row: logo | compact CTA + menu — avoid oversized button crowding the bar */
     .header_main_inner > .dflex_end {
@@ -118,6 +117,12 @@
     .header_main_inner .mobile-nav-show {
       margin: 0 !important;
       flex-shrink: 0;
+    }
+  }
+  @media (min-width: 1025px) {
+    .mobile-nav-show,
+    .mobile-nav-hide {
+      display: none !important;
     }
   }
   @media (min-width: 768px) {
@@ -225,6 +230,13 @@
 
 /* Keep mobile nav off-screen before main.css loads (prevents header CLS) */
 @media (max-width: 1024px) {
+  /* Match hamburger visibility: hide cream audience bar; links are in the drawer */
+  .header_subnav {
+    display: none !important;
+  }
+  .header_nav_mobile_only {
+    display: list-item !important;
+  }
   .header_fixed .navbar {
     position: fixed;
     inset: 0;

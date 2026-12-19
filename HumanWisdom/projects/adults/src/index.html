@@ -10,7 +10,8 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="facebook-domain-verification" content="zxnan2nc1tyzk3dayx6ef3iluoo8hy" />
   <meta http-equiv="Cross-Origin-Opener-Policy" content="same-origin" />
-  <meta name="google-signin-client_id" content="907009432190-v7bpjvuurie68eakqf5neovb5oj3h0b0.apps.googleusercontent.com">
+  <meta name="google-signin-client_id"
+    content="907009432190-v7bpjvuurie68eakqf5neovb5oj3h0b0.apps.googleusercontent.com">
   <meta property="og:title" id="tag1" content="HappierMe: Master your mind" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://happierme.app/" />
@@ -19,8 +20,7 @@
   <meta property="og:image" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
   <!-- content="https://d1tenzemoxuh75.cloudfront.net/assets/images/tiles/dashboard/feature/feature_title_01.jpg" /> -->
   <!-- <meta property="og:image:alt"  content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.png" /> -->
-  <meta property="og:image:alt"
-    content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
+  <meta property="og:image:alt" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
   <!-- content="https://d1tenzemoxuh75.cloudfront.net/assets/images/tiles/dashboard/feature/feature_title_01.jpg" /> -->
 
   <meta property="og:image:width" content="414" />
@@ -112,8 +112,9 @@
   <!-- /poppins regular 500 -->
 
   <script src="https://apis.google.com/js/platform.js" async defer></script>
-  <script src="https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js" async defer></script>
-<script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js" async
+    defer></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
   <!-- <script src="https://kit.fontawesome.com/c233f16095.js" crossorigin="anonymous"></script> -->
 
@@ -157,14 +158,11 @@
     </script> -->
   <!-- /google analytics -->
 
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FKDYH1CRQ"></script>
+  <!-- Google tag (gtag.js) - measurement ID configured via environment.gaMeasurementId -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
-
-    gtag('config', 'G-9FKDYH1CRQ');
   </script>
 
   <noscript>
@@ -230,15 +228,15 @@
       // ADT.Tag = ADT.Tag || {};
 
       let getAt_Gt = localStorage.getItem("adtraction");
-if( getAt_Gt != null && getAt_Gt != undefined && getAt_Gt != "")
- {    let t = localStorage.getItem('stripeqty');
+      if (getAt_Gt != null && getAt_Gt != undefined && getAt_Gt != "") {
+        let t = localStorage.getItem('stripeqty');
         let c = localStorage.getItem('stripecountrycode');
         let am = localStorage.getItem('stripeamount');
         let cpn = localStorage.getItem('stripeDiscountCode');
         let ti = localStorage.getItem('stripeid');
 
         // window.ADT.Tag.t = t ? t : 0;
-      window.ADT.Tag.t =3;
+        window.ADT.Tag.t = 3;
 
         window.ADT.Tag.c = "GBP";
         window.ADT.Tag.am = am ? [am] : 0;
@@ -424,7 +422,7 @@ if( getAt_Gt != null && getAt_Gt != undefined && getAt_Gt != "")
       });
       $(document).on('click', '#btnShare', function () {
         if (window.AndroidHandler) {
-          if(this.rel=="module")
+          if (this.rel == "module")
             window.AndroidHandler.share(window.location.href + "?t=" + JSON.parse(localStorage.getItem("token")));
           else
             window.AndroidHandler.share(window.location.href);
@@ -468,7 +466,7 @@ if( getAt_Gt != null && getAt_Gt != undefined && getAt_Gt != "")
       });
 
 
-       $(document).on('click', '#btnBack', function () {
+      $(document).on('click', '#btnBack', function () {
         if (window.AndroidHandler) {
           window.AndroidHandler.back();
         }

@@ -4,9 +4,9 @@
 
   <head>
     <title>Why are we critical of others?</title>
-    <meta property="title" content="Why are we critical of others?">
-    <meta property="description" content="Criticism is the disapproval of people, not for having faults, but having faults different from your own - Anon.">
-    <meta property="keyword" content="Relationships, Be happier">
+    <meta property="title" content="Why Are We So Self-Critical? Understanding Self-Esteem">
+    <meta property="description" content="Understand why self-criticism affects confidence and happiness. Explore how negative self-images influence your thinking and how self-awareness can help.">
+    <meta property="keyword" content="Why are we self-critical | Negative self-talk| Self-criticism| Building self-esteem| Self-confidence| Self-worth| Overcoming negative thoughts" >
 
     <!-- vendor_header -->
     <?php Template::vendorHeader(); ?>

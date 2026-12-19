@@ -9,6 +9,13 @@ body.page-work section.hpt120px {
   padding-top: 170px;
 }
 
+/* ≤1024px: cream subnav hidden with hamburger — header is 120px only */
+@media (max-width: 1024px) {
+  body.page-work section.hpt120px {
+    padding-top: 120px;
+  }
+}
+
 body.page-work .healthcare-hero-shell .mt3rem {
   margin-top: 0 !important;
 }
@@ -149,6 +156,39 @@ body.page-work .healthcare-hero-shell .absolute_desc_m > .work-hero-stack {
     margin: 0 !important;
     object-fit: cover !important;
     object-position: center center !important;
+  }
+
+  /* Vertically center copy in the taller wide banner (not a fixed top offset) */
+  body.page-work .healthcare-hero-shell .absolute_desc,
+  body.page-work .healthcare-hero-shell .absolute_desc_m {
+    top: 50% !important;
+    bottom: auto !important;
+    left: max(20px, calc(50% - 490px)) !important;
+    right: auto !important;
+    width: 480px !important;
+    max-width: calc(100% - 40px) !important;
+    transform: translateY(-50%) !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+  }
+
+  body.page-work .healthcare-hero-shell .absolute_desc > .work-hero-stack,
+  body.page-work .healthcare-hero-shell .absolute_desc_m > .work-hero-stack,
+  body.page-work .healthcare-hero-shell .work-hero-stack {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    text-align: left !important;
+  }
+
+  body.page-work .healthcare-hero-shell .work-hero-stack h1,
+  body.page-work .healthcare-hero-shell .work-hero-stack h5,
+  body.page-work section.hpt120px .absolute_desc_m .work-hero-stack h1,
+  body.page-work section.hpt120px .absolute_desc_m .work-hero-stack h5 {
+    text-align: left !important;
+  }
+
+  body.page-work .healthcare-hero-shell .work-hero-ctas {
+    justify-content: flex-start !important;
   }
 }
 
@@ -1069,7 +1109,7 @@ body.page-work .work-blog-section {
 }
 
 body.page-work .work-blog-section .work-blog-header {
-  margin: 0 0 40px !important;
+  margin: 0 !important;
   padding: 0 !important;
 }
 
@@ -2002,7 +2042,7 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
     max-width: none !important;
   }
 
-  /* ----- 9. Human skills — flat list (no cream cards) ----- */
+  /* ----- 9. Human skills — cream cards (match healthcare / desktop) ----- */
   body.page-work .work-skills-section11 .work-section-inner,
   body.page-work .work-skills-section .work-section-inner {
     gap: 24px !important;
@@ -2019,9 +2059,9 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
 
   body.page-work .work-skill-card,
   body.page-work .work-skills-grid > .work-skill-card:nth-child(-n+3) {
-    background: transparent !important;
-    border-radius: 0 !important;
-    padding: 0 !important;
+    background: #fff7e6 !important;
+    border-radius: 20px !important;
+    padding: 24px !important;
     min-height: 0 !important;
     height: auto !important;
     max-width: none !important;
@@ -2360,6 +2400,11 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
   body.page-work .work-blog-footer .work-blog-nav {
     display: none !important;
     margin: 0 !important;
+  }
+
+  /* Figma 13522:15444 ends, footer starts ~34px later. main gap is 60px, so pull the footer up. */
+  body.page-work main#main > .dfooter {
+    margin-top: calc(34px - 60px) !important;
   }
 
   /* Skills header title↔body already 15 via .work-section-head; ensure 24 to list */

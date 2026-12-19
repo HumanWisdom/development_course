@@ -1,12 +1,12 @@
-﻿<?php require_once __DIR__ . '/../includes/Template.php'; use GetStarted\Includes\Template; ?>
+<?php require_once __DIR__ . '/../includes/Template.php'; use GetStarted\Includes\Template; ?>
 <!DOCTYPE html>
 <html lang="en">
 
   <head>
     <title>Self-Awareness can help relationships flourish</title>
-    <meta property="title" content="Wisdom can help relationships flourish">
-    <meta property="description" content="Wisdom, which comes from a deeper understanding of ourselves, can lead to greater self-awareness and help relationships flourish.">
-    <meta property="keyword" content="Work and Leadership, Relationships">
+    <meta property="title" content="How Self-Awareness Improves Relationships | HappierMe">
+    <meta property="description" content="Discover how self-awareness improves communication, emotional intelligence, empathy and understanding to build healthier and happier relationships.">
+    <meta property="keyword" content="Self-awareness in relationships | Healthy relationships || Relationship communication| Emotional intelligence in relationships| Building stronger relationships|Understanding your partner|Relationship improvement">
 
     <!-- vendor_header -->
     <?php Template::vendorHeader(); ?>

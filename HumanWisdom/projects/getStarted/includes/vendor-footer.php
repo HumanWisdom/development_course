@@ -24,18 +24,26 @@ window.__HW_PAGE_ASSETS__=<?php echo json_encode($hw_asset_payload, JSON_UNESCAP
 <?php endif; ?>
 
 <?php if (hw_page_assets_flag('js', 'gtag_deferred')) : ?>
+<?php
+require_once __DIR__ . '/api-config.php';
+$hwGaId = htmlspecialchars(hw_ga_measurement_id(), ENT_QUOTES, 'UTF-8');
+?>
 <script>
 window.addEventListener("load", function () {
+  var gaId = window.HW_GA_MEASUREMENT_ID || "<?= $hwGaId ?>";
   var s = document.createElement("script");
   s.async = true;
-  s.src = "https://www.googletagmanager.com/gtag/js?id=G-1WBHRGL7VH";
+  s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(gaId);
   document.head.appendChild(s);
   s.onload = function () {
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    window.gtag = gtag;
-    gtag("js", new Date());
-    gtag("config", "G-1WBHRGL7VH");
+    window.gtag = window.gtag || gtag;
+    if (!window.__hwGtagConfigured) {
+      window.__hwGtagConfigured = true;
+      gtag("js", new Date());
+      gtag("config", gaId);
+    }
   };
 });
 </script>

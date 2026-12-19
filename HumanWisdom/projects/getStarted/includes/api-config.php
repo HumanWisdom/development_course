@@ -46,3 +46,10 @@ if (!function_exists('hw_api_config')) {
         return $cfg;
     }
 }
+
+if (!function_exists('hw_ga_measurement_id')) {
+    function hw_ga_measurement_id()
+    {
+        return 'G-MYN4WY7MGL';
+    }
+}

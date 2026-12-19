@@ -73,6 +73,23 @@ export class BlogArticlePage {
     return inputString;
   }
 
+  onBlogContentClick(event: MouseEvent) {
+    const target = (event.target as HTMLElement)?.closest('[data-blog-video-src]') as HTMLElement | null;
+    if (!target) return;
+    const videoSrc = target.getAttribute('data-blog-video-src');
+    if (!videoSrc) return;
+    const video = document.createElement('video');
+    video.controls = true;
+    video.autoplay = true;
+    video.playsInline = true;
+    video.style.width = '100%';
+    const source = document.createElement('source');
+    source.src = videoSrc;
+    source.type = 'video/mp4';
+    video.appendChild(source);
+    target.parentNode?.replaceChild(video, target);
+  }
+
   getblog() {
     this.isLoading = true;
     localStorage.setItem('blogId', this.blogid);
@@ -101,6 +118,22 @@ export class BlogArticlePage {
     const images = tempEl.querySelectorAll('img');
     for (const img of Array.from(images)) {
       (img as HTMLElement).style.width = '100%';
+    }
+
+    // Replace inline <video> elements with click-to-play placeholders so Googlebot
+    // does not flag blog articles as non-watch pages with embedded videos.
+    const videos = tempEl.querySelectorAll('video');
+    for (const video of Array.from(videos)) {
+      const sourceEl = video.querySelector('source');
+      const videoSrc = video.getAttribute('src') || (sourceEl ? sourceEl.getAttribute('src') : '') || '';
+      if (!videoSrc) continue;
+      const placeholder = document.createElement('div');
+      placeholder.setAttribute('data-blog-video-src', videoSrc);
+      placeholder.setAttribute('role', 'button');
+      placeholder.setAttribute('tabindex', '0');
+      placeholder.style.cssText = 'cursor:pointer;background:#1a1a1a;border-radius:12px;padding:48px 16px;margin:12px 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:100%;';
+      placeholder.innerHTML = '<span style="width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,0.9);display:flex;align-items:center;justify-content:center;font-size:22px;color:#000;pointer-events:none;">&#9654;</span><span style="color:#ffffff;font-size:14px;font-weight:500;pointer-events:none;">Watch video</span>';
+      video.parentNode?.replaceChild(placeholder, video);
     }
 
     res.Blog = tempEl.innerHTML;

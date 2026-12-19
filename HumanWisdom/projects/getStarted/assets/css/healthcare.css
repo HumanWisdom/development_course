@@ -9,6 +9,13 @@ body.page-healthcare section.hpt120px {
   padding-top: 170px;
 }
 
+/* ≤1024px: cream subnav hidden with hamburger — header is 120px only */
+@media (max-width: 1024px) {
+  body.page-healthcare section.hpt120px {
+    padding-top: 120px;
+  }
+}
+
 body.page-healthcare .healthcare-hero-shell .mt3rem {
   margin-top: 0 !important;
 }
@@ -134,6 +141,39 @@ body.page-healthcare .healthcare-hero-shell .absolute_desc_m > .hc-hero-stack {
     object-fit: cover !important;
     object-position: center center !important;
   }
+
+  /* Vertically center copy in the taller wide banner (not a fixed top offset) */
+  body.page-healthcare .healthcare-hero-shell .absolute_desc,
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m {
+    top: 50% !important;
+    bottom: auto !important;
+    left: max(20px, calc(50% - 490px)) !important;
+    right: auto !important;
+    width: 507px !important;
+    max-width: calc(100% - 40px) !important;
+    transform: translateY(-50%) !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell .absolute_desc > .hc-hero-stack,
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m > .hc-hero-stack,
+  body.page-healthcare .healthcare-hero-shell .hc-hero-stack {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    text-align: left !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell .hc-hero-stack h1,
+  body.page-healthcare .healthcare-hero-shell .hc-hero-stack h5,
+  body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h1,
+  body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h5 {
+    text-align: left !important;
+  }
+
+  body.page-healthcare .healthcare-hero-shell .hc-hero-ctas {
+    justify-content: flex-start !important;
+  }
 }
 
 @media screen and (max-width: 1599px) {
@@ -177,6 +217,15 @@ body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h5 {
 
 body.page-healthcare .hc-hero-link-chevron {
   display: none;
+}
+
+@media (min-width: 1441px) {
+  body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h1,
+  body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h5,
+  body.page-healthcare .healthcare-hero-shell .hc-hero-stack h1,
+  body.page-healthcare .healthcare-hero-shell .hc-hero-stack h5 {
+    text-align: left !important;
+  }
 }
 
 body.page-healthcare .hc-hero-ctas {
@@ -290,9 +339,20 @@ body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):hover,
 body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):focus:hover,
 body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):active,
 body.page-healthcare .hc-hero-ctas a.hc-hero-btn:not(.hc-hero-btn--outline):hover,
-body.page-healthcare .hc-hero-ctas a.hc-hero-btn:not(.hc-hero-btn--outline):active {
+body.page-healthcare .hc-hero-ctas a.hc-hero-btn:not(.hc-hero-btn--outline):active,
+body.page-healthcare .hc-hero-try > a.hc-hero-btn:hover,
+body.page-healthcare .hc-hero-try > a.hc-hero-btn:focus:hover,
+body.page-healthcare .hc-hero-try > a.hc-hero-btn:active,
+body.page-healthcare .healthcare-hero-shell .absolute_desc .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):hover,
+body.page-healthcare .healthcare-hero-shell .absolute_desc .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):focus:hover,
+body.page-healthcare .healthcare-hero-shell .absolute_desc .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):active,
+body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):hover,
+body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):focus:hover,
+body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):active {
   background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
+  background-image: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
   color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
   text-decoration: none !important;
 }
 
@@ -875,6 +935,182 @@ body.page-healthcare .owl_testimonials .hc-testimonials-footer {
   width: 100%;
 }
 
+body.page-healthcare a.hc-testimonials-more,
+body.page-healthcare a.hc-blog-more {
+  position: static !important;
+  right: auto !important;
+  left: auto !important;
+  width: auto !important;
+  margin: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px;
+  text-decoration: none !important;
+  color: #d7586b !important;
+}
+
+body.page-healthcare a.hc-testimonials-more h4,
+body.page-healthcare a.hc-blog-more h4 {
+  color: #d7586b !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+  margin: 0 !important;
+  width: auto !important;
+  max-width: none !important;
+  display: inline !important;
+  font-family: Poppins, sans-serif !important;
+  font-size: 18px !important;
+  font-weight: 500 !important;
+  line-height: 1 !important;
+  text-align: left !important;
+}
+
+body.page-healthcare a.hc-testimonials-more .chevron-pink,
+body.page-healthcare a.hc-blog-more .chevron-pink,
+body.page-healthcare a.hc-testimonials-more .chevron-pink .bi,
+body.page-healthcare a.hc-blog-more .chevron-pink .bi {
+  color: #d7586b !important;
+  text-decoration: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 2px 0 0 !important;
+  position: static !important;
+  line-height: 1 !important;
+  font-size: 12px !important;
+  transform: none !important;
+  -webkit-text-stroke: 0.6px;
+}
+
+body.page-healthcare a.hc-testimonials-more:hover,
+body.page-healthcare a.hc-testimonials-more:hover h4,
+body.page-healthcare a.hc-testimonials-more:hover .chevron-pink,
+body.page-healthcare a.hc-testimonials-more:hover .chevron-pink .bi,
+body.page-healthcare a.hc-blog-more:hover,
+body.page-healthcare a.hc-blog-more:hover h4,
+body.page-healthcare a.hc-blog-more:hover .chevron-pink,
+body.page-healthcare a.hc-blog-more:hover .chevron-pink .bi {
+  color: #803358 !important;
+}
+
+body.page-healthcare a.hc-blog-more h4 {
+  line-height: 1.5 !important;
+}
+
+body.page-healthcare .hc-blog-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: relative !important;
+  margin: 20px auto 0 !important;
+  min-height: 26px;
+  width: min(980px, calc(100% - 40px));
+}
+
+body.page-healthcare .hc-blog-footer .hc-blog-nav.coaches-nav-btns {
+  position: absolute !important;
+  right: 0 !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin: 0 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 2;
+  pointer-events: auto !important;
+}
+
+body.page-healthcare .hc-blog-footer .hc-blog-nav .coach-arrow {
+  width: 26px !important;
+  height: 26px !important;
+  min-width: 26px !important;
+  min-height: 26px !important;
+  border-radius: 50% !important;
+  border: 0 !important;
+  background: rgba(173, 173, 173, 1) !important;
+  color: #fff !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  cursor: pointer;
+}
+
+body.page-healthcare .hc-blog-footer .hc-blog-nav .coach-arrow:disabled {
+  opacity: 0.5 !important;
+  cursor: default;
+}
+
+/* Desktop native scroll — same behaviour as index #blog-scroll (full L→R) */
+@media (min-width: 768px) {
+  body.page-healthcare .owl_blog > .owl-carousel.hc-blog-native,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+    align-items: stretch !important;
+    gap: 40px !important;
+    width: 100vw !important;
+    max-width: none !important;
+    margin: 0 0 0 calc(50% - 50vw) !important;
+    padding: 0 !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-behavior: smooth;
+    overscroll-behavior-x: contain;
+    overscroll-behavior-y: auto;
+    touch-action: pan-x pan-y;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native::-webkit-scrollbar {
+    display: none !important;
+    height: 0 !important;
+  }
+
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .owl-stage-outer,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .owl-stage {
+    display: contents !important;
+    width: auto !important;
+    transform: none !important;
+  }
+
+  /* Match index #blog-scroll first-card inset */
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native > .item:first-child {
+    margin-left: max(20px, calc((100vw - 980px) / 2)) !important;
+  }
+
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native > .item,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .owl-item,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .owl-item > .item {
+    flex: 0 0 470px !important;
+    width: 470px !important;
+    max-width: 470px !important;
+    margin: 0 !important;
+    float: none !important;
+  }
+
+  /* No trailing spacer — last tile can scroll fully to the right edge (index behaviour) */
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native::after {
+    content: none !important;
+    display: none !important;
+    flex: 0 0 0 !important;
+  }
+
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .div_blog {
+    width: 470px !important;
+    max-width: 470px !important;
+    height: 370px !important;
+  }
+}
+
 /* ---------- 8. Human skills (cards 313×355 / 324, gap 20, pad 36) ---------- */
 body.page-healthcare .hc-skills-section {
   padding-top: 100px;
@@ -934,9 +1170,10 @@ body.page-healthcare .hc-skill-text {
 }
 
 /* ---------- 9. Measure wellbeing
-   Figma 13522:12630: cream banner 1440×400; image ~503×630 overflows top+bottom (~115 each) ---------- */
+   Figma 13522:13012: section 630; cream 400 @ top 115; image ~464×600 in 503×630; +100 gap to form ---------- */
 body.page-healthcare .hc-measure {
   margin-top: 100px;
+  margin-bottom: 100px;
   padding: 0;
   position: relative;
   height: 630px;
@@ -948,6 +1185,7 @@ body.page-healthcare .hc-measure-band {
   left: 0;
   right: 0;
   top: 115px;
+  bottom: auto;
   height: 400px;
   background: #fff7e6;
   padding: 0;
@@ -980,13 +1218,16 @@ body.page-healthcare .hc-measure-media {
 }
 
 body.page-healthcare .hc-measure-media img {
-  width: 463px;
+  width: 464px;
   max-width: 100%;
   height: 600px;
+  max-height: 600px;
   display: block;
-  transform: rotate(-3.88deg);
-  box-shadow: none;
   object-fit: contain;
+  object-position: center center;
+  transform: rotate(-3.88deg);
+  /* Match work/education — box-shadow on the rotated rect draws a slanted white edge */
+  box-shadow: none;
 }
 
 body.page-healthcare .hc-measure-copy {
@@ -1050,7 +1291,9 @@ body.page-healthcare .hc-measure-copy p {
 
 /* ---------- 10. Demo form (Figma 13522:12643 — title 36/1.2, CTAs 47, gap 10) ---------- */
 body.page-healthcare #bring_happierme {
-  margin-top: 100px;
+  margin-top: 0;
+  padding-top: 0 !important;
+  padding-bottom: 0;
   scroll-margin-top: 180px;
 }
 
@@ -1158,7 +1401,7 @@ body.page-healthcare .hc-blog-section {
 }
 
 body.page-healthcare .hc-blog-section .hc-blog-header {
-  margin: 0 0 40px !important;
+  margin: 0 0 60px !important;
   padding: 0 !important;
 }
 
@@ -1270,22 +1513,28 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
   body.page-healthcare main#main {
     display: flex;
     flex-direction: column;
-    gap: 60px;
-    margin-top: 60px;
+    gap: 60px; /* Figma 13522:15110 root gap */
+    margin-top: 0 !important;
+    padding-top: 0 !important;
   }
 
+  /* index.css sets section+section { margin-top: 60px } at ≤768 — doubles main flex gap to 120 */
+  body.page-healthcare main#main > section + section,
   body.page-healthcare main#main > section,
   body.page-healthcare main#main > .hc-measure,
-  body.page-healthcare #bring_happierme {
+  body.page-healthcare main#main > .hc-measure + #bring_happierme,
+  body.page-healthcare #bring_happierme,
+  body.page-healthcare main#main > .hc-blog-section,
+  body.page-healthcare main#main > .dfooter {
     margin-top: 0 !important;
     margin-bottom: 0 !important;
   }
 
-  /* ----- 1. Hero — Figma 13522:15760 (375×730) ----- */
+  /* ----- 1. Hero — Figma 13522:15110 / 15132 (375×700, pt 36) ----- */
   body.page-healthcare .healthcare-hero-shell {
     height: auto !important;
     max-height: none !important;
-    min-height: 730px !important;
+    min-height: 700px !important;
     overflow: hidden !important;
   }
 
@@ -1293,7 +1542,7 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
   body.page-healthcare .healthcare-hero-shell .mt3rem {
     height: 100% !important;
     max-height: none !important;
-    min-height: 730px !important;
+    min-height: 700px !important;
     overflow: hidden !important;
   }
 
@@ -1302,7 +1551,7 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     width: 100% !important;
     height: 100% !important;
     max-height: none !important;
-    min-height: 730px !important;
+    min-height: 700px !important;
     object-fit: cover !important;
     object-position: center bottom !important;
     display: block !important;
@@ -1322,7 +1571,7 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
   body.page-healthcare .healthcare-hero-shell .absolute_desc,
   body.page-healthcare .healthcare-hero-shell .absolute_desc_m {
     position: absolute !important;
-    top: 50px !important;
+    top: 36px !important;
     left: 0 !important;
     right: 0 !important;
     bottom: auto !important;
@@ -1346,7 +1595,7 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     display: flex !important;
     flex-direction: column !important;
     align-items: center !important;
-    gap: 15px !important;
+    gap: 0 !important;
     box-sizing: border-box !important;
     text-align: center !important;
   }
@@ -1367,13 +1616,13 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     text-align: center !important;
   }
 
-  /* Figma 13522:15764 — 15px Regular lh 1.5 rgba(0,0,0,0.76) */
+  /* Figma 13522:15134 — title↔subtitle 15px */
   body.page-healthcare .hc-hero-stack h5,
   body.page-healthcare .healthcare-hero-shell .absolute_desc_m h5,
   body.page-healthcare section.hpt120px .absolute_desc_m .hc-hero-stack h5 {
     width: 335px !important;
     max-width: 335px !important;
-    margin: 0 !important;
+    margin: 15px 0 0 !important;
     font-family: Poppins, sans-serif !important;
     font-size: 15px !important;
     font-weight: 400 !important;
@@ -1384,7 +1633,7 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     text-align: center !important;
   }
 
-  /* Figma 13522:15765 — 24px from subtitle (15 gap + 9 margin-top), 9px gap between try-block and demo link */
+  /* Figma 13522:15133 — 20px to CTAs; 15137 — 9px try↔demo */
   body.page-healthcare .hc-hero-ctas,
   body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas {
     display: flex !important;
@@ -1393,7 +1642,7 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     align-items: center !important;
     justify-content: center !important;
     gap: 9px !important;
-    margin-top: 9px !important;
+    margin-top: 20px !important;
     width: 335px !important;
     max-width: 335px !important;
   }
@@ -1441,6 +1690,17 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     background: linear-gradient(180deg, #ed7d6f 0%, #d7586b 100%) !important;
     border: 0 !important;
     box-sizing: border-box !important;
+  }
+
+  body.page-healthcare .hc-hero-try > a.hc-hero-btn:hover,
+  body.page-healthcare .hc-hero-try > a.hc-hero-btn:focus:hover,
+  body.page-healthcare .hc-hero-try > a.hc-hero-btn:active,
+  body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):hover,
+  body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline):active {
+    background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
+    background-image: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
   }
 
   /* Figma 13522:15767 — underlined black link + chevron */
@@ -1496,8 +1756,8 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     color: #000;
   }
 
-  /* ----- 2. Trust bar — Figma 13522:15772 ----- */
-  body.page-healthcare .hc-trust {
+  /* ----- 2. Trust bar — Figma 13522:15144 (py 40, gap 30) ----- */
+  body.page-healthcare main#main > section.hc-trust {
     height: auto !important;
     padding: 40px 20px !important;
     margin: 0 !important;
@@ -1651,6 +1911,13 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     justify-content: flex-start !important;
     -webkit-overflow-scrolling: touch;
     box-sizing: border-box !important;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+
+  body.page-healthcare .hc-challenge-cards::-webkit-scrollbar {
+    display: none !important;
+    height: 0 !important;
   }
 
   body.page-healthcare .hc-challenge-card {
@@ -1899,10 +2166,18 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
+    align-items: stretch !important;
     overflow-x: auto !important;
     gap: 20px !important;
     padding: 0 20px !important;
     -webkit-overflow-scrolling: touch;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+
+  body.page-healthcare .owl_testimonials .owl-carousel.hc-testimonials-native::-webkit-scrollbar {
+    display: none !important;
+    height: 0 !important;
   }
 
   body.page-healthcare .owl_testimonials .owl-carousel.hc-testimonials-native > .item,
@@ -1911,7 +2186,8 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     min-width: 315px !important;
     max-width: 315px !important;
     flex: 0 0 315px !important;
-    height: auto !important;
+    align-self: stretch !important;
+    display: flex !important;
     margin: 0 !important;
   }
 
@@ -1920,13 +2196,14 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     width: 315px !important;
     min-width: 315px !important;
     max-width: 315px !important;
-    height: auto !important;
-    min-height: 0 !important;
+    height: 100% !important;
+    min-height: 280px !important;
     max-height: none !important;
     padding: 24px !important;
     border-radius: 20px !important;
     background: #fff7e6 !important;
     gap: 15px !important;
+    box-sizing: border-box !important;
   }
 
   body.page-healthcare .owl_testimonials .hc-testimonial-name {
@@ -1953,7 +2230,18 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
   }
 
   body.page-healthcare .hc-testimonials-footer {
-    display: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 16px 0 0 !important;
+    padding: 0 20px !important;
+    min-height: 0 !important;
+  }
+
+  body.page-healthcare .hc-testimonials-footer a.hc-testimonials-more h4 {
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
   }
 
   /* ----- 8. Human skills — flat list ----- */
@@ -1972,9 +2260,9 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
 
   body.page-healthcare .hc-skill-card,
   body.page-healthcare .hc-skills-grid > .hc-skill-card:nth-child(-n+3) {
-    background: transparent !important;
-    border-radius: 0 !important;
-    padding: 0 !important;
+    background: #fff7e6 !important;
+    border-radius: 20px !important;
+    padding: 24px !important;
     min-height: 0 !important;
     height: auto !important;
     max-width: none !important;
@@ -2062,6 +2350,11 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     object-fit: contain !important;
     transform: rotate(-3.88deg) !important;
     box-shadow: none !important;
+  }
+
+  /* Page rhythm is the 60px flex gap. Adjacent-section margin would double it. */
+  body.page-healthcare main#main > .hc-measure + #bring_happierme {
+    margin-top: 0 !important;
   }
 
   /* ----- 10. Demo form — py 40, gaps 40, full-width CTA ----- */
@@ -2360,9 +2653,21 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     text-decoration: underline !important;
   }
 
+  /* Beat desktop .coaches-nav-btns { display:flex !important } specificity */
   body.page-healthcare .hc-blog-nav,
-  body.page-healthcare .hc-blog-footer .hc-blog-nav {
+  body.page-healthcare .hc-blog-footer .hc-blog-nav,
+  body.page-healthcare .hc-blog-footer .hc-blog-nav.coaches-nav-btns {
     display: none !important;
     margin: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+
+  body.page-healthcare .hc-blog-footer .hc-blog-more h4 {
+    font-size: 15px !important;
+  }
+
+  body.page-healthcare main#main > .dfooter {
+    margin-top: -28px !important;
   }
 }
