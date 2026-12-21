@@ -446,7 +446,7 @@
                                                                                         resources and practical tools
                                                                                         for managing everyday <a
                                                                                             class="blog_highlight_peach td_underline fs_15px"
-                                                                                            href="https://happierme.app/adults/stress">stress</a>,
+                                                                                            href="https://happierme.app/adults/stress" aria-label="stress">stress</a>,
                                                                                         anxiety, overthinking, and
                                                                                         emotional challenges.</b> Users
                                                                                     can explore mindfulness practices,
@@ -471,7 +471,7 @@
                                                                                 <h6 class="hs_desc">
                                                                                     Yes. HappierMe includes <a
                                                                                         class="blog_highlight_peach td_underline fs_15px"
-                                                                                        href="https://happierme.app/adults/explore#relationships">
+                                                                                        href="https://happierme.app/adults/explore#relationships" aria-label="relationship">
                                                                                         relationship</a> <b style="font-weight:600";> - focused
                                                                                         educational content and
                                                                                         practical resources </b>
@@ -500,7 +500,7 @@
                                                                                     Yes. Personal growth is a core part
                                                                                     of HappierMe. The app helps users
                                                                                     develop <a
-                                                                                        class="blog_highlight_peach td_underline fs_15px"
+                                                                                        class="blog_highlight_peach td_underline fs_15px" aria-label="self-awareness"
                                                                                         href="https://happierme.app/adults/explore#self-awareness">self-awareness</a>,
                                                                                     <b style="font-weight:600";>emotional intelligence,
                                                                                         confidence, resilience,
@@ -527,7 +527,7 @@
                                                                                 <h6 class="hs_desc">
                                                                                     Yes. HappierMe can provide <a
                                                                                         class="blog_highlight_peach td_underline fs_15px"
-                                                                                        href="https://happierme.app/adults/chat-bot">personalized
+                                                                                        href="https://happierme.app/adults/chat-bot" aria-label="personalized">personalized
                                                                                         guidance through Olly AI</a>,
                                                                                     which helps users reflect on their
                                                                                     needs and directs them toward

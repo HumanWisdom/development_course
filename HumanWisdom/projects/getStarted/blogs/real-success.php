@@ -56,7 +56,7 @@
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                 <h4 class="mtb0px blog_desc blog_highlight_black">
                   Real 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/success-failure">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/success-failure"  aria-label="sucess">
                     success
                   </a>
                   lies in how you are on the inside
@@ -159,7 +159,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   In the pursuit of success we may not have looked after our health or paid enough attention to our relationships and may find both in disarray, further contributing to our unhappiness. In any pursuit there is always the chance of disappointment and failure, and that can make us stressed, anxious, or depressed. Or we may 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/comparison">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/comparison" aria-label="comparison">
                     compare ourselves with others, 
                   </a>
                   and feel less than them and think our lives are a failure, when in fact we may have much to be grateful for. It is a paradox that the journey to success which we thought would make us happier, may in fact end up doing the opposite.
@@ -209,19 +209,19 @@
                     If you do want to begin your journey to discover this sense of peace and happiness within you, 
                   </span>
                   the 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/"  aria-label="HappierMe app">
                     HappierMe app 
                   </a>
                   (formerly HumanWisdom) has all the 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/awareness">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/awareness" aria-label="self-awarness">
                     self-awareness tools 
                   </a>
                   to help you do so. The additional benefit of this deeper self-understanding is that it helps you understand others better, which leads to 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships" aria-label="relationship">
                     happier relationships. 
                   </a>
                   It also makes you emotionally intelligent, 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication"  aria-label="communication">
                     a better communicator 
                   </a>
                   and more resilient, and this contributes to your success in the world.
@@ -265,7 +265,7 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup"  aria-label="Try happierMe app">
                   Try HappierMe for free
                 </a>
               </div>

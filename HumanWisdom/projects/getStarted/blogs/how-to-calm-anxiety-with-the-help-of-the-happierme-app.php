@@ -56,7 +56,7 @@
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                 <h4 class="mtb0px blog_desc">
                   Are you looking for ways to reduce anxiety and manage stress? The
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/splash_options.html">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/splash_options.html"  aria-label="happierme app">
                     happierme.app
                   </a>
                   can help! Anxiety can be overwhelming, but with the right tools and techniques, it's possible to find relief. In this blog post, we'll explore how the HappierMe app can help you calm anxiety and feel more at ease.
@@ -67,7 +67,7 @@
                     Mindfulness Meditation: 
                   </span>
                   The HappierMe app offers a variety of
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation" aria-label="guided-meditation">
                     guided mindfulness meditations
                   </a>
                   that can help you relax and stay present. By focusing your attention on your breath and body sensations, you can bring yourself into the present moment and let go of anxious thoughts.
@@ -78,7 +78,7 @@
                     Breathing Exercises:
                   </span>
                   Deep breathing is a powerful tool for reducing anxiety. The HappierMe app offers a variety of
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing"  aria-label="breathing-exercise">
                     breathing exercises
                   </a>
                   to help you slow down your breathing and relax your body.
@@ -96,7 +96,7 @@
                     Journaling: 
                   </span>
                   Writing down your thoughts and feelings can help you gain clarity and reduce stress. The HappierMe app includes prompts and exercises to help you get started with journaling and develop a regular practice. There is an
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal"  aria-label="online journal">
                     online journal
                   </a>
                   that you can readily access. It is private to you.
@@ -107,15 +107,15 @@
                     Gratitude Practice:
                   </span>
                   Focusing on gratitude can help shift your perspective and reduce anxious thoughts.
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/"  aria-label="Happier">
                     HappierMe app 
                   </a>
                   includes gratitude prompts and exercises to help you cultivate a sense of appreciation and well-being, using the online journal. Understanding the root cause of fear in our thinking can help us
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety"  aria-label="anxiety">
                     overcome anxiety.
                   </a>
                   The HappierMe app has a dedicated module on
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety"  aria-label="fear-anxiety">
                     Fear and Anxiety
                   </a>
                   to help you explore the root cause of fear.
@@ -123,7 +123,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   The Podcast section on the HappierMe app has a
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/podcast">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/podcast"  aria-label="podcast">
                     podcast 
                   </a>
                   you can listen to on dealing with anxiety.
@@ -159,7 +159,7 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup"  aria-label="try Happierme app">
                   Try HappierMe for free
                 </a>
               </div>
