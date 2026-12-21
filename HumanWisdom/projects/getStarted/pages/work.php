@@ -624,7 +624,7 @@
                   <span class="work-copy-desktop display_m_none">View all blogs</span>
                   <span class="work-copy-mobile display_d_none">View all blogs</span>
                 </h4>
-                <span class="chevron-pink work-copy-desktop display_m_none"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
+                <span class="chevron-pink"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
               </a>
               <div class="owl-theme mt10px work-blog-nav">
                 <div class="owl-controls">
@@ -717,7 +717,7 @@
           line-height: 1.4 !important;
         }
         body.page-work main#main h2.work-blog-title,
-        body.page-work .work-blog-header h2.work-blog-title {
+        body.page-work main#main .work-blog-header h2.work-blog-title {
           line-height: 1.2 !important;
           display: block !important;
           width: 100% !important;
@@ -733,6 +733,10 @@
           max-width: 100% !important;
           text-align: center !important;
           justify-content: center !important;
+        }
+        body.page-work main#main .section-header.work-blog-header [class*="col-10"] {
+          padding-left: 0 !important;
+          padding-right: 0 !important;
         }
         body.page-work #bring_happierme h2.work-demo-title {
           line-height: 1.5 !important;
@@ -994,6 +998,16 @@
             }
             workCover.style.display = 'none';
           });
+        }
+
+        /* Keep hero CTA destinations after render.js rewrites .btn_tff hrefs */
+        var tryFreeBtn = document.querySelector('.work-hero-try a.work-hero-btn');
+        if (tryFreeBtn) {
+          tryFreeBtn.setAttribute('href', '../organisation-choose.php/happierme');
+        }
+        var demoBtnRestore = document.getElementById('requestDemoForWork');
+        if (demoBtnRestore) {
+          demoBtnRestore.setAttribute('href', '/work/demo');
         }
 
         /* Hero “Request a demo” → Bring HappierMe to your organization (#bring_happierme) */

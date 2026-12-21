@@ -150,8 +150,7 @@
 
               <div class="edu-hero-ctas">
                 <div class="edu-hero-try">
-                  <a href="../organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff edu-hero-btn" aria-label="Try free for 10 days
-">
+                  <a href="/organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff edu-hero-btn" aria-label="Try free for 10 days">
                     Try free for 10 days
                   </a>
                   <p class="edu-hero-note">No credit card required</p>
@@ -1023,6 +1022,16 @@
             }
             eduCover.style.display = 'none';
           });
+        }
+
+        /* Keep hero CTA destinations after render.js rewrites .btn_tff hrefs */
+        var tryFreeBtn = document.querySelector('.edu-hero-try a.edu-hero-btn');
+        if (tryFreeBtn) {
+          tryFreeBtn.setAttribute('href', '/organisation-choose.php/happierme');
+        }
+        var demoBtnRestore = document.getElementById('requestDemoForEducation');
+        if (demoBtnRestore) {
+          demoBtnRestore.setAttribute('href', '/education/demo');
         }
 
         /* Hero “Request a demo” → smooth scroll to #bring_happierme */
