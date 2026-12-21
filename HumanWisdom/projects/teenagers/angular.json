@@ -19,6 +19,7 @@
             "polyfills": "projects/adults/src/polyfills.ts",
             "tsConfig": "projects/adults/tsconfig.app.json",
             "assets": [
+              "projects/teenagers/src/pushwoosh-service-worker.js",
               {
                 "glob": "**/*",
                 "input": "projects/adults/src/assets",
