@@ -183,7 +183,7 @@
 
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
                 <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12  col-12 p0">
-                  <a href="https://happierme.app/adults/partnership-webpage/partnership-index">
+                  <a href="https://happierme.app/adults/partnership-webpage/partnership-index" aria-label="Become a partner">
                     <button class="fs_15px fw_600 lh_140p fc_ffffff btn_tff_a" >
                       Become a partner
                     </button>
@@ -214,7 +214,7 @@
 
           <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  col-12 p0">
             <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12  col-12 p0">
-              <a href="https://happierme.app/adults/partnership-webpage/partnership-index">
+              <a href="https://happierme.app/adults/partnership-webpage/partnership-index" aria-label="Become a partner">
                 <button class="fs_15px fw_600 lh_140p fc_ffffff btn_tff_a" >
                   Become a partner
                 </button>
@@ -449,7 +449,7 @@
       <div class="row center_flex mt100px">
         <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  col-10 p0 center_flex">
           <div class="col-lg-2 col-md-2 col-sm-6 col-xs-12  col-12 p0">
-            <a href="https://happierme.app/adults/partnership-webpage/partnership-index" class="btn btn_tff_a fs_15px fw_600 lh_140p fc_ffffff center_flex">
+            <a href="https://happierme.app/adults/partnership-webpage/partnership-index" class="btn btn_tff_a fs_15px fw_600 lh_140p fc_ffffff center_flex" aria-label="Become a partner">
               Become a partner
             </a>
           </div>

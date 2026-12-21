@@ -158,12 +158,12 @@
 
                   <div class="work-hero-ctas">
                     <div class="work-hero-try">
-                      <a href="../organisation-choose.php/happierme" class="fs_15px fw_600 lh_140p fc_ffffff btn_tff work-hero-btn">
+                      <a href="../organisation-choose.php/happierme" class="fs_15px fw_600 lh_140p fc_ffffff btn_tff work-hero-btn" aria-label=" Try free for 10 days">
                         Try free for 10 days
                       </a>
                       <p class="work-hero-note">No credit card required</p>
                     </div>
-                    <a href="/work/demo" class="fs_18px fw_600 lh_140p btn_tff req_button work-hero-btn work-hero-btn--outline" id="requestDemoForWork">
+                    <a href="/work/demo" class="fs_18px fw_600 lh_140p btn_tff req_button work-hero-btn work-hero-btn--outline" id="requestDemoForWork" aria-label="Request a demo">
                       <span class="work-hero-link-label">Request a demo</span>
                       <svg class="work-hero-link-chevron" viewBox="0 0 9 14.73" width="8" height="13" aria-hidden="true" focusable="false">
                         <path d="M1.15 1.2L7.6 7.365L1.15 13.53" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -450,7 +450,7 @@
                   </div>
 
                   <div class="work-testimonials-footer">
-                    <a class="sap work-testimonials-more" href="https://happierme.app/adults/testimonials">
+                    <a class="sap work-testimonials-more" href="https://happierme.app/adults/testimonials" aria-label="View all success stories">
                       <h4 class="mtb0px fs_18px fw_500 lh_150p fc_cb6171 td_underline">
                         View all success stories
                       </h4>
@@ -562,7 +562,7 @@
 
                 <div class="owl_blog">
                   <div class="owl-carousel owl-theme">
-                    <a class="item" data-aos="fade-up" data-aos-delay="200"href="../blogs/to-succeed-as-a-leader-you-need-self-awareness.php">
+                    <a class="item" data-aos="fade-up" data-aos-delay="200"href="../blogs/to-succeed-as-a-leader-you-need-self-awareness.php" aria-label=" To succeed as a leader you need self-awareness">
                       <div class="div_blog">
                         <div class="row">
                           <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
@@ -598,7 +598,8 @@
                       </div>
                     </a>
 
-                    <a class="item" data-aos="fade-up" data-aos-delay="400"href="../blogs/how-can-organizations-reduce-workplace-conflict-and-boost-collaboration.php">
+                    <a class="item" data-aos="fade-up" data-aos-delay="400"href="../blogs/how-can-organizations-reduce-workplace-conflict-and-boost-collaboration.php" aria-label="How can organizations reduce workplace conflict and boost collaboration? 
+">
                       <div class="div_blog">
                         <div class="row">
                           <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0">
@@ -618,7 +619,7 @@
                   </div>
 
             <div class="work-blog-footer">
-              <a class="sap work-blog-more" href="https://happierme.app/adults/blogs">
+              <a class="sap work-blog-more" href="https://happierme.app/adults/blogs" aria-label="View all blogs">
                 <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">
                   <span class="work-copy-desktop display_m_none">View all blogs</span>
                   <span class="work-copy-mobile display_d_none">View all blogs</span>

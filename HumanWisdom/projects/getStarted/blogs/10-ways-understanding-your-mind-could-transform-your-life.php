@@ -96,7 +96,7 @@
                         Stress
                     </span>
                     in the HappierMe app
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="here">
                         here
                     </a>
                 </h4>
@@ -115,7 +115,7 @@
                         Anxiety
                     </span>
                     in the app
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety" aria-label="here">
                         here
                     </a>
                 </h4>
@@ -133,7 +133,7 @@
                     <span class="blog_highlight_black">
                         Relationships
                     </span>
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships" aria-label="here">
                         here
                     </a>
                 </h4>
@@ -152,7 +152,7 @@
                         Happiness
                     </span>
                     module in the app
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/happiness">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/happiness" aria-label="here">
                         here
                     </a>
                 </h4>
@@ -171,7 +171,7 @@
                         Loneliness
                     </span>
                     module in the app
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/loneliness">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/loneliness" aria-label="here">
                         here
                     </a>
                 </h4>
@@ -190,7 +190,7 @@
                         Anger
                     </span>
                     in the app
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/anger">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/anger" aria-label="here">
                         here
                     </a>
                 </h4>
@@ -208,7 +208,7 @@
                     <span class="blog_highlight_black">
                         Addiction
                     </span>
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/habit-addiction">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/habit-addiction" aria-label="here">
                         here
                     </a>
                 </h4>
@@ -226,7 +226,7 @@
                     <span class="blog_highlight_black">
                         Making Better Decisions
                     </span>
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions" aria-label="here">
                         here
                     </a>
                 </h4>
@@ -245,7 +245,7 @@
                         Kindness
                     </span>
                     in the app
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/kindness">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/kindness" aria-label="Kindness here">
                         here
                     </a>
                 </h4>
@@ -264,7 +264,7 @@
                         Communication
                     </span>
                     module in the app
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication" aria-label="communication here">
                         here
                     </a>
                 </h4>
@@ -303,7 +303,7 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try for free">
                   Try HappierMe for free
                 </a>
               </div>

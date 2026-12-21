@@ -2116,9 +2116,10 @@ body.page-healthcare .owl_blog .work-blog-footer .owl-nav .owl-next.disabled {
     display: none !important;
   }
 
+  /* Exclude .hc-blog-native — that strip must scroll L→R like index #blog-scroll */
   body.page-healthcare .owl_blog > .owl-carousel.hc-blog-wide,
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-wide,
-  body.page-healthcare .owl_blog > .owl-carousel:not(.owl-loaded) {
+  body.page-healthcare .owl_blog > .owl-carousel:not(.owl-loaded):not(.hc-blog-native) {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
@@ -2133,7 +2134,7 @@ body.page-healthcare .owl_blog .work-blog-footer .owl-nav .owl-next.disabled {
 
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-wide > .item,
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-wide .owl-item,
-  body.page-healthcare .owl_blog > .owl-carousel:not(.owl-loaded) > .item {
+  body.page-healthcare .owl_blog > .owl-carousel:not(.owl-loaded):not(.hc-blog-native) > .item {
     flex: 0 0 470px !important;
     width: 470px !important;
     max-width: 470px !important;

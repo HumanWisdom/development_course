@@ -9,6 +9,13 @@ body.page-work section.hpt120px {
   padding-top: 170px;
 }
 
+/* ≤1024px: cream subnav hidden with hamburger — header is 120px only */
+@media (max-width: 1024px) {
+  body.page-work section.hpt120px {
+    padding-top: 120px;
+  }
+}
+
 body.page-work .healthcare-hero-shell .mt3rem {
   margin-top: 0 !important;
 }
@@ -2035,7 +2042,7 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
     max-width: none !important;
   }
 
-  /* ----- 9. Human skills — flat list (no cream cards) ----- */
+  /* ----- 9. Human skills — cream cards (match healthcare / desktop) ----- */
   body.page-work .work-skills-section11 .work-section-inner,
   body.page-work .work-skills-section .work-section-inner {
     gap: 24px !important;
@@ -2052,9 +2059,9 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
 
   body.page-work .work-skill-card,
   body.page-work .work-skills-grid > .work-skill-card:nth-child(-n+3) {
-    background: transparent !important;
-    border-radius: 0 !important;
-    padding: 0 !important;
+    background: #fff7e6 !important;
+    border-radius: 20px !important;
+    padding: 24px !important;
     min-height: 0 !important;
     height: auto !important;
     max-width: none !important;

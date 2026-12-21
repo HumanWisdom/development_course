@@ -135,12 +135,12 @@
               <h5>Build self-awareness and emotional skills to manage stress, improve resilience, develop healthier habits and strengthen relationships.</h5>
               <div class="hc-hero-ctas">
                 <div class="hc-hero-try">
-                  <a href="../organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff hc-hero-btn">
+                  <a href="../organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff hc-hero-btn" aria-label="Try free for 10 days">
                     Try free for 10 days
                   </a>
                   <p class="hc-hero-note">No credit card required</p>
                 </div>
-                <a href="/healthcare/demo" id="requestDemoForHealthcare" class="fs_18px fw_600 lh_140p btn_tff req_button hc-hero-btn hc-hero-btn--outline">
+                <a href="/healthcare/demo" id="requestDemoForHealthcare" class="fs_18px fw_600 lh_140p btn_tff req_button hc-hero-btn hc-hero-btn--outline" aria-label="Request a demo">
                   <span class="hc-hero-link-label">Request a demo</span>
                   <span class="hc-hero-link-chevron" aria-hidden="true"><svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.25 1.25L6.75 7L1.25 12.75" stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
                 </a>
@@ -503,7 +503,7 @@
               </div>
 
               <div class="hc-testimonials-footer">
-                <a class="sap hc-testimonials-more" href="https://happierme.app/adults/testimonials">
+                <a class="sap hc-testimonials-more" href="https://happierme.app/adults/testimonials" aria-label="View all success stories">
                   <h4 class="mtb0px fs_18px fw_500 lh_150p fc_cb6171 td_underline">
                     View all success stories
                   </h4>
@@ -636,7 +636,7 @@
                   </div>
                 </a>
 
-                <a class="item" data-aos="fade-up" data-aos-delay="300" href="../blogs/how-to-manage-your-own-mental-health.php">
+                <a class="item" data-aos="fade-up" data-aos-delay="300" href="../blogs/how-to-manage-your-own-mental-health.php" aria-label="Understanding the impact of loneliness on adults">
                   <div class="div_blog">
                     <div class="row">
                       <div class="col-xs-12 col-12 col-lg-12 col-md-12 col-sm-12 col-12 p0">
@@ -675,7 +675,7 @@
 
               <div class="hc-blog-footer">
                 <a class="sap hc-blog-more" href="https://happierme.app/adults/blogs">
-                  <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">See all posts</h4>
+                  <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">View all blogs</h4>
                 </a>
                 <div class="hc-blog-nav coaches-nav-btns" aria-label="Blog carousel controls">
                   <button type="button" class="coach-arrow coach-arrow-left" id="hc-blog-prev" aria-label="Previous">

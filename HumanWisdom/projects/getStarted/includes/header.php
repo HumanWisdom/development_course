@@ -118,9 +118,17 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
   .header_subnav_inner a.active_nav:focus {
     color: #803358 !important;
   }
-  /* Desktop/tablet: cream subnav only. Mobile: hidden — links live in hamburger menu */
+  /* Desktop (≥1025px): cream subnav. ≤1024px: hamburger visible — hide subnav; links live in drawer */
   .header_nav_mobile_only {
     display: none !important;
+  }
+  @media (max-width: 1024px) {
+    .header_subnav {
+      display: none !important;
+    }
+    .header_nav_mobile_only {
+      display: list-item !important;
+    }
   }
   @media (max-width: 767px) {
     .header_fixed.header_site_stack {
@@ -136,12 +144,6 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
       padding: 12px 0;
       height: auto !important;
       min-height: 0;
-    }
-    .header_subnav {
-      display: none !important;
-    }
-    .header_nav_mobile_only {
-      display: list-item !important;
     }
     /* Top row: logo | compact CTA + menu — avoid oversized button crowding the bar */
     .header_main_inner > .dflex_end {
@@ -255,7 +257,7 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
     <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 header_main_inner p0">
 
       <div class="col-lg-2 col-md-2 col-sm-4 col-xs-4 col-4 p0">
-        <a class="" href="../index.php">
+        <a class="" href="../index.php" aria-label="index">
           <img src="https://d1tenzemoxuh75.cloudfront.net/website/svgs/logo_new.svg" class="img-responsive" alt="logo">
         </a>
       </div>
@@ -266,32 +268,32 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
             <svg class="hw-ui-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"/></svg>
           </button>
           <ul class="mobile-nav-list">
-            <li><a href="../pages/about-us.php" id="AboutUs" class="nav">About us</a></li>
-            <li><a href="../blogs/blog-index.php" id="blogs" class="nav">Blog</a></li>
-            <li><a id="pricing" class="nav" href="/pricing">Pricing</a></li>
-            <li><a id="events" class="nav" href="https://happierme.app/adults/events" target="_self" rel="noopener noreferrer">Events</a></li>
-            <li><a id="loginClick" class="nav" href="../pages/splash-options.php">Login</a></li>
+            <li><a href="../pages/about-us.php"  href="About us"  aria-label="About us"id="AboutUs" class="nav">About us</a></li>
+            <li><a href="../blogs/blog-index.php" aria-label= "Blog" id="blogs" class="nav">Blog</a></li>
+            <li><a id="pricing" class="nav"  aria-label=" Pricing" href="/pricing">Pricing</a></li>
+            <li><a id="events" class="nav" aria-label=" Events" href="https://happierme.app/adults/events" target="_self" rel="noopener noreferrer">Events</a></li>
+            <li><a id="loginClick" class="nav" aria-label="Login" href="../pages/splash-options.php">Login</a></li>
             <li class="header_nav_mobile_only">
-              <a id="teenagersHeaderClick_mobile" class="nav<?php echo hw_nav_active_class('teenagersHeaderClick'); ?>" href="../pages/teenagers.php">For Teenagers</a>
+              <a id="teenagersHeaderClick_mobile" class="nav<?php echo hw_nav_active_class('teenagersHeaderClick'); ?>" href="../pages/teenagers.php" aria-label="For Teenagers">For Teenagers</a>
             </li>
-            <li class="header_nav_mobile_only"><a id="work_mobile" class="nav<?php echo hw_nav_active_class('work'); ?>" href="../pages/work.php">For Work</a></li>
-            <li class="header_nav_mobile_only"><a id="healthcare_mobile" class="nav<?php echo hw_nav_active_class('healthcare'); ?>" href="../pages/healthcare.php">For Healthcare</a></li>
-            <li class="header_nav_mobile_only"><a id="education_mobile" class="nav<?php echo hw_nav_active_class('education'); ?>" href="../pages/education.php">For Education</a></li>
+            <li class="header_nav_mobile_only"><a id="work_mobile" class="nav<?php echo hw_nav_active_class('work'); ?>" href="../pages/work.php " aria-label="Work ">For Work</a></li>
+            <li class="header_nav_mobile_only"><a id="healthcare_mobile" class="nav<?php echo hw_nav_active_class('healthcare'); ?>" href="../pages/healthcare.php" aria-label="Healthcare">For Healthcare</a></li>
+            <li class="header_nav_mobile_only"><a id="education_mobile" class="nav<?php echo hw_nav_active_class('education'); ?>" href="../pages/education.php" aria-label="Education">For Education</a></li>
           </ul>
           <div class="mobile-nav-social" aria-label="Social media">
-            <a href="https://facebook.com/happiermeapp/" class="mobile-nav-social-link" target="_blank" rel="noopener noreferrer">
+            <a href="https://facebook.com/happiermeapp/"  aria-label="facebook"class="mobile-nav-social-link" target="_blank" rel="noopener noreferrer">
               <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/web_facebook.svg" width="18" height="18" alt="facebook">
             </a>
-            <a href="https://twitter.com/happiermeapp" class="mobile-nav-social-link" target="_blank" rel="noopener noreferrer">
+            <a href="https://twitter.com/happiermeapp"  aria-label="twitter"class="mobile-nav-social-link" target="_blank" rel="noopener noreferrer">
               <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/web_twitter.svg" width="18" height="18" alt="twitter">
             </a>
-            <a href="https://www.instagram.com/happierme.app/" class="mobile-nav-social-link" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.instagram.com/happierme.app/" aria-label="instagram" class="mobile-nav-social-link" target="_blank" rel="noopener noreferrer">
               <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/web_instagram.svg" width="18" height="18" alt="instagram">
             </a>
-            <a href="https://www.linkedin.com/company/humanwisdom" class="mobile-nav-social-link" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/company/humanwisdom" aria-label="linkedin" class="mobile-nav-social-link" target="_blank" rel="noopener noreferrer">
               <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/web_linkedin.svg" width="18" height="18" alt="linkedin">
             </a>
-            <a href="https://www.youtube.com/channel/UCdNujB6X0slYKxLSdWuqCrA" class="mobile-nav-social-link" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.youtube.com/channel/UCdNujB6X0slYKxLSdWuqCrA"  aria-label="youtube" class="mobile-nav-social-link" target="_blank" rel="noopener noreferrer">
               <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/web_youtube.svg" width="18" height="18" alt="youtube">
             </a>
           </div>
@@ -318,7 +320,7 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
             background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%) !important;
           }
         </style>
-        <a class="btn_tff btn_tff_tn btn_popup no-underline-hover" id="headerTryForFree" href="#downloadAppModal" data-bs-toggle="modal" data-bs-target="#downloadAppModal" role="button">Get the app</a>
+        <a class="btn_tff btn_tff_tn btn_popup no-underline-hover" id="headerTryForFree" href="#downloadAppModal" aria-label="get the app" data-bs-toggle="modal" data-bs-target="#downloadAppModal" role="button">Get the app</a>
         <i class="mobile-nav-toggle mobile-nav-show bi bi-list" role="button" aria-label="Open menu" tabindex="0"></i>
       </div>
 
@@ -334,8 +336,8 @@ if (!hw_page_assets_flag('css', 'header_in_critical')) :
         </span>
       </a>
       <a id="work"  class="nav<?php echo hw_nav_active_class('work'); ?>"  href="../pages/work.php">For Work</a>
-      <a id="healthcare"  class="nav<?php echo hw_nav_active_class('healthcare'); ?>" href="../pages/healthcare.php">For Healthcare</a>
-      <a id="education"   class="nav<?php echo hw_nav_active_class('education'); ?>" href="../pages/education.php">For Education</a>
+      <a id="healthcare"  class="nav<?php echo hw_nav_active_class('healthcare'); ?>" href="../pages/healthcare.php" aria-label="Healthcare">For Healthcare</a>
+      <a id="education"   class="nav<?php echo hw_nav_active_class('education'); ?>" href="../pages/education.php" aria-lael="education">For Education</a>
     </div>
   </nav>
 </div>
