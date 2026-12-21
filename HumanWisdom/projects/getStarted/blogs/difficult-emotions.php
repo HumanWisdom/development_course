@@ -66,7 +66,7 @@
                     In this article we explore 6 practical steps 
                   </span>
                   we can all follow to feel better now, and then understand where these feelings come from, for long-term benefit. This process is the same no matter what the emotion we may be dealing with. There are also links here to the relevant sections of the 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="Happier App">
                     HappierMe app 
                   </a>
                 </h4>
@@ -113,17 +113,17 @@
                  <h4 class="mtb0px blog_desc">
                   <span class="blog_highlight_black">
                   Resources to explore in the HappierMe app:</span>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing" aria-label="Breathing exercises">
                   Breathing exercises</a>, 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/nature">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/nature" aria-label="nature">
                   Nature meditations</a>, 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation" aria-label="guided-meditation">
                   Audio meditations</a>, 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/videopage/get-support-now-videos-1.6.mp4/F/Feel%20better%20with%20tapping%20exercises">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/videopage/get-support-now-videos-1.6.mp4/F/Feel%20better%20with%20tapping%20exercises" aria-label="tapping-exercise">
                   Tapping exercises</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/meditation">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/meditation"  aria-label="meditation">
                   Meditation</a>, 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/without-language">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/without-language"  aria-label="without language">
                   Looking without language</a>
                 </h4>
 
@@ -175,15 +175,15 @@
                  <h4 class="mtb0px blog_desc">
                   <span class="blog_highlight_black">
                   Resources to explore in the HappierMe app:</span>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/awareness">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/awareness"  aria-label="awarness">
                     Awareness</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise/s75002">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise/s75002"  aria-label="wiasdom">
                     See the world freshly</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise/s75003">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise/s75003"  aria-label="notice your body">
                     Notice your body</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/noticing-thoughts">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/noticing-thoughts"  aria-label="noticing">
                     Notice feelings</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal"  aria-label="journal">
                     Online journal
                   </a>
                 </h4>
@@ -210,11 +210,11 @@
                  <h4 class="mtb0px blog_desc">
                   <span class="blog_highlight_black">
                   Resources to explore in the HappierMe app:</span>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/no-judgement">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/no-judgement" aria-label="no judgement">
                     No judgement</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/understand-yourself">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/understand-yourself"  aria-label="yourself">
                     Learn to question yourself</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/"  aria-label="pathway">
                     PATHWAY program.
                   </a>
                 </h4>
@@ -266,11 +266,11 @@
                 <h4 class="mtb0px blog_desc">
                   <span class="blog_highlight_black">
                   Resources to explore in the HappierMe app:</span>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/questions-are-key">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/questions-are-key"  aria-label="questions">
                     Questions are the key</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/three-steps-enquiry">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/three-steps-enquiry"  aria-label="enquiry">
                     Three steps to enquiry</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal"  aria-label="journal">
                     Guided journaling
                   </a>
                 </h4>
@@ -310,15 +310,15 @@
        <h4 class="mtb0px blog_desc">
                   <span class="blog_highlight_black">
                   Resources to explore in the HappierMe app:</span>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/live-your-best-life">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/live-your-best-life"  aria-label="best life">
                     Succeed in life</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety"  aria-label="anxiety">
                     Fear and anxiety</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress"> 
                     Stress</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships"  aria-label="relationship">
                     Relationships</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/podcast">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/podcast"  aria-label="podcast">
                     Podcasts
                   </a>
                 </h4>
@@ -368,11 +368,11 @@
                   <span class="blog_highlight_black">
 
                   Resources to explore in the HappierMe app:</span>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/insight">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/insight"  aria-label="insight">
                     Insight</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/coach">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/coach"  aria-label="coaches">
                     Coaches</a>,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/forum">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/forum"  aria-label="fouram">
                     Discussion Forum
                   </a>
                 </h4>
@@ -427,7 +427,7 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup"  aria-label="try happierMe for free">
                   Try HappierMe for free
                 </a>
               </div>
