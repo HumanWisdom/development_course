@@ -4,6 +4,7 @@ import { Injectable } from '@angular/core';
 import { environment } from '../../environments/environment';
 import { SharedService } from './shared.service';
 import { AnalyticsEvents } from './analytics-events';
+import { PushwooshService } from './pushwoosh.service';
 declare const gtag: Function;
 declare const fbq;
 @Injectable({
@@ -17,7 +18,8 @@ export class LogEventService {
 
   constructor(
     private analytics: AngularFireAnalytics,
-    private deviceService: DeviceDetectorService
+    private deviceService: DeviceDetectorService,
+    private pushwoosh: PushwooshService
   ) { }
 
   /**
@@ -92,6 +94,9 @@ export class LogEventService {
           ...payload
         });
       }
+
+      this.pushwoosh.init();
+      this.pushwoosh.postEvent(formattedEventName, payload);
     } catch (e) {
       console.error('Error logging new analytics event:', e);
     }
@@ -261,12 +266,14 @@ export class LogEventService {
       if (typeof gtag === 'function') {
         gtag('set', { user_id: id });
       }
+      this.pushwoosh.setUserId(id);
       this.lastAppliedUserId = id;
     }
     if (domain && domain !== this.lastAppliedDomain) {
       if (typeof gtag === 'function') {
         gtag('set', { user_properties: { email_domain: domain } });
       }
+      this.pushwoosh.setTags({ email_domain: domain });
       this.lastAppliedDomain = domain;
     }
   }
