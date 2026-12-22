@@ -181,11 +181,11 @@
                     here
                   </a>
                   and put in place practical measures to reduce your stress. Initially this could include regular
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/breathing" aria-label="aria-label=">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/breathing" aria-label="breathing exercise">
                     breathing exercises
                   </a>
                   or a
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/meditation">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/meditation" aria-label="meditation">
                     meditation practice.
                   </a>
                 </h4>
@@ -204,7 +204,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   To find out more, explore all the resources in the
-                  <a class="blog_highlight_peach" href="https://happierme.app/">
+                  <a class="blog_highlight_peach" href="https://happierme.app/" aria-label="meditation">
                     HappierMe app
                   </a>
                   to avoid and overcome stress for the long term.
@@ -214,14 +214,14 @@
                   <span class="blog_highlight_black">
                     Listen to a podcast on Burnout
                   </span>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/audiopage/~podcasts~63.mp3/63/T/Avoiding-burnout">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/audiopage/~podcasts~63.mp3/63/T/Avoiding-burnout" aria-label="burnout">
                     here
                   </a>
                   <br>
                   <span class="blog_highlight_black">
                     Explore the Reactive Mind module
                   </span>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/reactive-mind">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/reactive-mind" aria-label="reactive mind">
                     here
                   </a>
                 </h4>

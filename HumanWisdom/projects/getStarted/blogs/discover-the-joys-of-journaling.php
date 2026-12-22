@@ -187,7 +187,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   For example if someone said you are
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning/" aria-level="conditioning">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning/" aria-label="conditioning">
                     conditioned
                   </a>
                   by all your past influences and not aware of that process you may agree but that will not bring any change. But if you are asked a particular question - like - ‘How has your conditioning shaped your political beliefs’ that you can reflect on that and realise your beliefs are not originally yours anyway and allow you to question them for yourself.
@@ -223,7 +223,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   Explore the module on
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions" aria-level="making better desicion">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions" aria-label="making better desicion">
                     Making Better Decisions
                   </a>
                   here.
@@ -231,7 +231,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   Explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal" aria-level="journal">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal" aria-label="journal">
                     Online Journal
                   </a>
                   in the HappierMe app here.

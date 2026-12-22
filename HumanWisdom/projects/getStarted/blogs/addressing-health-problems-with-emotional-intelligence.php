@@ -369,9 +369,9 @@
                       </a>
                     </li>
 
-                    <li>
+                    <!-- <li>
                       Download the HappierMe app - use these complimentary login credentials:
-                    </li>
+                    </li> -->
 
                     <!-- <ul>
                       <li>
