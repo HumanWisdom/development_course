@@ -1072,7 +1072,9 @@ body.page-healthcare .hc-blog-footer .hc-blog-nav .coach-arrow:disabled {
 
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native::-webkit-scrollbar {
     display: none !important;
+    width: 0 !important;
     height: 0 !important;
+    background: transparent !important;
   }
 
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .owl-stage-outer,
@@ -1398,6 +1400,8 @@ body.page-healthcare .hc-blog-section {
   margin-top: 100px;
   padding: 0 50px 100px;
   box-sizing: border-box;
+  overflow-x: clip;
+  overflow-y: visible;
 }
 
 body.page-healthcare .hc-blog-section .hc-blog-header {
@@ -1670,12 +1674,15 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
     white-space: normal !important;
   }
 
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-try > a,
   body.page-healthcare .hc-hero-try > a {
     width: 335px !important;
     max-width: 335px !important;
     flex: 0 0 auto !important;
   }
 
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline),
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m .hc-hero-ctas .req_button:not(.hc-hero-btn--outline),
   body.page-healthcare .hc-hero-ctas .btn_tff:not(.hc-hero-btn--outline),
   body.page-healthcare .hc-hero-try > a.hc-hero-btn {
     width: 335px !important;
@@ -2537,7 +2544,9 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
 
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native::-webkit-scrollbar {
     display: none !important;
+    width: 0 !important;
     height: 0 !important;
+    background: transparent !important;
   }
 
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .owl-stage-outer,
@@ -2670,4 +2679,35 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
   body.page-healthcare main#main > .dfooter {
     margin-top: -28px !important;
   }
+}
+
+/* Wide screens: three 470px blog cards fit, so drop the scroll buttons.
+   index.css keeps audience-page arrows visible from 1400px / 1600px. */
+@media screen and (min-width: 1600px) {
+  body.page-healthcare .hc-blog-footer .hc-blog-nav,
+  body.page-healthcare .hc-blog-footer .hc-blog-nav.coaches-nav-btns,
+  body.page-healthcare .hc-blog-nav {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+
+  body.page-healthcare .owl_blog > .owl-carousel.hc-blog-native,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native {
+    justify-content: center !important;
+    overflow-x: hidden !important;
+  }
+
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native > .item:first-child {
+    margin-left: 0 !important;
+  }
+}
+
+body.page-healthcare .hc-blog-nav.is-idle,
+body.page-healthcare .hc-blog-footer .hc-blog-nav.is-idle {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
 }

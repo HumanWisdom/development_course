@@ -1358,12 +1358,12 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
   body.page-work .work-hero-try:hover .work-hero-note,
   body.page-work .work-hero-try a:hover + .work-hero-note {
     display: block !important;
-    color: #ffffff !important;
-    -webkit-text-fill-color: #ffffff !important;
+    color: #ffffffbf !important;
+    -webkit-text-fill-color: #ffffffbf !important;
     text-decoration: none !important;
-    font-size: 15px !important;
+    font-size: 12px !important;
     font-weight: 400 !important;
-    line-height: 1.6 !important;
+    line-height: 1.5 !important;
     text-align: center !important;
     white-space: normal !important;
   }
@@ -1427,15 +1427,22 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
     justify-content: center !important;
     gap: 6px !important;
     font-family: Poppins, sans-serif !important;
-    font-size: 18px !important;
+    font-size: 15px !important;
     font-weight: 600 !important;
     line-height: 1.4 !important;
     color: #fff !important;
-    -webkit-text-fill-color: #fff;
+    -webkit-text-fill-color: #fff !important;
     text-decoration: none !important;
   }
 
-  body.page-work .work-hero-ctas #requestDemoForWork .work-hero-link-label {
+  body.page-work .work-hero-ctas #requestDemoForWork .work-hero-link-label,
+  body.page-work .healthcare-hero-shell .absolute_desc_m #requestDemoForWork .work-hero-link-label {
+    font-family: Poppins, sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
     text-decoration: underline;
     text-underline-offset: 3px;
   }
@@ -1449,7 +1456,15 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
     background: none !important;
     background-image: none !important;
     color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
     text-decoration: none !important;
+  }
+
+  body.page-work .work-hero-ctas #requestDemoForWork:hover .work-hero-link-label,
+  body.page-work .work-hero-ctas #requestDemoForWork:focus .work-hero-link-label,
+  body.page-work .work-hero-ctas #requestDemoForWork:active .work-hero-link-label {
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
   }
 
   body.page-work .work-hero-ctas #requestDemoForWork .work-hero-link-chevron {
@@ -1925,6 +1940,7 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
+    align-items: stretch !important;
     overflow-x: auto !important;
     gap: 20px !important;
     padding: 0 20px !important;
@@ -1937,6 +1953,8 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
     min-width: 315px !important;
     max-width: 315px !important;
     flex: 0 0 315px !important;
+    align-self: stretch !important;
+    display: flex !important;
     height: auto !important;
     margin: 0 !important;
   }
@@ -1946,13 +1964,14 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
     width: 315px !important;
     min-width: 315px !important;
     max-width: 315px !important;
-    height: auto !important;
+    height: 100% !important;
     min-height: 0 !important;
     max-height: none !important;
     padding: 24px !important;
     border-radius: 20px !important;
     background: #fff7e6 !important;
     gap: 15px !important;
+    box-sizing: border-box !important;
   }
 
   body.page-work .owl_testimonials .work-testimonial-name {
@@ -2221,18 +2240,22 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
   }
 
   body.page-work .work-blog-header [class*="col-"],
-  body.page-work .work-blog-section .work-blog-header [class*="col-"] {
+  body.page-work .work-blog-section .work-blog-header [class*="col-"],
+  body.page-work main#main .section-header.work-blog-header [class*="col-10"] {
     float: none !important;
     width: 100% !important;
     max-width: 100% !important;
     flex: 0 0 100% !important;
-    margin: 0 !important;
+    margin: 0 auto !important;
     padding: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
     text-align: center !important;
   }
 
   body.page-work section.hpt120px ~ main#main .work-blog-header h2.work-blog-title,
   body.page-work main#main .work-blog-title,
+  body.page-work main#main .work-blog-header h2.work-blog-title,
   body.page-work .work-blog-header h2.work-blog-title,
   body.page-work .work-blog-title {
     display: block !important;
@@ -2243,7 +2266,8 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
     color: #000 !important;
     width: 100% !important;
     max-width: 335px !important;
-    margin: 0 auto !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
     text-align: center !important;
   }
 
@@ -2385,7 +2409,10 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
   }
 
   body.page-work .work-blog-footer .work-blog-more {
+    display: inline-flex !important;
+    align-items: center !important;
     justify-content: center !important;
+    gap: 6px !important;
   }
 
   body.page-work .work-blog-footer .work-blog-more h4 {
@@ -2394,6 +2421,16 @@ body.page-work .work-copy-mobile:not(.display_d_none) {
     line-height: 1.5 !important;
     color: #d7586b !important;
     text-decoration: underline !important;
+  }
+
+  body.page-work .work-blog-footer .work-blog-more .chevron-pink,
+  body.page-work .work-blog-footer .work-blog-more .chevron-pink .bi {
+    display: inline-flex !important;
+    align-items: center !important;
+    color: #d7586b !important;
+    font-size: 12px !important;
+    line-height: 1 !important;
+    text-decoration: none !important;
   }
 
   body.page-work .work-blog-nav,
