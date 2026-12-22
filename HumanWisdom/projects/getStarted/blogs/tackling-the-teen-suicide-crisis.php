@@ -215,7 +215,7 @@ How HappierMe is Making a Difference</h4>
                   
                   
                     The work to prevent suicidal thoughts and teen suicides needs to begin when the sun is shining, when it is much easier, rather than in the middle of the storm. This is the focus of HappierMe. To find out more, visit
-                    <a class="blog_highlight_peach" href="https://happierme.app"> https://happierme.app, </a>or download HappierMe from the app stores. There is a free trial.                    <h4 class="mtb0px blog_desc">
+                    <a class="blog_highlight_peach" href="https://happierme.app" aria-label="happierMe"> https://happierme.app, </a>or download HappierMe from the app stores. There is a free trial.                    <h4 class="mtb0px blog_desc">
                   
                  
                   

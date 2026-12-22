@@ -123,23 +123,23 @@
 
                 <h4 class="mtb0px blog_desc">
                   Self-knowledge can help you develop your
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions" aria-label="emotional-intelligence">
                     emotional intelligence,
                   </a>
                   resilience,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/leadership/s59001">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/leadership/s59001" aria-label="leadership">
                     leadership
                   </a>
                   and
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication/s53001">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication/s53001" aria-label="communication">
                     communication skills,
                   </a>
                   and your sense of empathy. It can help you live with much
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="stress">
                     less stress and anxiety
                   </a>
                   and
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions" aria-label="making better decision">
                     make the right decisions.
                   </a>
                 </h4>
@@ -150,7 +150,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   To find out how you can deepen your
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions" aria-label="emotional intelligence">
                     emotional intelligence,
                   </a>
                   begin your own journey of learning about yourself.
@@ -158,17 +158,17 @@
 
                 <h4 class="mtb0px blog_desc">
                   Explore the following sections in the
-                  <a class="blog_highlight_peach td_underline" href="https://onelink.to/hsnt8b">
+                  <a class="blog_highlight_peach td_underline" href="https://onelink.to/hsnt8b" aria-label="happierme app">
                     HappierMe app
                   </a>
                   to get started:
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace" aria-label="work ">
                     Work and Leadership
                   </a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="stress">
                     Stress and Anxiety
                   </a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions" aria-label="manage your emotions">
                     Managing your emotions
                   </a>
                 </h4>
