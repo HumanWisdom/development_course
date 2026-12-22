@@ -388,7 +388,7 @@
                 <h4 class="mtb0px blog_desc">
                   <span class="blog_highlight_black">
                   If this is of interest and you would like to explore a collaboration, please get in touch to begin a conversation.</span>
-                  <a class="blog_highlight_peach td_underline" href="mailto:">
+                  <a class="blog_highlight_peach td_underline" href="mailto:" aria-label="manoj Krishna EmailID">
                     manoj@happierme.app
                   </a>
                 </h4>
