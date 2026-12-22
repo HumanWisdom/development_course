@@ -266,7 +266,7 @@
                 The HappierMe emotional intelligence app is available for both adults and teens and helps with all of the above. Created by experts from around the world it 
                 can be downloaded and explored with a free trial. The website is
                  
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="team@happierme.app">
                     happierme.app</a> . If you’d like to get in touch — please email team@happierme.app
 
                     
@@ -300,7 +300,7 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="Try HappierMe for free">
                   Try HappierMe for free
                 </a>
               </div>

@@ -57,7 +57,7 @@
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                 <h4 class="mtb0px blog_desc">
                 Meditation is a powerful tool that can help you improve your mental and physical health 
-                and the <a class="blog_highlight_peach td_underline" href="https://happierme.app/splash_options.html">
+                and the <a class="blog_highlight_peach td_underline" href="https://happierme.app/splash_options.html" aria-label="happierme app">
                 happiermeapp.</a> app can help you do this. It is a practice that has been used for centuries to reduce stress and anxiety, improve focus andoncentration, and promote overall well-being. In this blog, we will discuss how to meditate, including different techniques, tips, and benefits.                </h4>
 
                 
@@ -134,7 +134,7 @@
                   When your timer goes off, gently open your eyes and take a few deep breaths. Take a moment to notice how you feel and bring that feeling with you as you go about your day.</h4>
                 
                   <h4 class="mtb0px blog_desc">
-                  Use the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/daily-practise/0">
+                  Use the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/daily-practise/0" aria-label="breathing exercise">
                   breathing exercises
                   </a> in the HappierMe app to help you do this.</h4>
              
@@ -168,11 +168,11 @@
                   Use guided meditations:
                   </span>
                   and we have an
-                  <a class="blog_highlight_peach td_underline" href="https://www.gaiam.com/blogs/discover/about-guided-meditation">
+                  <a class="blog_highlight_peach td_underline" href="https://www.gaiam.com/blogs/discover/about-guided-meditation" aria-label="guided meditation">
                   Guided meditations
                   </a>
                   can be helpful, especially if you are new to meditation. The HumanWisdom app has some
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/daily-practise/3">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/daily-practise/3" aria-label="audio meditation">
                   audio meditations
                   </a>
                    guided  for you to try.
@@ -334,7 +334,7 @@
                     response. </h4>
 
                     <h4 class="mtb0px blog_desc">
-                    <a href="https://www.verywellmind.com/mindfulness-meditation-88369" class="blog_highlight_peach td_underline">
+                    <a href="https://www.verywellmind.com/mindfulness-meditation-88369" class="blog_highlight_peach td_underline" aria-label="mindfullness">
                     Mindfulness meditation:
                 </a>
                  
@@ -483,7 +483,7 @@ Cultivating an attitude of acceptance and non-judgment towards your experiences
               
                 <h4 class="mtb0px blog_desc">
                   
-                <a href="https://en.wikipedia.org/wiki/Meditation" class="blog_highlight_peach td_underline">
+                <a href="https://en.wikipedia.org/wiki/Meditation" class="blog_highlight_peach td_underline" aria-label="meditation">
                 meditation
                 </a>
                 Transcendental  (TM) is a technique that involves the use of a mantra, which is a sound or phrase, to help the meditator achieve a deep state of relaxation and inner peace. The mantra is repeated silently, and the meditator sits comfortably with their eyes closed for about 20 minutes, twice a day. The technique was developed by Maharishi Mahesh Yogi in the 1950s and has become a popular form of meditation practiced by many people around the world.                </h4>
@@ -528,7 +528,7 @@ Cultivating an attitude of acceptance and non-judgment towards your experiences
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="Try HappierMe for free">
                   Try HappierMe for free
                 </a>
               </div>
