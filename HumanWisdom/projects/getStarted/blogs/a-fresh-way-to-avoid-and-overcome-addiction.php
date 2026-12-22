@@ -147,7 +147,7 @@ The conditioning module in the HappierMe app helps users understand their own co
 
                 <h4 class="mtb0px blog_desc">
                 Secondly, there are better ways to deal with emotional pain once it rises in us - either from previous events, or from the challenges we face right now. It involves a mix of accepting things as they are, being grateful for what we already have, being positive, and meeting the discomfort we feel with a deep breathing exercise. This can help us stay with the discomfort till it dissolves, rather than escape from it. The escapes often cause more problems than the original pain. This is explored in more detail in this discussion on 
-                <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/youtubelink/b5PZ6fFCL3g">
+                <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/youtubelink/b5PZ6fFCL3g" aria-label="dealing with emotional pain">
                 Dealing with Emotional Pain. 
                   </a>           
                                </h4>

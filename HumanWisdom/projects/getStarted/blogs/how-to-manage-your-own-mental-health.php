@@ -297,12 +297,12 @@
                   </a>
                   <br>
                   Explore the <span class="blog_highlight_black" aria-label="mental health">Mental Health section </span></a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health">
                     here.
                   </a>
                   <br>
                   Explore the <span class="blog_highlight_black" aria-label="awarness exercise">Awareness exercises</span></a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise" aria-label="awarness exercise">
                     here.
                   </a>
                   These help build your own self-awareness and emotional intelligence.

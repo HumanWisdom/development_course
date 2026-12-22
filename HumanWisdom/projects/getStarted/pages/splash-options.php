@@ -11,14 +11,14 @@
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://happierme.app/" />
       <meta property="og:description" content="Understand your mind, have happier relationships and succeed in life" />
-      <meta property="og:image"  content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/images/tiles/webpage/02.jpg" />
-      <meta property="og:image:alt"  content="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/images/tiles/webpage/02.jpg" />
+      <meta property="og:image"  content="https://d1tenzemoxuh75.cloudfront.net/assets/images/tiles/webpage/02.jpg" />
+      <meta property="og:image:alt"  content="https://d1tenzemoxuh75.cloudfront.net/assets/images/tiles/webpage/02.jpg" />
       <meta property="fb:app_id" content="806018844533100">
       <meta property="og:image:width" content="818" />
       <meta property="og:image:height" content="545" />
 
       <link rel="apple-touch-startup-image" href="assets/images/splash.jpg" />
-      <link rel="icon" type="image/x-icon" href="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/images/logo/logo_favicon_transparent.png" />
+      <link rel="icon" type="image/x-icon" href="https://d1tenzemoxuh75.cloudfront.net/assets/images/logo/logo_favicon_transparent.png" />
       <link rel="preconnect" href="https://fonts.gstatic.com" />
       <link rel="preconnect" href="https://fonts.gstatic.com" />
 
@@ -119,7 +119,7 @@ Understand yourself. Feel better. Build happier relationships.              </h4
           <div class="backcolor">
           <a  style="text-decoration:none;" href="<?= htmlspecialchars($hwTeenLogin, ENT_QUOTES, 'UTF-8') ?>"> 
             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 tcenter">
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/webteen.svg" class="img-responsive">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/webteen.svg" class="img-responsive">
               <h4 class="mt20px mb10px fs_21px fw_600 lh_140p fc_000000">
                Teenagers (13+ yrs)
               </h4>
@@ -153,7 +153,7 @@ Understand yourself. Feel better. Build happier relationships.              </h4
         <div class="backcolor">
           <a href="<?= htmlspecialchars($hwAdultLogin, ENT_QUOTES, 'UTF-8') ?>">
             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 tcenter">
-              <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/webad.svg" class="img-responsive">
+              <img src="https://d1tenzemoxuh75.cloudfront.net/website/webp/webad.svg" class="img-responsive">
                <h4 class="mt20px  mb10px fs_21px fw_600 lh_140p fc_000000">
               Adults (18+ yrs)
               </h4>
