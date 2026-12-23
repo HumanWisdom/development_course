@@ -84,9 +84,9 @@
                 <h4 class="mtb0px blog_desc">
                  
 $166 billion is spent annually on leadership training in the US alone                  
-<a class="blog_highlight_peach td_underline" href="https://www.forbes.com/sites/chriswestfall/2019/06/20/leadership-development-why-most-programs-dont-work/">
+<a class="blog_highlight_peach td_underline" href="https://www.forbes.com/sites/chriswestfall/2019/06/20/leadership-development-why-most-programs-dont-work/" aria-label="forbes">
 (Forbes),</a> and yet 60% of new managers fail within 2 years 
-                 <a class="blog_highlight_peach td_underline" href="https://www.forbes.com/sites/williamarruda/2023/02/15/why-most-new-managers-fail-and-how-to-prevent-it/">
+                 <a class="blog_highlight_peach td_underline" href="https://www.forbes.com/sites/williamarruda/2023/02/15/why-most-new-managers-fail-and-how-to-prevent-it/" aria-label="cBT">
 
 (CEB). </a> This poll from HappierMe offers clues as to the reasons why. </h4>
 
@@ -299,7 +299,7 @@ At
 <span class="blog_highlight_black">
 HappierMe,</span> we believe leadership starts with self-awareness. You can’t lead others well if you don’t understand your own mind or can manage your own emotions.</h4>
 <h4 class="mtb0px blog_desc">
-That’s why our                                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace">
+That’s why our                                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace" aria-label="workplace">
 work and leadership section </a>focuses on emotional intelligence, mindfulness, and relationship-building, giving leaders the skills they often missed in traditional leadership training.</h4>
 
 <h4 class="mtb0px blog_desc">
@@ -415,7 +415,7 @@ Download the Happierme app </a>and explore it for free.
  </a>
  </li>
  <li>
- <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace">
+ <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace" aria-label="workplace">
 
 
  Work and Leadership section  
