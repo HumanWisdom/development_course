@@ -1055,9 +1055,11 @@ body.page-healthcare .hc-blog-footer .hc-blog-nav .coach-arrow:disabled {
     justify-content: flex-start !important;
     align-items: stretch !important;
     gap: 40px !important;
+    /* Match index #blog-scroll: 100vw with max-width 100% leaves the same small right inset. */
     width: 100vw !important;
-    max-width: none !important;
-    margin: 0 0 0 calc(50% - 50vw) !important;
+    max-width: 100% !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: 0 !important;
     padding: 0 !important;
     overflow-x: auto !important;
     overflow-y: hidden !important;
@@ -1099,7 +1101,7 @@ body.page-healthcare .hc-blog-footer .hc-blog-nav .coach-arrow:disabled {
     float: none !important;
   }
 
-  /* No trailing spacer — last tile can scroll fully to the right edge (index behaviour) */
+  /* No trailing spacer — the index-matched scrollport already leaves the small right inset */
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native::after {
     content: none !important;
     display: none !important;
@@ -1398,9 +1400,10 @@ body.page-healthcare #bring_happierme .work-demo-cta .work-demo-btn-secondary {
 /* ---------- 11. Blog section ---------- */
 body.page-healthcare .hc-blog-section {
   margin-top: 100px;
-  padding: 0 50px 100px;
+  /* Full-bleed strip like index #blog-scroll, including the small right inset. */
+  padding: 0 0 100px;
   box-sizing: border-box;
-  overflow-x: clip;
+  overflow-x: hidden;
   overflow-y: visible;
 }
 
