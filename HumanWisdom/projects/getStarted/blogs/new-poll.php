@@ -395,7 +395,7 @@ With the right tools, like those provided by   It’s time to shift the narrativ
 </h4>
  <h4 class="mtb0px blog_desc">
 Want to learn more about our tools for successful leadership?
-                               <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults">
+                               <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults" aria-label="happier">
 
 Download the Happierme app </a>and explore it for free.
                 </h4>
@@ -409,7 +409,7 @@ Download the Happierme app </a>and explore it for free.
             </h4>
              <ul>
             <li>
-           <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php">
+           <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php" aria-label="happierme">
 
            HappierMe website
  </a>
@@ -422,7 +422,7 @@ Download the Happierme app </a>and explore it for free.
 </a><b>in app</b></li>
 
 <li>
-<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/blog-article?sId=40">
+<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/blog-article?sId=40" aria-label="relationship">
 
 Healing strained relationships
 </a>
