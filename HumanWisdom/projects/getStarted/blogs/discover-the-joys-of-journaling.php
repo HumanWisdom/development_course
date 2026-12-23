@@ -63,15 +63,15 @@
 
                 <h4 class="mtb0px blog_desc">
                   The
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal" aria-label="online journal">
                     online journal
                   </a>
                   in the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happier me">
                     HappierMe app
                   </a>
                   offers
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal" aria-label="journal">
                     Guided journaling
                   </a>
                   and a space to reflect and share what is happening in your mind. It could be to document what you have done that day, or notice what is happening right now, or plan what you need to do tomorrow, or as a vehicle for personal growth where you can question yourself and make sense of what you are thinking and feeling.
@@ -155,7 +155,7 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   Explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal" aria-label="journal">
                     Guided journaling
                   </a>
                   section in the app. There is a library of questions on different topics that can help you understand yourself better.
@@ -179,7 +179,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   All through the app you will find
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning/s242">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning/s242" aria-label="reflection screen">
                     reflection screens
                   </a>
                   which ask you a question about that particular topic. It is in asking ourselves that question and noticing what is happening in our own mind that helps us learn about ourselves and it is in that process that an inner transformation can occur.
@@ -187,7 +187,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   For example if someone said you are
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning/">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning/" aria-label="conditioning">
                     conditioned
                   </a>
                   by all your past influences and not aware of that process you may agree but that will not bring any change. But if you are asked a particular question - like - ‘How has your conditioning shaped your political beliefs’ that you can reflect on that and realise your beliefs are not originally yours anyway and allow you to question them for yourself.
@@ -223,7 +223,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   Explore the module on
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions" aria-label="making better desicion">
                     Making Better Decisions
                   </a>
                   here.
@@ -231,7 +231,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   Explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal" aria-label="journal">
                     Online Journal
                   </a>
                   in the HappierMe app here.

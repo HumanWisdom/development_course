@@ -108,13 +108,13 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   Explore these modules in the HappierMe app:
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress">
                     Stress,
                   </a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety" aria-label="anxiety">
                     Anxiety,
                   </a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/dealing-with-depression">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/dealing-with-depression" aria-label="Depression">
                     Depression.
                   </a>
                 </h4>
@@ -133,13 +133,13 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   Explore these modules in the HappierMe app:
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships" aria-label="relationship">
                     Relationships,
                   </a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/emotional-needs">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/emotional-needs" aria-label="emotional needs">
                     Emotional Needs,
                   </a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~46.mp3/46/T/Understand-your-ego">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~46.mp3/46/T/Understand-your-ego" aria-label="understand ypur ego">
                     Understanding our own ego
                   </a>
                 </h4>
@@ -154,7 +154,7 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   Explore these modules in the HappierMe app:
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal" aria-label="guided journal">
                     Guided journaling
                   </a>
                 </h4>
@@ -177,7 +177,7 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   Explore these modules in the HappierMe app:
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/happiness">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/happiness" aria-label="happiness">
                     Happiness
                   </a>
                 </h4>
@@ -203,16 +203,16 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   Explore these modules in the HappierMe app:
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/leadership">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/leadership" aria-label="leadership">
                     Leadership,
                   </a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication" aria-label="communication">
                     Communication,
                   </a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/criticism">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/criticism" aria-label="critism">
                     Criticism,
                   </a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions" aria-label="making better decisions">
                     Making Better Decisions
                   </a>
                 </h4>
@@ -227,7 +227,7 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   Explore these modules in the HappierMe app:
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions" aria-label="manage your emotions">
                     Manage your emotions
                   </a>
                 </h4>

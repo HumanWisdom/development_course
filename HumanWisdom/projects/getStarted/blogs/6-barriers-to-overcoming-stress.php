@@ -85,7 +85,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   Explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress/s44002">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress/s44002" aria-label="stress">
                     Symptoms of stress
                   </a>
                   section in the HappierMe app to find out more.
@@ -105,7 +105,7 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   Explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning" aria-label="conditioning">
                     Conditioning Module
                   </a>
                   in the HappierMe app to understand how your past influences shape your thinking.
@@ -125,11 +125,11 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   Explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing" aria-label="breathing exercise">
                     Breathing Exercises
                   </a>
                   and
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audio-meditation">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audio-meditation" aria-label="audio meditatin">
                     Audio Meditation
                   </a>
                   modules in the app to feel better now.
@@ -152,7 +152,7 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   Watch
-                  <a class="blog_highlight_peach td_underline" href="https://youtu.be/9xMbiLx7y1g">
+                  <a class="blog_highlight_peach td_underline" href="https://youtu.be/9xMbiLx7y1g" aria-label="video">
                     this video
                   </a>
                   on stress to understand this better.
@@ -176,7 +176,7 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   You now know that you need to work on yourself. Explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind" aria-label="reactive mind">
                     Reactive Mind
                   </a>
                   module in the app.
@@ -195,7 +195,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_sub_title">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/search">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/search" aria-label="pathway">
                     Explore the PATHWAY program -
                   </a>
                   a guided program for personal growth and overcoming stress.
@@ -203,7 +203,7 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   The
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise" aria-label="awarness exercise">
                     Awareness Exercises
                   </a>
                   offer daily bite sized exercises to understand your own mind and take charge of it.
@@ -211,7 +211,7 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   The
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress">
                     Stress module
                   </a>
                   explores the subject in detail and offers practical ways of overcoming stress.

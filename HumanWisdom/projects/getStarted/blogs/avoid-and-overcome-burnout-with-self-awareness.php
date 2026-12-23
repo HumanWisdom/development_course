@@ -111,14 +111,14 @@
                   <span class="blog_highlight_black">
                     Explore the module on Work
                   </span>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/work">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/work" aria-label="work">
                     here
                   </a>
                   <br>
                   <span class="blog_highlight_black">
                     Explore the Conditioning module
                   </span>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/conditioning">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/conditioning" aria-label="conditioning">
                     here
                   </a>
                 </h4>
@@ -135,7 +135,7 @@
                   <span class="blog_highlight_black">
                     Explore the module on Relationships
                   </span>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/relationships">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/relationships" aria-label="relationship">
                     here
                   </a>
                 </h4>
@@ -152,7 +152,7 @@
                   <span class="blog_highlight_black">
                     Explore a podcast on dealing with trauma
                   </span>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/audiopage/~podcasts~68.mp3/68/T/Overcoming-Past-Trauma">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/audiopage/~podcasts~68.mp3/68/T/Overcoming-Past-Trauma" aria-label="dealing with taurma">
                     here
                   </a>
                 </h4>
@@ -177,15 +177,15 @@
                   <span class="blog_highlight_black">
                     Explore the module on Stress in the HappierMe app
                   </span>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/stress">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/stress" aria-label="stress">
                     here
                   </a>
                   and put in place practical measures to reduce your stress. Initially this could include regular
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/breathing">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/breathing" aria-label="breathing exercise">
                     breathing exercises
                   </a>
                   or a
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/meditation">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/meditation" aria-label="meditation">
                     meditation practice.
                   </a>
                 </h4>
@@ -204,7 +204,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   To find out more, explore all the resources in the
-                  <a class="blog_highlight_peach" href="https://happierme.app/">
+                  <a class="blog_highlight_peach" href="https://happierme.app/" aria-label="meditation">
                     HappierMe app
                   </a>
                   to avoid and overcome stress for the long term.
@@ -214,14 +214,14 @@
                   <span class="blog_highlight_black">
                     Listen to a podcast on Burnout
                   </span>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/audiopage/~podcasts~63.mp3/63/T/Avoiding-burnout">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/audiopage/~podcasts~63.mp3/63/T/Avoiding-burnout" aria-label="burnout">
                     here
                   </a>
                   <br>
                   <span class="blog_highlight_black">
                     Explore the Reactive Mind module
                   </span>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/reactive-mind">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/reactive-mind" aria-label="reactive mind">
                     here
                   </a>
                 </h4>

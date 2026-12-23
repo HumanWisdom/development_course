@@ -108,7 +108,7 @@ None of these are right or wrong, but understanding them allows us to be in char
 
                 <h4 class="mtb0px blog_desc">
                 The urge to be part of a group is powerful and if others in the group are taking drugs we take them as well because we don’t want to feel excluded. Our mind can justify its actions, and we can convince ourselves that drugs are harmless, or that we are always in control, or ‘its my life and I want to have fun’, and so on. The ability to be at peace with ourselves can be learned, and is explored in more detail in this module on the HappierMe app - 
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/living-with-peace/">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/living-with-peace/" aria-label="Peace with Ourselves">
                   Being at Peace with Ourselves.
                   </a>
                 </h4>
@@ -141,20 +141,20 @@ The conditioning module in the HappierMe app helps users understand their own co
                   our suffering. Unless others change, our suffering continues. If we can see this
                    clearly, examine our own expectations, and let most of them go, most of our 
                    suffering can end. This is explored in more detail in this discussion on - 
-                   <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/youtubelink/Wy8wQlxNGwU">
+                   <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/youtubelink/Wy8wQlxNGwU" aria-label="hurt">
                    Why do we get hurt? 
                   </a>                </h4>
 
                 <h4 class="mtb0px blog_desc">
                 Secondly, there are better ways to deal with emotional pain once it rises in us - either from previous events, or from the challenges we face right now. It involves a mix of accepting things as they are, being grateful for what we already have, being positive, and meeting the discomfort we feel with a deep breathing exercise. This can help us stay with the discomfort till it dissolves, rather than escape from it. The escapes often cause more problems than the original pain. This is explored in more detail in this discussion on 
-                <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/youtubelink/b5PZ6fFCL3g">
+                <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/youtubelink/b5PZ6fFCL3g" aria-label="dealing with emotional pain">
                 Dealing with Emotional Pain. 
                   </a>           
                                </h4>
 
                 <h4 class="mtb0px blog_desc">
                 The third hidden driver that pushes us to addiction is our unconscious need for stimulation and pleasure. Hidden from our awareness is a deeper sense of emptiness or a void from which our mind is constantly trying to escape. This explains why we always need to be occupied, or are never satisfied with what we have, or keep chasing something. Recreational drugs and alcohol are one way of feeling good about ourselves and distracting ourselves. Its become normalised in our society. The nature of pleasure is such that we need more and more stimulant to get the same effect, and that means our usage of drugs or alcohol gradually rises till it becomes a habit that’s difficult to break and that can damage our health. This is explored in more depth in this                   
-                <a class="blog_highlight_peach" href="https://happierme.app/adults/pleasure">
+                <a class="blog_highlight_peach" href="https://happierme.app/adults/pleasure" aria-label="pleasure">
                 Module on Pleasure 
                   </a>
                   in the HappierMe app.
@@ -162,7 +162,7 @@ The conditioning module in the HappierMe app helps users understand their own co
 
                 <h4 class="mtb0px blog_desc">
                 Prevention is so much easier than trying to break a habit or an addiction once it is established. This is why it is so important to introduce this understanding of the unconscious drivers in our thinking that lead to addiction to young people at an early age. This understanding may still help someone caught in the vice of addiction but they probably need professional help as well. Once they get better, this deeper self-understanding can help them stay off drugs. This is explored in more depth in the 
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/habit-addiction">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/habit-addiction" aria-label="addiction">
                   Module on Addiction 
                   </a>
                   

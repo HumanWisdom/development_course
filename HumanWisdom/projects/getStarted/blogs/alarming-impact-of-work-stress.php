@@ -69,10 +69,10 @@
                 <h4 class="mtb0px blog_desc">
                 The impact of work doesn’t stop when you leave the office. For many professionals,               
 
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress"  aria-label="stress">
                 stress
                   </a>and
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety" aria-label="anxiety">
                   anxiety
                   </a>
 
@@ -125,14 +125,14 @@
 
                     <li>
                     Frequent wake-ups:
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety" aria-label="anxiety">
                   
                    
                     Anxiety </a>keeps the body in a state of alertness, leading to disrupted sleep.                    </li>
 
                     <li>
                     Early morning awakenings: 
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress">
                   
                    
                   
@@ -269,7 +269,7 @@
 
                 <h4 class="mtb0px blog_desc">
                  
-                Sleep shouldn’t be a casualty of work-related                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
+                Sleep shouldn’t be a casualty of work-related                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress">
                 stress.</a> With the right tools and mindset, professionals can regain control, sleep better, and wake up ready to face the day with clarity and confidence.
                 </h4>
                 <!-- <h4 class="mtb0px blog_title">

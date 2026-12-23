@@ -59,11 +59,11 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                <a class="blog_highlight_peach" href="https://www.medicalnewstoday.com/articles/323454">
+                <a class="blog_highlight_peach" href="https://www.medicalnewstoday.com/articles/323454" aria-label="Anxiety">
                 Anxiety
                   </a>
                 attacks can be overwhelming and debilitating. If you suffer from anxiety, you know how important it is to have effective tools and techniques to manage your symptoms.
-                <a class="blog_highlight_peach" href="https://happierme.app/splash_options.html">
+                <a class="blog_highlight_peach" href="https://happierme.app/splash_options.html" aria-label="app">
                     The HappierMe app
                   </a> can help you calm anxiety attacks and improve your overall mental well-being. In this blog post, we'll explore how the HappierMe app can assist with anxiety management.                </h4>
 
@@ -73,18 +73,18 @@
                   Breathing Exercises:
                   </span>
                   Deep breathing is a powerful tool for reducing anxiety and managing anxiety attacks. The HappierMe app offers a variety of 
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/daily-practise/0">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/daily-practise/0" aria-label="breathing">
                   breathing exercises
                   </a>
                    to help you slow down your breathing and relax your body. By practicing these exercises regularly, you can learn to control your breathing and reduce anxiety symptoms.                </h4>
 
                 <h4 class="mtb0px blog_desc">
                  
-                  <a class="blog_highlight_peach td_underline" href="https://www.wikihow.com/Do-Mindful-Meditation">
+                  <a class="blog_highlight_peach td_underline" href="https://www.wikihow.com/Do-Mindful-Meditation" aria-label="meditation">
                   Mindfulness Meditation
                   </a>
                    is another effective technique for managing anxiety attacks. The HappierMe app offers a variety of 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation/s51000">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation/s51000"aria-label="guided">
                   guided meditations 
                   </a>
                   that can help you stay present and calm. By focusing on your breath and body sensations, you can reduce anxious thoughts and feelings.
@@ -102,14 +102,14 @@
                 <span class="blog_highlight_black">
                 Cognitive Behavioral Therapy (CBT):
                 </span>
-                  <a class="blog_highlight_peach td_underline" href="https://www.verywellmind.com/what-is-cognitive-behavior-therapy-2795747">
+                  <a class="blog_highlight_peach td_underline" href="https://www.verywellmind.com/what-is-cognitive-behavior-therapy-2795747" aria-label="CBT">
                   CBT
                   </a>
                   is a type of therapy that focuses on changing negative thought patterns and behaviors. The HappierMe app offers CBT exercises and resources to help you manage anxiety and overcome negative thinking. This is done through the Wisdom Exercises section and using
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal" aria-label="journal">
                   Guided journaling
                   </a>in the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal"aria-label="online journal">
                   Online Journal.
                   </a>
                                    </h4>
@@ -127,7 +127,7 @@
                
                
                Understanding the root cause of fear in our thinking can help us overcome anxiety. The HappierMe app has a dedicated module on 
-               <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety/s486">
+               <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety/s486" aria-label="fear">
                Fear and Anxiety
                   </a>
                 to help you explore the root cause of fear.</h4>
@@ -135,7 +135,7 @@
                 <h4 class="mtb0px blog_desc">
                
                
-                The  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/podcast">
+                The  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/podcast" aria-label="podcast">
                  Podcast section
                   </a>on the HappierMe app has a podcast you can listen to on dealing with anxiety.              
                  
