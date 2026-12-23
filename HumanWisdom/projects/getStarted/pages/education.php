@@ -676,7 +676,7 @@
                     <span class="edu-copy-desktop display_m_none">View all blogs</span>
                     <span class="edu-copy-mobile display_d_none">View all blogs</span>
                   </h4>
-                  <span class="chevron-pink edu-copy-desktop display_m_none"><span style="margin-left:6px;-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
+                  <span class="chevron-pink"><span style="-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
                 </a>
                 <div class="edu-blog-nav coaches-nav-btns" aria-label="Blog carousel controls">
                   <button type="button" class="coach-arrow coach-arrow-left" id="edu-blog-prev" aria-label="Previous">

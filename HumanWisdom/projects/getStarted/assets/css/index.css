@@ -3450,6 +3450,10 @@ body.page-education .edu-blog-footer .sap.edu-blog-more {
   text-decoration: none !important;
 }
 
+body.page-education .edu-blog-footer .edu-blog-more .bi-chevron-right {
+  margin-left: 0 !important;
+}
+
 body.page-education .edu-blog-footer .sap.edu-blog-more h4 {
   text-decoration: underline;
 }

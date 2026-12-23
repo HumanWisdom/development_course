@@ -549,6 +549,7 @@ body.page-teenagers .teen-testimonials-wrap .owl_testimonials {
 body.page-teenagers .teen-testimonials-wrap .owl-carousel {
   width: 100%;
   overflow: hidden;
+  padding-bottom: 0;
 }
 
 body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) {
@@ -565,16 +566,16 @@ body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) > .it
   max-width: 100%;
 }
 
-/* Keep cards wide enough for Figma 80px avatars and 24px names */
-@media (min-width: 1100px) {
+/* Tablet: 2 cards, matching the other landing pages */
+@media (min-width: 768px) {
   body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) > .item {
     flex: 0 0 calc((100% - 20px) / 2);
     max-width: calc((100% - 20px) / 2);
   }
 }
 
-/* Figma 1440 frame shows 3 cards of ~433px so 24px names stay on one line */
-@media (min-width: 1440px) {
+/* Figma 13522:13268 — 3 cards, 20px gap, ~433px each on the 1340px row */
+@media (min-width: 1100px) {
   body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) > .item {
     flex: 0 0 calc((100% - 40px) / 3);
     max-width: calc((100% - 40px) / 3);
@@ -607,6 +608,7 @@ body.page-teenagers .teen-testimonials-wrap .owl-item {
   display: flex !important;
   float: none !important;
   height: auto !important;
+  margin-right: 20px !important;
 }
 
 body.page-teenagers .teen-testimonials-wrap .owl-item > .item {
@@ -618,7 +620,7 @@ body.page-teenagers .teen-testimonials-wrap .owl-item > .item {
 body.page-teenagers .teen-testimonial-card {
   width: 100% !important;
   max-width: 100% !important;
-  min-height: 305px;
+  min-height: 0;
   height: 100%;
   background: #eff8f9 !important;
   background-image: none !important;
@@ -627,6 +629,7 @@ body.page-teenagers .teen-testimonial-card {
   box-sizing: border-box;
   display: flex !important;
   flex-direction: column !important;
+  align-items: flex-start;
   gap: 15px;
   opacity: 1 !important;
   visibility: visible !important;
@@ -671,7 +674,7 @@ body.page-teenagers .teen-testimonial-name {
   text-align: left !important;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1440px) {
   body.page-teenagers .teen-testimonial-name {
     white-space: nowrap;
   }
@@ -1526,7 +1529,7 @@ body.page-teenagers .dfooter {
 
   body.page-teenagers .teen-testimonial-card {
     padding: 24px;
-    min-height: 260px;
+    min-height: 0;
   }
 
   /* Figma mobile testimonials: 60px avatar, 18px name, 15px role/quote */

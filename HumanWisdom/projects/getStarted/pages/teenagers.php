@@ -909,9 +909,8 @@
           slideBy: 1,
           responsive: {
             0: { items: 1 },
-            768: { items: 1 },
-            1100: { items: 2 },
-            1440: { items: 3 }
+            768: { items: 2 },
+            1100: { items: 3 }
           }
         });
         teenTestimonialsMode = 'desktop';
