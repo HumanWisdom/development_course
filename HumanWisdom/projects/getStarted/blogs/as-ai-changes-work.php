@@ -209,7 +209,7 @@ People are more likely to collaborate, innovate, and perform well when they feel
 
                 </h4>
                  <h4 class="mtb0px blog_desc">
-Explore the  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">
+Explore the  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships" >
                     
                   Relationships</a> and <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">Communication</a> modules in the HappierMe app to strengthen these essential skills.</h4>
 
@@ -456,7 +456,7 @@ Join us as we build a future of prevention‑first wellbeing, where emotional in
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
                   Try HappierMe for free
                 </a>
               </div>

@@ -63,7 +63,7 @@
                 <h4 class="mtb0px blog_desc">
                   <span class="blog_highlight_black">
                   The 
-                  <a class="blog_highlight_peach" href="https://happierme.app/">
+                  <a class="blog_highlight_peach" href="https://happierme.app/" aria-label="Happierme">
                   HappierMe Project
                   </a> was born from a tragedy.                  </span>
                    A children’s hospital was accidentally bombed in a war zone. I was deeply moved and felt human beings could do better; we must do better. I felt that if we could just connect with our own innate wisdom, which comes from a deeper self-understanding, many problems which begin in our thinking could be avoided and more easily solved. These include mental health problems, relationship conflict, addiction, violence, divisions in society, low self-esteem, and war. This understanding is simple, but the impact on our lives and on the world, can be profound. I think if we can share this with every child, we could change the future of humanity. </h4>
@@ -146,13 +146,13 @@
                   <h4 class="mtb0px blog_desc">
                   <span class="blog_highlight_black">
                   The  
-                  <a class="blog_highlight_peach" href="https://happierme.app/">
+                  <a class="blog_highlight_peach" href="https://happierme.app/" aria-label="happierme">
                   HappierMe
                   </a>has separate sections for Teens and Adults — in one app.
                    was born from a tragedy. </span>
                    One for parents and children is in the pipeline.
 
-                  Follow us on social media: <a class="blog_highlight_peach" href="https://linktr.ee/HappierMe.app.">
+                  Follow us on social media: <a class="blog_highlight_peach" href="https://linktr.ee/HappierMe.app." aria-label="social">
                 
                   </a>
                   <h4 class="mtb0px blog_desc">
@@ -184,7 +184,7 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
                   Try HappierMe for free
                 </a>
               </div>

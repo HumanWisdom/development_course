@@ -128,25 +128,25 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   There are many ways you can do this including
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing"  aria-label="breathing exercise">
                     breathing exercises,
                   </a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal"  aria-label="journal">
                     journaling,
                   </a>
                   a
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/meditation">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/meditation"  aria-label="meditation">
                     formal meditation practice,
                   </a>
                   and
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/nature">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/nature"  aria-label="nature">
                     walking in nature.
                   </a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
                   There is an entire section in the HappierMe app dedicated to calming your mind and you can explore it
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/develop-a-calm-mind">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/develop-a-calm-mind"  aria-label="pathway here">
                     here.
                   </a>
                 </h4>
@@ -180,11 +180,11 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   Explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/how-to-begin">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/how-to-begin"  aria-label="how-to-begin">
                     How to begin module
                   </a>
                   in the HappierMe app here.
-                  <a class="blog_highlight_peach td_underline" href="https://youtu.be/MgsYk1SZh-w">
+                  <a class="blog_highlight_peach td_underline" href="https://youtu.be/MgsYk1SZh-w"  aria-label="video">
                     This 1-min video
                   </a>
                   on dealing with stress explains it clearly.
@@ -231,7 +231,7 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   Explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind"  aria-label="reactive-mind">
                     Reactive Mind
                   </a>
                   module in the HappierMe app.
@@ -272,7 +272,7 @@
                     Journaling can help,
                   </span>
                   and we have an
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal" aria-label="online-journal">
                     Online journal with Guided journaling
                   </a>
                   you can explore in the app here.
@@ -292,23 +292,23 @@
 
                 <h4 class="mtb0px blog_desc ">
                   Explore the <span class="blog_highlight_black">Feel Better Now section</span>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/feel-better-now">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/feel-better-now" aria-label="feel-better now">
                     here.
                   </a>
                   <br>
-                  Explore the <span class="blog_highlight_black">Mental Health section </span></a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">
+                  Explore the <span class="blog_highlight_black" aria-label="mental health">Mental Health section </span></a>
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health">
                     here.
                   </a>
                   <br>
-                  Explore the <span class="blog_highlight_black">Awareness exercises</span></a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise">
+                  Explore the <span class="blog_highlight_black" aria-label="awarness exercise">Awareness exercises</span></a>
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise" aria-label="awarness exercise">
                     here.
                   </a>
                   These help build your own self-awareness and emotional intelligence.
                   <br>
                   We have developed a 5 step program called PATHWAY to help you take charge of your own mental health, have happier relationships and flourish in life. You can explore it
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/search">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/search" aria-label="search">
                     here.
                   </a>
                 </h4>
@@ -347,7 +347,7 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
                   Try HappierMe for free
                 </a>
               </div>

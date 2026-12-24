@@ -37,7 +37,7 @@ $(".owl_container:not(.owl_testimonials) .owl-carousel").owlCarousel({
         responsive: { 0: { items: 1 }, 600: { items: 3 }, 1e3: { items: 3 } },
     }),
     $(window).resize(function () {
-        window.matchMedia("(max-width: 768px)").matches, $(".btn_tff").not("#headerTryForFree").attr("href", "../pages/splash-options.php");
+        window.matchMedia("(max-width: 768px)").matches, $(".btn_tff").not("#headerTryForFree").not(".hc-hero-btn").not(".edu-hero-btn").not(".work-hero-btn").not("[href*='organisation-choose']").attr("href", "../pages/splash-options.php");
     }),
     $(window).resize(),
     $(window).resize(function () {

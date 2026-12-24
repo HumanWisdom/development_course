@@ -96,7 +96,7 @@
 
                 <h4 class="mtb0px blog_desc">
                  
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/wisdom-exercise">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/wisdom-exercise" aria-label="emotional intelligence">
                   Emotional Intelligence
                   </a>
                     </h4>
@@ -133,7 +133,7 @@
 
                 <h4 class="mtb0px blog_desc">
                 The 
-                <a class="blog_highlight_peach" href="https://happierme.app/">
+                <a class="blog_highlight_peach" href="https://happierme.app/" aria-label="happierMe">
                 HappierMe
                   </a>
                  survey sheds light on a growing consensus: education should evolve to include life skills that support emotional and social well-being. By integrating these elements into the curriculum, we can hope to nurture well-rounded adults who are prepared for the complexities of modern life.
@@ -147,7 +147,7 @@
 
                 <h4 class="mtb0px blog_desc">
                 The HappierMe emotional intelligence app for Teens is available for download now and offers a 2 week free trial. It empowers Teens to manage their own emotions and mental health, have happier relationships and develop their soft skills. For more information visit 
-                <a class="blog_highlight_peach" href="https://happierme.app/">
+                <a class="blog_highlight_peach" href="https://happierme.app/" aria-label="happierme">
                 happierme.app
                   </a>
                 
@@ -182,7 +182,7 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
                   Try HappierMe for free
                 </a>
               </div>

@@ -71,7 +71,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   Are you in a 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/leadership/s59001">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/leadership/s59001" aria-label="leadership">
                     leadership
                   </a>
                   position, or aspire to be? What do you think of the importance of self-knowledge to help you be a successful leader?
@@ -123,23 +123,23 @@
 
                 <h4 class="mtb0px blog_desc">
                   Self-knowledge can help you develop your
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions" aria-label="emotional-intelligence">
                     emotional intelligence,
                   </a>
                   resilience,
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/leadership/s59001">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/leadership/s59001" aria-label="leadership">
                     leadership
                   </a>
                   and
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication/s53001">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication/s53001" aria-label="communication">
                     communication skills,
                   </a>
                   and your sense of empathy. It can help you live with much
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="stress">
                     less stress and anxiety
                   </a>
                   and
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions" aria-label="making better decision">
                     make the right decisions.
                   </a>
                 </h4>
@@ -150,7 +150,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   To find out how you can deepen your
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions" aria-label="emotional intelligence">
                     emotional intelligence,
                   </a>
                   begin your own journey of learning about yourself.
@@ -158,17 +158,17 @@
 
                 <h4 class="mtb0px blog_desc">
                   Explore the following sections in the
-                  <a class="blog_highlight_peach td_underline" href="https://onelink.to/hsnt8b">
+                  <a class="blog_highlight_peach td_underline" href="https://onelink.to/hsnt8b" aria-label="happierme app">
                     HappierMe app
                   </a>
                   to get started:
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace" aria-label="work ">
                     Work and Leadership
                   </a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="stress">
                     Stress and Anxiety
                   </a>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/manage-your-emotions" aria-label="manage your emotions">
                     Managing your emotions
                   </a>
                 </h4>
@@ -199,7 +199,7 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
                   Try HappierMe for free
                 </a>
               </div>
