@@ -111,10 +111,10 @@ Just like athletes, coaches can benefit from building focus, awareness, and clar
                 
 
                 <h4 class="mtb0px blog_desc">Explore the 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#self-awareness">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#self-awareness" aria-label="awarness ">
 
 Self-Awareness </a>and
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions" aria-label="decision">
  Decision making</a> modules in the HappierMe app to begin building mental strength.
 
                 </h4>
@@ -157,7 +157,7 @@ Breathing exercises and mindfulness can help regulate your response in these mom
                 <h4 class="mtb0px blog_desc">
                  
 Explore the 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing" aria-label="breathing">
 Breathing exercises</a> in the HappierMe app to stay composed in high-pressure situations.
 
                 </h4>
@@ -186,7 +186,7 @@ Meditation and mindfulness exercises can strengthen concentration over time.
 </h4>
 
                 <h4 class="mtb0px blog_desc">
-Explore the                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#meditation">
+Explore the                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#meditation" aria-label="meditation">
 
 Meditation</a>   module in the HappierMe app to improve focus and mental clarity.
 
@@ -218,7 +218,7 @@ This creates a more stable and supportive environment for athletes.
                
 
                 <h4 class="mtb0px blog_desc">
-Listen to the                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~191.mp3/191/F/Emotional%20resilience%20for%20coaches/podcast">
+Listen to the                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~191.mp3/191/F/Emotional%20resilience%20for%20coaches/podcast" aria-label="coaches">
  
 Emotional Resilience for Coaches</a> podcast in the HappierMe app to better understand and manage your emotions.
 
@@ -244,7 +244,7 @@ Learning to understand and manage this pressure can improve both wellbeing and p
  </h4>
 
                 <h4 class="mtb20px blog_desc">
-Listen to this mini podcast on                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~193.mp3/193/F/Coaching%20under%20pressure/podcast">
+Listen to this mini podcast on                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~193.mp3/193/F/Coaching%20under%20pressure/podcast" aria-label="coaching under pressure">
  Coaching under pressure.</a>to better cope with the pressures of being a coach.
 
    </h4>
@@ -286,7 +286,7 @@ This mindset also influences how athletes respond to challenges.
 
                 <h4 class="mtb0px blog_desc">
 Listen to this mini-podcast on
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~192.mp3/192/F/The%20emotional%20load%20of%20coaching/podcast">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~192.mp3/192/F/The%20emotional%20load%20of%20coaching/podcast" aria-label="load of coaching">
  The emotional load of coaching. </a>
 
 
@@ -319,7 +319,7 @@ Understanding stress and learning to manage expectations can help maintain balan
                 <h4 class="mtb0px blog_desc">
 Explore the
                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
- Stress</a> and                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/expectation">
+ Stress</a> and                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/expectation" aria-label="expection">
 Expectations </a>resources in the HappierMe app to reduce pressure and stay grounded.
 
 
@@ -340,8 +340,8 @@ Understanding people, not just performance, helps build stronger connections and
                 </h4>
                 <h4 class="mtb0px blog_desc">
 
-Explore the                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">
-Communication</a> and                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#relationships">
+Explore the                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication" aria-label="communication">
+Communication</a> and                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#relationships" aria-label="relationship">
 Relationships</a> modules in the HappierMe app to strengthen connection and trust.
 
 </h4>
@@ -365,7 +365,7 @@ Taking time to rest and reflect is essential for long-term success.
 </h4>
 
 <h4 class="mtb0px blog_desc">
-Listen to this podcast on                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~63.mp3/63/T/Avoiding%20burnout">
+Listen to this podcast on                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~63.mp3/63/T/Avoiding%20burnout" aria-label="burnout">
  Avoiding burnout in coaching.</a>
 
 </h4>
@@ -388,7 +388,7 @@ Mental fitness helps you stay connected to your purpose and enjoy the journey.
 </h4>
 
       <h4 class="mtb0px blog_desc">
-Explore this micro-learning module on                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/micro-learning/inner/23">
+Explore this micro-learning module on                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/micro-learning/inner/23" aria-label="finding your purpose">
 Finding your purpose.</a> 
 
 
