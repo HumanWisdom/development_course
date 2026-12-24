@@ -310,8 +310,8 @@ Developing emotional intelligence helps athletes build healthy relationships wit
                 </h4>
                 <h4 class="mtb0px blog_desc">
 
-Explore the                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">
-Communication</a> and                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#relationships">
+Explore the                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication" aria-label="communication">
+Communication</a> and                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#relationships" aria-label="relationship">
 Relationships</a> modules in the HappierMe app to strengthen connection and teamwork.
 
 </h4>
@@ -332,7 +332,7 @@ Preventing burnout helps athletes sustain long and healthy careers.
 </h4>
 
 <h4 class="mtb0px blog_desc">
-Listen to this podcast on                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~63.mp3/63/T/Avoiding%20burnout">
+Listen to this podcast on                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~63.mp3/63/T/Avoiding%20burnout" aria-label="avoiding burnout">
 Avoiding burnout.</a>
 
 </h4>
@@ -353,7 +353,7 @@ When athletes enjoy the journey, performance often improves naturally.
 </h4>
 
       <h4 class="mtb0px blog_desc">
-Explore the                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/happiness">
+Explore the                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/happiness" aria-label="happiness">
 Happiness</a> section in the HappierMe app to reconnect with your love for the sport.
 
 
@@ -389,7 +389,7 @@ Self-awareness exercises to understand emotions and reactions
 Modules on fear, conditioning, and the reactive mind
 
     </li>
-    <li>                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/podcast#sports">
+    <li>                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/podcast#sports" aria-label="Podcasts for athletes and coaches">
 
       Podcasts for athletes and coaches</a>
     </li>
@@ -463,7 +463,7 @@ newsletter </a>for fresh stories and updates.
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="Try HappierMe for free">
                   Try HappierMe for free
                 </a>
               </div>

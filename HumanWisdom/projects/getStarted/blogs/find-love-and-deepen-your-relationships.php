@@ -345,7 +345,7 @@
               <div class="row">
                   <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
                       <a href="/organisation-choose.php/happierme"
-                          class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                          class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happier me for free">
                           Try HappierMe for free
                       </a>
                   </div>
