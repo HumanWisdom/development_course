@@ -13,9 +13,11 @@ export class PushwooshService {
    * Initializes the Pushwoosh Web SDK if credentials are configured and not running in native app WebView.
    */
   init(): void {
-    if (this.initialized || typeof Pushwoosh === 'undefined') {
+    if (this.initialized) {
       return;
     }
+    const win = window as any;
+    win.Pushwoosh = win.Pushwoosh || [];
     const config = (environment as any).pushwoosh;
     if (!config?.applicationCode || config.applicationCode === 'YOUR_PUSHWOOSH_APP_CODE') {
       return;
@@ -71,14 +73,18 @@ export class PushwooshService {
    * Posts a custom event and attributes to Pushwoosh.
    */
   postEvent(eventName: string, attributes: Record<string, any> = {}): void {
-    if (!eventName || typeof Pushwoosh === 'undefined' || localStorage.getItem('fromapp') === 'T') {
+    if (!eventName || localStorage.getItem('fromapp') === 'T') {
       return;
     }
-    Pushwoosh.push((api: any) => {
+    const win = window as any;
+    win.Pushwoosh = win.Pushwoosh || [];
+    console.log('[Pushwoosh Event Queued]:', eventName, attributes);
+    win.Pushwoosh.push((api: any) => {
+      console.log('[Pushwoosh Event Fired]:', eventName, attributes);
       if (typeof api.postEvent === 'function') {
         api.postEvent(eventName, attributes);
       } else {
-        Pushwoosh.push(['postEvent', eventName, attributes]);
+        win.Pushwoosh.push(['postEvent', eventName, attributes]);
       }
     });
   }

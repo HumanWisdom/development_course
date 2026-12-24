@@ -53,7 +53,7 @@ export const AnalyticsEvents = {
   TEEN_HOME_OLLY: 'Teen_Home_Olly_Android',
   ADULT_HOME_SUBSCRIBE_NOW: 'Adult_Home_SubscribeNow_Android',
   TEEN_HOME_SUBSCRIBE_NOW: 'Teen_Home_SubscribeNow_Android',
-  ADULT_HOME_DAILY_MOOD: 'Adult_Home_DailyMood_Android',
+  ADULT_HOME_DAILY_MOOD: 'adult_click_dailymood_Android',
   TEEN_HOME_DAILY_MOOD: 'Teen_Home_DailyMood_Android',
   ADULT_HOME_WELLNESS_SCORE: 'Adult_Home_WellnessScore_Android',
   TEEN_HOME_WELLNESS_SCORE: 'Teen_Home_WellnessScore_Android',
