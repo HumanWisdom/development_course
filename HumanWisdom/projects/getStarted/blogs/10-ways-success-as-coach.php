@@ -421,7 +421,7 @@ Modules on fear, conditioning, and the reactive mind
 
     </li>
     
-    <li>                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/podcast#sports">
+    <li>                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/podcast#sports" aria-label="Podcasts for athletes and coaches">
 
       Podcasts for athletes and coaches</a>
     </li>
@@ -498,7 +498,7 @@ newsletter </a>for fresh stories and updates.
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="Try HappierMe for free">
                   Try HappierMe for free
                 </a>
               </div>
