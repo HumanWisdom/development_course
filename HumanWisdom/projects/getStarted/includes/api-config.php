@@ -1,13 +1,24 @@
 <?php
 
-/**
- * HumanWisdom API base URLs for getStarted front-end (window.__HW_API__).
- *
- * Override:
- *   HW_API_BASE_URL — full base including /api, e.g. https://www.humanwisdom.info/api
- *   HW_API_ENV — staging | production (only used when HW_API_BASE_URL is unset)
- *   HW_IP_LOOKUP_URL — geo lookup for pricing (default https://ipapi.co/json)
- */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 if (!function_exists('hw_api_config')) {
     function hw_api_config()
     {
