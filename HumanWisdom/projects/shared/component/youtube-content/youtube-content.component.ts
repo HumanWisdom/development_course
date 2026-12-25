@@ -1,6 +1,7 @@
 import { Component, OnInit, OnDestroy, Input, ElementRef, ViewChild, ChangeDetectorRef, NgZone } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
+import { trustAllowedResourceUrl } from '../../utils/safe-content.util';
 import { HttpClient } from '@angular/common/http';
 import { Location } from '@angular/common';
 import { NavigationService } from '../../services/navigation.service';
@@ -455,7 +456,7 @@ export class YoutubeContentComponent implements OnInit, OnDestroy {
   }
 
   getSafeUrl(url: string) {
-    return this._sanitizer.bypassSecurityTrustResourceUrl(url);
+    return trustAllowedResourceUrl(this._sanitizer, url);
   }
 
   goBack() {

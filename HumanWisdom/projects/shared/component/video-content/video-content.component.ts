@@ -1,5 +1,4 @@
 import { Component, EventEmitter, Input, OnInit, Output, ViewChild, OnDestroy } from '@angular/core';
-import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { ActivatedRoute, Router } from '@angular/router';
 import { NgxCaptureService } from 'ngx-capture';
 import { AdultsService } from '../../../adults/src/app/adults/adults.service';
@@ -20,7 +19,6 @@ export class VideoContentComponent implements OnInit, OnDestroy {
   @Input() wisdomshortsv = false;
   @Output() sendAvDuration = new EventEmitter<string>();
 
-  url: SafeResourceUrl;
   currentTime: any
   mediaPercent: any
   pauseTime: any
@@ -37,7 +35,6 @@ export class VideoContentComponent implements OnInit, OnDestroy {
 
   constructor(
     private captureService: NgxCaptureService,
-    public sanitizer: DomSanitizer,
     private activatedRoute: ActivatedRoute,
     private router: Router,
     private service: AdultsService) {
@@ -49,7 +46,6 @@ export class VideoContentComponent implements OnInit, OnDestroy {
   }
 
   ngOnInit() {
-    this.url = this.sanitizer.bypassSecurityTrustResourceUrl(this.videoLink);
     var str = this.router.url
     var lastSlash = str.lastIndexOf("/");
     this.scrId = str.substring(lastSlash + 2);

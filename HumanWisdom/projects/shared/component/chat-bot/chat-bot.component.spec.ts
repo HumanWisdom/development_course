@@ -1097,13 +1097,14 @@ describe('ChatBotComponent', () => {
       expect(result).toBe(mockSafeHtml);
     });
 
-    it('should add styles to anchor tags', () => {
-      const html = '<a href="test.html">Link</a>';
+    it('should strip unsafe markup before trusting HTML', () => {
+      const html = '<a href="javascript:alert(1)" onclick="alert(1)">Link</a><script>alert(1)</script>';
       component.sanitizeHtml(html);
 
       const callArgs = mockSanitizer.bypassSecurityTrustHtml.calls.mostRecent().args[0];
-      expect(callArgs).toContain('style=');
-      expect(callArgs).toContain('font-weight:500');
+      expect(callArgs).not.toContain('javascript:');
+      expect(callArgs).not.toContain('onclick');
+      expect(callArgs).not.toContain('<script>');
     });
   });
 

@@ -171,7 +171,7 @@ function validateCSRFToken($token) {
  * Rate limiting function
  */
 function checkRateLimit($identifier, $max_requests = 10, $time_window = 60) {
-    $cache_file = sys_get_temp_dir() . '/rate_limit_' . md5($identifier) . '.txt';
+    $cache_file = sys_get_temp_dir() . '/rate_limit_' . hash('sha256', (string) $identifier) . '.txt';
     $current_time = time();
     
     if (file_exists($cache_file)) {

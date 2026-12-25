@@ -2,6 +2,7 @@ import { Platform } from '@angular/cdk/platform';
 import { Location } from '@angular/common';
 import { Component, ElementRef, OnInit, Renderer2 } from '@angular/core';
 import { DomSanitizer, Meta, Title } from '@angular/platform-browser';
+import { sanitizeMediaUrl, trustSanitizedHtml } from '../../../utils/safe-content.util';
 import { ActivatedRoute, Router } from '@angular/router';
 import * as moment from 'moment';
 import { NgNavigatorShareService } from 'ng-navigator-share';
@@ -76,7 +77,7 @@ export class BlogArticlePage {
   onBlogContentClick(event: MouseEvent) {
     const target = (event.target as HTMLElement)?.closest('[data-blog-video-src]') as HTMLElement | null;
     if (!target) return;
-    const videoSrc = target.getAttribute('data-blog-video-src');
+    const videoSrc = sanitizeMediaUrl(target.getAttribute('data-blog-video-src') || '');
     if (!videoSrc) return;
     const video = document.createElement('video');
     video.controls = true;
@@ -125,7 +126,7 @@ export class BlogArticlePage {
     const videos = tempEl.querySelectorAll('video');
     for (const video of Array.from(videos)) {
       const sourceEl = video.querySelector('source');
-      const videoSrc = video.getAttribute('src') || (sourceEl ? sourceEl.getAttribute('src') : '') || '';
+      const videoSrc = sanitizeMediaUrl(video.getAttribute('src') || (sourceEl ? sourceEl.getAttribute('src') : '') || '');
       if (!videoSrc) continue;
       const placeholder = document.createElement('div');
       placeholder.setAttribute('data-blog-video-src', videoSrc);
@@ -138,7 +139,7 @@ export class BlogArticlePage {
 
     res.Blog = tempEl.innerHTML;
     // Sanitize HTML once and store it to prevent re-renders
-    this.sanitizedBlogHtml = this.sanitizer.bypassSecurityTrustHtml(res.Blog);
+    this.sanitizedBlogHtml = trustSanitizedHtml(this.sanitizer, res.Blog);
     this.BlogCommentsLen = this.blogList['BlogComments'].length;
     if (this.BlogCommentsLen !== 0) {
       this.BlogCommentsList = this.blogList['BlogComments'].slice(0, 3);
@@ -172,7 +173,7 @@ export class BlogArticlePage {
     }
   }
   getHtml(html) {
-    return this.sanitizer.bypassSecurityTrustHtml(html);
+    return trustSanitizedHtml(this.sanitizer, html);
   }
   timeSince(date) {
     return moment.utc(date).fromNow().replace('a year ago', '1 year ago').replace('a month ago', '1 month ago');

@@ -453,7 +453,9 @@ describe('SearchPopularItemsPage', () => {
     it('should return sanitized podbean URL', () => {
       const url = 'test-url';
       const result = component.getSourceForPodBin(url);
-      expect(mockDomSanitizer.bypassSecurityTrustResourceUrl).toHaveBeenCalled();
+      expect(mockDomSanitizer.bypassSecurityTrustResourceUrl).toHaveBeenCalledWith(
+        jasmine.stringMatching('https://www.podbean.com/player-v2/\\?from=embed&i=test-url')
+      );
       expect(result).toBe('sanitized-url');
     });
   });

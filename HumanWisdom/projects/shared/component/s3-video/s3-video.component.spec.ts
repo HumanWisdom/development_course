@@ -306,12 +306,15 @@ describe('S3VideoComponent', () => {
   });
 
   describe('getSafeUrl', () => {
-    it('should return sanitized URL', () => {
-      const testUrl = 'https://example.com/video.mp4';
+    it('should return allowlisted media URLs', () => {
+      const testUrl = 'https://d1tenzemoxuh75.cloudfront.net/wisdom_shorts/videos/test.mp4';
       const result = component.getSafeUrl(testUrl);
 
-      expect(mockDomSanitizer.bypassSecurityTrustResourceUrl).toHaveBeenCalledWith(testUrl);
-      expect(result).toBe('safe-url');
+      expect(result).toBe(testUrl);
+    });
+
+    it('should reject untrusted media URLs', () => {
+      expect(component.getSafeUrl('https://example.com/video.mp4')).toBe('');
     });
   });
 

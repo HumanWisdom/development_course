@@ -8,7 +8,7 @@ import {
   HostListener,
 } from '@angular/core';
 import { ActivatedRoute, NavigationStart, Router } from '@angular/router';
-import { DomSanitizer } from '@angular/platform-browser';
+import { sanitizeMediaUrl } from '../../utils/safe-content.util';
 import { Location } from '@angular/common';
 import { NavigationService } from '../../services/navigation.service';
 import { provideAnimations } from '@angular/platform-browser/animations';
@@ -145,7 +145,6 @@ export class S3VideoComponent implements OnInit, OnDestroy, AfterViewInit {
   // Marked dependencies as readonly — they are never reassigned
   constructor(private ngNavigatorShareService: NgNavigatorShareService,
     private readonly route: ActivatedRoute,
-    private readonly _sanitizer: DomSanitizer,
     private readonly location: Location,
     private readonly router: Router,
     private readonly navigationService: NavigationService,
@@ -772,7 +771,7 @@ export class S3VideoComponent implements OnInit, OnDestroy, AfterViewInit {
   }
 
   getSafeUrl(url: string) {
-    return this._sanitizer.bypassSecurityTrustResourceUrl(url);
+    return sanitizeMediaUrl(url);
   }
 
   public resetScrollPosition(): void {

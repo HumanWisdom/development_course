@@ -1,6 +1,7 @@
 import { Location } from '@angular/common';
 import { Component, OnInit, OnDestroy } from '@angular/core';
 import { DomSanitizer } from '@angular/platform-browser';
+import { sanitizePodbeanId, trustAllowedResourceUrl } from '../../../utils/safe-content.util';
 import { ActivatedRoute, Router } from '@angular/router';
 import * as moment from 'moment';
 import { AdultsService } from '../../../../adults/src/app/adults/adults.service';
@@ -280,7 +281,11 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
     this.router.navigateByUrl(SharedService.getprogramName() + item['url']);
   }
   getSourceForPodBin(url) {
-    return this.sanitizer.bypassSecurityTrustResourceUrl("https://www.podbean.com/player-v2/?from=embed&i=" + url + "&square=0&share=0&download=0&fonts=Times%20New%20Roman&skin=1b1b1b&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=60a0c8&size=300");
+    const episodeId = sanitizePodbeanId(url);
+    return trustAllowedResourceUrl(
+      this.sanitizer,
+      "https://www.podbean.com/player-v2/?from=embed&i=" + episodeId + "&square=0&share=0&download=0&fonts=Times%20New%20Roman&skin=1b1b1b&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=60a0c8&size=300"
+    );
   }
   getSearchData() {
     let regexp =  this.search.repeat(1);
