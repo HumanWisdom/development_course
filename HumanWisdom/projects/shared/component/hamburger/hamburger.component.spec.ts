@@ -41,7 +41,8 @@ describe('HamburgerComponent', () => {
 
     // Create mock Router
     mockRouter = jasmine.createSpyObj('Router', ['navigate'], {
-      url: '/adults/adult-dashboard'
+      url: '/adults/adult-dashboard',
+      events: new Subject()
     });
     mockRouter.navigate.and.returnValue(Promise.resolve(true));
 

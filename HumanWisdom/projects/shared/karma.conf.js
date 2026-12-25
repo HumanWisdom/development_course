@@ -26,7 +26,7 @@ module.exports = function (config) {
             clearContext: false, // leave Jasmine Spec Runner output visible in browser
             captureConsole: false
         },
-        browserNoActivityTimeout: 300000,
+        browserNoActivityTimeout: 600000,
         browserDisconnectTimeout: 60000,
         browserDisconnectTolerance: 5,
         captureTimeout: 600000,

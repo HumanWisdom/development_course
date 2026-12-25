@@ -750,6 +750,35 @@ describe('RepeatUserPage', () => {
         tick();
       }).not.toThrow();
     }));
+
+    it('should resume each adult module route', fakeAsync(() => {
+      component.userId = 123;
+      mockAdultsService.clickModule.and.returnValue(of({
+        lastVisitedScreen: '1001',
+        scenarios: [],
+        MediaPercent: '40'
+      }));
+      const routes = [
+        'routeBenefits', 'routeCircles', 'routeIdeas', 'routeGuide', 'routeNature',
+        'routeBreathing', 'routeNoticingThoughts', 'routeGuidedMeditation', 'routeMeditation',
+        'routeBenefitsEnquiry', 'routeHowToBegin', 'routeThreeSteps', 'routeInsights',
+        'routeAwareness', 'routeNoJudgement', 'routeQuestionsAreKey', 'routeLookWithoutLanguage',
+        'routeObstacles', 'routeConditioning', 'routeReactiveMind', 'routeSelfImage',
+        'routeSelfInterest', 'routeIdentity', 'routeEmotionalNeeds', 'routeInnerBoredom',
+        'routeNatureOfI', 'routeExternalApproval', 'routeFearAnxiety', 'routeDealingWithDepression',
+        'routePleasure', 'routeSorrowandLoss', 'routeLoneliness', 'routeAnger', 'routeStress',
+        'routeRelationships', 'routeLove', 'routeCriticism', 'routeSelfEsteem',
+        'routeLivingWithPeace', 'routeDealingWithDeath', 'routeBullying',
+        'routeMakingBetterDecisions', 'routeDiversityandInclusion', 'routeHappiness',
+        'routeCommunication', 'routeOpinionsAndBeliefs', 'routeSuccessAndFailure',
+        'routeAddiction', 'routeFood', 'routeMoney', 'routeWork', 'routeLeadership',
+        'routehowcanwisdomhelp'
+      ];
+      routes.forEach((name) => (component as any)[name](1));
+      tick();
+      expect(mockAdultsService.clickModule).toHaveBeenCalled();
+      expect(mockRouter.navigate).toHaveBeenCalled();
+    }));
   });
 });
 

@@ -31,7 +31,7 @@ describe('PaymentFailedPage', () => {
     spyOn(SharedService, 'setDataInLocalStorage').and.returnValue(undefined);
     spyOn(SharedService, 'setDataInSessionStorage').and.returnValue(undefined);
     spyOn(SharedService, 'getprogramName').and.returnValue('teenagers');
-    spyOn(SharedService, 'getDashboardUrls').and.returnValue('/teenagers/teenager-dashboard');
+    spyOn(SharedService, 'getDashboardUrls').and.returnValue('/teenagers/explore');
 
     await TestBed.configureTestingModule({
       declarations: [PaymentFailedPage],

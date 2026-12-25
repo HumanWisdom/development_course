@@ -60,8 +60,9 @@ describe('ChatBotComponent', () => {
     activeSuggestionsSubject = new Subject<string[]>();
 
     // Create spies
-    mockRouter = jasmine.createSpyObj('Router', ['navigate', 'navigateByUrl']);
+    mockRouter = jasmine.createSpyObj('Router', ['navigate', 'navigateByUrl', 'getCurrentNavigation']);
     mockRouter.navigate.and.returnValue(Promise.resolve(true));
+    mockRouter.getCurrentNavigation.and.returnValue(null);
     mockLocation = jasmine.createSpyObj('Location', ['back']);
     mockSanitizer = jasmine.createSpyObj('DomSanitizer', ['bypassSecurityTrustHtml']);
     mockSafeHtml = { changingThisBreaksApplicationSecurity: 'safe-html' };
@@ -1020,12 +1021,21 @@ describe('ChatBotComponent', () => {
   });
 
   describe('onYesClick', () => {
+    const relatedMessage: ChatMessage = {
+      id: 'related-1',
+      content: 'Would you like related content?',
+      sender: 'bot',
+      timestamp: new Date(),
+      offer_related: true,
+      related_answer_given: null
+    };
+
     it('should send yes response', fakeAsync(() => {
       component.isLoading = false;
-      component.onYesClick();
+      component.onYesClick(relatedMessage);
       tick(150); // Flush all timers
 
-      expect(component.currentMessage).toBe('Yes');
+      expect(component.currentMessage).toBe('');
       expect(mockChatbotService.addUserMessage).toHaveBeenCalledWith('Yes');
       expect(mockChatbotService.sendYesNoResponse).toHaveBeenCalledWith('yes');
       expect(component.isLoading).toBe(false);
@@ -1033,7 +1043,7 @@ describe('ChatBotComponent', () => {
 
     it('should not send if loading', () => {
       component.isLoading = true;
-      component.onYesClick();
+      component.onYesClick(relatedMessage);
 
       expect(mockChatbotService.sendYesNoResponse).not.toHaveBeenCalled();
     });
@@ -1041,7 +1051,7 @@ describe('ChatBotComponent', () => {
     it('should handle error response', fakeAsync(() => {
       mockChatbotService.sendYesNoResponse.and.returnValue(throwError(() => new Error('API Error')));
       component.isLoading = false;
-      component.onYesClick();
+      component.onYesClick(relatedMessage);
       tick(150); // Flush all timers
 
       expect(component.errorMessage).toContain('trouble connecting');
@@ -1050,12 +1060,21 @@ describe('ChatBotComponent', () => {
   });
 
   describe('onNoClick', () => {
+    const relatedMessage: ChatMessage = {
+      id: 'related-2',
+      content: 'Would you like related content?',
+      sender: 'bot',
+      timestamp: new Date(),
+      offer_related: true,
+      related_answer_given: null
+    };
+
     it('should send no response', fakeAsync(() => {
       component.isLoading = false;
-      component.onNoClick();
+      component.onNoClick(relatedMessage);
       tick(150); // Flush all timers
 
-      expect(component.currentMessage).toBe('No');
+      expect(component.currentMessage).toBe('');
       expect(mockChatbotService.addUserMessage).toHaveBeenCalledWith('No');
       expect(mockChatbotService.sendYesNoResponse).toHaveBeenCalledWith('no');
       expect(component.isLoading).toBe(false);
@@ -1063,7 +1082,7 @@ describe('ChatBotComponent', () => {
 
     it('should not send if loading', () => {
       component.isLoading = true;
-      component.onNoClick();
+      component.onNoClick(relatedMessage);
 
       expect(mockChatbotService.sendYesNoResponse).not.toHaveBeenCalled();
     });

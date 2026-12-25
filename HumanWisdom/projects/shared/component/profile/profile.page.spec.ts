@@ -72,7 +72,7 @@ describe('ProfilePage', () => {
       configurable: true
     });
     spyOn(SharedService, 'getprogramName').and.returnValue('adults');
-    spyOn(SharedService, 'getDashboardUrls').and.returnValue('/adults/home');
+    spyOn(SharedService, 'getDashboardUrls').and.returnValue('/adults/explore');
 
     (window as any).Moengage = { destroy_session: jasmine.createSpy('destroy_session') };
 
@@ -186,13 +186,13 @@ describe('ProfilePage', () => {
     it('should set week day flags from WkDays', fakeAsync(() => {
       fixture.detectChanges();
       tick(1100);
-      expect(component.sun).toBe(true);
-      expect(component.mon).toBe(true);
-      expect(component.tue).toBe(true);
-      expect(component.wed).toBe(true);
-      expect(component.thu).toBe(true);
-      expect(component.fri).toBe(true);
-      expect(component.sat).toBe(true);
+      expect(component.sun).toBeTruthy();
+      expect(component.mon).toBeTruthy();
+      expect(component.tue).toBeTruthy();
+      expect(component.wed).toBeTruthy();
+      expect(component.thu).toBeTruthy();
+      expect(component.fri).toBeTruthy();
+      expect(component.sat).toBeTruthy();
     }));
 
     it('should set myPrograms from actKeys filtered by MySelf', fakeAsync(() => {

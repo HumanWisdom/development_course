@@ -59,8 +59,13 @@ describe('DailyPracticePage', () => {
       'getDailypractiseQuestionins',
       'getDailypractiseQuestionmeditation',
       'getDailypractiseQuestiontoday',
-      'submitDailypractiseQuestion'
+      'submitDailypractiseQuestion',
+      'getTodayDailyPractise',
+      'setFooterOwlVisible',
+      'setNavVisible',
+      'setPopupActive'
     ]);
+    mockCommonService.getTodayDailyPractise.and.returnValue(of([]));
     mockCommonService.getDailypractiseQuestion.and.returnValue(of('ref123: What did you learn today?'));
     mockCommonService.getDailypractiseQuestionbreath.and.returnValue(of('Breath Title;https://example.com/breath.mp4'));
     mockCommonService.getDailyInspirationQuestion.and.returnValue(of('Inspiration: Title;https://example.com/insp.mp4;module-name;5'));

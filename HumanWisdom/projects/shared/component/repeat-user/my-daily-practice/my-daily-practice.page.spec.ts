@@ -30,7 +30,14 @@ describe('MyDailyPracticePage - ngOnInit', () => {
       'getDailypractiseQuestionmeditation',
       'getDailypractiseQuestiontoday',
       'submitDailypractiseQuestion',
-      'getModuleList'
+      'getModuleList',
+      'setFooterOwlVisible',
+      'setPopupActive',
+      'setNavVisible',
+      'verifytoken',
+      'loginadult',
+      'checkFreedays',
+      'getTodayDailyPractise'
     ]);
     mockCommonService.getDailypractiseQuestion.and.returnValue(of('1:Test Question'));
     mockCommonService.getDailypractiseQuestionbreath.and.returnValue(of('Breathing Title;video-link;5'));
@@ -40,6 +47,9 @@ describe('MyDailyPracticePage - ngOnInit', () => {
     mockCommonService.getDailypractiseQuestiontoday.and.returnValue(of('Try this today'));
     mockCommonService.submitDailypractiseQuestion.and.returnValue(of({ success: true }));
     mockCommonService.getModuleList.and.returnValue(of([]));
+    mockCommonService.verifytoken.and.returnValue(of(null));
+    mockCommonService.checkFreedays.and.returnValue(of(false));
+    mockCommonService.getTodayDailyPractise.and.returnValue(of([]));
 
     mockLogEventService = jasmine.createSpyObj('LogEventService', ['logEvent']);
 

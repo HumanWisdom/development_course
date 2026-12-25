@@ -524,6 +524,22 @@ describe('savedPage', () => {
     });
   });
 
-  
+  it('should resume each saved module route', () => {
+    component.userId = 123;
+    const routes = [
+      'routeDiscoveringWisdom', 'routeHowCanWisdomHelp', 'routeBenefits', 'routeCircles',
+      'routeIdeas', 'routeGuide', 'routeNature', 'routeBreathing', 'routeNoticingThoughts',
+      'routeGuidedMeditation', 'routeMeditation', 'routeBenefitsEnquiry', 'routeHowToBegin',
+      'routeThreeSteps', 'routeInsights', 'routeAwareness', 'routeNoJudgement',
+      'routeQuestionsAreKey', 'routeLookWithoutLanguage', 'routeObstacles', 'routeConditioning',
+      'routeComparison', 'routeLeadership', 'routeDiversityandInclusion'
+    ];
+    routes.forEach((name) => {
+      if (typeof (component as any)[name] === 'function') {
+        (component as any)[name](1);
+      }
+    });
+    expect(mockCommonService.clickModule).toHaveBeenCalled();
+  });
 });
 

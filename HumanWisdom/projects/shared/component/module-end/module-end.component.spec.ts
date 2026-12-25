@@ -287,4 +287,76 @@ describe('ModuleEndComponent', () => {
       expect(mockAdultsService.clickModule).toHaveBeenCalledWith(29, 123);
     }));
   });
+
+  describe('shareIndex', () => {
+    it('should share the module URL', fakeAsync(() => {
+      component.shareIndex();
+      tick();
+      expect(component.socialShare).toBeTrue();
+      expect(component.shareUrl).toContain('/adults/breathing');
+      expect(mockNgNavigatorShareService.share).toHaveBeenCalled();
+    }));
+  });
+
+  describe('proceed', () => {
+    it('should resume the current module', () => {
+      spyOn(component, 'routeResume');
+      component.proceed();
+      expect(localStorage.getItem('progressbarvalue')).toBe('');
+      expect(component.routeResume).toHaveBeenCalledWith(component.moduleId, component.moduleLink);
+    });
+  });
+
+  describe('routeResume', () => {
+    it('should navigate directly when the module id is 0', () => {
+      component.routeResume(0, '/adults/home');
+      expect(mockRouter.navigate).toHaveBeenCalledWith(['/adults/home']);
+    });
+
+    it('should resume breathing for module 29', fakeAsync(() => {
+      component.userId = 123;
+      component.routeResume(29, '/breathing');
+      tick();
+      expect(mockAdultsService.clickModule).toHaveBeenCalledWith(29, 123);
+      expect(mockRouter.navigate).toHaveBeenCalledWith(['/adults/breathing/s29000']);
+    }));
+
+    it('should resume noticing thoughts for module 30', fakeAsync(() => {
+      component.userId = 123;
+      component.routeResume(30, '/noticing-thoughts');
+      tick();
+      expect(mockAdultsService.clickModule).toHaveBeenCalledWith(30, 123);
+    }));
+
+    it('should resume guided meditation for module 51', fakeAsync(() => {
+      component.userId = 123;
+      component.routeResume(51, '/guided-meditation');
+      tick();
+      expect(mockAdultsService.clickModule).toHaveBeenCalledWith(51, 123);
+    }));
+  });
+
+  it('should resume each adult module route', fakeAsync(() => {
+    component.userId = 123;
+    const routes = [
+      'routeDiscoveringWisdom', 'routeHowCanWisdomHelp', 'routeBenefits', 'routeCircles',
+      'routeIdeas', 'routeGuide', 'routeNature', 'routeBreathing', 'routeNoticingThoughts',
+      'routeGuidedMeditation', 'routeMeditation', 'routeBenefitsEnquiry', 'routeHowToBegin',
+      'routeThreeSteps', 'routeInsights', 'routeAwareness', 'routeNoJudgement',
+      'routeQuestionsAreKey', 'routeLookWithoutLanguage', 'routeObstacles', 'routeConditioning',
+      'routeComparison', 'routeReactiveMind', 'routeSelfImage', 'routeSelfInterest',
+      'routeIdentity', 'routeEmotionalNeeds', 'routeInnerBoredom', 'routeNatureOfI',
+      'routeFearAnxiety', 'routePleasure', 'routeSorrowandLoss', 'routeLoneliness',
+      'routeAnger', 'routeStress', 'routeRelationships', 'routeLove', 'routeCriticism',
+      'routeSelfEsteem', 'routeLivingWithPeace', 'routeDealingWithDeath', 'routeHappiness',
+      'routeCommunication', 'routeOpinionsAndBeliefs', 'routeSuccessAndFailure',
+      'routeAddiction', 'routeFood', 'routeMoney', 'routeWork', 'routeMakingBetterDecision',
+      'routeBullying', 'routeLeadership', 'routeExternalApproval', 'routeDealingWithDepression',
+      'routeDiversityandInclusion'
+    ];
+    routes.forEach((name) => (component as any)[name](1));
+    tick();
+    expect(mockAdultsService.clickModule).toHaveBeenCalled();
+    expect(mockRouter.navigate).toHaveBeenCalled();
+  }));
 });

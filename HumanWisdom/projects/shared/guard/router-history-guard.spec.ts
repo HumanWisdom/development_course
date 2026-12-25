@@ -18,7 +18,7 @@ describe('RouteHistoryGuard', () => {
     mockRouter.navigateByUrl.and.returnValue(Promise.resolve(true));
     mockCommonService = jasmine.createSpyObj('CommonService', ['InsertDailyPracticeVisitLog']);
     
-    mockActivatedRouteSnapshot = {} as ActivatedRouteSnapshot;
+    mockActivatedRouteSnapshot = { queryParams: {} } as ActivatedRouteSnapshot;
     mockRouterStateSnapshot = jasmine.createSpyObj<RouterStateSnapshot>('RouterStateSnapshot', ['toString']);
 
     TestBed.configureTestingModule({

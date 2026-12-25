@@ -53,7 +53,7 @@ describe('BottomNavigationComponent', () => {
       get: () => mockProgramId,
       configurable: true
     });
-    spyOn(SharedService, 'getDashboardUrls').and.returnValue('/adults/home');
+    spyOn(SharedService, 'getDashboardUrls').and.returnValue('/adults/explore');
     spyOn(SharedService, 'getUrlfromFeatureName').and.callFake((name: string) => `/adults/${name}`);
     spyOn(SharedService, 'getprogramName').and.returnValue('adults');
     spyOn(SharedService, 'getUserId').and.returnValue(0);

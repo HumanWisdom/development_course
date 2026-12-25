@@ -186,9 +186,9 @@ describe('SharedService', () => {
       expect(SharedService.getprogramName()).toBe('teenagers');
     });
 
-    it('should return "youngadults" when ProgramId is Young_Adults', () => {
-      SharedService.setProgramId(ProgramType.Young_Adults as any);
-      expect(SharedService.getprogramName()).toBe('youngadults');
+    it('should return "adults" as default for unknown ProgramId 13', () => {
+      SharedService.setProgramId(13 as any);
+      expect(SharedService.getprogramName()).toBe('adults');
     });
 
     it('should return "adults" as default for unknown ProgramId', () => {
@@ -198,19 +198,19 @@ describe('SharedService', () => {
   });
 
   describe('getDashboardUrls', () => {
-    it('should return /adults/home for Adults', () => {
+    it('should return /adults/explore for Adults', () => {
       SharedService.setProgramId(ProgramType.Adults as any);
-      expect(SharedService.getDashboardUrls()).toBe('/adults/home');
+      expect(SharedService.getDashboardUrls()).toBe('/adults/explore');
     });
 
-    it('should return /teenagers/home for Teenagers', () => {
+    it('should return /teenagers/explore for Teenagers', () => {
       SharedService.setProgramId(ProgramType.Teenagers as any);
-      expect(SharedService.getDashboardUrls()).toBe('/teenagers/home');
+      expect(SharedService.getDashboardUrls()).toBe('/teenagers/explore');
     });
 
-    it('should return /teenagers/teenager-dashboard for Young_Adults', () => {
-      SharedService.setProgramId(ProgramType.Young_Adults as any);
-      expect(SharedService.getDashboardUrls()).toBe('/teenagers/teenager-dashboard');
+    it('should return /adults/explore for unknown ProgramId', () => {
+      SharedService.setProgramId(13 as any);
+      expect(SharedService.getDashboardUrls()).toBe('/adults/explore');
     });
   });
 
@@ -226,7 +226,7 @@ describe('SharedService', () => {
     });
 
     it('should return /adults/journal for Young_Adults program', () => {
-      SharedService.setProgramId(ProgramType.Young_Adults as any);
+      SharedService.setProgramId(13 as any);
       expect(SharedService.getUrlfromFeatureName(UrlConstant.journal)).toBe('/adults/journal');
     });
   });

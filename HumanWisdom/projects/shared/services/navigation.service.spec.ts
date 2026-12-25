@@ -8,9 +8,14 @@ describe('NavigationService', () => {
   let mockRouter: jasmine.SpyObj<Router>;
 
   beforeEach(() => {
-    mockRouter = jasmine.createSpyObj('Router', ['navigate']);
+    mockRouter = jasmine.createSpyObj('Router', ['navigate', 'navigateByUrl']);
+    mockRouter.navigateByUrl.and.returnValue(Promise.resolve(true));
     Object.defineProperty(mockRouter, 'url', {
       get: () => '/adults/home',
+      configurable: true
+    });
+    Object.defineProperty(mockRouter, 'events', {
+      get: () => ({ pipe: () => ({ subscribe: () => ({ unsubscribe: () => {} }) }) }),
       configurable: true
     });
 

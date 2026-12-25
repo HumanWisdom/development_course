@@ -42,10 +42,12 @@ describe('S3VideoComponent', () => {
     };
 
     // Create mock Router
-    mockRouter = jasmine.createSpyObj('Router', ['navigate'], {
-      url: '/test-url'
+    mockRouter = jasmine.createSpyObj('Router', ['navigate', 'navigateByUrl'], {
+      url: '/test-url',
+      events: of()
     });
     mockRouter.navigate.and.returnValue(Promise.resolve(true));
+    mockRouter.navigateByUrl.and.returnValue(Promise.resolve(true));
     mockRouterUrl = '/test-url';
     Object.defineProperty(mockRouter, 'url', {
       get: () => mockRouterUrl,

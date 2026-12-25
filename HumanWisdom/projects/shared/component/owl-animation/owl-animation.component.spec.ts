@@ -118,7 +118,7 @@ describe('OwlAnimationComponent', () => {
         });
 
         it('should set default GIF URL', () => {
-            expect(component.gifUrl).toContain('owlGif.gif');
+            expect(component.staticOwlUrl).toContain('justBreathing.gif');
         });
     });
 
@@ -355,7 +355,7 @@ describe('OwlAnimationComponent', () => {
 
             component['checkRouteAndSetOwlDisplay']();
 
-            expect(component.gifUrl).toContain('?t=');
+            expect(component.staticOwlUrl).toContain('?t=');
         });
 
         it('should trigger GIF display when logged in', () => {
@@ -669,7 +669,7 @@ describe('OwlAnimationComponent', () => {
         it('should reset GIF URL with timestamp', () => {
             component.restartAnimation();
 
-            expect(component.gifUrl).toContain('?t=');
+            expect(component.staticOwlUrl).toContain('?t=');
         });
     });
 

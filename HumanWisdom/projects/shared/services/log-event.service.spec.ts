@@ -1,17 +1,23 @@
-import { TestBed, fakeAsync, tick } from '@angular/core/testing';
+import { TestBed } from '@angular/core/testing';
 import { LogEventService } from './log-event.service';
 import { AngularFireAnalytics } from '@angular/fire/analytics';
 import { DeviceDetectorService } from 'ngx-device-detector';
 import { SharedService } from './shared.service';
+import { ProgramType } from '../models/program-model';
+import { PushwooshService } from './pushwoosh.service';
 
 describe('LogEventService', () => {
   let service: LogEventService;
   let mockAnalytics: jasmine.SpyObj<AngularFireAnalytics>;
   let mockDeviceService: jasmine.SpyObj<DeviceDetectorService>;
+  let mockPushwoosh: jasmine.SpyObj<PushwooshService>;
+  let gtagSpy: jasmine.Spy;
+  let originalProgramId: PropertyDescriptor | undefined;
 
   beforeEach(() => {
     mockAnalytics = jasmine.createSpyObj('AngularFireAnalytics', ['logEvent']);
     mockDeviceService = jasmine.createSpyObj('DeviceDetectorService', ['getDeviceInfo', 'isMobile', 'isDesktop']);
+    mockPushwoosh = jasmine.createSpyObj('PushwooshService', ['init', 'postEvent', 'setUserId', 'setTags']);
     mockDeviceService.getDeviceInfo.and.returnValue({
       browser: 'Chrome',
       os: 'Windows',
@@ -26,17 +32,21 @@ describe('LogEventService', () => {
     mockDeviceService.isDesktop.and.returnValue(true);
 
     spyOn(SharedService, 'getprogramName').and.returnValue('adults');
+    originalProgramId = Object.getOwnPropertyDescriptor(SharedService, 'ProgramId');
+    Object.defineProperty(SharedService, 'ProgramId', {
+      get: () => ProgramType.Adults,
+      configurable: true
+    });
 
-    (window as any).Moengage = {
-      update_unique_user_id: jasmine.createSpy('update_unique_user_id'),
-      track_event: jasmine.createSpy('track_event')
-    };
+    gtagSpy = jasmine.createSpy('gtag');
+    (window as any).gtag = gtagSpy;
 
     TestBed.configureTestingModule({
       providers: [
         LogEventService,
         { provide: AngularFireAnalytics, useValue: mockAnalytics },
-        { provide: DeviceDetectorService, useValue: mockDeviceService }
+        { provide: DeviceDetectorService, useValue: mockDeviceService },
+        { provide: PushwooshService, useValue: mockPushwoosh }
       ]
     });
 
@@ -45,6 +55,9 @@ describe('LogEventService', () => {
 
   afterEach(() => {
     localStorage.clear();
+    if (originalProgramId) {
+      Object.defineProperty(SharedService, 'ProgramId', originalProgramId);
+    }
   });
 
   it('should be created', () => {
@@ -52,64 +65,63 @@ describe('LogEventService', () => {
   });
 
   describe('logEvent', () => {
-    it('should call analytics.logEvent with event name', () => {
-      service.logEvent('test_event');
-      expect(mockAnalytics.logEvent).toHaveBeenCalled();
+    it('should ignore empty event names', () => {
+      service.logEvent('');
+      expect(gtagSpy).not.toHaveBeenCalled();
     });
 
-    it('should use Guest User when name not in localStorage', () => {
-      service.logEvent('click_home');
-      expect(mockAnalytics.logEvent).toHaveBeenCalledWith(
-        jasmine.stringMatching(/adults_click_home/),
-        { UserName: 'Guest User' }
-      );
+    it('should ignore unmapped legacy event names', () => {
+      service.logEvent('unknown_legacy_event');
+      expect(mockPushwoosh.postEvent).not.toHaveBeenCalled();
     });
 
-    it('should use name from localStorage when set', () => {
-      localStorage.setItem('name', 'John Doe');
-      service.logEvent('click_home');
-      expect(mockAnalytics.logEvent).toHaveBeenCalledWith(
-        jasmine.any(String),
-        { UserName: 'John Doe' }
-      );
+    it('should send mapped homepage events through gtag', () => {
+      service.logEvent('view_homepage');
+      expect(gtagSpy).toHaveBeenCalled();
+      expect(mockPushwoosh.init).toHaveBeenCalled();
+      expect(mockPushwoosh.postEvent).toHaveBeenCalled();
     });
 
-    it('should replace hyphen with underscore in event name', () => {
-      service.logEvent('click-home');
-      expect(mockAnalytics.logEvent).toHaveBeenCalledWith(
-        jasmine.stringMatching(/click_home/),
-        jasmine.any(Object)
-      );
+    it('should replace hyphen with underscore in mapped event names', () => {
+      service.logEvent('click_feel-better-now');
+      const eventCall = gtagSpy.calls.all().find(call => call.args[0] === 'event');
+      expect(eventCall).toBeTruthy();
+      expect(eventCall.args[1]).not.toContain('-');
     });
 
-    it('should truncate base event name to 36 chars before suffix', () => {
-      service.logEvent('a'.repeat(50));
-      expect(mockAnalytics.logEvent).toHaveBeenCalled();
-      const eventName = mockAnalytics.logEvent.calls.first().args[0];
-      expect(eventName).toMatch(/^adults_/);
+    it('should include screen number when module is true', () => {
+      service.logEvent('view_homepage', true, 5);
+      const eventCall = gtagSpy.calls.all().find(call => call.args[0] === 'event');
+      expect(eventCall.args[2].screen_no).toBe(5);
     });
 
-    it('should call analytics with ScreenNo when module is true', () => {
-      service.logEvent('screen_view', true, 5);
-      expect(mockAnalytics.logEvent).toHaveBeenCalledWith(
-        jasmine.any(String),
-        { ScreenNo: 5 }
-      );
-    });
-
-    it('should call Moengage track_event after timeout', fakeAsync(() => {
-      service.logEvent('test_event');
-      tick(5000);
-      expect((window as any).Moengage.track_event).toHaveBeenCalled();
-    }));
-
-    it('should call Moengage update_unique_user_id when logged in', fakeAsync(() => {
+    it('should set the GA user id when logged in', () => {
       localStorage.setItem('isloggedin', 'T');
       localStorage.setItem('userId', JSON.stringify('user123'));
-      service.logEvent('test_event');
-      tick(5000);
-      expect((window as any).Moengage.update_unique_user_id).toHaveBeenCalledWith('user123');
-    }));
+      service.logEvent('view_homepage');
+      expect(gtagSpy).toHaveBeenCalledWith('set', { user_id: 'user123' });
+      expect(mockPushwoosh.setUserId).toHaveBeenCalledWith('user123');
+    });
+  });
+
+  describe('getMappedEventName', () => {
+    it('should map adult homepage views', () => {
+      expect(service.getMappedEventName('view_homepage')).toBeTruthy();
+    });
+
+    it('should return already formatted GA4 names unchanged', () => {
+      expect(service.getMappedEventName('Adult_View_Homepage')).toBe('Adult_View_Homepage');
+    });
+  });
+
+  describe('emailDomainFromAddress', () => {
+    it('should extract the domain from an email address', () => {
+      expect(service.emailDomainFromAddress('User@Example.COM')).toBe('example.com');
+    });
+
+    it('should return an empty string when the address has no domain', () => {
+      expect(service.emailDomainFromAddress('invalid')).toBe('');
+    });
   });
 
   describe('isBrowser', () => {
