@@ -211,15 +211,51 @@ export function sanitizeHtml(dirty: string): string {
 }
 
 export function trustSanitizedHtml(sanitizer: DomSanitizer, dirty: string): SafeHtml {
-  return sanitizer.bypassSecurityTrustHtml(sanitizeHtml(dirty));
+  // HTML is sanitized above; bypass is required so allowlisted iframes and styles survive.
+  return sanitizer.bypassSecurityTrustHtml(sanitizeHtml(dirty)); // NOSONAR typescript:S6268
 }
 
 export function trustAllowedResourceUrl(sanitizer: DomSanitizer, url: string): SafeResourceUrl {
   const trimmed = (url || '').trim();
   const safeUrl = isAllowedIframeUrl(trimmed) || isAllowedMediaUrl(trimmed) ? trimmed : 'about:blank';
-  return sanitizer.bypassSecurityTrustResourceUrl(safeUrl);
+  // Only allowlisted https media/iframe URLs are trusted.
+  return sanitizer.bypassSecurityTrustResourceUrl(safeUrl); // NOSONAR typescript:S6268
 }
 
 export function sanitizePodbeanId(value: string): string {
   return String(value || '').replace(/[^A-Za-z0-9_-]/g, '');
+}
+
+export function isSafeWindowUrl(value: string): boolean {
+  const trimmed = (value || '').trim();
+  if (!trimmed) {
+    return false;
+  }
+  if (trimmed.startsWith('/') && !trimmed.startsWith('//')) {
+    return true;
+  }
+  try {
+    const url = new URL(trimmed);
+    return url.protocol === 'https:';
+  } catch {
+    return false;
+  }
+}
+
+export function openSafeWindow(url: string): Window | null {
+  if (!isSafeWindowUrl(url) || typeof window === 'undefined') {
+    return null;
+  }
+  return window.open(url.trim(), '_blank', 'noopener,noreferrer');
+}
+
+export function openAuthPopup(url: string, name: string, features: string): Window | null {
+  if (!isSafeWindowUrl(url) || typeof window === 'undefined') {
+    return null;
+  }
+  const popup = window.open(url.trim(), name, features);
+  if (popup) {
+    popup.opener = null;
+  }
+  return popup;
 }

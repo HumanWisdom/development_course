@@ -8,13 +8,14 @@ on:
       - production
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 jobs:
   build-adults:
     name: Build Adults
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - name: Checkout code
         uses: actions/checkout@v2
@@ -37,21 +38,17 @@ jobs:
             ${{ runner.os }}-build-
             ${{ runner.os }}-
 
-      - name: Install global dependencies
-        run: |
-          npm install -g @ionic/cli
-          npm install -g @angular/cli
 
       - name: Install project dependencies
         run: |
           cd HumanWisdom
-          npm install --force
+          npm ci --ignore-scripts --legacy-peer-deps
 
       - name: Build Adults
         run: |
           cd HumanWisdom
           export NODE_OPTIONS=--max_old_space_size=8096
-          ng build --configuration=staging --project="adults" --base-href /adults/
+          ./node_modules/.bin/ng build --configuration=staging --project="adults" --base-href /adults/
 
       - name: Compress Adults artifact
         run: |
@@ -69,6 +66,8 @@ jobs:
   build-teenagers:
     name: Build Teenagers
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - name: Checkout code
         uses: actions/checkout@v2
@@ -91,21 +90,17 @@ jobs:
             ${{ runner.os }}-build-
             ${{ runner.os }}-
 
-      - name: Install global dependencies
-        run: |
-          npm install -g @ionic/cli
-          npm install -g @angular/cli
 
       - name: Install project dependencies
         run: |
           cd HumanWisdom
-          npm install --force
+          npm ci --ignore-scripts --legacy-peer-deps
 
       - name: Build Teenagers
         run: |
           cd HumanWisdom
           export NODE_OPTIONS=--max_old_space_size=8096
-          ng build --configuration=staging --project="teenagers" --base-href /teenagers/
+          ./node_modules/.bin/ng build --configuration=staging --project="teenagers" --base-href /teenagers/
 
       - name: Compress Teenagers artifact
         run: |

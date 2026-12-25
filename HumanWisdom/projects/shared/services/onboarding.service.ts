@@ -11,6 +11,7 @@ import { SharedService } from "./shared.service";
 import {  from, throwError } from 'rxjs';  // Import 'from' and 'throwError' here
 import { catchError, tap } from 'rxjs/operators';
 import { ChatStore } from "../stores/chat.store";
+import { openAuthPopup } from "../utils/safe-content.util";
 
 @Injectable({
   providedIn: 'root'
@@ -158,7 +159,7 @@ export class OnboardingService {
 
   loginWithInstagram() {
     const url = `${this.authUrl}?client_id=${this.clientId}&redirect_uri=${encodeURIComponent(this.redirectUri)}&scope=user_profile,user_media&response_type=code`;
-    const popup = window.open(
+    const popup = openAuthPopup(
       url,
       'instagram-login-popup',
       'width=500,height=600',

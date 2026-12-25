@@ -8,6 +8,7 @@ import { SharedService } from '../../../../../shared/services/shared.service';
 import { Constant } from '../../../../../shared/services/constant';
 import { SubscriptionType } from '../../../../../shared/models/program-model';
 import { paymentIntentModel } from '../../../../../shared/models/search-data-model';
+import { openSafeWindow } from '../../../../../shared/utils/safe-content.util';
 
 @Component({
   selector: 'HumanWisdom-adverts-hwp',
@@ -80,12 +81,12 @@ export class AdvertsHwpPage implements OnInit {
   clickbanner(url = '') {
     if (url === '') {
       if (this.platform.IOS || this.platform.SAFARI) {
-        window.open("https://apps.apple.com/in/app/humanwisdom/id1588535567");
+        openSafeWindow("https://apps.apple.com/in/app/humanwisdom/id1588535567");
       } else if (this.platform.ANDROID) {
-        window.open("https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US");
+        openSafeWindow("https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US");
       }
     } else {
-      window.open(url)
+      openSafeWindow(url);
     }
   }
 

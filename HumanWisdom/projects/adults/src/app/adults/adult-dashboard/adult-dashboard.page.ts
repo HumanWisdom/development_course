@@ -11,6 +11,7 @@ import { OnboardingService } from '../../../../../shared/services/onboarding.ser
 import { SharedService } from '../../../../../shared/services/shared.service';
 import { Constant } from '../../../../../shared/services/constant';
 import { CommonService } from '../../../../../shared/services/common.service';
+import { openSafeWindow } from '../../../../../shared/utils/safe-content.util';
 import { concat } from 'rxjs';
 // import { driver } from "driver.js";
 // import "driver.js/dist/driver.css";
@@ -1249,7 +1250,7 @@ getAlertcloseEvent($event) {
 
   opennewTab() {
     // this.router.navigate([]).then(() => { window.open('https://humanwisdom.me/course/adults/cookie-policy', '_blank'); });
-    window.open('/adults/cookies-policy', '_blank');
+    openSafeWindow('/adults/cookies-policy');
   }
 
   socialLogin() {

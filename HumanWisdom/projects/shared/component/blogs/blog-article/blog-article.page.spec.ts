@@ -571,27 +571,27 @@ describe('BlogArticlePage', () => {
       Object.defineProperty(mockPlatform, 'IOS', { value: true, configurable: true });
       const windowOpenSpy = spyOn(window, 'open');
       component.clickbanner();
-      expect(windowOpenSpy).toHaveBeenCalledWith('https://apps.apple.com/in/app/humanwisdom/id1588535567');
+      expect(windowOpenSpy).toHaveBeenCalledWith('https://apps.apple.com/in/app/humanwisdom/id1588535567', '_blank', 'noopener,noreferrer');
     });
 
     it('should open iOS app store when platform is SAFARI', () => {
       Object.defineProperty(mockPlatform, 'SAFARI', { value: true, configurable: true });
       const windowOpenSpy = spyOn(window, 'open');
       component.clickbanner();
-      expect(windowOpenSpy).toHaveBeenCalledWith('https://apps.apple.com/in/app/humanwisdom/id1588535567');
+      expect(windowOpenSpy).toHaveBeenCalledWith('https://apps.apple.com/in/app/humanwisdom/id1588535567', '_blank', 'noopener,noreferrer');
     });
 
     it('should open Android play store when platform is ANDROID', () => {
       Object.defineProperty(mockPlatform, 'ANDROID', { value: true, configurable: true });
       const windowOpenSpy = spyOn(window, 'open');
       component.clickbanner();
-      expect(windowOpenSpy).toHaveBeenCalledWith('https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US');
+      expect(windowOpenSpy).toHaveBeenCalledWith('https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US', '_blank', 'noopener,noreferrer');
     });
 
     it('should open provided URL when url parameter is provided', () => {
       const windowOpenSpy = spyOn(window, 'open');
       component.clickbanner('https://example.com');
-      expect(windowOpenSpy).toHaveBeenCalledWith('https://example.com');
+      expect(windowOpenSpy).toHaveBeenCalledWith('https://example.com', '_blank', 'noopener,noreferrer');
     });
   });
 

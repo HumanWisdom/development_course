@@ -7,6 +7,7 @@ import { Location } from '@angular/common';
 import { SharedService } from '../../../../shared/services/shared.service';
 import { CommonService } from '../../../../shared/services/common.service';
 import { ProgramType } from '../../../models/program-model';
+import { openSafeWindow } from '../../../utils/safe-content.util';
 
 
 @Component({
@@ -134,12 +135,12 @@ export class RedeemSubscriptionPage implements OnInit {
   clickbanner(url = '') {
     if (url === '') {
       if (this.platform.IOS || this.platform.SAFARI) {
-        window.open("https://apps.apple.com/in/app/humanwisdom/id1588535567");
+        openSafeWindow("https://apps.apple.com/in/app/humanwisdom/id1588535567");
       } else if (this.platform.ANDROID) {
-        window.open("https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US");
+        openSafeWindow("https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US");
       }
     } else {
-      window.open(url)
+      openSafeWindow(url);
     }
   }
 

@@ -23,6 +23,7 @@ import { markLoginCompleted } from '../../config/session-auth.config';
 import { OrgSsoService } from '../../services/org-sso.service';
 import { SignupCredentialsService } from '../../services/signup-credentials.service';
 import { OrgSsoDiscoverResult } from '../../models/org-sso.model';
+import { openAuthPopup, openSafeWindow } from '../../utils/safe-content.util';
 declare var $: any;
 declare var google: any;
 declare var FB: any;
@@ -1725,7 +1726,7 @@ export class LoginSignupPage implements OnInit, AfterViewInit, OnDestroy {
   routetoUrl(url) {
 
     // this.router.navigate(["/" + SharedService.getprogramName() + url]);
-    window.open("/" + SharedService.getprogramName() + url, "_blank")
+    openSafeWindow("/" + SharedService.getprogramName() + url);
   }
   getfreeuser() {
     this.freescreens();
@@ -1971,7 +1972,7 @@ export class LoginSignupPage implements OnInit, AfterViewInit, OnDestroy {
 
   loginWithInstagram() {
     const url = `${this.authUrl}?client_id=${this.clientId}&redirect_uri=${encodeURIComponent(this.redirectUri)}&scope=user_profile,user_media&response_type=code`;
-    const popup = window.open(
+    const popup = openAuthPopup(
       url,
       'instagram-login-popup',
       'width=500,height=600',

@@ -6,6 +6,7 @@ import { filter, take } from 'rxjs/operators';
 import { ProgramType } from '../../models/program-model';
 
 import { SharedService } from '../../services/shared.service';
+import { openSafeWindow } from '../../utils/safe-content.util';
 
 @Component({
   selector: 'app-survey',
@@ -167,12 +168,12 @@ export class SurveyPage implements OnDestroy {
   clickbanner(url = '') {
     if (this.isNotSafari()) {
       //window.open("https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US");
-      window.open("https://play.google.com/store/apps/details?id=io.humanwisdom.me");
+      openSafeWindow("https://play.google.com/store/apps/details?id=io.humanwisdom.me");
     }
     else if (this.platform.IOS || this.platform.SAFARI) {
-      window.open("https://apps.apple.com/in/app/humanwisdom/id1588535567");
+      openSafeWindow("https://apps.apple.com/in/app/humanwisdom/id1588535567");
     } else if (this.platform.ANDROID) {
-      window.open("https://play.google.com/store/apps/details?id=io.humanwisdom.me");
+      openSafeWindow("https://play.google.com/store/apps/details?id=io.humanwisdom.me");
     }
   }
 

@@ -383,7 +383,7 @@ describe('LoginSignupPage', () => {
     it('should open url in new window', () => {
       spyOn(window, 'open');
       component.routetoUrl('/help');
-      expect(window.open).toHaveBeenCalledWith('/adults/help', '_blank');
+      expect(window.open).toHaveBeenCalledWith('/adults/help', '_blank', 'noopener,noreferrer');
     });
   });
 

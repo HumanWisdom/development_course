@@ -6,6 +6,9 @@ import {
   sanitizeHtml,
   sanitizeMediaUrl,
   sanitizePodbeanId,
+  isSafeWindowUrl,
+  openAuthPopup,
+  openSafeWindow,
   trustAllowedResourceUrl,
   trustSanitizedHtml,
 } from './safe-content.util';
@@ -64,5 +67,27 @@ describe('safe-content.util', () => {
 
   it('strips unsafe characters from Podbean ids', () => {
     expect(sanitizePodbeanId('abc123&from=evil')).toBe('abc123fromevil');
+  });
+
+  it('opens only https or relative URLs with noopener', () => {
+    expect(isSafeWindowUrl('https://apps.apple.com/in/app/humanwisdom/id1588535567')).toBeTrue();
+    expect(isSafeWindowUrl('/adults/cookies-policy')).toBeTrue();
+    expect(isSafeWindowUrl('javascript:alert(1)')).toBeFalse();
+    expect(isSafeWindowUrl('http://evil.example')).toBeFalse();
+
+    const openSpy = spyOn(window, 'open');
+    openSafeWindow('https://www.instagram.com/');
+    expect(openSpy).toHaveBeenCalledWith('https://www.instagram.com/', '_blank', 'noopener,noreferrer');
+    openSafeWindow('javascript:alert(1)');
+    expect(openSpy).toHaveBeenCalledTimes(1);
+  });
+
+  it('opens auth popups without leaving an opener handle', () => {
+    const popup = { opener: window } as Window;
+    const openSpy = spyOn(window, 'open').and.returnValue(popup);
+    const result = openAuthPopup('https://api.instagram.com/oauth/authorize', 'instagram-login-popup', 'width=500,height=600');
+    expect(openSpy).toHaveBeenCalledWith('https://api.instagram.com/oauth/authorize', 'instagram-login-popup', 'width=500,height=600');
+    expect(result).toBe(popup);
+    expect(popup.opener).toBeNull();
   });
 });

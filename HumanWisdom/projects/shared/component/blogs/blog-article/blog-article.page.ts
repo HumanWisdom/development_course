@@ -2,7 +2,7 @@ import { Platform } from '@angular/cdk/platform';
 import { Location } from '@angular/common';
 import { Component, ElementRef, OnInit, Renderer2 } from '@angular/core';
 import { DomSanitizer, Meta, Title } from '@angular/platform-browser';
-import { sanitizeMediaUrl, trustSanitizedHtml } from '../../../utils/safe-content.util';
+import { openSafeWindow, sanitizeMediaUrl, trustSanitizedHtml } from '../../../utils/safe-content.util';
 import { ActivatedRoute, Router } from '@angular/router';
 import * as moment from 'moment';
 import { NgNavigatorShareService } from 'ng-navigator-share';
@@ -286,10 +286,10 @@ export class BlogArticlePage {
     if (url === '') {
       if (this.platform.IOS || this.platform.SAFARI) {
         this.logeventservice.logEvent('click_appstore_icon');
-        window.open("https://apps.apple.com/in/app/humanwisdom/id1588535567");
+        openSafeWindow("https://apps.apple.com/in/app/humanwisdom/id1588535567");
       } else if (this.platform.ANDROID) {
         this.logeventservice.logEvent('click_googleplay_icon');
-        window.open("https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US");
+        openSafeWindow("https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US");
       }
     } else {
       if (url.includes("apple.com")) {
@@ -297,7 +297,7 @@ export class BlogArticlePage {
       } else {
         this.logeventservice.logEvent('click_googleplay_icon');
       }
-      window.open(url)
+      openSafeWindow(url);
     }
   }
 

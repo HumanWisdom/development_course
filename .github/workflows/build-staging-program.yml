@@ -3,20 +3,19 @@ on:
   push:
     branches: [dev]
 
-permissions:
-  contents: read
-  actions: read
-
 jobs:
   sonarqube:
     name: SonarQube
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
     steps:
       - uses: actions/checkout@v2
         with:
           fetch-depth: 0
       - name: SonarQube Scan
-        uses: SonarSource/sonarqube-scan-action@v6
+        uses: SonarSource/sonarqube-scan-action@fd88b7d7ccbaefd23d8f36f73b59db7a3d246602 # v6
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
@@ -25,6 +24,8 @@ jobs:
   build-adults:
     name: Build Adults
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - name: Checkout code
         uses: actions/checkout@v2
@@ -46,21 +47,17 @@ jobs:
             ${{ runner.os }}-build-
             ${{ runner.os }}-
 
-      - name: Install global dependencies
-        run: |
-          npm install -g @ionic/cli
-          npm install -g @angular/cli
 
       - name: Install project dependencies
         run: |
           cd HumanWisdom
-          npm install --force
+          npm ci --ignore-scripts --legacy-peer-deps
 
       - name: Build Adults
         run: |
           cd HumanWisdom
           export NODE_OPTIONS=--max_old_space_size=8096
-          ng build --configuration=staging --project="adults" --base-href /adults/
+          ./node_modules/.bin/ng build --configuration=staging --project="adults" --base-href /adults/
 
       - name: Compress Adults artifact
         run: |
@@ -77,6 +74,8 @@ jobs:
   build-teenagers:
     name: Build Teenagers
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - name: Checkout code
         uses: actions/checkout@v2
@@ -98,21 +97,17 @@ jobs:
             ${{ runner.os }}-build-
             ${{ runner.os }}-
 
-      - name: Install global dependencies
-        run: |
-          npm install -g @ionic/cli
-          npm install -g @angular/cli
 
       - name: Install project dependencies
         run: |
           cd HumanWisdom
-          npm install --force
+          npm ci --ignore-scripts --legacy-peer-deps
 
       - name: Build Teenagers
         run: |
           cd HumanWisdom
           export NODE_OPTIONS=--max_old_space_size=8096
-          ng build --configuration=staging --project="teenagers" --base-href /teenagers/
+          ./node_modules/.bin/ng build --configuration=staging --project="teenagers" --base-href /teenagers/
 
       - name: Compress Teenagers artifact
         run: |
@@ -131,6 +126,8 @@ jobs:
   adults-deploy:
     name: Deploy Adults
     runs-on: [self-hosted, staging]
+    permissions:
+      contents: read
     needs: [build-adults]
     steps:
       - name: Download Adults artifact
@@ -151,6 +148,8 @@ jobs:
   deploy-teenagers:
     name: Deploy Teenagers
     runs-on: [self-hosted, staging]
+    permissions:
+      contents: read
     needs: [build-teenagers]
     steps:
       - name: Download Teenagers artifact

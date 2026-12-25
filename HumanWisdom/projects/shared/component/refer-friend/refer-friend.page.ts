@@ -5,6 +5,7 @@ import { AdultsService } from '../../../adults/src/app/adults/adults.service';
 import { ProgramType } from '../../models/program-model';
 import { SharedService } from '../../services/shared.service';
 import { Router } from '@angular/router';
+import { openSafeWindow } from '../../utils/safe-content.util';
 
 @Component({
   selector: 'app-refer-friend',
@@ -101,7 +102,7 @@ export class ReferFriendPage implements OnInit {
         break;
       case 'instagram':
         this.copyAppLink();
-        window.open('https://www.instagram.com/', '_blank');
+        openSafeWindow('https://www.instagram.com/');
         return;
       case 'linkedin':
         shareUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`;
@@ -116,7 +117,7 @@ export class ReferFriendPage implements OnInit {
     }
 
     if (shareUrl) {
-      window.open(shareUrl, '_blank');
+      openSafeWindow(shareUrl);
     }
   }
 
