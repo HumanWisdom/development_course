@@ -2450,7 +2450,10 @@ body.page-education .edu-copy-mobile:not(.display_d_none) {
   }
 
   body.page-education .edu-blog-footer .edu-blog-more {
+    display: inline-flex !important;
+    align-items: center !important;
     justify-content: center !important;
+    gap: 6px !important;
   }
 
   body.page-education .edu-blog-footer .edu-blog-more h4 {
@@ -2459,6 +2462,16 @@ body.page-education .edu-copy-mobile:not(.display_d_none) {
     line-height: 1.5 !important;
     color: #d7586b !important;
     text-decoration: underline !important;
+  }
+
+  body.page-education .edu-blog-footer .edu-blog-more .chevron-pink,
+  body.page-education .edu-blog-footer .edu-blog-more .chevron-pink .bi {
+    display: inline-flex !important;
+    align-items: center !important;
+    color: #d7586b !important;
+    font-size: 12px !important;
+    line-height: 1 !important;
+    text-decoration: none !important;
   }
 
   /* Beat desktop .coaches-nav-btns { display:flex !important } specificity */

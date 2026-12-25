@@ -209,9 +209,9 @@ People are more likely to collaborate, innovate, and perform well when they feel
 
                 </h4>
                  <h4 class="mtb0px blog_desc">
-Explore the  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">
+Explore the  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships" aria-label="relationship">
                     
-                  Relationships</a> and <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">Communication</a> modules in the HappierMe app to strengthen these essential skills.</h4>
+                  Relationships</a> and <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication" aria-label="communication">Communication</a> modules in the HappierMe app to strengthen these essential skills.</h4>
 
 
                 
@@ -258,7 +258,7 @@ It also requires recognising when our assumptions, fears, or biases may be influ
                 
 
                 <h4 class="mtb0px blog_desc">
-Discover the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions">Decision Making</a> and <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning">Conditioning</a> modules in the HappierMe app to develop clearer thinking.
+Discover the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions" aria-label="decision making">Decision Making</a> and <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning" aria-label="conditioning">Conditioning</a> modules in the HappierMe app to develop clearer thinking.
 
 
 
@@ -307,7 +307,7 @@ Emotional resilience is not the absence of stress. It is the ability to recover,
                 <h4 class="mtb0px blog_desc">
 This ability helps people recover from setbacks, stay motivated, and continue performing under pressure.</h4>
 <h4 class="mtb0px blog_desc">
-Explore the  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">Stress,</a> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">Anxiety,</a> and  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind"> Reactive Mind</a> modules in the HappierMe app to build emotional resilience.
+Explore the  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">Stress,</a> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety" aria-label="anxiety">Anxiety,</a> and  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind" aria-label="reactive mind"> Reactive Mind</a> modules in the HappierMe app to build emotional resilience.
 
 </h4>
 
@@ -337,7 +337,7 @@ With it, we gain the freedom to respond more thoughtfully.
 
 </h4>
 <h4 class="mtb0px blog_desc">
-Explore the  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/explore#self-awareness">Self-Awareness</a> Exercises in the HappierMe app to begin understanding your own mind.</h4>
+Explore the  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/explore#self-awareness" aria-label="self awarness">Self-Awareness</a> Exercises in the HappierMe app to begin understanding your own mind.</h4>
 
 
                 <h4 class="mtb0px blog_sub_title">
@@ -368,7 +368,7 @@ As AI continues to reshape the workplace, organisations that invest in emotional
 How HappierMe can help
 </h4>
 <h4 class="mtb0px blog_desc"><span class="blog_highlight_black">
-At  <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+At  <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happier">
                    
                   HappierMe,</a> we believe proactive prevention is better than reactive intervention.
 </span>
@@ -456,9 +456,9 @@ Join us as we build a future of prevention‑first wellbeing, where emotional in
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="Try HappierMe for free">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

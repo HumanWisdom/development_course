@@ -80,7 +80,7 @@
 
                 <h4 class="mtb0px blog_desc">
                  
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/bullying">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/bullying" aria-label="bullying">
                   
                   
                 Bullying </a>leaves a lasting impact, but resilience can turn those scars into inspiration. Lady Gaga was bullied for her appearance and love for music, leading her to create the Born This Way Foundation. Ed Sheeran faced taunts for his red hair, glasses, and stutter, channeling his struggles into music and advocacy for self-acceptance. Their stories remind us that bullying isn’t limited to childhood — it also persists in workplaces, creating challenges that demand our attention.
@@ -88,7 +88,7 @@
 
                
                 <h4 class="mtb0px blog_desc">
-                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/work">
+                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/work" aria-label="work">
                     Workplace
                   </a>  
                  bullying is more common than we think, yet it often goes unnoticed or unaddressed. It can take many forms — verbal abuse, exclusion, excessive criticism, or even subtle manipulation. The impact extends beyond individuals, affecting team morale, productivity, and overall workplace culture.
@@ -101,7 +101,7 @@
 
                 <h4 class="mtb0px blog_desc">
 A recent
- <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+ <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happier">
 HappierMe </a>poll sheds light on just how widespread this issue is. An overwhelming 82% of 3046 respondents reported witnessing or experiencing workplace bullying firsthand. Only 18% said they had not encountered it. These numbers highlight the urgent need for better awareness, policies, and support systems to create a healthier work environment.
                   
                    
@@ -118,7 +118,7 @@ HappierMe </a>poll sheds light on just how widespread this issue is. An overwhel
                How Workplace Bullying Affects Performance and Well-being
                 </h4>
                 <h4 class="mtb0px blog_desc">
-                               <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/bullying">
+                               <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/bullying" aria-label="bullying">
                 Bullying</a> isn’t just emotionally distressing — it has real consequences for both employees and companies. Here’s how it impacts workplaces:
 
               
@@ -153,7 +153,7 @@ A hostile work environment can hinder collaboration and overall performance, aff
                   </span>
  Companies risk losing talented employees when 
  
-                     <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/work">                 
+                     <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/work" aria-label="work">                 
 workplace </a>bullying goes unaddressed.
 
                 </h4>
@@ -164,7 +164,7 @@ workplace </a>bullying goes unaddressed.
  <h4 class="mtb0px blog_desc">
     Understanding the reasons behind bullying is crucial to addressing it effectively. The 
 
-                               <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+                               <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happier">
                 HappierMe app</a> explores seven common reasons why people bully others:
 
 
@@ -242,9 +242,9 @@ Here’s what can help:
 
                     <li>
                    <b> Providing emotional intelligence training —</b>    Helping employees develop 
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/awareness">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/awareness" aria-label="awarness">
                     self-awareness</a> and 
-                                        <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">
+                                        <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication" aria-label="communication">
 
                     communication </a>skills.
               </li>
@@ -257,7 +257,7 @@ Here’s what can help:
 
                    <li>
                   <b> Supporting employees — </b>Offering resources such as
-                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">
+                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health">
                     mental health </a> support, coaching, and wellness programs can help those affected.
 
                 </li>
@@ -269,18 +269,18 @@ Here’s what can help:
 
                 </h4> 
                  <h4 class="mtb0px blog_desc">
-                                       <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+                                       <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happier">
 
                 HappierMe </a>
                 
                 provides tools and resources to help individuals and workplaces navigate bullying and emotional challenges. The app focuses on 
-                                                       <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/Awareness">
+                                                       <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/Awareness" aria-label="awarness">
 
                 self-awareness, </a>
-                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise">
+                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise" aria-label="emotional intelligence">
 
                 emotional intelligence,</a> and 
-               <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
+               <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress"  aria-label="stress">
 
                       stress management </a>to equip users with strategies to handle difficult situations effectively.</h4>
 
@@ -301,14 +301,14 @@ Helping bullies understand the impact of their behaviour
 <h4 class="mtb0px blog_desc">
               We help people understand the difference between behaviour which can be called bullying, and behavior which is not. We also help people muster up the courage to report it and get help.
 Through
- <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise">
+ <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise" aria-label="wisdom exercise">
 
 guided exercises,</a> 
-<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/meditation">
+<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/meditation" aria-label="meditation">
 
 meditations, </a>
 and emotional intelligence training, 
- <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+ <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happier">
 
 HappierMe</a> empowers individuals to:
 
@@ -317,26 +317,26 @@ HappierMe</a> empowers individuals to:
                   <ul>
                     <li>
                     Build resilience and manage 
-<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">stress.</a> 
+<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress">stress.</a> 
                     </li>
 
                     <li>
                     Develop self-awareness and healthy 
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/emotional-needs">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/emotional-needs" aria-label="emotional responce">
                     emotional responses.    </a>
                     </li>
 
                     <li> Improve workplace  
-                      <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">
+                      <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships" aria-label="relationship">
                     relationships</a> and 
-                                          <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">
+                                          <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication" aria-label="communication">
 
                     communication.</a>
                     </li>
 
 
                      <li> Create a supportive and
-                      <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/diversity-and-inclusion">
+                      <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/diversity-and-inclusion" aria-label="inclusive">
                     inclusive</a> work environment.
 
 
@@ -353,7 +353,7 @@ HappierMe</a> empowers individuals to:
 
                                 <h4 class="mtb0px blog_desc">
 
-With the right tools, like those provided by                               <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+With the right tools, like those provided by                               <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierMe">
 HappierMe,</a> we can shift from a culture of silence to one of support, ensuring that every workplace is a place where individuals feel safe, valued, and empowered.
                 </h4>
 
@@ -365,15 +365,15 @@ HappierMe,</a> we can shift from a culture of silence to one of support, ensurin
 
 <ul>
     <li>
-             <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/bullying">
+             <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/bullying" aria-label="bullying">
                Bullying module</a></li>
 
 <li>
-             <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">
+             <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health">
                Mental Health section
 </a></li>
                <li>
-             <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise">
+             <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise" aria-label="Awarness exercise">
                Awareness Exercises
 </a></li></ul>
 <h4>
@@ -381,20 +381,20 @@ HappierMe,</a> we can shift from a culture of silence to one of support, ensurin
                 Other links
 </h4>
  <h4 class="mtb0px blog_desc">
-                1 .<a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+                1 .<a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happier">
                Website
  </a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
                  
-                               2 .<a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter.php">
+                               2 .<a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter.php" aria-label="newsletter">
                 Subscribe to our newsletter</a>
       </h4>
 
                 <h4 class="mtb0px blog_desc">
                  
-                      3 .   <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app">
+                      3 .   <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" aria-label="social media">
               Follow HappierMe on social media
 </a> 
                 </h4>
@@ -407,7 +407,7 @@ HappierMe,</a> we can shift from a culture of silence to one of support, ensurin
                
 
                 <!-- <h4 class="mtb0px blog_title">
-                Find out how HappierMe can help: <a class="blog_highlight_peach td_underline" href="https://happierme.app/"> https://happierme.app   </a>
+                Find out how HappierMe can help: <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happier"> https://happierme.app   </a>
                 </h4> -->
                
 
@@ -435,7 +435,7 @@ HappierMe,</a> we can shift from a culture of silence to one of support, ensurin
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="Try HappierMe for free">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happier me for free">
                   Try HappierMe for free
                 </a>
               </div>

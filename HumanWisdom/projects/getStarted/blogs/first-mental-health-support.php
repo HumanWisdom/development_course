@@ -244,7 +244,7 @@ How HappierMe supports prevention-first mental health
                       
                 
 
-                <h4 class="mtb0px blog_desc"><span class="blog_highlight_black">  <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+                <h4 class="mtb0px blog_desc"><span class="blog_highlight_black">  <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happier">
 HappierMe (with Olly AI).</a> was designed around this preventative approach.</span>
 
 
@@ -376,7 +376,7 @@ newsletter </a>for fresh stories and updates.
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="Try HappierMe for free">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happier me for free">
                   Try HappierMe for free
                 </a>
               </div>
