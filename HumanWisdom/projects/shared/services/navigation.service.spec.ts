@@ -1,5 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 import { Router } from '@angular/router';
+import { Location } from '@angular/common';
 import { NavigationService } from './navigation.service';
 import { SharedService } from './shared.service';
 
@@ -8,8 +9,9 @@ describe('NavigationService', () => {
   let mockRouter: jasmine.SpyObj<Router>;
 
   beforeEach(() => {
-    mockRouter = jasmine.createSpyObj('Router', ['navigate', 'navigateByUrl']);
+    mockRouter = jasmine.createSpyObj('Router', ['navigate', 'navigateByUrl', 'getCurrentNavigation']);
     mockRouter.navigateByUrl.and.returnValue(Promise.resolve(true));
+    mockRouter.getCurrentNavigation.and.returnValue(null);
     Object.defineProperty(mockRouter, 'url', {
       get: () => '/adults/home',
       configurable: true
@@ -25,7 +27,8 @@ describe('NavigationService', () => {
     TestBed.configureTestingModule({
       providers: [
         NavigationService,
-        { provide: Router, useValue: mockRouter }
+        { provide: Router, useValue: mockRouter },
+        { provide: Location, useValue: jasmine.createSpyObj('Location', ['back']) }
       ]
     });
 
@@ -185,6 +188,52 @@ describe('NavigationService', () => {
       service.addToHistory('/adults/blog-article/1');
       const result = service.navigateToSkippedBackLink();
       expect(result).toBe('/adults/micro-learning');
+    });
+  });
+
+  describe('history helpers', () => {
+    it('should add a module url and replace the last entry', () => {
+      service.addModuleUrlToHistory('/adults/breathing');
+      service.replaceLastHistory('/adults/breathing/s29001');
+      expect(service.getBackLink()).toBe('/adults/breathing/s29001');
+      expect(service.getHistoryLength()).toBe(1);
+    });
+
+    it('should treat exception urls as history candidates', () => {
+      expect(service.isExceptionUrl('micro-learning', '/adults/micro-learning')).toBeTrue();
+      expect(service.isExceptionUrl('home', '/adults/home')).toBeFalse();
+    });
+
+    it('should skip transcript overlays', () => {
+      expect(service.dontPushToHistory('/adults/breathing/s603t')).toBeTrue();
+      expect(service.dontPushToHistory('/adults/wellness-survey')).toBeTrue();
+    });
+  });
+
+  describe('onboarding funnel', () => {
+    it('should identify funnel steps and the entry url', () => {
+      expect(service.isOnboardingFunnelUrl('/adults/onboarding/viewcart')).toBeTrue();
+      expect(service.getOnboardingFunnelStep('/adults/onboarding/payment')).toBe(2);
+      expect(service.getOnboardingFunnelStep('/adults/home')).toBe(-1);
+      expect(service.getOnboardingEntryUrl()).toBeTruthy();
+    });
+
+    it('should remember the page that started the funnel', () => {
+      service.addToHistory('/adults/micro-learning');
+      service.addToHistory('/adults/onboarding/add-to-cart');
+      expect(service.getOnboardingEntryUrl()).toBe('/adults/micro-learning');
+    });
+
+    it('should fall back when going back with no in-app history', () => {
+      service.goBackInApp('/adults/home');
+      expect(mockRouter.navigateByUrl).toHaveBeenCalledWith('/adults/home', { replaceUrl: true });
+    });
+
+    it('should drop funnel pages before going back', () => {
+      service.addToHistory('/adults/micro-learning');
+      service.addModuleUrlToHistory('/adults/onboarding/viewcart');
+      service.goBackThroughOnboardingFunnel('/adults/home');
+      expect(service.getBackLink()).toBe('/adults/micro-learning');
     });
   });
 });

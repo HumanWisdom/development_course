@@ -38,19 +38,21 @@ export class SignupPage {
   //   password:new FormControl(''),
   //   confirmPassword:new FormControl('')
   // })
-  registrationForm=this.fb.group({
-    firstName:['',[Validators.required,Validators.minLength(3)]],
-    lastName:['',[Validators.required,Validators.minLength(3)]],
-    email:['',[Validators.required, Validators.email]],
-    password:['',[Validators.required]],
-    confirmPassword:['', [Validators.required]],
-    verificationCode:['']
-  },{validator: this.PasswordValidator})
+  registrationForm: FormGroup
 
   constructor(private fb: UntypedFormBuilder,
     private router: Router,
     private service:OnboardingService,
-    private location:Location) { }
+    private location:Location) {
+    this.registrationForm = this.fb.group({
+      firstName:['',[Validators.required,Validators.minLength(3)]],
+      lastName:['',[Validators.required,Validators.minLength(3)]],
+      email:['',[Validators.required, Validators.email]],
+      password:['',[Validators.required]],
+      confirmPassword:['', [Validators.required]],
+      verificationCode:['']
+    },{validator: this.PasswordValidator})
+  }
 
 
   forbiddenNameValidator(control: AbstractControl):{[key: string]:any} | null

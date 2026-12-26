@@ -359,4 +359,15 @@ describe('ModuleEndComponent', () => {
     expect(mockAdultsService.clickModule).toHaveBeenCalled();
     expect(mockRouter.navigate).toHaveBeenCalled();
   }));
+
+  it('should resume each adult module id', fakeAsync(() => {
+    component.userId = 123;
+    component.programType = ProgramType.Adults;
+    component.moduleData = mockModuleData as any;
+    const ids = [0, 7, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 51, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 73, 74, 76, 77, 91, 92, 143];
+    ids.forEach((id) => component.routeResume(id, '/adults/home'));
+    tick();
+    expect(mockAdultsService.clickModule).toHaveBeenCalled();
+    expect(mockRouter.navigate).toHaveBeenCalled();
+  }));
 });

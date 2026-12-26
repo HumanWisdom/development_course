@@ -748,5 +748,17 @@ describe('S3VideoComponent', () => {
       expect(mockCommonService.clickTeenTalk).not.toHaveBeenCalled();
     });
   });
+
+  describe('initializeData', () => {
+    it('should read the video link and title from localStorage', () => {
+      localStorage.setItem('wisdomvideolink', 'clip-one');
+      localStorage.setItem('wisdomvideotitle', 'Clip One');
+      localStorage.setItem('Subscriber', '1');
+      (component as any).initializeData();
+      expect(component.linkcode).toBe('clip-one');
+      expect(component.videoTitle).toBe('Clip One');
+      expect(component.isSubscriber).toBeTrue();
+    });
+  });
 });
 

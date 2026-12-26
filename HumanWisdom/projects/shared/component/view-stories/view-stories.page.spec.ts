@@ -132,7 +132,7 @@ describe('ViewStoriesPage', () => {
     it('should navigate to url when navigateToBackLink returns a path', () => {
       mockNavigationService.navigateToBackLink.and.returnValue('/adults/toc');
       component.goBack();
-      expect(mockRouter.navigate).toHaveBeenCalledWith(['/adults/toc']);
+      expect(mockRouter.navigateByUrl).toHaveBeenCalledWith('/adults/toc');
     });
   });
 
@@ -186,6 +186,7 @@ describe('ViewStoriesPage', () => {
       const qrRes = { ListOfReflection: [{ Id: 1 }] };
       mockOnboardingService.clickModule.and.returnValue(of(qrRes));
       component.userId = 50;
+      component.isSubscriber = true;
       component.loadReflections(7, '/adults/comparison', story);
       expect(mockOnboardingService.clickModule).toHaveBeenCalledWith(7, 50);
       expect(component.qrList).toEqual(qrRes);
@@ -205,6 +206,12 @@ describe('ViewStoriesPage', () => {
       component.modules = [27];
       component.assignLinks();
       expect(component.links).toContain(jasmine.objectContaining({ id: 27, module: 'Discovering Wisdom', route: '/adults/discovering-wisdom' }));
+    });
+
+    it('should map every supported module id to a link', () => {
+      component.modules = [7, 27, 32, 33, 34, 35, 28, 29, 30, 22, 51, 26, 36, 37, 38, 39, 40, 41, 42, 43, 15, 54, 25, 55, 21, 18, 56, 57, 19, 20, 60, 61, 14, 44, 47, 62, 16, 17, 63, 64, 23, 53, 49, 48, 45, 46, 73, 58, 59];
+      component.assignLinks();
+      expect(component.links.length).toBe(component.modules.length);
     });
   });
 });
