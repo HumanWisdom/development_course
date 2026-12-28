@@ -83,13 +83,15 @@
 
 			 <h4 class="mtb0px blog_desc">In a rapidly changing world, knowing yourself becomes a competitive advantage.</h4>
 
-			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/explore#self-awareness" target="_blank">Self-awareness</a> section</h4>
+			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/explore#self-awareness" target="_blank" aria-label="self-awarness">Self-awareness</a> section</h4>
 
 			 <h4 class="mtb0px blog_sub_title">2. Emotional Intelligence</h4>
 
 			 <h4 class="mtb0px blog_desc">Success in life is often determined by how well we manage emotions, not simply by how much we know.</h4>
 
-			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">71% of employers say they value emotional intelligence more than IQ.</span> <a  style="font-size:12px;"class="blog_highlight_peach td_underline" href="https://www.hrreporter.com/news/hr-news/71-per-cent-of-employers-value-emotional-intelligence-over-iq/284219" target="_blank">Reference</a></h4>
+			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">71% of employers say they value emotional intelligence more than IQ.</span> <a  style="font-size:12px;"class="blog_highlight_peach td_underline" href="https://www.hrreporter.com/news/hr-news/71-per-cent-of-employers-value-emotional-intelligence-over-iq/284219" aria-label="reference
+       
+       " target="_blank">Reference</a></h4>
 
 			 <h4 class="mtb0px blog_desc">Emotional intelligence helps us recognise emotions, respond rather than react, navigate challenges, communicate effectively, and maintain healthy relationships.</h4>
 
@@ -97,7 +99,7 @@
 
 			 <h4 class="mtb0px blog_desc">These remain uniquely human capacities that help people thrive.</h4>
 
-			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://staging.happierme.app/adults/guided-journeys/days?journeyId=6&day=0" target="_blank">Emotional Intelligence</a> guided program.</h4>
+			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://staging.happierme.app/adults/guided-journeys/days?journeyId=6&day=0"  aria-label="emotional intelligence"target="_blank">Emotional Intelligence</a> guided program.</h4>
 
 			 <h4 class="mtb0px blog_sub_title">3. Critical Thinking</h4>
 
@@ -105,7 +107,8 @@
 
 			 <h4 class="mtb0px blog_desc">The challenge is knowing whether those answers are accurate, ethical, relevant, or complete.</h4>
 
-			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">Analytical thinking and good judgement are core skills for employers, with 7 out of 10 regarding it as essential</span> <a  style="font-size:12px;"class="blog_highlight_peach td_underline" href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/" target="_blank">Reference</a></h4>
+			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">Analytical thinking and good judgement are core skills for employers, with 7 out of 10 regarding it as essential</span> <a  style="font-size:12px;"class="blog_highlight_peach td_underline" href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/"  aria-label="reference
+        "target="_blank">Reference</a></h4>
 
 			 <h4 class="mtb0px blog_desc">Students must learn to question assumptions, evaluate evidence, recognise bias, and think independently.
 
@@ -113,7 +116,7 @@
 
 			 <h4 class="mtb0px blog_desc">The future will belong to those who can think critically about information, not simply consume it.</h4>
 
-			 <h4 class="mtb0px blog_desc"><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~18.mp3/18/T/Asking%20questions" target="_blank">This podcast</a> explores the importance of asking questions.</h4>
+			 <h4 class="mtb0px blog_desc"><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~18.mp3/18/T/Asking%20questions"  aria-label="this podcast" target="_blank">This podcast</a> explores the importance of asking questions.</h4>
 
 			 <h4 class="mtb0px blog_sub_title">4. Creativity</h4>
 
@@ -131,7 +134,7 @@
 
 			 <!-- <h4 class="mtb0px blog_desc">It is the ability to listen well, understand different perspectives, ask thoughtful questions, present ideas clearly, and build understanding with others.</h4> -->
 
-			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">Communication is consistently ranked as a top workplace skill, yet poor communication remains a significant organisational challenge.</span> <a class="blog_highlight_peach td_underline fs_12px" href="https://www.zoom.com/en/blog/workplace-communication-statistics/" >Reference </a></h4>
+			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">Communication is consistently ranked as a top workplace skill, yet poor communication remains a significant organisational challenge.</span> <a class="blog_highlight_peach td_underline fs_12px" href="https://www.zoom.com/en/blog/workplace-communication-statistics/" aria-label="reference" >Reference </a></h4>
 
 			 <h4 class="mtb0px blog_desc">Whether presenting ideas, collaborating with teams, or resolving conflicts, effective communication is essential in every profession.</h4>
 
