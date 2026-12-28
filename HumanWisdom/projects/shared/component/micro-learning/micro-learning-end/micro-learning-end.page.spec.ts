@@ -67,7 +67,7 @@ describe('MicroLearningEndPage', () => {
       configurable: true
     });
     spyOn(SharedService, 'getprogramName').and.returnValue('adults');
-    spyOn(SharedService, 'getDashboardUrls').and.returnValue('/adults/home');
+    spyOn(SharedService, 'getDashboardUrls').and.returnValue('/adults/explore');
 
     spyOn(localStorage, 'getItem').and.callFake((key: string) => {
       const storage: { [key: string]: string } = {
@@ -168,7 +168,7 @@ describe('MicroLearningEndPage', () => {
       component.contentId = '123';
       fixture.detectChanges();
       tick(650);
-      expect(mockCommonService.getMicrolearningsEndScreens).toHaveBeenCalledWith('123');
+      expect(mockCommonService.getMicrolearningsEndScreens).toHaveBeenCalledWith('123', ProgramType.Adults);
       expect(mockCommonService.GetMicrolearningScreens).toHaveBeenCalledWith('123');
       expect(component.screensList).toEqual(mockScreens);
     }));

@@ -42,10 +42,12 @@ describe('S3VideoComponent', () => {
     };
 
     // Create mock Router
-    mockRouter = jasmine.createSpyObj('Router', ['navigate'], {
-      url: '/test-url'
+    mockRouter = jasmine.createSpyObj('Router', ['navigate', 'navigateByUrl'], {
+      url: '/test-url',
+      events: of()
     });
     mockRouter.navigate.and.returnValue(Promise.resolve(true));
+    mockRouter.navigateByUrl.and.returnValue(Promise.resolve(true));
     mockRouterUrl = '/test-url';
     Object.defineProperty(mockRouter, 'url', {
       get: () => mockRouterUrl,
@@ -306,12 +308,15 @@ describe('S3VideoComponent', () => {
   });
 
   describe('getSafeUrl', () => {
-    it('should return sanitized URL', () => {
-      const testUrl = 'https://example.com/video.mp4';
+    it('should return allowlisted media URLs', () => {
+      const testUrl = 'https://d1tenzemoxuh75.cloudfront.net/wisdom_shorts/videos/test.mp4';
       const result = component.getSafeUrl(testUrl);
 
-      expect(mockDomSanitizer.bypassSecurityTrustResourceUrl).toHaveBeenCalledWith(testUrl);
-      expect(result).toBe('safe-url');
+      expect(result).toBe(testUrl);
+    });
+
+    it('should reject untrusted media URLs', () => {
+      expect(component.getSafeUrl('https://example.com/video.mp4')).toBe('');
     });
   });
 
@@ -741,6 +746,18 @@ describe('S3VideoComponent', () => {
 
       expect(mockCommonService.clickShorts).not.toHaveBeenCalled();
       expect(mockCommonService.clickTeenTalk).not.toHaveBeenCalled();
+    });
+  });
+
+  describe('initializeData', () => {
+    it('should read the video link and title from localStorage', () => {
+      localStorage.setItem('wisdomvideolink', 'clip-one');
+      localStorage.setItem('wisdomvideotitle', 'Clip One');
+      localStorage.setItem('Subscriber', '1');
+      (component as any).initializeData();
+      expect(component.linkcode).toBe('clip-one');
+      expect(component.videoTitle).toBe('Clip One');
+      expect(component.isSubscriber).toBeTrue();
     });
   });
 });

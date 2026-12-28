@@ -20,7 +20,7 @@ jobs:
       - name: Install dependencies
         run: |
           cd HumanWisdom/projects/getStarted
-          npm install
+          npm ci --ignore-scripts
 
       - name: Ensure CSS directory exists
         run: mkdir -p HumanWisdom/projects/getStarted/assets-min/css
@@ -28,7 +28,7 @@ jobs:
       - name: Run Gulp to minify CSS
         run: |
           cd HumanWisdom/projects/getStarted
-          npx gulp
+          ./node_modules/.bin/gulp
 
       - name: Compress build artifacts
         run: |

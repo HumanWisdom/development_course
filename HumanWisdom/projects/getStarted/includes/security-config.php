@@ -8,14 +8,20 @@
 function configureSecureSession() {
     // Set secure session cookie parameters
     $cookie_params = session_get_cookie_params();
-    session_set_cookie_params([
-        'lifetime' => $cookie_params['lifetime'],
-        'path' => $cookie_params['path'],
-        'domain' => $cookie_params['domain'],
-        'secure' => true,  // Only send cookie over HTTPS
-        'httponly' => true,  // Prevent JavaScript access to session cookie
-        'samesite' => 'Strict'  // Prevent CSRF attacks
-    ]);
+
+    // SameSite is not part of the positional session_set_cookie_params signature.
+    ini_set('session.cookie_samesite', 'Strict');
+    ini_set('session.cookie_secure', '1');
+    ini_set('session.cookie_httponly', '1');
+
+    // Use the positional signature so the Secure flag is explicit.
+    session_set_cookie_params(
+        $cookie_params['lifetime'],
+        $cookie_params['path'],
+        $cookie_params['domain'],
+        true,  // Only send cookie over HTTPS
+        true   // Prevent JavaScript access to session cookie
+    );
 }
 
 // Configure secure session before starting
@@ -171,7 +177,7 @@ function validateCSRFToken($token) {
  * Rate limiting function
  */
 function checkRateLimit($identifier, $max_requests = 10, $time_window = 60) {
-    $cache_file = sys_get_temp_dir() . '/rate_limit_' . md5($identifier) . '.txt';
+    $cache_file = sys_get_temp_dir() . '/rate_limit_' . hash('sha256', (string) $identifier) . '.txt';
     $current_time = time();
     
     if (file_exists($cache_file)) {
