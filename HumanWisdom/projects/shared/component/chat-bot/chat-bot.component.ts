@@ -5,6 +5,7 @@ import { Subscription } from 'rxjs';
 import { ChatbotService, HistoryMessage, ChatStreamEvent } from '../../services/chatbot.service';
 import { ChatStore, ChatMessage } from '../../stores/chat.store';
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
+import { trustSanitizedHtml } from '../../utils/safe-content.util';
 import { SharedService } from '../../services/shared.service';
 import { ProgramType } from '../../models/program-model';
 import { LogEventService } from '../../services/log-event.service';
@@ -1091,7 +1092,7 @@ export class ChatBotComponent implements OnInit, AfterViewInit, OnDestroy {
     if (cleaned.includes('resource-card')) {
       cleaned = cleaned.replace(/align-items\s*:\s*center/gi, 'align-items: flex-start');
     }
-    const safeHtml = this.sanitizer.bypassSecurityTrustHtml(cleaned);
+    const safeHtml = trustSanitizedHtml(this.sanitizer, cleaned);
 
     this.sanitizedHtmlCache.set(content, safeHtml);
     if (this.sanitizedHtmlCache.size > ChatBotComponent.SANITIZED_HTML_CACHE_LIMIT) {

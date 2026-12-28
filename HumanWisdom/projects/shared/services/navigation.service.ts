@@ -32,6 +32,9 @@ export class NavigationService {
     this.setupFirstNavigationListener();
   }
   private setupFirstNavigationListener(): void {
+    if (!this.router?.events?.pipe) {
+      return;
+    }
     this.router.events.pipe(
       filter(event => event instanceof NavigationEnd),
       take(1)
@@ -388,6 +391,10 @@ export class NavigationService {
     }
     // Nothing behind this tab (deep link / refresh): land on the fallback
     // without growing the history stack
+    if (typeof this.router?.navigateByUrl !== 'function') {
+      this.backPending = false;
+      return;
+    }
     this.router.navigateByUrl(fallbackUrl, { replaceUrl: true });
   }
 

@@ -269,7 +269,7 @@ describe('SurveyPage', () => {
       mockPlatform.IOS = false;
       mockPlatform.SAFARI = false;
       component.clickbanner();
-      expect(window.open).toHaveBeenCalledWith('https://play.google.com/store/apps/details?id=io.humanwisdom.me');
+      expect(window.open).toHaveBeenCalledWith('https://play.google.com/store/apps/details?id=io.humanwisdom.me', '_blank', 'noopener,noreferrer');
     });
 
     it('should open app store when platform is IOS', () => {
@@ -277,7 +277,7 @@ describe('SurveyPage', () => {
       mockPlatform.IOS = true;
       spyOn(window, 'open');
       component.clickbanner();
-      expect(window.open).toHaveBeenCalledWith('https://apps.apple.com/in/app/humanwisdom/id1588535567');
+      expect(window.open).toHaveBeenCalledWith('https://apps.apple.com/in/app/humanwisdom/id1588535567', '_blank', 'noopener,noreferrer');
     });
 
     it('should open app store when platform is SAFARI', () => {
@@ -285,7 +285,7 @@ describe('SurveyPage', () => {
       mockPlatform.SAFARI = true;
       spyOn(window, 'open');
       component.clickbanner();
-      expect(window.open).toHaveBeenCalledWith('https://apps.apple.com/in/app/humanwisdom/id1588535567');
+      expect(window.open).toHaveBeenCalledWith('https://apps.apple.com/in/app/humanwisdom/id1588535567', '_blank', 'noopener,noreferrer');
     });
 
     it('should open play store when platform is ANDROID', () => {
@@ -293,7 +293,7 @@ describe('SurveyPage', () => {
       mockPlatform.ANDROID = true;
       spyOn(window, 'open');
       component.clickbanner();
-      expect(window.open).toHaveBeenCalledWith('https://play.google.com/store/apps/details?id=io.humanwisdom.me');
+      expect(window.open).toHaveBeenCalledWith('https://play.google.com/store/apps/details?id=io.humanwisdom.me', '_blank', 'noopener,noreferrer');
     });
   });
 

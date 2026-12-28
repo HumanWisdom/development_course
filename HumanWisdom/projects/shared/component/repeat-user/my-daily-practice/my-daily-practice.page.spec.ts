@@ -30,7 +30,14 @@ describe('MyDailyPracticePage - ngOnInit', () => {
       'getDailypractiseQuestionmeditation',
       'getDailypractiseQuestiontoday',
       'submitDailypractiseQuestion',
-      'getModuleList'
+      'getModuleList',
+      'setFooterOwlVisible',
+      'setPopupActive',
+      'setNavVisible',
+      'verifytoken',
+      'loginadult',
+      'checkFreedays',
+      'getTodayDailyPractise'
     ]);
     mockCommonService.getDailypractiseQuestion.and.returnValue(of('1:Test Question'));
     mockCommonService.getDailypractiseQuestionbreath.and.returnValue(of('Breathing Title;video-link;5'));
@@ -40,6 +47,9 @@ describe('MyDailyPracticePage - ngOnInit', () => {
     mockCommonService.getDailypractiseQuestiontoday.and.returnValue(of('Try this today'));
     mockCommonService.submitDailypractiseQuestion.and.returnValue(of({ success: true }));
     mockCommonService.getModuleList.and.returnValue(of([]));
+    mockCommonService.verifytoken.and.returnValue(of(null));
+    mockCommonService.checkFreedays.and.returnValue(of(false));
+    mockCommonService.getTodayDailyPractise.and.returnValue(of([]));
 
     mockLogEventService = jasmine.createSpyObj('LogEventService', ['logEvent']);
 
@@ -1225,6 +1235,63 @@ describe('MyDailyPracticePage - ngOnInit', () => {
 
       // Assert
       expect(mockRouter.navigate).toHaveBeenCalledWith(['/teenagers/wisdom-survey'], { state: { isUseCloseButton: true } });
+    });
+  });
+
+  describe('account helpers', () => {
+    it('should normalize a quoted user id', () => {
+      localStorage.setItem('userId', '"42"');
+      expect(component.getNormalizedUserId()).toBe('42');
+    });
+
+    it('should detect login, guest, paid, trial, and first signup states', () => {
+      localStorage.setItem('isloggedin', 'T');
+      localStorage.setItem('guest', 'T');
+      localStorage.setItem('SubscriberType', 'Annual');
+      expect(component.isUserLoggedIn()).toBeTrue();
+      expect(component.isGuestUser()).toBeTrue();
+      expect(component.isPaidSubscriber()).toBeTrue();
+      localStorage.setItem('Subscriber', '1');
+      localStorage.setItem('SubscriberType', 'free trial');
+      expect(component.isFreeTrial()).toBeTrue();
+      localStorage.setItem('justSignedUp', 'true');
+      localStorage.removeItem('hasSeenTourPopup');
+      expect(component.isFirstTimeSignup()).toBeTrue();
+    });
+  });
+
+  describe('practice routing', () => {
+    it('should pick fallback images by practice type', () => {
+      expect(component.getPracticeImg({ DailyPractise: 'breathing exercise' })).toContain('29.png');
+      expect(component.getPracticeImg({ DailyPractise: 'audio meditation' })).toContain('51.webp');
+      expect(component.getPracticeImg({ DailyPractise: 'podcast' })).toContain('podcast');
+      expect(component.getPracticeImg({ imgPath: 'https://cdn.example.com/a.webp' })).toBe('https://cdn.example.com/a.webp');
+      expect(component.getPracticeImg({ imgPath: 'assets/a.webp' })).toContain('assets/a.webp');
+    });
+
+    it('should open coach, forum, check-in, and guided journeys', () => {
+      component.isAdults = true;
+      component.routeToCoach();
+      component.routeToForum();
+      component.routeToDailyCheckIn();
+      component.routeToGuidedJourneys();
+      expect(mockRouter.navigate).toHaveBeenCalled();
+    });
+
+    it('should gate locked practice items for free users', () => {
+      component.isSubscriber = false;
+      component.routePracticeItem({ isFree: '0', DailyPractise: 'podcast', dailyPractTypeID: 9 });
+      expect(component.showModal).toBeTrue();
+    });
+
+    it('should route unlocked practice items', () => {
+      component.isSubscriber = true;
+      component.routePracticeItem({ isFree: '1', DailyPractise: 'micro-learning', dailyPractTypeID: 7, Text_URL: '12' });
+      component.routePracticeItem({ isFree: '1', DailyPractise: 'podcast', dailyPractTypeID: 9 });
+      component.routeDailyPractice(0);
+      component.selectedExerciseType = 'breathing';
+      component.routeActiveExercise();
+      expect(mockRouter.navigate).toHaveBeenCalled();
     });
   });
 });

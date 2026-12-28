@@ -524,6 +524,47 @@ describe('savedPage', () => {
     });
   });
 
-  
+  it('should resume each saved module route', () => {
+    component.userId = 123;
+    const routes = [
+      'routeDiscoveringWisdom', 'routeHowCanWisdomHelp', 'routeBenefits', 'routeCircles',
+      'routeIdeas', 'routeGuide', 'routeNature', 'routeBreathing', 'routeNoticingThoughts',
+      'routeGuidedMeditation', 'routeMeditation', 'routeBenefitsEnquiry', 'routeHowToBegin',
+      'routeThreeSteps', 'routeInsights', 'routeAwareness', 'routeNoJudgement',
+      'routeQuestionsAreKey', 'routeLookWithoutLanguage', 'routeObstacles', 'routeConditioning',
+      'routeComparison', 'routeLeadership', 'routeDiversityandInclusion'
+    ];
+    routes.forEach((name) => {
+      if (typeof (component as any)[name] === 'function') {
+        (component as any)[name](1);
+      }
+    });
+    expect(mockCommonService.clickModule).toHaveBeenCalled();
+  });
+
+  it('should call every remaining adult module helper', () => {
+    component.userId = 123;
+    const routes = [
+      'routeReactiveMind', 'routeSelfImage', 'routeSelfInterest', 'routeEmotionalNeeds',
+      'routeInnerBoredom', 'routeNatureOfI', 'routeFearAnxiety', 'routePleasure',
+      'routeSorrowandLoss', 'routeLoneliness', 'routeAnger', 'routeStress', 'routeLove',
+      'routeCriticism', 'routeSelfEsteem', 'routeLivingWithPeace', 'routeDealingWithDeath',
+      'routeHappiness', 'routeCommunication', 'routeOpinionsAndBeliefs', 'routeSuccessAndFailure',
+      'routeAddiction', 'routeFood', 'routeWork', 'routeMakingBetterDecision', 'routeBullying',
+      'routeExternalApproval', 'routeDealingWithDepression'
+    ];
+    routes.forEach((name) => (component as any)[name](1));
+    expect(mockCommonService.clickModule).toHaveBeenCalled();
+  });
+
+  it('should resume each adult module id', () => {
+    component.userId = 123;
+    component.programType = ProgramType.Adults;
+    component.moduleData = mockModuleData;
+    const ids = [0, 7, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 51, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 73, 74, 76, 77, 91, 92, 143, 999];
+    ids.forEach((id) => component.routeResume(id, '/adults/home'));
+    expect(mockRouter.navigate).toHaveBeenCalled();
+    expect(mockCommonService.clickModule).toHaveBeenCalled();
+  });
 });
 

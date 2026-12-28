@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { Router, ActivatedRoute } from '@angular/router';
 import { Location } from '@angular/common';
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
+import { escapeHtml, trustSanitizedHtml } from '../../utils/safe-content.util';
 import { SharedService } from "../../services/shared.service";
 import { CommonService } from "../../services/common.service";
 import { NavigationService } from "../../services/navigation.service";
@@ -522,13 +523,13 @@ export class GuidedJourneyDaysPage implements OnInit {
         .map(l => l.replace(/^[\s\u00A0\u200B]+/, '').replace(/[\s\u00A0\u200B]+$/, ''))
         .filter(l => l.length > 0);
       if (lines.length > 1) {
-        html = lines.map((line, idx) => `<p style="${idx === lines.length - 1 ? 'margin-bottom: 0;' : 'margin-bottom: 14px;'}">${line}</p>`).join('');
+        html = lines.map((line, idx) => `<p style="${idx === lines.length - 1 ? 'margin-bottom: 0;' : 'margin-bottom: 14px;'}">${escapeHtml(line)}</p>`).join('');
       } else if (lines.length === 1) {
-        html = `<p style="margin: 0;">${lines[0]}</p>`;
+        html = `<p style="margin: 0;">${escapeHtml(lines[0])}</p>`;
       }
     }
 
-    return this.sanitizer.bypassSecurityTrustHtml(html);
+    return trustSanitizedHtml(this.sanitizer, html);
   }
 
   autoResize(event: any) {
@@ -615,10 +616,10 @@ export class GuidedJourneyDaysPage implements OnInit {
         const raw = this.normalizeTranscriptResponse(res);
         this.transcriptHtml = raw && raw.length > 5
           ? this.parseMarkdown(raw)
-          : this.sanitizer.bypassSecurityTrustHtml('<p>Transcript not available.</p>');
+          : trustSanitizedHtml(this.sanitizer, '<p>Transcript not available.</p>');
       },
       error: () => {
-        this.transcriptHtml = this.sanitizer.bypassSecurityTrustHtml('<p>Transcript not available.</p>');
+        this.transcriptHtml = trustSanitizedHtml(this.sanitizer, '<p>Transcript not available.</p>');
       }
     });
   }
@@ -656,19 +657,19 @@ export class GuidedJourneyDaysPage implements OnInit {
 
       if (trimmed.startsWith('- ') || trimmed.startsWith('* ')) {
         if (!inList) { result += '<ul style="padding-left: 20px;">'; inList = true; }
-        result += '<li style="margin-bottom: 5px;">' + trimmed.substring(2) + '</li>';
+        result += '<li style="margin-bottom: 5px;">' + escapeHtml(trimmed.substring(2)) + '</li>';
       } else if (trimmed.startsWith('### ')) {
         if (inList) { result += '</ul>'; inList = false; }
-        result += '<h3>' + trimmed.substring(4) + '</h3>';
+        result += '<h3>' + escapeHtml(trimmed.substring(4)) + '</h3>';
       } else if (trimmed.startsWith('## ')) {
         if (inList) { result += '</ul>'; inList = false; }
-        result += '<h2>' + trimmed.substring(3) + '</h2>';
+        result += '<h2>' + escapeHtml(trimmed.substring(3)) + '</h2>';
       } else if (trimmed.startsWith('# ')) {
         if (inList) { result += '</ul>'; inList = false; }
-        result += '<h2>' + trimmed.substring(2) + '</h2>';
+        result += '<h2>' + escapeHtml(trimmed.substring(2)) + '</h2>';
       } else {
         if (inList) { result += '</ul>'; inList = false; }
-        result += trimmed === '' ? '<br/>' : line + '<br/>';
+        result += trimmed === '' ? '<br/>' : escapeHtml(line) + '<br/>';
       }
     }
     if (inList) result += '</ul>';
@@ -677,7 +678,7 @@ export class GuidedJourneyDaysPage implements OnInit {
     result = result.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
     result = result.replace(/\*([^*]+?)\*/g, '<em>$1</em>');
 
-    return this.sanitizer.bypassSecurityTrustHtml(result);
+    return trustSanitizedHtml(this.sanitizer, result);
   }
 
   getImgUrl(url: string) {

@@ -89,7 +89,9 @@ describe('HomeComponent', () => {
       'clickSoundscapes',
       'clickTeenTalk',
       'GetAudioMeditation',
-      'getAllEvents'
+      'getAllEvents',
+      'setSearchActive',
+      'verifytoken'
     ]);
 
     mockHomeStateService = jasmine.createSpyObj('HomeStateService', [
@@ -107,8 +109,11 @@ describe('HomeComponent', () => {
 
     mockOnboardingService = jasmine.createSpyObj('OnboardingService', [
       'clickBlog',
-      'clickStory'
+      'clickStory',
+      'getuser',
+      'setDataRecievedState'
     ]);
+    (mockOnboardingService as any).getUserDetails = new Subject();
 
     routerEventsSubject = new Subject();
     mockRouter = jasmine.createSpyObj('Router', ['navigate', 'navigateByUrl'], {
@@ -133,6 +138,7 @@ describe('HomeComponent', () => {
 
     mockOnboardingService.clickBlog.and.returnValue(of({}));
     mockOnboardingService.clickStory.and.returnValue(of({}));
+    mockOnboardingService.getuser.and.returnValue(of([]));
 
     mockHomeStateService.getCurrentState.and.returnValue({
       showAllCards: {},

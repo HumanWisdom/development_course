@@ -1,5 +1,6 @@
 import { Component, EventEmitter, Input, OnInit, Output, ViewChild } from '@angular/core';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
+import { trustAllowedResourceUrl } from '../../utils/safe-content.util';
 import { ActivatedRoute, Router } from '@angular/router';
 import { NgxCaptureService } from 'ngx-capture';
 import { AdultsService } from '../../../adults/src/app/adults/adults.service';
@@ -41,11 +42,11 @@ export class VideoYoutubeComponent implements OnInit {
     this.activatedRoute.queryParams.subscribe(params => {
       this.t = params['t'];
     })
-    this.iframeSrc=this.sanitizer.bypassSecurityTrustUrl(this.videoLink);
+    this.iframeSrc = trustAllowedResourceUrl(this.sanitizer, String(this.videoLink || ''));
   }
 
   ngOnInit() {
-    this.url = this.sanitizer.bypassSecurityTrustResourceUrl(this.videoLink);
+    this.url = trustAllowedResourceUrl(this.sanitizer, String(this.videoLink || ''));
     var str = this.router.url
     var lastSlash = str.lastIndexOf("/");
     this.scrId = str.substring(lastSlash + 1);

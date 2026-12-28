@@ -1806,7 +1806,9 @@ async function fetchData() {
     const e = await fetch(HW_IP_LOOKUP_URL);
     if (!e.ok) throw new Error("Network response was not ok " + e.statusText);
     const t = await e.json();
-    console.log(t), t.in_eu ? (this.countryCode = "EUR") : (this.countryCode = t.country_code_iso3);
+    const rawCountry = t && t.in_eu ? "EUR" : (t && t.country_code_iso3);
+    const safeCountry = String(rawCountry || "").toUpperCase().replace(/[^A-Z]/g, "");
+    this.countryCode = /^[A-Z]{3}$/.test(safeCountry) ? safeCountry : "USA";
     const n = await fetch(hwApiUrl("CountryRates/" + this.countryCode));
     if (!n.ok) throw new Error("Network response was not ok " + n.statusText);
     {

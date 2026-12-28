@@ -9,6 +9,7 @@ import { NgNavigatorShareService } from 'ng-navigator-share';
 import { ActivatedRoute } from '@angular/router';
 import { Platform } from '@angular/cdk/platform';
 import { NavigationService } from '../../../services/navigation.service';
+import { LogEventService } from '../../../services/log-event.service';
 import { SharedService } from '../../../services/shared.service';
 import { ProgramType } from '../../../models/program-model';
 import { of, throwError, Subject } from 'rxjs';
@@ -27,6 +28,7 @@ describe('BlogArticlePage', () => {
   let mockTitle: jasmine.SpyObj<Title>;
   let mockPlatform: jasmine.SpyObj<Platform>;
   let mockNavigationService: jasmine.SpyObj<NavigationService>;
+  let mockLogEventService: jasmine.SpyObj<LogEventService>;
   let mockProgramId: any;
   let queryParamsSubject: Subject<any>;
   let mockRouterUrl: string;
@@ -72,6 +74,7 @@ describe('BlogArticlePage', () => {
     });
     mockNavigationService = jasmine.createSpyObj('NavigationService', ['navigateToBackLink']);
     mockNavigationService.navigateToBackLink.and.returnValue(null);
+    mockLogEventService = jasmine.createSpyObj('LogEventService', ['logEvent']);
 
     // Setup SharedService
     mockProgramId = ProgramType.Adults;
@@ -108,7 +111,8 @@ describe('BlogArticlePage', () => {
         { provide: Meta, useValue: mockMeta },
         { provide: Title, useValue: mockTitle },
         { provide: Platform, useValue: mockPlatform },
-        { provide: NavigationService, useValue: mockNavigationService }
+        { provide: NavigationService, useValue: mockNavigationService },
+        { provide: LogEventService, useValue: mockLogEventService }
       ]
     }).compileComponents();
 
@@ -571,27 +575,27 @@ describe('BlogArticlePage', () => {
       Object.defineProperty(mockPlatform, 'IOS', { value: true, configurable: true });
       const windowOpenSpy = spyOn(window, 'open');
       component.clickbanner();
-      expect(windowOpenSpy).toHaveBeenCalledWith('https://apps.apple.com/in/app/humanwisdom/id1588535567');
+      expect(windowOpenSpy).toHaveBeenCalledWith('https://apps.apple.com/in/app/humanwisdom/id1588535567', '_blank', 'noopener,noreferrer');
     });
 
     it('should open iOS app store when platform is SAFARI', () => {
       Object.defineProperty(mockPlatform, 'SAFARI', { value: true, configurable: true });
       const windowOpenSpy = spyOn(window, 'open');
       component.clickbanner();
-      expect(windowOpenSpy).toHaveBeenCalledWith('https://apps.apple.com/in/app/humanwisdom/id1588535567');
+      expect(windowOpenSpy).toHaveBeenCalledWith('https://apps.apple.com/in/app/humanwisdom/id1588535567', '_blank', 'noopener,noreferrer');
     });
 
     it('should open Android play store when platform is ANDROID', () => {
       Object.defineProperty(mockPlatform, 'ANDROID', { value: true, configurable: true });
       const windowOpenSpy = spyOn(window, 'open');
       component.clickbanner();
-      expect(windowOpenSpy).toHaveBeenCalledWith('https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US');
+      expect(windowOpenSpy).toHaveBeenCalledWith('https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US', '_blank', 'noopener,noreferrer');
     });
 
     it('should open provided URL when url parameter is provided', () => {
       const windowOpenSpy = spyOn(window, 'open');
       component.clickbanner('https://example.com');
-      expect(windowOpenSpy).toHaveBeenCalledWith('https://example.com');
+      expect(windowOpenSpy).toHaveBeenCalledWith('https://example.com', '_blank', 'noopener,noreferrer');
     });
   });
 
