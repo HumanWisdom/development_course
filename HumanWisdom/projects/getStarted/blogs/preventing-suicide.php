@@ -208,7 +208,7 @@ why do we spend so many years educating people for life, yet teach them so littl
 
                 <h4 class="mtb0px blog_desc">
                     At
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">
                         HappierMe</a>,
                     
                      we think about mental health in both ways.
@@ -292,7 +292,7 @@ why do we spend so many years educating people for life, yet teach them so littl
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    <a class="blog_highlight_peach td_underline" href="https://linkedin.com/in/humanwisdom">
+                    <a class="blog_highlight_peach td_underline" href="https://linkedin.com/in/humanwisdom" aria-label="manoj krishna">
                         Dr Manoj Krishna</a>is a former spine surgeon, the author of Understanding Me Understanding You and Stress Free, and the founder of HappierMe — a prevention focused wellbeing and life-skills app.
                 </h4>
 
@@ -301,19 +301,19 @@ why do we spend so many years educating people for life, yet teach them so littl
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">
                         HappierMe website
                     </a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/today">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/today" aria-label="app">
                         HappierMe app
                     </a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    <a class="blog_highlight_peach td_underline" href="https://youtu.be/4CxAx_4QzrA">
+                    <a class="blog_highlight_peach td_underline" href="https://youtu.be/4CxAx_4QzrA" aria-label="conversation">
                         A conversation on suicide prevention
                     </a>
                 </h4>
