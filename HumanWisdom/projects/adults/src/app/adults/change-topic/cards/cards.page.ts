@@ -194,6 +194,10 @@ export class CardsPage implements OnInit {
       this.logEventService.logNewEvent(
         this.isAdults ? AnalyticsEvents.ADULT_SKIP_SCREEN6 : AnalyticsEvents.TEEN_SKIP_SCREEN6
       );
+      this.logEventService.logNewEvent(
+        this.isAdults ? AnalyticsEvents.ADULT_CATEGORY_SCREEN5 : AnalyticsEvents.TEEN_CATEGORY_SCREEN5,
+        { 'i am not sure': 'i am not sure', option_id: 0 }
+      );
     }
     const program = SharedService.getprogramName();
     // if (SharedService.isSubscriber()) {
