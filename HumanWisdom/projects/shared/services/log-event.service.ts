@@ -79,6 +79,7 @@ export class LogEventService {
         device_os: deviceInfo?.os,
         device_browser: deviceInfo?.browser,
         debug_mode: true,
+        OrganisationID: this.getStoredOrganisationId(),
         ...params
       };
 
@@ -290,6 +291,23 @@ export class LogEventService {
       return String(JSON.parse(raw));
     } catch {
       return raw;
+    }
+  }
+
+  private getStoredOrganisationId(): string {
+    if (localStorage.getItem('isloggedin') !== 'T') {
+      return '';
+    }
+    const raw = localStorage.getItem('loginResponse');
+    if (!raw) {
+      return '';
+    }
+    try {
+      const loginData = JSON.parse(raw);
+      const orgId = loginData?.OrganisationID;
+      return orgId != null ? String(orgId).trim() : '';
+    } catch {
+      return '';
     }
   }
 
