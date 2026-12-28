@@ -307,7 +307,7 @@ Emotional resilience is not the absence of stress. It is the ability to recover,
                 <h4 class="mtb0px blog_desc">
 This ability helps people recover from setbacks, stay motivated, and continue performing under pressure.</h4>
 <h4 class="mtb0px blog_desc">
-Explore the  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">Stress,</a> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety" aria-label="anxiety">Anxiety,</a> and  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind" aria-label="reactive mind"> Reactive Mind</a> modules in the HappierMe app to build emotional resilience.
+Explore the  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress">Stress,</a> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety" aria-label="anxiety">Anxiety,</a> and  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind" aria-label="reactive mind"> Reactive Mind</a> modules in the HappierMe app to build emotional resilience.
 
 </h4>
 
