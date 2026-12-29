@@ -69,7 +69,7 @@
 
                 <h4 class="mtb0px blog_desc">
                     The
-                    <a href="https://www.nasuwt.org.uk/news/campaigns/teacher-wellbeing-survey.html" class="blog_highlight_peach td_underline" target="_blank">2024 NASUWT Wellbeing Survey</a>
+                    <a href="https://www.nasuwt.org.uk/news/campaigns/teacher-wellbeing-survey.html" class="blog_highlight_peach td_underline" target="_blank" aria-label="wellbeing survey">2024 NASUWT Wellbeing Survey</a>
                     found that
                     <span class="blog_highlight_black">
                         86% of teachers say their job has harmed their mental health,
@@ -211,26 +211,26 @@
 
                 <h4 class="mtb0px blog_desc">
                     1. HappierMe
-                    <a href="https://happierme.app/" class="blog_highlight_peach td_underline" target="_blank">Website</a>
+                    <a href="https://happierme.app/" class="blog_highlight_peach td_underline" target="_blank" aria-label="website">Website</a>
                     <br>
-                    2. <a href="https://happierme.app/blogs/6-ways-to-transform-organisations.php" class="blog_highlight_peach td_underline" target="_blank">6 ways to transform organisations</a>
+                    2. <a href="https://happierme.app/blogs/6-ways-to-transform-organisations.php" class="blog_highlight_peach td_underline" target="_blank" aria-label="organisations">6 ways to transform organisations</a>
                     <br>
-                    3. <a href="https://happierme.app/blogs/how-can-organizations-reduce-workplace-conflict-and-boost-collaboration.php" class="blog_highlight_peach td_underline" target="_blank">Reducing workplace conflict and boosting collaboration</a>
+                    3. <a href="https://happierme.app/blogs/how-can-organizations-reduce-workplace-conflict-and-boost-collaboration.php" class="blog_highlight_peach td_underline" target="_blank" aria-label="collabrators">Reducing workplace conflict and boosting collaboration</a>
                     <br>
-                    4. <a href="https://happierme.app/blogs/to-succeed-as-a-leader-you-need-self-awareness.php" class="blog_highlight_peach td_underline" target="_blank">Self-awareness helps leaders succeed</a>
+                    4. <a href="https://happierme.app/blogs/to-succeed-as-a-leader-you-need-self-awareness.php" class="blog_highlight_peach td_underline" target="_blank" aria-label="self-awarness"> Self-awareness helps leaders succeed</a>
                     <br>
-                    5. <a href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php" class="blog_highlight_peach td_underline" target="_blank">How to manage your own mental health</a>
+                    5. <a href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php" class="blog_highlight_peach td_underline" target="_blank" aria-label="mental health">How to manage your own mental health</a>
                     <br>
                     6. Subscribe to our
-                    <a href="https://happierme.app/pages/newsletter.php" class="blog_highlight_peach td_underline" target="_blank">newsletter</a>
+                    <a href="https://happierme.app/pages/newsletter.php" class="blog_highlight_peach td_underline" target="_blank" aria-label="newsletter">newsletter</a>
                     <br>
                     7. Follow us on
-                    <a href="https://www.instagram.com/happierme_app/" class="blog_highlight_peach td_underline" target="_blank">social media</a>
+                    <a href="https://www.instagram.com/happierme_app/" class="blog_highlight_peach td_underline" target="_blank" aria-label="social media">social media</a>
                     <br>
                     8. Join our
-                    <a href="https://www.facebook.com/groups/humanwisdom.me/" class="blog_highlight_peach td_underline" target="_blank">Facebook group</a>
+                    <a href="https://www.facebook.com/groups/humanwisdom.me/" class="blog_highlight_peach td_underline" target="_blank" aria-label="facebook">Facebook group</a>
                     and
-                    <a href="https://www.linkedin.com/groups/12541157/" class="blog_highlight_peach td_underline" target="_blank">LinkedIn Group</a>
+                    <a href="https://www.linkedin.com/groups/12541157/" class="blog_highlight_peach td_underline" target="_blank" aria-label="linkdn">LinkedIn Group</a>
                 </h4>
 
               </div>

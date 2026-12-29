@@ -78,7 +78,7 @@ Unique Stressors in Healthcare
 
                 <h4 class="mtb0px blog_desc">
                  2 in 5 healthcare workers feel ill because of work stress according to this 
-                  <a href="https://www.nhsstaffsurveys.com/" class="blog_highlight_peach td_underline" target="_blank">
+                  <a href="https://www.nhsstaffsurveys.com/" class="blog_highlight_peach td_underline" target="_blank" aria-label="NHS survey">
                  NHS survey</a>. Healthcare professionals encounter unique challenges that contribute to their mental health struggles. These include emotionally taxing patient interactions, frequent exposure to suffering or death, and a persistent fear of making critical errors. Such conditions, coupled with inadequate staffing and organizational support, lead to burnout. In fact, a recent WHO report revealed that workplace stress and bullying are prevalent in healthcare, further exacerbating mental health issues.
 
 
@@ -235,7 +235,7 @@ The separate section for teenagers allows workers to also ensure the wellbeing o
 
                 <h4 class="mtb0px blog_desc">
                   1. HappierMe
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="website">
                     Website
                   </a>
                   <br>
