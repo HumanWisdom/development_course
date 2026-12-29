@@ -187,7 +187,7 @@
 
                 <h4 class="mtb0px blog_desc">
                 HappierMe has a section dedicated to building a
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/love"> 
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/love" aria-label="loving relationship"> 
                 loving relationship.</a>
                 </h4>
 
@@ -209,7 +209,7 @@
 
                 <h4 class="mtb0px blog_desc">
                 HappierMe offers resources that support personal growth and help couples deepen their connection, including a guided 
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/videopage/Introduction-videos-Intro_pathway.mp4/T/Pathway">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/videopage/Introduction-videos-Intro_pathway.mp4/T/Pathway" aria-label="pathway program">
                 pathway program.</a>
                 </h4>
 
