@@ -77,7 +77,9 @@ describe('LoginSignupPage', () => {
     mockOidcSecurityService.checkAuth.and.returnValue(of({
       isAuthenticated: false,
       idToken: '',
-      userData: null
+      userData: null,
+      accessToken: '',
+      configId: 'test'
     }));
     mockOidcSecurityService.isAuthenticated.and.returnValue(of(false));
     mockOidcSecurityService.getIdToken.and.returnValue(of(''));
@@ -383,7 +385,7 @@ describe('LoginSignupPage', () => {
     it('should open url in new window', () => {
       spyOn(window, 'open');
       component.routetoUrl('/help');
-      expect(window.open).toHaveBeenCalledWith('/adults/help', '_blank');
+      expect(window.open).toHaveBeenCalledWith('/adults/help', '_blank', 'noopener,noreferrer');
     });
   });
 

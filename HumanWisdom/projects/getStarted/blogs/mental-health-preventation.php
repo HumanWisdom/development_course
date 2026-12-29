@@ -60,7 +60,7 @@
                 <h4 class="mtb0px blog_desc">
                   <span class="blog_highlight_black">
 Mental health is often spoken about when something has already gone wrong. When stress becomes overwhelming. When anxiety feels unmanageable. When 
-<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/burnout">
+<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/burnout" aria-label="burnout">
 burnout </a>forces us to stop.
 </span></h4>
 
@@ -70,7 +70,7 @@ But what if we could intervene earlier? What if mental health wasn’t just abou
 </span></h4>
 
                 <h4 class="mtb0px blog_desc">
-This shift is already beginning to take shape. Organisations like <a class="blog_highlight_peach td_underline" href="https://mind.orchahealth.com/en-GB/featured-apps-mental-health-and-wellbeing-1">Mind</a> are increasingly highlighting the importance of early support and accessible tools that help people manage their mental wellbeing before it reaches crisis point.</h4>
+This shift is already beginning to take shape. Organisations like <a class="blog_highlight_peach td_underline" href="https://mind.orchahealth.com/en-GB/featured-apps-mental-health-and-wellbeing-1" aria-label="mind">Mind</a> are increasingly highlighting the importance of early support and accessible tools that help people manage their mental wellbeing before it reaches crisis point.</h4>
 
                 <h4 class="mtb0px blog_desc">
 Developing mental toughness, clarity, and emotional resilience can help coaches lead better, make smarter decisions, and create a positive environment for their athletes.
@@ -108,7 +108,7 @@ Our thoughts, emotions, and reactions are not random. They follow patterns.
                 <h4 class="mtb0px blog_desc">
                   
 You may notice that certain situations always trigger 
-<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">stress</a>. Deadlines. Conflict. Uncertainty. Or even silence and stillness.
+<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress">stress</a>. Deadlines. Conflict. Uncertainty. Or even silence and stillness.
 
 
 
@@ -173,7 +173,7 @@ A trigger is not the problem itself. It is a signal.
  </h4>
 
                 <h4 class="mtb0px blog_desc">
-An email from your manager may trigger  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">anxiety</a>. A comment from a colleague may trigger irritation. A delay may trigger frustration.
+An email from your manager may trigger  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety" aria-label="anxiety">anxiety</a>. A comment from a colleague may trigger irritation. A delay may trigger frustration.
 
 
 
@@ -213,7 +213,7 @@ Prevention is not about eliminating triggers. It is about becoming aware of what
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-Most people try to <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/manage-your-emotions">manage emotions</a> when they become intense.
+Most people try to <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/manage-your-emotions" aria-label="manage your emotions">manage emotions</a> when they become intense.
 
 
 
@@ -265,10 +265,10 @@ By then, it feels difficult.
             <li>Taking a few minutes to reflect
 
 </li>
-<li>Practicing <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing"> breathing</a>  or   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/meditatio
+<li>Practicing <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing" aria-label="breathing"> breathing</a>  or   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/meditatio
 n"> meditation</a>
 </li>
-<li> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">Journaling</a>   thoughts and emotions
+<li> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal"  aria-label="journal">Journaling</a>   thoughts and emotions
 </li>
 <li> Spending time without constant stimulation
 </li>
@@ -286,7 +286,7 @@ n"> meditation</a>
                     <h4 class="mtb20px blog_desc">Much of our stress comes from automatic reactions.
 
 </h4>
- <h4 class="mtb20px blog_desc">Something happens, and the mind responds instantly. Often based on past experiences, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/opinions-beliefs">beliefs</a>, or expectations.</h4>
+ <h4 class="mtb20px blog_desc">Something happens, and the mind responds instantly. Often based on past experiences, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/opinions-beliefs" aria-labels="belifs">beliefs</a>, or expectations.</h4>
  <h4 class="mtb20px blog_desc">We are rarely aware this is happening.
 
 </h4>
@@ -327,9 +327,9 @@ Prevention becomes easier when you have the right tools and guidance.
                 
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black"><a class="blog_highlight_peach td_underline" href="https://happierme.app">
+                  <span class="blog_highlight_black"><a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">
 HappierMe</a>  is part of this growing movement toward proactive mental wellbeing. Its inclusion in 
-<a class="blog_highlight_peach td_underline" href="https://mind.orchahealth.com/en-GB/featured-apps-mental-health-and-wellbeing-1">Journaling</a>
+<a class="blog_highlight_peach td_underline" href="https://mind.orchahealth.com/en-GB/featured-apps-mental-health-and-wellbeing-1" aria-label="journaling">Journaling</a>
  Mind’s app library reflects the increasing demand for tools that help people manage their mental health before it reaches crisis point.</span>
 
 
@@ -500,7 +500,7 @@ newsletter </a>for fresh stories and updates.
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="Try HappierMe for free">
                   Try HappierMe for free
                 </a>
               </div>

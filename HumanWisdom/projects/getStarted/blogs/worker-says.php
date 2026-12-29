@@ -64,7 +64,7 @@
                 <h4 class="mtb0px blog_desc">
                     At present,
                     
-                        29% of teens have a  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety"> mental health</a>     problem, 22% think of suicide and 40% are persistently sad (CDC).
+                        29% of teens have a  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health" aria-label="mental health"> mental health</a>     problem, 22% think of suicide and 40% are persistently sad (CDC).
                 
                     We wanted to assess the impact of this on parents, and more specifically on their performance at work.
                 </h4>
@@ -72,7 +72,7 @@
                 <h4 class="mtb0px blog_desc">
                     A recent
                     
-                         <a class="blog_highlight_peach td_underline" href="https://happierme.app">
+                         <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">
                         HappierMe</a>
                     
                     poll provides valuable insights into the experiences of working parents across industries. It highlights the challenges faced by modern families and the significant impact this has on work performance and time needed off work. It underscores the need for effective strategies to support working parents and boost workplace productivity.
@@ -83,8 +83,8 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                     <a class="blog_highlight_peach td_underline" href="https://happierme.app">
-                        HappierMe</a> conducted a poll to understand how worrying about children and their  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">mental health</a>     impacts work performance and the need to take time off. The poll gathered responses from 1,259 individuals across various industries.
+                     <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">
+                        HappierMe</a> conducted a poll to understand how worrying about children and their  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health" aria-label="mental health">mental health</a>     impacts work performance and the need to take time off. The poll gathered responses from 1,259 individuals across various industries.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -96,8 +96,8 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    The  <a class="blog_highlight_peach td_underline" href="https://happierme.app">
-                        HappierMe</a> poll revealed that concerns about children and their  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">mental health</a>  significantly impact performance and the need for time off work.
+                    The  <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="mental health">
+                        HappierMe</a> poll revealed that concerns about children and their  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health" aria-label="mental health">mental health</a>  significantly impact performance and the need for time off work.
 
                         According to the results, 34% reported a significant impact, 32% a moderate impact, and 15% a slight impact.
                    
@@ -105,7 +105,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    These findings highlight the importance of recognising this as a problem faced by employees in the first place, and then providing resources to help them to support the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety"> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety"> mental health</a>  of their children.
+                    These findings highlight the importance of recognising this as a problem faced by employees in the first place, and then providing resources to help them to support the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health"> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health" aria-label="mental health"> mental health</a>  of their children.
                 </h4>
 
                 <h4 class="mtb0px blog_sub_title">
@@ -118,7 +118,7 @@
 
                 <h4 class="mtb20px blog_desc">
                     The cognitive load of juggling work and parental concerns can be mentally and emotionally taxing, leading to burnout and fatigue. This creates a cycle of worry, 
-                     <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
+                     <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress">
                         Stress,</a>  and underperformance.
                 </h4>
 
@@ -132,12 +132,12 @@
 
                 <h4 class="mtb0px blog_desc">
                     If a child cannot go to school because of a 
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">mental health</a>  problem, the parent is often forced to take time off, because childcare is either not available or prohibitively expensive. Support for children's  mental health problems is often not easy to access, and it can become a recurring problem.
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health">mental health</a>  problem, the parent is often forced to take time off, because childcare is either not available or prohibitively expensive. Support for children's  mental health problems is often not easy to access, and it can become a recurring problem.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
                     Time off can disrupt work routines and strain relationships with colleagues, especially if unplanned or during critical periods. It may lead to feelings of guilt about not performing at work or anxiety about the impact of that on career progression. Inflexible work arrangements can compound the
-                     <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress"> stress</a>  workers feel.
+                     <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress"> stress</a>  workers feel.
                 </h4>
 
                 <h4 class="mtb0px blog_sub_title">
@@ -146,7 +146,7 @@
 
                 <h4 class="mtb0px blog_desc">
                     Employers should recognize the unique challenges working parents face and implement strategies to support them. Offering flexible work arrangements can help alleviate 
-                                         <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
+                                         <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress">
                     stress</a>  Providing access to resources like employee assistance programs, counseling services, or parenting workshops can equip employees with the tools they need.
                 </h4>
 
@@ -167,14 +167,14 @@
               </div>
             </div>
                 <h4 class="mtb0px blog_desc">
-                     <a class="blog_highlight_peach td_underline" href="https://happierme.app">
+                     <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">
                         HappierMe</a> is a wellbeing app with a different approach. It has separate sections for teenagers and adults and can support the entire family to flourish.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
                     It helps users develop their 
-                                         <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/explore#self-awareness">
-                    self-awareness</a> and emotional intelligence and apply that to manage their emotions and <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety"> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety"> mental health</a>  proactively — preventing problems before they occur.
+                                         <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/explore#self-awareness" aria-label="awarness">
+                    self-awareness</a> and emotional intelligence and apply that to manage their emotions and <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health"> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health"> mental health</a>  proactively — preventing problems before they occur.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -193,7 +193,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    Manage their own <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety"> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety"> mental health </a> </a>
+                    Manage their own <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health"> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health"> mental health </a> </a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -238,7 +238,7 @@
 
                 <h4 class="mtb0px blog_desc">
                     <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/empowering_students_to_manage_their_own_mental_health.php">
-                        Empowering students to manage their own <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety"> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety"> mental health </a> </a>
+                        Empowering students to manage their own <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health"> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health"> mental health </a> </a>
                     </a>
                 </h4>
 
@@ -302,9 +302,9 @@
 
            <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

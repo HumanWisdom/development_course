@@ -6,6 +6,7 @@ import { ProgramType } from "../../../models/program-model";
 import { CommonService } from "../../../services/common.service";
 import { NgNavigatorShareService } from 'ng-navigator-share';
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
+import { trustSanitizedHtml } from '../../../utils/safe-content.util';
 import { HomeStateService } from '../../../services/home-state.service';
 import { NavigationService } from '../../../services/navigation.service';
 
@@ -259,7 +260,7 @@ export class MicroLearningInnerPage implements OnInit {
   }
 
   sanitizeContent(content: string): SafeHtml {
-    return this.sanitizer.bypassSecurityTrustHtml(content || '');
+    return trustSanitizedHtml(this.sanitizer, content || '');
   }
 
   routeUrl(url: string) {

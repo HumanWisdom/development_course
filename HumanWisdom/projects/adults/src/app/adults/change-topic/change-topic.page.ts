@@ -140,7 +140,7 @@ export class ChangeTopicPage implements OnInit {
 
   update(id, name) {
     console.log("update")
-    this.logeventservice.logNewEvent(AnalyticsEvents.ADULT_CATEGORY_SCREEN5, { selected_option: name, option_id: id });
+    this.logeventservice.logNewEvent(AnalyticsEvents.ADULT_CATEGORY_SCREEN5, { [name]: name, option_id: id });
     this.service.AddUserPreference(this.selectedId).subscribe(res => {
       if (res) {
         this.logeventservice.logEvent('click_pick_topic_' +name);
@@ -168,7 +168,7 @@ export class ChangeTopicPage implements OnInit {
   }
 
   skip() {
-    this.logeventservice.logNewEvent(AnalyticsEvents.ADULT_CATEGORY_SCREEN5, { selected_option: 'i am not sure', option_id: 0 });
+    this.logeventservice.logNewEvent(AnalyticsEvents.ADULT_CATEGORY_SCREEN5, { 'i am not sure': 'i am not sure', option_id: 0 });
     localStorage.setItem('fromImNotSure', 'T');
     if (SharedService.isSubscriber()) {
       const program = SharedService.getprogramName();

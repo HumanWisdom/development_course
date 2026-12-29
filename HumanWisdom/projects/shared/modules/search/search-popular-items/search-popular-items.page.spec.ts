@@ -29,7 +29,11 @@ describe('SearchPopularItemsPage', () => {
       'clickPodcast',
       'clickEvents',
       'clickShorts',
-      'clickModule'
+      'clickModule',
+      'viewJournal',
+      'setSearchActive',
+      'clickSoundscapes',
+      'clickConversationVideos'
     ]);
     mockCommonService.getSearchDataForSearchSite.and.returnValue(
       of({
@@ -50,6 +54,9 @@ describe('SearchPopularItemsPage', () => {
     mockCommonService.clickEvents.and.returnValue(of({}));
     mockCommonService.clickShorts.and.returnValue(of({}));
     mockCommonService.clickModule.and.returnValue(of({ scenarios: [], lastVisitedScreen: '' }));
+    mockCommonService.viewJournal.and.returnValue(of([]));
+    mockCommonService.clickSoundscapes.and.returnValue(of({}));
+    mockCommonService.clickConversationVideos.and.returnValue(of({}));
 
     mockForumService = jasmine.createSpyObj('ForumService', [
       'getForumSearchDataSite',
@@ -453,7 +460,9 @@ describe('SearchPopularItemsPage', () => {
     it('should return sanitized podbean URL', () => {
       const url = 'test-url';
       const result = component.getSourceForPodBin(url);
-      expect(mockDomSanitizer.bypassSecurityTrustResourceUrl).toHaveBeenCalled();
+      expect(mockDomSanitizer.bypassSecurityTrustResourceUrl).toHaveBeenCalledWith(
+        jasmine.stringMatching('https://www.podbean.com/player-v2/\\?from=embed&i=test-url')
+      );
       expect(result).toBe('sanitized-url');
     });
   });

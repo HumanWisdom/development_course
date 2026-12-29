@@ -101,9 +101,9 @@
 
                 <h4 class="mtb0px blog_desc">
                     The root of stress lies within us — in how we interpret what happens, in our
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/expectation">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/expectation" aria-label="expectations">
                         expectations</a>, and in how attached we are to our
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/opinions-beliefs">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/opinions-beliefs" aria-label=" opinions-belifs">
                         opinions and beliefs</a>.
                 </h4>
 
@@ -121,9 +121,9 @@
 
                 <h4 class="mtb0px blog_desc">
                     Explore the
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind">Reactive Mind</a>
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind" aria-label="reactive mind">Reactive Mind</a>
                     and
-                                       <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">Understanding Fear</a>
+                                       <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety" aria-label="anxiety">Understanding Fear</a>
 
                     modules in the HappierMe app to see this in action.
                     
@@ -153,7 +153,7 @@
 
                 <h4 class="mtb0px blog_desc">
                     The HappierMe
-                    <span class="blog_highlight_black"><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/Conditioning">Conditioning</a>
+                    <span class="blog_highlight_black"><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/Conditioning" aria-label="conditioning">Conditioning</a>
                     </span>module explores how our past experiences, culture, and beliefs shape the way we see life
                     . When we begin to question those beliefs, our mind becomes lighter — and so does our stress.
                 </h4>
@@ -176,7 +176,7 @@
 
                 <h4 class="mtb0px blog_desc">
                     Listen to our latest HappierMe podcast episode on
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~37.mp3/37/T/Five%20ways%20to%20avoid%20stress">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~37.mp3/37/T/Five%20ways%20to%20avoid%20stress" aria-label="live with stress">
                         five ways to avoid stress
                     </a>
                     to explore how awareness can transform your daily life.
@@ -198,14 +198,14 @@
 
                 <h4 class="mtb0px blog_desc">
                     To explore your inner world, visit
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/">happierme.app
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">happierme.app
                     </a>
                     or download the HappierMe app for free. Discover modules on
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">Fear</a>,
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning">Conditioning</a>,
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/expectation">Expectations</a>,
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety " aria-label="fear">Fear</a>,
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning" aria-label="conditioning">Conditioning</a>,
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/expectation" aria-label="expectation">Expectations</a>,
                     and
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind">The Reactive Mind</a>
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind" aria-label="reactive mind">The Reactive Mind</a>
                     — and begin your journey to a calmer, more aware life.
                 </h4>
                 <!-- <iframe width="560" height="315" src="https://www.youtube.com/embed/MgsYk1SZh-w?si=6U3twVXxRYf1Oe19" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
@@ -237,9 +237,9 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

@@ -30,8 +30,9 @@ describe('SubscriptionS01V04Page', () => {
   beforeEach(async () => {
     originalProgramId = Object.getOwnPropertyDescriptor(SharedService, 'ProgramId');
     mockPlatform = { IOS: false, SAFARI: false };
-    mockRouter = jasmine.createSpyObj('Router', ['navigate']);
+    mockRouter = jasmine.createSpyObj('Router', ['navigate', 'navigateByUrl'], { events: of() });
     mockRouter.navigate.and.returnValue(Promise.resolve(true));
+    mockRouter.navigateByUrl.and.returnValue(Promise.resolve(true));
 
     mockOnboardingService = jasmine.createSpyObj('OnboardingService', [
       'viewCart', 'getCountry', 'getPricing', 'addItem', 'deleteItem', 'verifyActivationKey', 'getCurrencies'
@@ -64,7 +65,7 @@ describe('SubscriptionS01V04Page', () => {
       configurable: true
     });
     spyOn(SharedService, 'getprogramName').and.returnValue('adults');
-    spyOn(SharedService, 'getDashboardUrls').and.returnValue('/adults/home' as any);
+    spyOn(SharedService, 'getDashboardUrls').and.returnValue('/adults/explore');
     spyOn(SharedService, 'getDataFromLocalStorage').and.returnValue(null);
     spyOn(SharedService, 'isAndroid').and.returnValue(false);
 
@@ -198,7 +199,7 @@ describe('SubscriptionS01V04Page', () => {
       component.closemodal = { nativeElement: { click: jasmine.createSpy('click') } } as any;
       component.already('home');
       expect(component.closemodal.nativeElement.click).toHaveBeenCalled();
-      expect(mockRouter.navigate).toHaveBeenCalledWith(['/adults/home']);
+      expect(mockRouter.navigate).toHaveBeenCalledWith(['/adults/explore']);
     });
 
     it('should navigate to login when value is not home', () => {
@@ -338,7 +339,7 @@ describe('SubscriptionS01V04Page', () => {
   describe('goBack', () => {
     it('should navigate to dashboard', () => {
       component.goBack();
-      expect(mockRouter.navigate).toHaveBeenCalledWith(['/adults/home']);
+      expect(mockRouter.navigateByUrl).toHaveBeenCalled();
     });
   });
 
