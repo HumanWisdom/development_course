@@ -29,18 +29,19 @@
             <div class="row">
               <div class="col-12 plr0px prelative search-box-container">
                 <div class="col-md-12 col-sm-12 col-xs-12 form-group has-feedback zi0 p0 mb0px">
-                  <input type="search" placeholder="How can we help you today?"
+                  <label for="search-input" class="sr-only">Search</label>
+                  <input id="search-input" type="search" placeholder="How can we help you today?"
                     class="form-control has-feedback-left pfy_search hide_search" name="search-list"
                     [(ngModel)]="search" autocomplete="off" (input)="getAutoCompleteList($event.target.value)"
                     (focus)="onFocus()" (focusout)="onFocusOutEvent()" (keyup.enter)="getinp(search)"
                     style="border-radius: 100px !important;">
                   <span *ngIf="!isSearchActive" class="fa fa-search form-control-feedback left pfy_search_icon"
-                    aria-hidden="true"></span>
-                  <span *ngIf="isSearchActive" (click)="backToPreviousSearch()" tabindex="0"
+                   ></span>
+                  <span *ngIf="isSearchActive" (click)="backToPreviousSearch()" 
                     (keydown.enter)="backToPreviousSearch()"
                     class="fa fa-arrow-left form-control-feedback left pfy_search_icon pointer-events-auto"
-                    aria-hidden="true" style="pointer-events: all !important; cursor: pointer !important;"></span>
-                  <span *ngIf="search!=''" (click)="clearSearch()" tabindex="0" (keydown.enter)="clearSearch()"
+                    style="pointer-events: all !important; cursor: pointer !important;"></span>
+                  <span *ngIf="search!=''" (click)="clearSearch()"  (keydown.enter)="clearSearch()"
                     class="fa fa-search form-control-feedback ad_sclose_icon ad_sclose_icon_ext"
                     aria-hidden="true"></span>
                 </div>
@@ -49,7 +50,7 @@
                 <div class="row adsearch" *ngIf="isSearchActive">
                   <div class="col-md-12 col-sm-12 col-xs-12 tsp">
                     <ul class="list-group autocomplete-list adsearch_ul">
-                      <li *ngFor="let item of searchResult" (click)="getinp(item.ModuleName)" name="list"
+                      <li *ngFor="let item of searchResult" (click)="getinp(item.ModuleName)" (keydown.enter)="getinp(item.ModuleName)" name="list"
                         class="is-search list-group-item">
                         {{item.ModuleName}}
                       </li>
@@ -162,12 +163,12 @@
 
                             <!-- STATUS COLUMN -->
                             <div class="col-lg-1 col-md-1 col-sm-1 col-xs-1 p0 tright">
-                              <img *ngIf="isAdults && item?.isRead === '1'"
+                              <img *ngIf="isAdults && item?.isRead === '1'" alt="imgRead_Adults"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isRead.svg"
                                 [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                 class="img-responsive ws-read-icon" />
 
-                              <img *ngIf=" !isAdults &&item?.isRead === '1'"
+                              <img *ngIf=" !isAdults &&item?.isRead === '1'" alt="imgRead_Teen"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isread_teen.svg"
                                 [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                 class="img-responsive ws-read-icon" />
@@ -177,7 +178,7 @@
                                 <div *ngIf="item?.isRead !== '1' && item.isFree === '1'"></div>
                                 <img *ngIf="!isSubscriber && item.isFree === '0'" [src]="isAdults 
                                     ? 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/lock_section2.svg'
-                                    : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/lock.svg'"
+                                    : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/lock.svg'" alt="imgLock"
                                   [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                   class="img-responsive ws-lock-icon" />
                               </ng-container>
@@ -187,7 +188,7 @@
                       </a>
 
                       <ng-container *ngIf="isAdults; else mlmViewMoreDefault">
-                        <div (click)="enableViewMore('mlm','more')" tabindex="0"
+                        <div (click)="enableViewMore('mlm','more')" 
                           (keydown.enter)="enableViewMore('mlm','more')"
                           *ngIf="!enableMLMViewMore  && searchDataDup.MLMRes.length>2">
                           <div class="mt20px">
@@ -206,7 +207,7 @@
                             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                               <h4 class="mtb0px fw_500 fs_12px lh_140p  tcenter underline"
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                                <img
+                                <img alt="viewmore"
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_more.svg"
                                   class="img-responsive mb10px">
                                 View More
@@ -217,7 +218,7 @@
                       </ng-template>
 
                       <ng-container *ngIf="isAdults; else mlmViewLessDefault">
-                        <div (click)="enableViewMore('mlm','less')" tabindex="0"
+                        <div (click)="enableViewMore('mlm','less')" 
                           (keydown.enter)="enableViewMore('mlm','less')"
                           *ngIf="enableMLMViewMore  && searchDataDup.MLMRes.length>2">
                           <div class="mt20px">
@@ -236,7 +237,7 @@
                             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                               <h4 class="mtb0px fw_500 fs_12px lh_140p  tcenter underline"
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                                <img
+                                <img  alt="viewless"
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_less.svg"
                                   class="img-responsive mb10px">
                                 View Less
@@ -306,11 +307,11 @@
                             <div class="col-lg-1 col-md-1 col-sm-1 col-xs-1 p0 tright">
 
                               <!-- TICK for subscriber OR non-subscriber -->
-                              <img *ngIf="isAdults && item?.isRead === '1'"
+                              <img *ngIf="isAdults && item?.isRead === '1'" alt="imgRead_Adults"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isRead.svg"
                                 [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                 class="img-responsive ws-read-icon">
-                              <img *ngIf="!isAdults && item?.isRead === '1'"
+                              <img *ngIf="!isAdults && item?.isRead === '1'" alt="imgRead_Teen"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isread_teen.svg"
                                 [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                 class="img-responsive ws-read-icon">
@@ -324,7 +325,7 @@
                                 <!-- LOCK only when NOT read & isFree = 0 -->
                                 <img *ngIf="!isSubscriber && item.isFree === '0'" [src]="isAdults 
       ? 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/lock_section2.svg'
-      : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/lock.svg'"
+      : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/lock.svg'" alt="imgLock"
                                   [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                   class="img-responsive ws-lock-icon" />
 
@@ -338,7 +339,7 @@
                       </a>
 
                       <ng-container *ngIf="isAdults; else shortViewMoreDefault">
-                        <div (click)="enableViewMore('short','more')" tabindex="0"
+                        <div (click)="enableViewMore('short','more')" 
                           (keydown.enter)="enableViewMore('short','more')"
                           *ngIf="!enableShortViewMore  && searchDataDup.WisdomShortsRes.length>2">
                           <div class="mt20px">
@@ -357,7 +358,7 @@
                             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                               <h4 class="mtb0px fw_500 fs_12px lh_140p  tcenter underline"
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                                <img
+                                <img alt="viewmore"
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_more.svg"
                                   class="img-responsive mb10px">
                                 View More
@@ -368,7 +369,7 @@
                       </ng-template>
 
                       <ng-container *ngIf="isAdults; else shortViewLessDefault">
-                        <div (click)="enableViewMore('short','less')" tabindex="0"
+                        <div (click)="enableViewMore('short','less')" 
                           (keydown.enter)="enableViewMore('short','less')"
                           *ngIf="enableShortViewMore  && searchDataDup.WisdomShortsRes.length>2">
                           <div class="mt20px">
@@ -387,7 +388,7 @@
                             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                               <h4 class="mtb0px fw_500 fs_12px lh_140p  tcenter underline"
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                                <img
+                                <img alt="viewless" 
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_less.svg"
                                   class="img-responsive mb10px">
                                 View Less
@@ -443,11 +444,11 @@
                             <div class="col-lg-1 col-md-1 col-sm-1 col-xs-1 p0 tright">
 
                               <!-- TICK for subscriber OR non-subscriber -->
-                              <img *ngIf=" isAdults && item?.isRead === '1'"
+                              <img *ngIf=" isAdults && item?.isRead === '1'" alt="imgRead_Adults"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isRead.svg"
                                 [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                 class="img-responsive ws-read-icon" />
-                              <img *ngIf=" !isAdults && item?.isRead === '1'"
+                              <img *ngIf=" !isAdults && item?.isRead === '1'" alt="imgRead_Teen"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isread_teen.svg"
                                 [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                 class="img-responsive ws-read-icon" />
@@ -463,7 +464,7 @@
                                 <!-- LOCK only when NOT read & isFree = 0 -->
                                 <img *ngIf="!isSubscriber && item.isFree === '0'" [src]="isAdults 
                                     ? 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/lock_section2.svg'
-                                    : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/lock.svg'"
+                                    : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/lock.svg'" alt="imgLock"
                                   [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                   class="img-responsive ws-lock-icon" />
 
@@ -475,7 +476,7 @@
                       </a>
 
                       <ng-container *ngIf="isAdults; else podcastViewMoreDefault">
-                        <div (click)="enableViewMore('podcast','more')" tabindex="0"
+                        <div (click)="enableViewMore('podcast','more')"
                           (keydown.enter)="enableViewMore('podcast','more')"
                           *ngIf="!enablePodcastViewMore && searchDataDup.PodCastRes.length>2">
                           <div class="mt20px">
@@ -494,7 +495,7 @@
                             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                               <h4 class="mtb0px fw_500 fs_12px lh_140p  tcenter underline"
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                                <img
+                                <img alt="viewmore"
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_more.svg"
                                   class="img-responsive mb10px">
                                 View More
@@ -505,7 +506,7 @@
                       </ng-template>
 
                       <ng-container *ngIf="isAdults; else podcastViewLessDefault">
-                        <div (click)="enableViewMore('podcast','less')" tabindex="0"
+                        <div (click)="enableViewMore('podcast','less')" 
                           (keydown.enter)="enableViewMore('podcast','less')"
                           *ngIf="enablePodcastViewMore && searchData.PodCastRes.length > 2">
                           <div class="mt20px">
@@ -524,7 +525,7 @@
                             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                               <h4 class="mtb0px fw_500 fs_12px lh_140p  tcenter underline"
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                                <img
+                                <img alt="viewless"
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_less.svg"
                                   class="img-responsive mb10px">
                                 View Less
@@ -578,11 +579,11 @@
                             <div class="col-lg-1 col-md-1 col-sm-1 col-xs-1 p0 tright">
 
                               <!-- TICK for subscriber OR non-subscriber -->
-                              <img *ngIf=" isAdults && item?.isRead === '1'"
+                              <img *ngIf=" isAdults && item?.isRead === '1'" alt="imgRead_Adults"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isRead.svg"
                                 [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                 class="img-responsive ws-read-icon" />
-                              <img *ngIf=" !isAdults && item?.isRead === '1'"
+                              <img *ngIf=" !isAdults && item?.isRead === '1'" alt="imgRead_Teen"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isread_teen.svg"
                                 [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                 class="img-responsive ws-read-icon" />
@@ -598,7 +599,7 @@
                                     ? 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/lock_section2.svg'
                                     : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/lock.svg'"
                                   [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
-                                  class="img-responsive ws-lock-icon" />
+                                  class="img-responsive ws-lock-icon" alt="imgLock" />
 
                               </ng-container>
 
@@ -608,7 +609,7 @@
                       </a>
 
                       <ng-container *ngIf="isAdults; else audioMedViewMoreDefault">
-                        <div (click)="enableViewMore('audiomed','more')" tabindex="0"
+                        <div (click)="enableViewMore('audiomed','more')" 
                           (keydown.enter)="enableViewMore('audiomed','more')"
                           *ngIf="!enableAudioMedViewMore  && searchDataDup.AudioMeditationRes.length>2">
                           <div class="mt20px">
@@ -627,7 +628,7 @@
                             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                               <h4 class="mtb0px fw_500 fs_12px lh_140p  tcenter underline"
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                                <img
+                                <img alt="viewmore"
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_more.svg"
                                   class="img-responsive mb10px">
                                 View More
@@ -638,7 +639,7 @@
                       </ng-template>
 
                       <ng-container *ngIf="isAdults; else audioMedViewLessDefault">
-                        <div (click)="enableViewMore('audiomed','less')" tabindex="0"
+                        <div (click)="enableViewMore('audiomed','less')" 
                           (keydown.enter)="enableViewMore('audiomed','less')"
                           *ngIf="enableAudioMedViewMore  && searchDataDup.AudioMeditationRes.length>2">
                           <div class="mt20px">
@@ -657,7 +658,7 @@
                             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                               <h4 class="mtb0px fw_500 fs_12px lh_140p  tcenter underline"
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                                <img
+                                <img alt="viewless" 
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_less.svg"
                                   class="img-responsive mb10px">
                                 View Less
@@ -713,11 +714,11 @@
                             <div class="col-lg-1 col-md-1 col-sm-1 col-xs-1 p0 tright">
 
                               <!-- TICK for subscriber OR non-subscriber -->
-                              <img *ngIf=" isAdults && item?.isRead === '1'"
+                              <img *ngIf=" isAdults && item?.isRead === '1'" alt="imgRead_Adults"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isRead.svg"
                                 [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                 class="img-responsive ws-read-icon" />
-                              <img *ngIf=" !isAdults && item?.isRead === '1'"
+                              <img *ngIf=" !isAdults && item?.isRead === '1'" alt="imgRead_Teen"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isread_teen.svg"
                                 [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                 class="img-responsive ws-read-icon" />
@@ -730,7 +731,8 @@
                                 </div>
 
                                 <!-- LOCK only when NOT read & isFree = 0 -->
-                                <img *ngIf="!isSubscriber && item.isFree !== '1' && item.SoundscapeID > 1" [src]="isAdults 
+                                <img *ngIf="!isSubscriber && item.isFree !== '1' && item.SoundscapeID > 1" alt="imgLock"
+                                  [src]="isAdults 
                                     ? 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/lock_section2.svg'
                                     : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/lock.svg'"
                                   [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
@@ -744,7 +746,7 @@
                       </a>
 
                       <ng-container *ngIf="isAdults; else soundscapesViewMoreDefault">
-                        <div (click)="enableViewMore('soundscapes','more')" tabindex="0"
+                        <div (click)="enableViewMore('soundscapes','more')" 
                           (keydown.enter)="enableViewMore('soundscapes','more')"
                           *ngIf="!enableSoundscapesViewMore  && searchDataDup.SoundscapesRes.length>2">
                           <div class="mt20px">
@@ -763,7 +765,7 @@
                             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                               <h4 class="mtb0px fw_500 fs_12px lh_140p  tcenter underline"
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                                <img
+                                <img alt="viewmore"
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_more.svg"
                                   class="img-responsive mb10px">
                                 View More
@@ -774,7 +776,7 @@
                       </ng-template>
 
                       <ng-container *ngIf="isAdults; else soundscapesViewLessDefault">
-                        <div (click)="enableViewMore('soundscapes','less')" tabindex="0"
+                        <div (click)="enableViewMore('soundscapes','less')" 
                           (keydown.enter)="enableViewMore('soundscapes','less')"
                           *ngIf="enableSoundscapesViewMore  && searchDataDup.SoundscapesRes.length>2">
                           <div class="mt20px">
@@ -795,7 +797,8 @@
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
                                 <img
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_less.svg"
-                                  class="img-responsive mb10px">
+                                  class="img-responsive mb10px"
+                                  alt="viewless">
                                 View Less
                               </h4>
                             </div>
@@ -829,7 +832,7 @@
 
                                 <div class="row">
                                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                                    <img [src]="item.ImgUrl || item.Img || item.ImageUrl" class="img-responsive">
+                                    <img  [src]="item.ImgUrl || item.Img || item.ImageUrl" class="img-responsive" alt="Story Image">
                                   </div>
                                 </div>
 
@@ -844,19 +847,19 @@
                                   </div>
                                   <div class="col-lg-2 col-md-2 col-sm-2 col-xs-2 p0 tright text-end"
                                     style="display: flex; justify-content: flex-end; align-items: flex-end;">
-                                    <img *ngIf="isAdults && item?.isRead === '1'"
+                                    <img *ngIf="isAdults && item?.isRead === '1'" 
                                       src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isRead.svg"
-                                      class="ls-read-icon" />
+                                      class="ls-read-icon" alt="Read Icon Adults" />
 
                                     <img *ngIf="!isAdults && item?.isRead === '1'"
                                       src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isread_teen.svg"
-                                      class="ls-read-icon" />
+                                      class="ls-read-icon" alt="Read Icon Teens" />
 
                                     <!-- LOCK: only for non-subscriber AND isFree = 0 AND not read -->
                                     <img *ngIf="!isSubscriber && item.isFree === '0'" [src]="isAdults 
                                   ? 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/lock_section2.svg'
                                   : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/lock.svg'"
-                                      class="ls-lock-icon" />
+                                      class="ls-lock-icon" alt="Lock Icon" />
                                   </div>
                                 </div>
 
@@ -866,7 +869,7 @@
                         </div>
 
                         <ng-container *ngIf="isAdults; else storyViewMoreDefault">
-                          <div (click)="enableViewMore('story','more')" tabindex="0"
+                          <div (click)="enableViewMore('story','more')"
                             (keydown.enter)="enableViewMore('story','more')"
                             *ngIf="!enableStoryViewMore && searchDataDup.WisdomStoriesRes.length>2"
                             class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
@@ -884,7 +887,7 @@
                             <div class="mt20px">
                               <h4 class="mtb0px fw_500 fs_12px lh_140p  tcenter underline"
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                                <img
+                                <img alt="viewmore"
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_more.svg"
                                   class="img-responsive mb10px center-block">
                                 View More
@@ -894,7 +897,7 @@
                         </ng-template>
 
                         <ng-container *ngIf="isAdults; else storyViewLessDefault">
-                          <div (click)="enableViewMore('story','less')" tabindex="0"
+                          <div (click)="enableViewMore('story','less')" 
                             (keydown.enter)="enableViewMore('story','less')"
                             *ngIf="enableStoryViewMore  && searchDataDup.WisdomStoriesRes.length>2"
                             class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
@@ -912,7 +915,7 @@
                             <div class="mt20px">
                               <h4 class="mtb0px fw_500 fs_12px lh_140p  tcenter underline"
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                                <img
+                                <img alt="viewless"
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_less.svg"
                                   class="img-responsive mb10px center-block">
                                 View Less
@@ -944,7 +947,7 @@
 
                             <div class="row">
                               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                                <img src="{{item['img']}}" alt="" class="img-responsive img_blog">
+                                <img src="{{item['img']}}" alt="Blog Image" class="img-responsive img_blog">
                               </div>
                             </div>
 
@@ -957,11 +960,11 @@
                                   </h4>
                                 </div>
                                 <div class="col-md-2 col-sm-2 col-xs-2 p0 tright center_flex">
-                                  <img *ngIf=" isAdults && item?.isRead === '1'"
+                                  <img *ngIf=" isAdults && item?.isRead === '1'" alt="imgRead_Adults"
                                     src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isRead.svg"
                                     class="mtb0px fs_15px fw_600 lh_150p blog_tick ml5px" alt="read" />
 
-                                  <img *ngIf=" !isAdults && item?.isRead === '1'"
+                                  <img *ngIf=" !isAdults && item?.isRead === '1'" alt="imgRead_Teen"
                                     src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isread_teen.svg"
                                     class="mtb0px fs_15px fw_600 lh_150p blog_tick ml5px" alt="read" />
                                 </div>
@@ -1001,7 +1004,7 @@
                       </a>
 
                       <ng-container *ngIf="isAdults; else blogViewMoreDefault">
-                        <div (click)="enableViewMore('blog','more')" tabindex="0"
+                        <div (click)="enableViewMore('blog','more')" 
                           (keydown.enter)="enableViewMore('blog','more')"
                           *ngIf="!enableBlogViewMore && searchDataDup.BlogRes.length>2">
                           <div class="mt20px">
@@ -1022,7 +1025,8 @@
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
                                 <img
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_more.svg"
-                                  class="img-responsive mb10px">
+                                  class="img-responsive mb10px"
+                                  alt="View More">
                                 View More
                               </h4>
                             </div>
@@ -1031,7 +1035,7 @@
                       </ng-template>
 
                       <ng-container *ngIf="isAdults; else blogViewLessDefault">
-                        <div (click)="enableViewMore('blog','less')" tabindex="0"
+                        <div (click)="enableViewMore('blog','less')" 
                           (keydown.enter)="enableViewMore('blog','less')"
                           *ngIf="enableBlogViewMore && searchDataDup.BlogRes.length>2">
                           <div class="mt20px">
@@ -1050,7 +1054,7 @@
                             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                               <h4 class="mtb0px fw_500 fs_12px lh_140p  tcenter underline"
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                                <img
+                                <img alt="viewless"
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_less.svg"
                                   class="img-responsive mb10px">
                                 View Less
@@ -1083,18 +1087,18 @@
                             <div class="col-md-4 col-sm-4 col-xs-4 p0 prelative" *ngIf="isAdults==true">
                               <img
                                 src="https://d1tenzemoxuh75.cloudfront.net/assets/images/background/resume/0{{item.ModuleId}}.png"
-                                alt="" class="session_imgnew img-responsive img_podcast_01" *ngIf="item.ModuleId<10">
+                                alt="Module Image" class="session_imgnew img-responsive img_podcast_01" *ngIf="item.ModuleId<10">
                               <img
                                 src="https://d1tenzemoxuh75.cloudfront.net/assets/images/background/resume/{{item.ModuleId}}.png"
-                                alt="" class="session_imgnew img-responsive img_podcast_01" *ngIf="item.ModuleId>10">
+                                alt="Module Image" class="session_imgnew img-responsive img_podcast_01" *ngIf="item.ModuleId>10">
                             </div>
                             <div class="col-md-4 col-sm-4 col-xs-4 p0 prelative" *ngIf="isAdults==false">
                               <img
                                 src="https://d1tenzemoxuh75.cloudfront.net/assets/images/background/toc/teenagers/0{{item.ModuleId}}.webp"
-                                alt="" class="session_imgnew img-responsive img_podcast_01" *ngIf="item.ModuleId<10">
+                                alt="Module Image teens" class="session_imgnew img-responsive img_podcast_01" *ngIf="item.ModuleId<10">
                               <img
                                 src="https://d1tenzemoxuh75.cloudfront.net/assets/images/background/toc/teenagers/{{item.ModuleId}}.webp"
-                                alt="" class="session_imgnew img-responsive img_podcast_01" *ngIf="item.ModuleId>10">
+                                alt="Module Image teens" class="session_imgnew img-responsive img_podcast_01" *ngIf="item.ModuleId>10">
                             </div>
 
                             <div class="col-md-7 col-sm-7 col-xs-7 p0">
@@ -1114,7 +1118,7 @@
                       </a>
                       <!-- /video row -->
                       <ng-container *ngIf="isAdults; else moduleViewMoreDefault">
-                        <div (click)="enableViewMore('module','more')" tabindex="0"
+                        <div (click)="enableViewMore('module','more')"  
                           (keydown.enter)="enableViewMore('module','more')"
                           *ngIf="!enableModuleViewMore && searchDataDup.ModuleRes.length > 2">
                           <div class="mt20px">
@@ -1135,7 +1139,8 @@
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
                                 <img
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_more.svg"
-                                  class="img-responsive mb10px">
+                                  class="img-responsive mb10px"
+                                  alt="View More">
                                 View More
                               </h4>
                             </div>
@@ -1144,7 +1149,7 @@
                       </ng-template>
 
                       <ng-container *ngIf="isAdults; else moduleViewLessDefault">
-                        <div (click)="enableViewMore('module','less')" tabindex="0"
+                        <div (click)="enableViewMore('module','less')"  
                           (keydown.enter)="enableViewMore('module','less')"
                           *ngIf="enableModuleViewMore && searchDataDup.ModuleRes.length > 2">
                           <div class="mt20px">
@@ -1165,7 +1170,8 @@
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
                                 <img
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_less.svg"
-                                  class="img-responsive mb10px">
+                                  class="img-responsive mb10px"
+                                  alt="View Less">
                                 View Less
                               </h4>
                             </div>
@@ -1194,7 +1200,7 @@
                           <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
                             <div class="col-md-4 col-sm-4 col-xs-4 p0">
                               <div class="prelative list-thumb-media">
-                                <img src="{{item.ImgUrl}}" alt="" class="session_imgnew img-responsive img_podcast_01">
+                                <img src="{{item.ImgUrl}}" alt="Event Image" class="session_imgnew img-responsive img_podcast_01">
                                 <img
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/play_border_0.svg"
                                   alt="" class="p0 session_img_play" *ngIf="!isAdults">
@@ -1219,12 +1225,12 @@
                             <div class="col-lg-1 col-md-1 col-sm-1 col-xs-1 p0 tright">
 
                               <!-- TICK for subscriber OR non-subscriber -->
-                              <img *ngIf="isAdults &&item?.isRead === '1'"
+                              <img *ngIf="isAdults &&item?.isRead === '1'"  alt="imgRead_Adults"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isRead.svg"
                                 [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                 class="img-responsive ws-read-icon">
 
-                              <img *ngIf="!isAdults && item?.isRead === '1'"
+                              <img *ngIf="!isAdults && item?.isRead === '1'"  alt="imgRead_Teen"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isread_teen.svg"
                                 [ngClass]="{'ws-status-both': item?.isRead === '1' && !isSubscriber && item.isFree === '0'}"
                                 class="img-responsive ws-read-icon">
@@ -1250,7 +1256,7 @@
                       </a>
 
                       <ng-container *ngIf="isAdults; else eventsViewMoreDefault">
-                        <div (click)="enableViewMore('events','more')" tabindex="0"
+                        <div (click)="enableViewMore('events','more')" 
                           (keydown.enter)="enableViewMore('events','more')"
                           *ngIf="!enableEventsViewMore  && searchDataDup.EventsRes.length>2">
                           <div class="mt20px">
@@ -1271,7 +1277,7 @@
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
                                 <img
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_more.svg"
-                                  class="img-responsive mb10px">
+                                  class="img-responsive mb10px" alt="View More">
                                 View More
                               </h4>
                             </div>
@@ -1280,7 +1286,7 @@
                       </ng-template>
 
                       <ng-container *ngIf="isAdults; else eventsViewLessDefault">
-                        <div (click)="enableViewMore('events','less')" tabindex="0"
+                        <div (click)="enableViewMore('events','less')"  
                           (keydown.enter)="enableViewMore('events','less')"
                           *ngIf="enableEventsViewMore  && searchDataDup.EventsRes.length>2">
                           <div class="mt20px">
@@ -1301,7 +1307,8 @@
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
                                 <img
                                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/view_less.svg"
-                                  class="img-responsive mb10px">
+                                  class="img-responsive mb10px"
+                                  alt="View Less">
                                 View Less
                               </h4>
                             </div>
@@ -1346,10 +1353,12 @@
                                 [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'"></i> -->
                               <img *ngIf="isAdults && item?.isRead === '1'"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isRead.svg"
-                                class="img-responsive ws-read-icon" />
+                                class="img-responsive ws-read-icon"
+                                alt="Read Icon Adults" />
                               <img *ngIf="!isAdults && item?.isRead === '1'"
                                 src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/isread_teen.svg"
-                                class="img-responsive ws-read-icon" />
+                                class="img-responsive ws-read-icon"
+                                alt="Read Icon Teens" />
                             </div>
 
                           </div>
