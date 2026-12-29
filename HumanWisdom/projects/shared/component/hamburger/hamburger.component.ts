@@ -293,6 +293,13 @@ export class HamburgerComponent implements OnInit, AfterViewInit, OnChanges, OnD
       let sub: any = localStorage.getItem("Subscriber");
       if ((sub === "1" || sub === 1) && this.subscriberType !== "Free Trial")  {
         this.subscriber = true;
+        // console.log("subscriber true");
+        
+
+      }
+      else {
+              this.subscriber = false;
+              // console.log("subscriber false");
       }
     }
 
@@ -326,7 +333,10 @@ export class HamburgerComponent implements OnInit, AfterViewInit, OnChanges, OnD
 
   getSubscriber() {
     let sub: any = localStorage.getItem("Subscriber");
-   
+    if (localStorage.getItem("SubscriberType") != null) {
+      this.subscriberType = localStorage.getItem("SubscriberType");
+    }
+
 
     if ((sub === "1" || sub === 1) && this.subscriberType !== "Free Trial") {
       this.subscriber = true;   
@@ -335,7 +345,9 @@ export class HamburgerComponent implements OnInit, AfterViewInit, OnChanges, OnD
     {
       this.subscriber = false;
     }
+ 
     return this.subscriber;
+   
   }
 
 
