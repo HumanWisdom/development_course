@@ -8,7 +8,7 @@
     <meta name="keywords" content="student wellbeing, student mental health, social emotional learning, emotional intelligence for students, life skills for students, resilience for students, self-awareness for students, school wellbeing, emotional wellbeing in schools, student resilience">
     
     
-    <meta property="og:title" id="tag1" content="Student Wellbeing and Life Skills | HappierMe">
+    <meta property="og:title" id="og-tag1" content="Student Wellbeing and Life Skills | HappierMe">
     <meta property="og:description" content="Improve student wellbeing and build life skills with HappierMe. Develop emotional intelligence, confidence and stronger relationships.">
    
     <meta property="og:image" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
