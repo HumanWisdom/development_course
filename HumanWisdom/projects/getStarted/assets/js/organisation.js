@@ -22,7 +22,14 @@
   }
 
   function isValidEmail(value) {
-    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(value || "").trim());
+    var email = String(value || "").trim();
+    var at = email.indexOf("@");
+    if (at < 1 || at !== email.lastIndexOf("@")) return false;
+    var local = email.slice(0, at);
+    var domain = email.slice(at + 1);
+    if (/\s/.test(local) || /\s/.test(domain)) return false;
+    var dot = domain.lastIndexOf(".");
+    return dot > 0 && dot < domain.length - 1;
   }
 
   /** Switch step in-place — does not change the browser URL. */
@@ -196,8 +203,8 @@
           });
         })
         .then(function (result) {
-          var id = parseInt(result.data, 10);
-          if (!isNaN(id)) {
+          var id = Number.parseInt(result.data, 10);
+          if (!Number.isNaN(id)) {
             try {
               account.UserId = id;
               localStorage.setItem("hw_org_account", JSON.stringify(account));
@@ -350,7 +357,7 @@
 
   function isNewUser(res) {
     if (!res) return true;
-    var visits = parseInt(res.NoOfVisits, 10);
+    var visits = Number.parseInt(res.NoOfVisits, 10);
     if (visits === 1) return true;
     if (visits > 1) return false;
     var msg = String(res.RecordExistsMsg || res.RecordExistMsg || "");
@@ -751,7 +758,7 @@
           }
           // Same as before: a real UserId means the API recognised the account.
           // access_token can be empty when the email already exists without social login.
-          if (parseInt(data.UserId, 10) > 0) {
+          if (Number.parseInt(data.UserId, 10) > 0) {
             finishSocialSignup(data);
             return;
           }
@@ -1070,15 +1077,22 @@
           var data = result.data;
           var ok =
             result.ok &&
-            (data === true || data > 0 || parseInt(data, 10) > 0);
+            (data === true || data > 0 || Number.parseInt(data, 10) > 0);
           if (ok) {
             // Keep email/pwd so we can login for CheckFreeTrialUsed, then clear create-account flags.
-            loginWithStoredCredentials().then(function () {
-              try {
-                localStorage.removeItem("hw_org_account");
-              } catch (e) {}
-              goToSuccessAndCheckTrial();
-            });
+            loginWithStoredCredentials()
+              .then(function () {
+                try {
+                  localStorage.removeItem("hw_org_account");
+                } catch (e) {}
+                goToSuccessAndCheckTrial();
+              })
+              .catch(function () {
+                try {
+                  localStorage.removeItem("hw_org_account");
+                } catch (e) {}
+                goToSuccessAndCheckTrial();
+              });
             return;
           }
           showError(err, "Invalid Code");
@@ -1149,13 +1163,13 @@
   function formatTrialEnds(freeDays) {
     var end = new Date();
     end.setHours(0, 0, 0, 0);
-    end.setDate(end.getDate() + (parseInt(freeDays, 10) || 0));
+    end.setDate(end.getDate() + (Number.parseInt(freeDays, 10) || 0));
     var months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
     return end.getDate() + " " + months[end.getMonth()] + " " + end.getFullYear();
   }
 
   function applyOrganization(row, id, rawResponse) {
-    var freeDays = parseInt(row.FreeDays_Count, 10);
+    var freeDays = Number.parseInt(row.FreeDays_Count, 10);
     if (!freeDays || freeDays < 1) freeDays = 7;
     var trialEnds = formatTrialEnds(freeDays);
     var name = row.OrganizationName || "HappierMe";

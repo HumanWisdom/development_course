@@ -99,7 +99,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                To find out more, explore the modules on <a class="blog_highlight_peach" href="https://happierme.app/adults/happiness">Happiness</a>, <a class="blog_highlight_peach" href="https://happierme.app/adults/pleasure">Pleasure</a> and <a class="blog_highlight_peach" href="https://happierme.app/adults/living-with-peace">Peace</a> in the app.
+                To find out more, explore the modules on <a class="blog_highlight_peach" href="https://happierme.app/adults/happiness">Happiness</a>, <a class="blog_highlight_peach" href="https://happierme.app/adults/pleasure" aria-label="pleasure">Pleasure</a> and <a class="blog_highlight_peach" href="https://happierme.app/adults/living-with-peace" aria-label="peace">Peace</a> in the app.
                 </h4>
 
                 <h4 class="mtb0px blog_sub_title">
@@ -119,7 +119,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                To find out more, explore the <a class="blog_highlight_peach" href="https://happierme.app/adults/wisdom-exercise">Awareness exercises</a> section.
+                To find out more, explore the <a class="blog_highlight_peach" href="https://happierme.app/adults/wisdom-exercise" aria-label="awarness exercise">Awareness exercises</a> section.
                 </h4>
 
 
@@ -147,7 +147,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                To find out more, explore the modules on <a class="blog_highlight_peach" href="https://happierme.app/adults/conditioning">Conditioning</a> and <a class="blog_highlight_peach" href="https://happierme.app/adults/questions-are-key">Asking Questions</a>.
+                To find out more, explore the modules on <a class="blog_highlight_peach" href="https://happierme.app/adults/conditioning" aria-labal="conditioning">Conditioning</a> and <a class="blog_highlight_peach" href="https://happierme.app/adults/questions-are-key">Asking Questions</a>.
                 </h4>
 
                 <h4 class="mtb0px blog_sub_title">

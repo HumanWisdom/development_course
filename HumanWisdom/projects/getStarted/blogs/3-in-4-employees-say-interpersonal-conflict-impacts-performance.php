@@ -221,20 +221,20 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php" aria-label="happier me website">
                         HappierMe website
                     </a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace" aria-label="work leadership">
                         Work and Leadership section
                     </a>
                     in app
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/blog-article?sId=40">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/blog-article?sId=40" aria-label="Healing strained relationships">
                         Healing strained relationships
                     </a>
                 </h4>

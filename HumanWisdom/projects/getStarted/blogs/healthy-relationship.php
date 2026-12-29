@@ -68,7 +68,7 @@
                 <h4 class="mtb0px blog_desc">
                 By focusing on these core elements, couples can deepen their bond and navigate today's world 
                 side by side. Here are 10 practical tips for building a 
-               <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">
+               <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships" aria-label="healthy relationship" aria-label="healthy relationship">
                 healthy relationship,</a> along with tools like HappierMe to support couples along the way.
                 </h4>
 
@@ -77,12 +77,12 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                Good communication takes courage, kindness and emotional intelligence. Open, honest and consistent communication is the heartbeat of any  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">healthy relationship.</a> Sharing your thoughts, listening actively and empathizing with your partner builds mutual respect and understanding. Rather than multitasking, give each other your full attention during conversations.
+                Good communication takes courage, kindness and emotional intelligence. Open, honest and consistent communication is the heartbeat of any  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships" aria-label="healthy relationship">healthy relationship.</a> Sharing your thoughts, listening actively and empathizing with your partner builds mutual respect and understanding. Rather than multitasking, give each other your full attention during conversations.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
                 HappierMe offers resources on 
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication" aria-label="communication">
                 communication</a>  to help couples engage meaningfully and strengthen their connection.
                 </h4>
 
@@ -91,12 +91,12 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                Everyone has emotional needs they may not even be fully aware of. One partner might need physical affection and verbal affirmation, while another feels most loved through acts of kindness. One may want to feel safe, another may want to feel special. Understanding these differences is essential for a  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">healthy relationship.</a> 
+                Everyone has emotional needs they may not even be fully aware of. One partner might need physical affection and verbal affirmation, while another feels most loved through acts of kindness. One may want to feel safe, another may want to feel special. Understanding these differences is essential for a  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships" aria-label="healthy relationship">healthy relationship.</a> 
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
                 HappierMe offers resources to help you understand your own
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/emotional-needs">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/emotional-needs" aria-label="emotional needs">
                 emotional needs</a>  and communicate them kindly — reducing conflict, helping both partners feel loved, and strengthening the relationship.
                 </h4>
 
@@ -105,14 +105,14 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                Our minds tend to take what we already have for granted and focus instead on what's missing. A little gratitude goes a long way in a  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">healthy relationship.</a> Acknowledge your partner's efforts, whether it's a thoughtful gesture or simply being there for you — small acts of appreciation build positivity and make your partner feel valued.
+                Our minds tend to take what we already have for granted and focus instead on what's missing. A little gratitude goes a long way in a  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships" aria-label="healthy relationship">healthy relationship.</a> Acknowledge your partner's efforts, whether it's a thoughtful gesture or simply being there for you — small acts of appreciation build positivity and make your partner feel valued.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
                 HappierMe offers an
                                     mental health  problem, the parent is often forced to take time off, because childcare is either not available or prohibitively expensive. Support for children's  mental health problems is often not easy to access, and it can become a recurring problem.
 
-                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal"  aria-label="journal">
                                     online journal</a> with guided questions — a simple but powerful way to reflect daily on what you cherish about each other.
                 </h4>
 
@@ -127,7 +127,7 @@
 
                 <h4 class="mtb0px blog_desc">
                 HappierMe has a module dedicated to 
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/kindness">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/kindness"  aria-label="kindness">
                 kindness</a> that explores what tends to get in the way of being kinder.
                 </h4>
 
@@ -159,7 +159,7 @@
 
                 <h4 class="mtb0px blog_desc">
                 HappierMe has a module on 
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/social-media">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/social-media" aria-label="social-media">
                 social media</a> that can help couples balance their digital habits for a healthier relationship.
                 </h4>
 
@@ -173,7 +173,7 @@
 
                 <h4 class="mtb0px blog_desc">
                 HappierMe has an 
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/have-fulfilling-relationships">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/have-fulfilling-relationships"  aria-label="relationship">
                 entire section</a> of the app dedicated to building stronger relationships.
                 </h4>
 
@@ -187,7 +187,7 @@
 
                 <h4 class="mtb0px blog_desc">
                 HappierMe has a section dedicated to building a
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/love"> 
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/love" aria-label="loving relationship"> 
                 loving relationship.</a>
                 </h4>
 
@@ -209,7 +209,7 @@
 
                 <h4 class="mtb0px blog_desc">
                 HappierMe offers resources that support personal growth and help couples deepen their connection, including a guided 
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/videopage/Introduction-videos-Intro_pathway.mp4/T/Pathway">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/videopage/Introduction-videos-Intro_pathway.mp4/T/Pathway" aria-label="pathway program">
                 pathway program.</a>
                 </h4>
 

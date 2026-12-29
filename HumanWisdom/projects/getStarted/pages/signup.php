@@ -548,7 +548,7 @@
                                 <div class="row">
                                   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 input_parent">
                                     <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 div_input">
-                                      <input type="text" class="form-control fc_01" id="news-name" name="newsname" placeholder="Your Name">
+                                      <input type="text" class="form-control fc_01" id="newsletter-name" name="newsname" placeholder="Your Name">
                                       <div class="fc_icons">
                                         <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/svgs/web_form_user.svg" class="img-responsive ">
                                       </div>

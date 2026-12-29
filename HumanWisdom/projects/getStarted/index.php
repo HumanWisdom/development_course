@@ -181,7 +181,7 @@ if (!headers_sent()) {
                   </div>
                 </div>
                 <div class="hero-try-free-block">
-                  <a class="hero-try-free-link" id="happiermeTryForFree" href="/organisation-choose.php/happierme" aria-label="Try HappierMe for free">
+                  <a class="hero-try-free-link" id="happiermeTryForFree_legacy" href="/organisation-choose.php/happierme" aria-label="Try HappierMe for free">
                     <div class="start-your-free-wrapper">
                       <div class="text-wrapper-5">Try HappierMe for free</div>
                     </div>

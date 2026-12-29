@@ -369,6 +369,7 @@ body {
 
 /* Work / Healthcare / Education description copy — Figma: 384×Hug, Poppins 600 / 30 / 140%, black, left-aligned */
 @media screen and (min-width: 768px) {
+
   body.page-work .flex_block .work-desc-copy,
   body.page-healthcare .flex_block .hc-desc-copy {
     width: 384px !important;
@@ -398,9 +399,9 @@ body {
   body.page-work .flex_block .work-desc-title,
   body.page-healthcare .flex_block .hc-desc-title,
   body.page-education .flex_block .edu-desc-title,
-  body.page-work section.hpt120px ~ main#main .flex_block .work-desc-title,
-  body.page-healthcare section.hpt120px ~ main#main .flex_block .hc-desc-title,
-  body.page-education section.hpt120px ~ main#main .flex_block .edu-desc-title {
+  body.page-work section.hpt120px~main#main .flex_block .work-desc-title,
+  body.page-healthcare section.hpt120px~main#main .flex_block .hc-desc-title,
+  body.page-education section.hpt120px~main#main .flex_block .edu-desc-title {
     font-family: 'Poppins', sans-serif !important;
     font-size: 30px !important;
     font-weight: 600 !important;
@@ -441,7 +442,7 @@ body.page-work main#main .section-header.work-dyk-header {
 
 body.page-work .work-dyk-title,
 body.page-work main#main .work-dyk-header .work-dyk-title,
-body.page-work section.hpt120px ~ main#main .work-dyk-header h2.work-dyk-title {
+body.page-work section.hpt120px~main#main .work-dyk-header h2.work-dyk-title {
   font-family: 'Poppins', sans-serif !important;
   font-size: 30px !important;
   font-weight: 600 !important;
@@ -465,7 +466,7 @@ body.page-education main#main .section-header.edu-dyk-header {
 
 body.page-education .edu-dyk-title,
 body.page-education main#main .edu-dyk-header .edu-dyk-title,
-body.page-education section.hpt120px ~ main#main .edu-dyk-header h2.edu-dyk-title {
+body.page-education section.hpt120px~main#main .edu-dyk-header h2.edu-dyk-title {
   font-family: 'Poppins', sans-serif !important;
   font-size: 30px !important;
   font-weight: 600 !important;
@@ -489,7 +490,7 @@ body.page-work main#main .section-header.work-testimonials-header {
 
 body.page-work .work-testimonials-title,
 body.page-work main#main .work-testimonials-header .work-testimonials-title,
-body.page-work section.hpt120px ~ main#main .work-testimonials-header h2.work-testimonials-title {
+body.page-work section.hpt120px~main#main .work-testimonials-header h2.work-testimonials-title {
   font-family: 'Poppins', sans-serif !important;
   font-size: 30px !important;
   font-weight: 600 !important;
@@ -549,7 +550,7 @@ body.page-work .owl_testimonials .owl-carousel:not(.work-testimonials-native) .o
 }
 
 body.page-work .owl_testimonials .owl-carousel .owl-item .item,
-body.page-work .owl_testimonials .owl-carousel.work-testimonials-native > .item {
+body.page-work .owl_testimonials .owl-carousel.work-testimonials-native>.item {
   display: block !important;
   text-decoration: none;
   cursor: default;
@@ -568,13 +569,13 @@ body.page-work .owl_testimonials .owl-item {
 }
 
 body.page-work .owl_testimonials .owl-carousel .owl-item .item:hover,
-body.page-work .owl_testimonials .owl-carousel.work-testimonials-native > .item:hover,
+body.page-work .owl_testimonials .owl-carousel.work-testimonials-native>.item:hover,
 body.page-work .owl_testimonials .owl-carousel .owl-item .item:hover .work-testimonial-name,
-body.page-work .owl_testimonials .owl-carousel.work-testimonials-native > .item:hover .work-testimonial-name,
+body.page-work .owl_testimonials .owl-carousel.work-testimonials-native>.item:hover .work-testimonial-name,
 body.page-work .owl_testimonials .owl-carousel .owl-item .item:hover .work-testimonial-role,
-body.page-work .owl_testimonials .owl-carousel.work-testimonials-native > .item:hover .work-testimonial-role,
+body.page-work .owl_testimonials .owl-carousel.work-testimonials-native>.item:hover .work-testimonial-role,
 body.page-work .owl_testimonials .owl-carousel .owl-item .item:hover .work-testimonial-quote,
-body.page-work .owl_testimonials .owl-carousel.work-testimonials-native > .item:hover .work-testimonial-quote {
+body.page-work .owl_testimonials .owl-carousel.work-testimonials-native>.item:hover .work-testimonial-quote {
   text-decoration: none !important;
   color: rgba(0, 0, 0, 1) !important;
 }
@@ -643,7 +644,7 @@ body.page-work .owl_testimonials .owl-carousel .owl-stage {
   padding-right: 0 !important;
 }
 
-body.page-work .owl_testimonials > .owl-carousel {
+body.page-work .owl_testimonials>.owl-carousel {
   width: 100%;
   max-width: 100%;
   margin-left: auto;
@@ -651,7 +652,7 @@ body.page-work .owl_testimonials > .owl-carousel {
   overflow: hidden;
 }
 
-body.page-work .owl_testimonials > .owl-carousel > .owl-stage-outer {
+body.page-work .owl_testimonials>.owl-carousel>.owl-stage-outer {
   width: 100% !important;
   max-width: 100%;
   margin-left: auto !important;
@@ -772,7 +773,7 @@ body.page-work .owl_testimonials .owl-controls {
     overflow: hidden;
   }
 
-  body.page-work .owl_testimonials > .owl-carousel {
+  body.page-work .owl_testimonials>.owl-carousel {
     max-width: 1340px !important;
     width: 100%;
     margin-left: auto;
@@ -780,7 +781,7 @@ body.page-work .owl_testimonials .owl-controls {
     overflow: hidden !important;
   }
 
-  body.page-work .owl_testimonials > .owl-carousel > .owl-stage-outer {
+  body.page-work .owl_testimonials>.owl-carousel>.owl-stage-outer {
     width: 100% !important;
     max-width: 1340px !important;
     margin-left: 0 !important;
@@ -803,7 +804,7 @@ body.page-work .owl_testimonials .owl-controls {
 
 /* Ultra-wide (2080px+): override main.css stage-outer shift / overflow:visible */
 @media (min-width: 2080px) {
-  body.page-work .owl_testimonials > .owl-carousel > .owl-stage-outer {
+  body.page-work .owl_testimonials>.owl-carousel>.owl-stage-outer {
     margin-left: 0 !important;
     margin-right: 0 !important;
     overflow: hidden !important;
@@ -825,7 +826,7 @@ body.page-education main#main .section-header.edu-testimonials-header {
 
 body.page-education .edu-testimonials-title,
 body.page-education main#main .edu-testimonials-header .edu-testimonials-title,
-body.page-education section.hpt120px ~ main#main .edu-testimonials-header h2.edu-testimonials-title {
+body.page-education section.hpt120px~main#main .edu-testimonials-header h2.edu-testimonials-title {
   font-family: 'Poppins', sans-serif !important;
   font-size: 30px !important;
   font-weight: 600 !important;
@@ -889,20 +890,20 @@ body.page-education .owl_testimonials .owl-carousel:not(.edu-testimonials-native
 }
 
 body.page-education .owl_testimonials .owl-carousel .owl-item .item,
-body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native > .item {
+body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native>.item {
   display: block !important;
   text-decoration: none;
   cursor: default;
 }
 
 body.page-education .owl_testimonials .owl-carousel .owl-item .item:hover,
-body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native > .item:hover,
+body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native>.item:hover,
 body.page-education .owl_testimonials .owl-carousel .owl-item .item:hover .edu-testimonial-name,
-body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native > .item:hover .edu-testimonial-name,
+body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native>.item:hover .edu-testimonial-name,
 body.page-education .owl_testimonials .owl-carousel .owl-item .item:hover .edu-testimonial-role,
-body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native > .item:hover .edu-testimonial-role,
+body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native>.item:hover .edu-testimonial-role,
 body.page-education .owl_testimonials .owl-carousel .owl-item .item:hover .edu-testimonial-quote,
-body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native > .item:hover .edu-testimonial-quote {
+body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native>.item:hover .edu-testimonial-quote {
   text-decoration: none !important;
   color: rgba(0, 0, 0, 1) !important;
 }
@@ -971,7 +972,7 @@ body.page-education .owl_testimonials .owl-carousel .owl-stage {
   padding-right: 0 !important;
 }
 
-body.page-education .owl_testimonials > .owl-carousel {
+body.page-education .owl_testimonials>.owl-carousel {
   width: 100%;
   max-width: 100%;
   margin-left: auto;
@@ -980,7 +981,7 @@ body.page-education .owl_testimonials > .owl-carousel {
 }
 
 /* Owl CSS hides .owl-carousel until .owl-loaded — keep cards visible before/without init */
-body.page-education .owl_testimonials > .owl-carousel:not(.owl-loaded):not(.edu-testimonials-native) {
+body.page-education .owl_testimonials>.owl-carousel:not(.owl-loaded):not(.edu-testimonials-native) {
   display: flex !important;
   flex-direction: row;
   flex-wrap: nowrap;
@@ -988,13 +989,13 @@ body.page-education .owl_testimonials > .owl-carousel:not(.owl-loaded):not(.edu-
   overflow: hidden;
 }
 
-body.page-education .owl_testimonials > .owl-carousel:not(.owl-loaded):not(.edu-testimonials-native) > .item {
+body.page-education .owl_testimonials>.owl-carousel:not(.owl-loaded):not(.edu-testimonials-native)>.item {
   flex: 0 0 var(--edu-testimonial-card-width);
   width: var(--edu-testimonial-card-width);
   max-width: var(--edu-testimonial-card-width);
 }
 
-body.page-education .owl_testimonials > .owl-carousel > .owl-stage-outer {
+body.page-education .owl_testimonials>.owl-carousel>.owl-stage-outer {
   width: 100% !important;
   max-width: 100%;
   margin-left: auto !important;
@@ -1055,7 +1056,7 @@ body.page-education .owl_testimonials .edu-testimonials-footer .edu-testimonials
 body.page-education .owl_testimonials .owl-nav,
 body.page-education .owl_testimonials .owl-nav-w,
 body.page-education .owl_testimonials .owl-controls,
-body.page-education .owl_testimonials + .owl-theme {
+body.page-education .owl_testimonials+.owl-theme {
   display: none !important;
 }
 
@@ -1076,12 +1077,12 @@ body.page-education .owl_testimonials + .owl-theme {
     overflow: hidden;
   }
 
-  body.page-education .owl_testimonials > .owl-carousel {
+  body.page-education .owl_testimonials>.owl-carousel {
     max-width: 1340px !important;
     overflow: hidden !important;
   }
 
-  body.page-education .owl_testimonials > .owl-carousel > .owl-stage-outer,
+  body.page-education .owl_testimonials>.owl-carousel>.owl-stage-outer,
   body.page-education .owl_testimonials .owl-carousel .owl-stage-outer {
     width: 100% !important;
     max-width: 1340px !important;
@@ -1109,7 +1110,8 @@ body.page-education .owl_testimonials + .owl-theme {
 }
 
 @media (min-width: 2080px) {
-  body.page-education .owl_testimonials > .owl-carousel > .owl-stage-outer,
+
+  body.page-education .owl_testimonials>.owl-carousel>.owl-stage-outer,
   body.page-education .owl_testimonials .owl-carousel .owl-stage-outer {
     margin-left: 0 !important;
     margin-right: 0 !important;
@@ -1148,9 +1150,9 @@ body.page-education .owl_testimonials + .owl-theme {
   }
 
   /* Figma title: Poppins 600 / 24 / 150% / center — 335×72 */
-  body.page-education section.hpt120px ~ main#main .edu-testimonials-header h2.edu-testimonials-title,
+  body.page-education section.hpt120px~main#main .edu-testimonials-header h2.edu-testimonials-title,
   body.page-education main#main .edu-testimonials-title,
-  body.page-education section.hpt120px ~ main#main .edu-testimonials-header h2.edu-testimonials-title.fs_30px {
+  body.page-education section.hpt120px~main#main .edu-testimonials-header h2.edu-testimonials-title.fs_30px {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -1170,7 +1172,7 @@ body.page-education .owl_testimonials + .owl-theme {
     overflow: visible !important;
   }
 
-  body.page-education .owl_testimonials > .owl-carousel,
+  body.page-education .owl_testimonials>.owl-carousel,
   body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native {
     display: flex !important;
     flex-direction: row !important;
@@ -1196,7 +1198,7 @@ body.page-education .owl_testimonials + .owl-theme {
   }
 
   body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native::-webkit-scrollbar,
-  body.page-education .owl_testimonials > .owl-carousel::-webkit-scrollbar {
+  body.page-education .owl_testimonials>.owl-carousel::-webkit-scrollbar {
     display: none !important;
     height: 0 !important;
   }
@@ -1209,9 +1211,9 @@ body.page-education .owl_testimonials + .owl-theme {
     transform: none !important;
   }
 
-  body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native > .item,
+  body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native>.item,
   body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native .owl-item,
-  body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native .owl-item > .item {
+  body.page-education .owl_testimonials .owl-carousel.edu-testimonials-native .owl-item>.item {
     flex: 0 0 315px !important;
     width: 315px !important;
     min-width: 315px !important;
@@ -1285,7 +1287,7 @@ body.page-healthcare main#main .section-header.work-testimonials-header {
 
 body.page-healthcare .work-testimonials-title,
 body.page-healthcare main#main .work-testimonials-header .work-testimonials-title,
-body.page-healthcare section.hpt120px ~ main#main .work-testimonials-header h2.work-testimonials-title {
+body.page-healthcare section.hpt120px~main#main .work-testimonials-header h2.work-testimonials-title {
   font-family: 'Poppins', sans-serif !important;
   font-size: 30px !important;
   font-weight: 600 !important;
@@ -1348,7 +1350,7 @@ body.page-healthcare .owl_testimonials .owl-carousel:not(.work-testimonials-nati
 }
 
 body.page-healthcare .owl_testimonials .owl-carousel .owl-item .item,
-body.page-healthcare .owl_testimonials .owl-carousel.work-testimonials-native > .item {
+body.page-healthcare .owl_testimonials .owl-carousel.work-testimonials-native>.item {
   display: block !important;
   text-decoration: none;
   cursor: default;
@@ -1422,7 +1424,7 @@ body.page-healthcare .owl_testimonials .owl-carousel .owl-stage {
   padding-right: 0 !important;
 }
 
-body.page-healthcare .owl_testimonials > .owl-carousel {
+body.page-healthcare .owl_testimonials>.owl-carousel {
   width: 100%;
   max-width: 100%;
   margin-left: auto;
@@ -1431,7 +1433,7 @@ body.page-healthcare .owl_testimonials > .owl-carousel {
   padding-bottom: 0 !important;
 }
 
-body.page-healthcare .owl_testimonials > .owl-carousel:not(.owl-loaded):not(.work-testimonials-native) {
+body.page-healthcare .owl_testimonials>.owl-carousel:not(.owl-loaded):not(.work-testimonials-native) {
   display: flex !important;
   flex-direction: row;
   flex-wrap: nowrap;
@@ -1439,13 +1441,13 @@ body.page-healthcare .owl_testimonials > .owl-carousel:not(.owl-loaded):not(.wor
   overflow: hidden;
 }
 
-body.page-healthcare .owl_testimonials > .owl-carousel:not(.owl-loaded):not(.work-testimonials-native) > .item {
+body.page-healthcare .owl_testimonials>.owl-carousel:not(.owl-loaded):not(.work-testimonials-native)>.item {
   flex: 0 0 var(--hc-testimonial-card-width);
   width: var(--hc-testimonial-card-width);
   max-width: var(--hc-testimonial-card-width);
 }
 
-body.page-healthcare .owl_testimonials > .owl-carousel.work-testimonials-native {
+body.page-healthcare .owl_testimonials>.owl-carousel.work-testimonials-native {
   display: flex !important;
   flex-direction: row;
   flex-wrap: nowrap;
@@ -1453,11 +1455,11 @@ body.page-healthcare .owl_testimonials > .owl-carousel.work-testimonials-native 
   overflow-x: auto;
 }
 
-body.page-healthcare .owl_testimonials > .owl-carousel.owl-loaded {
+body.page-healthcare .owl_testimonials>.owl-carousel.owl-loaded {
   display: block !important;
 }
 
-body.page-healthcare .owl_testimonials > .owl-carousel > .owl-stage-outer {
+body.page-healthcare .owl_testimonials>.owl-carousel>.owl-stage-outer {
   width: 100% !important;
   overflow: hidden !important;
 }
@@ -1563,7 +1565,7 @@ body.page-healthcare .owl_testimonials .owl-controls {
     overflow: hidden !important;
   }
 
-  body.page-healthcare .owl_testimonials > .owl-carousel {
+  body.page-healthcare .owl_testimonials>.owl-carousel {
     max-width: 1340px !important;
     width: 100%;
     margin-left: auto;
@@ -1571,7 +1573,7 @@ body.page-healthcare .owl_testimonials .owl-controls {
     overflow: hidden !important;
   }
 
-  body.page-healthcare .owl_testimonials > .owl-carousel > .owl-stage-outer,
+  body.page-healthcare .owl_testimonials>.owl-carousel>.owl-stage-outer,
   body.page-healthcare .owl_testimonials .owl-carousel .owl-stage-outer {
     width: 100% !important;
     max-width: 1340px !important;
@@ -1597,7 +1599,8 @@ body.page-healthcare .owl_testimonials .owl-controls {
 }
 
 @media (min-width: 2080px) {
-  body.page-healthcare .owl_testimonials > .owl-carousel > .owl-stage-outer,
+
+  body.page-healthcare .owl_testimonials>.owl-carousel>.owl-stage-outer,
   body.page-healthcare .owl_testimonials .owl-carousel .owl-stage-outer {
     margin-left: 0 !important;
     margin-right: 0 !important;
@@ -1618,8 +1621,8 @@ body.page-healthcare .owl_testimonials .owl-controls {
   }
 
   body.page-healthcare main#main .work-testimonials-title,
-  body.page-healthcare section.hpt120px ~ main#main .work-testimonials-header h2.work-testimonials-title,
-  body.page-healthcare section.hpt120px ~ main#main .work-testimonials-header h2.work-testimonials-title.fs_30px {
+  body.page-healthcare section.hpt120px~main#main .work-testimonials-header h2.work-testimonials-title,
+  body.page-healthcare section.hpt120px~main#main .work-testimonials-header h2.work-testimonials-title.fs_30px {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -1634,7 +1637,7 @@ body.page-healthcare .owl_testimonials .owl-controls {
     display: block !important;
   }
 
-  body.page-healthcare .owl_testimonials > .owl-carousel,
+  body.page-healthcare .owl_testimonials>.owl-carousel,
   body.page-healthcare .owl_testimonials .owl-carousel.work-testimonials-native {
     display: flex !important;
     flex-direction: row !important;
@@ -1653,7 +1656,7 @@ body.page-healthcare .owl_testimonials .owl-controls {
     display: none;
   }
 
-  body.page-healthcare .owl_testimonials .owl-carousel.work-testimonials-native > .item,
+  body.page-healthcare .owl_testimonials .owl-carousel.work-testimonials-native>.item,
   body.page-healthcare .owl_testimonials .owl-carousel.work-testimonials-native .owl-item {
     flex: 0 0 315px !important;
     width: 315px !important;
@@ -1762,7 +1765,7 @@ body.page-healthcare main#main .section-header.hc-inspire-header {
 
 body.page-healthcare .hc-inspire-title,
 body.page-healthcare main#main .hc-inspire-header .hc-inspire-title,
-body.page-healthcare section.hpt120px ~ main#main .hc-inspire-header h2.hc-inspire-title {
+body.page-healthcare section.hpt120px~main#main .hc-inspire-header h2.hc-inspire-title {
   font-family: 'Poppins', sans-serif !important;
   font-size: 30px !important;
   font-weight: 600 !important;
@@ -1781,6 +1784,7 @@ body.page-healthcare .div_inspire h5:hover {
 }
 
 @media (max-width: 767px) {
+
   body.page-healthcare main#main .hc-dyk-title,
   body.page-healthcare main#main .hc-inspire-title,
   body.page-healthcare main#main .work-testimonials-title,
@@ -1814,7 +1818,7 @@ body.page-healthcare #bring_happierme .work-demo-col .fc_01 {
 
 /* Healthcare hero (Figma: 36/600/140% black, 383px copy column) */
 @media (min-width: 768px) {
-  body.page-healthcare .healthcare-hero-shell .absolute_desc > [class*="col-"] {
+  body.page-healthcare .healthcare-hero-shell .absolute_desc>[class*="col-"] {
     flex: 0 0 383px;
     max-width: 383px;
     width: 383px;
@@ -1863,7 +1867,7 @@ body.page-healthcare main#main .hc-blog-header .hc-blog-title {
   margin: 0 auto !important;
 }
 
-body.page-healthcare .work-blog-section > .row.center_flex,
+body.page-healthcare .work-blog-section>.row.center_flex,
 body.page-healthcare .work-blog-wrap {
   width: 100%;
   max-width: none;
@@ -1878,23 +1882,23 @@ body.page-healthcare .work-blog-section .owl_blog {
   position: relative;
 }
 
-body.page-healthcare .owl_blog > .owl-carousel {
+body.page-healthcare .owl_blog>.owl-carousel {
   width: 100%;
   overflow: visible;
 }
 
-body.page-healthcare .owl_blog > .owl-carousel > .owl-nav,
-body.page-healthcare .owl_blog > .owl-carousel > .owl-dots {
+body.page-healthcare .owl_blog>.owl-carousel>.owl-nav,
+body.page-healthcare .owl_blog>.owl-carousel>.owl-dots {
   display: none !important;
 }
 
-body.page-healthcare .owl_blog > .owl-carousel > .owl-stage-outer,
+body.page-healthcare .owl_blog>.owl-carousel>.owl-stage-outer,
 body.page-healthcare .owl_blog .owl-carousel .owl-stage-outer {
   overflow: visible !important;
 }
 
 @media (min-width: 768px) {
-  body.page-healthcare .owl_blog > .owl-carousel > .owl-stage-outer {
+  body.page-healthcare .owl_blog>.owl-carousel>.owl-stage-outer {
     margin-left: max(20px, calc((100% - 980px) / 2));
   }
 
@@ -1930,9 +1934,9 @@ body.page-healthcare .owl_blog .div_blog {
   padding: 0 !important;
 }
 
-body.page-healthcare .owl_blog .div_blog > .row,
-body.page-healthcare .owl_blog .div_blog > .row:first-child,
-body.page-healthcare .owl_blog .div_blog > .row:last-child {
+body.page-healthcare .owl_blog .div_blog>.row,
+body.page-healthcare .owl_blog .div_blog>.row:first-child,
+body.page-healthcare .owl_blog .div_blog>.row:last-child {
   margin: 0 !important;
   width: 100% !important;
 }
@@ -1950,8 +1954,8 @@ body.page-healthcare .owl_blog .owl-carousel .owl-item img {
   display: block !important;
 }
 
-body.page-healthcare .owl_blog .div_blog > .row:last-child,
-body.page-healthcare .owl_blog .div_blog > .row:last-child [class^="col-"] {
+body.page-healthcare .owl_blog .div_blog>.row:last-child,
+body.page-healthcare .owl_blog .div_blog>.row:last-child [class^="col-"] {
   height: 130px !important;
   min-height: 130px !important;
   max-height: 130px !important;
@@ -1959,13 +1963,13 @@ body.page-healthcare .owl_blog .div_blog > .row:last-child [class^="col-"] {
   box-sizing: border-box !important;
 }
 
-body.page-healthcare .owl_blog .div_blog > .row:last-child [class^="col-"] {
+body.page-healthcare .owl_blog .div_blog>.row:last-child [class^="col-"] {
   padding: 38px 40px !important;
 }
 
 body.page-healthcare .owl_blog .div_blog h4,
 body.page-healthcare .owl_blog .div_blog h4.fs_18px,
-body.page-healthcare section.hpt120px ~ main#main .owl_blog .div_blog h4 {
+body.page-healthcare section.hpt120px~main#main .owl_blog .div_blog h4 {
   margin: 0 !important;
   max-width: 390px !important;
   font-family: 'Poppins', sans-serif !important;
@@ -2104,7 +2108,7 @@ body.page-healthcare .owl_blog .work-blog-footer .owl-nav .owl-next.disabled {
     justify-content: center;
   }
 
-  body.page-healthcare .owl_blog > .owl-carousel > .owl-stage-outer,
+  body.page-healthcare .owl_blog>.owl-carousel>.owl-stage-outer,
   body.page-healthcare .owl_blog .owl-carousel .owl-stage-outer {
     margin-left: 0 !important;
     overflow: hidden !important;
@@ -2117,9 +2121,9 @@ body.page-healthcare .owl_blog .work-blog-footer .owl-nav .owl-next.disabled {
   }
 
   /* Exclude .hc-blog-native — that strip must scroll L→R like index #blog-scroll */
-  body.page-healthcare .owl_blog > .owl-carousel.hc-blog-wide,
+  body.page-healthcare .owl_blog>.owl-carousel.hc-blog-wide,
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-wide,
-  body.page-healthcare .owl_blog > .owl-carousel:not(.owl-loaded):not(.hc-blog-native) {
+  body.page-healthcare .owl_blog>.owl-carousel:not(.owl-loaded):not(.hc-blog-native) {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
@@ -2132,9 +2136,9 @@ body.page-healthcare .owl_blog .work-blog-footer .owl-nav .owl-next.disabled {
     overflow: visible !important;
   }
 
-  body.page-healthcare .owl_blog .owl-carousel.hc-blog-wide > .item,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-wide>.item,
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-wide .owl-item,
-  body.page-healthcare .owl_blog > .owl-carousel:not(.owl-loaded):not(.hc-blog-native) > .item {
+  body.page-healthcare .owl_blog>.owl-carousel:not(.owl-loaded):not(.hc-blog-native)>.item {
     flex: 0 0 470px !important;
     width: 470px !important;
     max-width: 470px !important;
@@ -2183,21 +2187,21 @@ body.page-healthcare .owl_blog .work-blog-footer .owl-nav .owl-next.disabled {
     max-height: 156.26px !important;
   }
 
-  body.page-healthcare .owl_blog .div_blog > .row:last-child,
-  body.page-healthcare .owl_blog .div_blog > .row:last-child [class^="col-"] {
+  body.page-healthcare .owl_blog .div_blog>.row:last-child,
+  body.page-healthcare .owl_blog .div_blog>.row:last-child [class^="col-"] {
     height: 86.28px !important;
     min-height: 86.28px !important;
     max-height: 86.28px !important;
   }
 
-  body.page-healthcare .owl_blog .div_blog > .row:last-child [class^="col-"] {
+  body.page-healthcare .owl_blog .div_blog>.row:last-child [class^="col-"] {
     padding: 20px !important;
   }
 
   body.page-healthcare .owl_blog .div_blog h4,
   body.page-healthcare .owl_blog .div_blog h4.fs_18px,
-  body.page-healthcare section.hpt120px ~ main#main .owl_blog .div_blog h4,
-  body.page-healthcare section.hpt120px ~ main#main .owl_blog .div_blog h4.fs_18px {
+  body.page-healthcare section.hpt120px~main#main .owl_blog .div_blog h4,
+  body.page-healthcare section.hpt120px~main#main .owl_blog .div_blog h4.fs_18px {
     font-size: 15px !important;
     line-height: 140% !important;
     max-width: 265px !important;
@@ -2213,7 +2217,7 @@ body.page-healthcare .owl_blog .work-blog-footer .owl-nav .owl-next.disabled {
     display: none !important;
   }
 
-  body.page-healthcare .owl_blog > .owl-carousel.hc-blog-native,
+  body.page-healthcare .owl_blog>.owl-carousel.hc-blog-native,
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native {
     display: flex !important;
     flex-direction: row !important;
@@ -2231,11 +2235,11 @@ body.page-healthcare .owl_blog .work-blog-footer .owl-nav .owl-next.disabled {
     -ms-overflow-style: none;
   }
 
-  body.page-healthcare .owl_blog > .owl-carousel.hc-blog-native::-webkit-scrollbar {
+  body.page-healthcare .owl_blog>.owl-carousel.hc-blog-native::-webkit-scrollbar {
     display: none;
   }
 
-  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native > .item,
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native>.item,
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .owl-item {
     flex: 0 0 306px !important;
     width: 306px !important;
@@ -2252,7 +2256,7 @@ body.page-healthcare .owl_blog .work-blog-footer .owl-nav .owl-next.disabled {
   }
 
   body.page-healthcare .work-blog-more h4,
-  body.page-healthcare section.hpt120px ~ main#main .work-blog-more h4 {
+  body.page-healthcare section.hpt120px~main#main .work-blog-more h4 {
     font-size: 15px !important;
     line-height: 150% !important;
   }
@@ -2267,7 +2271,7 @@ body.page-work main#main .section-header.work-inspire-header {
 
 body.page-work .work-inspire-title,
 body.page-work main#main .work-inspire-header .work-inspire-title,
-body.page-work section.hpt120px ~ main#main .work-inspire-header h2.work-inspire-title {
+body.page-work section.hpt120px~main#main .work-inspire-header h2.work-inspire-title {
   font-family: 'Poppins', sans-serif !important;
   font-size: 30px !important;
   font-weight: 600 !important;
@@ -2290,11 +2294,11 @@ body.page-work .div_inspire a.fc_cb6171,
 body.page-work .div_inspire a.fc_cb6171:link,
 body.page-work .div_inspire a.fc_cb6171:visited,
 body.page-work .div_inspire a.fc_cb6171 span,
-body.page-work section.hpt120px ~ main#main .div_inspire a.fc_cb6171,
-body.page-work section.hpt120px ~ main#main .div_inspire a.fc_cb6171:link,
-body.page-work section.hpt120px ~ main#main .div_inspire a.fc_cb6171:visited,
-body.page-work section.hpt120px ~ main#main .div_inspire a.fc_cb6171 span,
-body.page-work section.hpt120px ~ main#main section .div_inspire a.fc_cb6171 {
+body.page-work section.hpt120px~main#main .div_inspire a.fc_cb6171,
+body.page-work section.hpt120px~main#main .div_inspire a.fc_cb6171:link,
+body.page-work section.hpt120px~main#main .div_inspire a.fc_cb6171:visited,
+body.page-work section.hpt120px~main#main .div_inspire a.fc_cb6171 span,
+body.page-work section.hpt120px~main#main section .div_inspire a.fc_cb6171 {
   color: rgba(215, 88, 107, 1) !important;
   font-weight: 500 !important;
   text-decoration: none !important;
@@ -2305,10 +2309,10 @@ body.page-work .div_inspire a.fc_cb6171:hover,
 body.page-work .div_inspire a.fc_cb6171:focus,
 body.page-work .div_inspire a:hover.fc_cb6171,
 body.page-work .div_inspire a.fc_cb6171:hover span,
-body.page-work section.hpt120px ~ main#main .div_inspire a.fc_cb6171:hover,
-body.page-work section.hpt120px ~ main#main .div_inspire a.fc_cb6171:focus,
-body.page-work section.hpt120px ~ main#main .div_inspire a.fc_cb6171:hover span,
-body.page-work section.hpt120px ~ main#main section .div_inspire a.fc_cb6171:hover {
+body.page-work section.hpt120px~main#main .div_inspire a.fc_cb6171:hover,
+body.page-work section.hpt120px~main#main .div_inspire a.fc_cb6171:focus,
+body.page-work section.hpt120px~main#main .div_inspire a.fc_cb6171:hover span,
+body.page-work section.hpt120px~main#main section .div_inspire a.fc_cb6171:hover {
   color: rgb(128, 51, 88) !important;
   text-decoration: none !important;
 }
@@ -2322,7 +2326,7 @@ body.page-education main#main .section-header.edu-inspire-header {
 
 body.page-education .edu-inspire-title,
 body.page-education main#main .edu-inspire-header .edu-inspire-title,
-body.page-education section.hpt120px ~ main#main .edu-inspire-header h2.edu-inspire-title {
+body.page-education section.hpt120px~main#main .edu-inspire-header h2.edu-inspire-title {
   font-family: 'Poppins', sans-serif !important;
   font-size: 30px !important;
   font-weight: 600 !important;
@@ -2344,10 +2348,10 @@ body.page-education .div_inspire a.fc_cb6171,
 body.page-education .div_inspire a.fc_cb6171:link,
 body.page-education .div_inspire a.fc_cb6171:visited,
 body.page-education .div_inspire a.fc_cb6171 span,
-body.page-education section.hpt120px ~ main#main .div_inspire a.fc_cb6171,
-body.page-education section.hpt120px ~ main#main .div_inspire a.fc_cb6171:link,
-body.page-education section.hpt120px ~ main#main .div_inspire a.fc_cb6171:visited,
-body.page-education section.hpt120px ~ main#main .div_inspire a.fc_cb6171 span {
+body.page-education section.hpt120px~main#main .div_inspire a.fc_cb6171,
+body.page-education section.hpt120px~main#main .div_inspire a.fc_cb6171:link,
+body.page-education section.hpt120px~main#main .div_inspire a.fc_cb6171:visited,
+body.page-education section.hpt120px~main#main .div_inspire a.fc_cb6171 span {
   color: #d7586b !important;
   text-decoration: underline;
   text-decoration-color: #d7586b;
@@ -2358,10 +2362,10 @@ body.page-education .div_inspire a.fc_cb6171:focus,
 body.page-education .div_inspire a:hover.fc_cb6171,
 body.page-education .div_inspire a.fc_cb6171:hover span,
 body.page-education .div_inspire h5:hover a.fc_cb6171:hover,
-body.page-education section.hpt120px ~ main#main .div_inspire a.fc_cb6171:hover,
-body.page-education section.hpt120px ~ main#main .div_inspire a.fc_cb6171:focus,
-body.page-education section.hpt120px ~ main#main .div_inspire a.fc_cb6171:hover span,
-body.page-education section.hpt120px ~ main#main section .div_inspire a.fc_cb6171:hover {
+body.page-education section.hpt120px~main#main .div_inspire a.fc_cb6171:hover,
+body.page-education section.hpt120px~main#main .div_inspire a.fc_cb6171:focus,
+body.page-education section.hpt120px~main#main .div_inspire a.fc_cb6171:hover span,
+body.page-education section.hpt120px~main#main section .div_inspire a.fc_cb6171:hover {
   color: rgb(128, 51, 88) !important;
   font-weight: 500 !important;
   text-decoration: none !important;
@@ -2369,6 +2373,7 @@ body.page-education section.hpt120px ~ main#main section .div_inspire a.fc_cb617
 }
 
 @media (max-width: 767px) {
+
   /* Figma: 60px gap between page sections */
   body.page-work section.work-testimonials-section {
     padding-top: 60px !important;
@@ -2424,7 +2429,7 @@ body.page-education section.hpt120px ~ main#main section .div_inspire a.fc_cb617
   }
 
   /* Figma mobile title: Poppins 600 / 24 / 150% / center — 2 lines at 335px */
-  body.page-work section.hpt120px ~ main#main .work-testimonials-header h2.work-testimonials-title,
+  body.page-work section.hpt120px~main#main .work-testimonials-header h2.work-testimonials-title,
   body.page-work main#main .work-testimonials-title {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
@@ -2445,7 +2450,7 @@ body.page-education section.hpt120px ~ main#main section .div_inspire a.fc_cb617
     display: block !important;
   }
 
-  body.page-work section.hpt120px ~ main#main .work-inspire-header h2.work-inspire-title,
+  body.page-work section.hpt120px~main#main .work-inspire-header h2.work-inspire-title,
   body.page-work main#main .work-inspire-title {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
@@ -2457,9 +2462,9 @@ body.page-education section.hpt120px ~ main#main section .div_inspire a.fc_cb617
   }
 
   /* Figma mobile “Inspiring fresh ways of thinking”: Poppins 600 / 24 / 140% / center */
-  body.page-education section.hpt120px ~ main#main .edu-inspire-header h2.edu-inspire-title,
+  body.page-education section.hpt120px~main#main .edu-inspire-header h2.edu-inspire-title,
   body.page-education main#main .edu-inspire-title,
-  body.page-education section.hpt120px ~ main#main .edu-inspire-header h2.edu-inspire-title.fs_30px {
+  body.page-education section.hpt120px~main#main .edu-inspire-header h2.edu-inspire-title.fs_30px {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -2504,7 +2509,7 @@ body.page-education section.hpt120px ~ main#main section .div_inspire a.fc_cb617
   }
 
   /* Support both native markup and leftover owl wrappers */
-  body.page-work .owl_testimonials .owl-carousel.work-testimonials-native > .item,
+  body.page-work .owl_testimonials .owl-carousel.work-testimonials-native>.item,
   body.page-work .owl_testimonials .owl-carousel.work-testimonials-native .owl-item {
     flex: 0 0 315px !important;
     width: 315px !important;
@@ -2642,9 +2647,9 @@ body.page-healthcare #bring_happierme .work-demo-copy {
 body.page-work #bring_happierme .work-demo-title,
 body.page-education #bring_happierme .work-demo-title,
 body.page-healthcare #bring_happierme .work-demo-title,
-body.page-work section.hpt120px ~ main#main #bring_happierme .work-demo-title,
-body.page-education section.hpt120px ~ main#main #bring_happierme .work-demo-title,
-body.page-healthcare section.hpt120px ~ main#main #bring_happierme .work-demo-title {
+body.page-work section.hpt120px~main#main #bring_happierme .work-demo-title,
+body.page-education section.hpt120px~main#main #bring_happierme .work-demo-title,
+body.page-healthcare section.hpt120px~main#main #bring_happierme .work-demo-title {
   font-family: 'Poppins', sans-serif !important;
   font-size: 30px !important;
   font-weight: 600 !important;
@@ -2788,6 +2793,7 @@ body.page-healthcare #bring_happierme #Request-Demo:active {
 }
 
 @media (max-width: 767px) {
+
   body.page-work #bring_happierme,
   body.page-education #bring_happierme,
   body.page-healthcare #bring_happierme,
@@ -2866,9 +2872,9 @@ body.page-healthcare #bring_happierme #Request-Demo:active {
   body.page-work #bring_happierme .work-demo-title,
   body.page-education #bring_happierme .work-demo-title,
   body.page-healthcare #bring_happierme .work-demo-title,
-  body.page-work section.hpt120px ~ main#main #bring_happierme .work-demo-title,
-  body.page-education section.hpt120px ~ main#main #bring_happierme .work-demo-title,
-  body.page-healthcare section.hpt120px ~ main#main #bring_happierme .work-demo-title {
+  body.page-work section.hpt120px~main#main #bring_happierme .work-demo-title,
+  body.page-education section.hpt120px~main#main #bring_happierme .work-demo-title,
+  body.page-healthcare section.hpt120px~main#main #bring_happierme .work-demo-title {
     width: 100% !important;
     max-width: 100% !important;
     font-family: 'Poppins', sans-serif !important;
@@ -2993,7 +2999,7 @@ body.page-work main#main .section-header.work-blog-header {
 
 body.page-work .work-blog-title,
 body.page-work main#main .work-blog-header .work-blog-title,
-body.page-work section.hpt120px ~ main#main .work-blog-header h2.work-blog-title {
+body.page-work section.hpt120px~main#main .work-blog-header h2.work-blog-title {
   font-family: 'Poppins', sans-serif !important;
   font-size: 36px !important;
   font-weight: 600 !important;
@@ -3003,7 +3009,7 @@ body.page-work section.hpt120px ~ main#main .work-blog-header h2.work-blog-title
   margin: 0 auto !important;
 }
 
-body.page-work .work-blog-section > .row.center_flex {
+body.page-work .work-blog-section>.row.center_flex {
   width: 100%;
   margin: 0 !important;
 }
@@ -3019,13 +3025,14 @@ body.page-work .work-blog-section .owl_blog {
   position: relative;
 }
 
-body.page-work .owl_blog > .owl-carousel > .owl-nav,
-body.page-work .owl_blog > .owl-carousel > .owl-dots {
+body.page-work .owl_blog>.owl-carousel>.owl-nav,
+body.page-work .owl_blog>.owl-carousel>.owl-dots {
   display: none !important;
 }
 
 @media (min-width: 768px) {
-  body.page-work .owl_blog > .owl-carousel > .owl-stage-outer,
+
+  body.page-work .owl_blog>.owl-carousel>.owl-stage-outer,
   body.page-work .owl_blog .owl-carousel .owl-stage-outer {
     margin-left: max(50px, calc((100% - 980px) / 2)) !important;
     overflow: hidden !important;
@@ -3136,6 +3143,7 @@ body.page-work .owl_blog .work-blog-footer .owl-nav-w {
 
 /* Wide screen: keep blog carousel arrows (match index / Figma 26px circles) */
 @media (min-width: 1400px) {
+
   body.page-work .work-blog-footer .work-blog-nav,
   body.page-work .work-blog-footer .work-blog-nav .owl-controls,
   body.page-work .work-blog-footer .work-blog-nav .owl-nav,
@@ -3185,7 +3193,7 @@ body.page-work .work-blog-more:active h4 {
   }
 
   /* Figma mobile “Explore our blog”: Poppins 600 / 24 / 140% / center */
-  body.page-work section.hpt120px ~ main#main .work-blog-header h2.work-blog-title,
+  body.page-work section.hpt120px~main#main .work-blog-header h2.work-blog-title,
   body.page-work main#main .work-blog-title {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
@@ -3197,15 +3205,15 @@ body.page-work .work-blog-more:active h4 {
 
   /* Figma mobile blog tile: 306 × 242.54; gap between cards 18px */
   body.page-work .owl_blog .owl-carousel .owl-item,
-  body.page-work section.hpt120px ~ main#main .owl_blog .owl-carousel .owl-item {
+  body.page-work section.hpt120px~main#main .owl_blog .owl-carousel .owl-item {
     width: 306px !important;
     max-width: 306px !important;
     margin: 0 18px 0 0 !important;
   }
 
   body.page-work .owl_blog .owl-carousel .owl-item .item,
-  body.page-work section.hpt120px ~ main#main .owl_blog .owl-carousel .owl-item .item,
-  body.page-work section.hpt120px ~ main#main .owl_blog a.item[href*="blog"] {
+  body.page-work section.hpt120px~main#main .owl_blog .owl-carousel .owl-item .item,
+  body.page-work section.hpt120px~main#main .owl_blog a.item[href*="blog"] {
     width: 306px !important;
     max-width: 306px !important;
     margin: 0 !important;
@@ -3216,7 +3224,7 @@ body.page-work .work-blog-more:active h4 {
   }
 
   body.page-work .owl_blog .div_blog,
-  body.page-work section.hpt120px ~ main#main .owl_blog .div_blog {
+  body.page-work section.hpt120px~main#main .owl_blog .div_blog {
     width: 306px !important;
     max-width: 306px !important;
     height: 242.54px !important;
@@ -3233,9 +3241,9 @@ body.page-work .work-blog-more:active h4 {
   }
 
   /* Image flush edge-to-edge — kill Bootstrap row gutters + owl width:auto */
-  body.page-work section.hpt120px ~ main#main .owl_blog .div_blog > .row,
-  body.page-work section.hpt120px ~ main#main .owl_blog .div_blog > .row:first-child,
-  body.page-work section.hpt120px ~ main#main .owl_blog .div_blog > .row:last-child {
+  body.page-work section.hpt120px~main#main .owl_blog .div_blog>.row,
+  body.page-work section.hpt120px~main#main .owl_blog .div_blog>.row:first-child,
+  body.page-work section.hpt120px~main#main .owl_blog .div_blog>.row:last-child {
     margin: 0 !important;
     margin-left: 0 !important;
     margin-right: 0 !important;
@@ -3244,8 +3252,8 @@ body.page-work .work-blog-more:active h4 {
     max-width: 100% !important;
   }
 
-  body.page-work section.hpt120px ~ main#main .owl_blog .div_blog > .row:first-child,
-  body.page-work section.hpt120px ~ main#main .owl_blog .div_blog > .row:first-child [class^="col-"] {
+  body.page-work section.hpt120px~main#main .owl_blog .div_blog>.row:first-child,
+  body.page-work section.hpt120px~main#main .owl_blog .div_blog>.row:first-child [class^="col-"] {
     height: 156.26px !important;
     min-height: 156.26px !important;
     max-height: 156.26px !important;
@@ -3256,9 +3264,9 @@ body.page-work .work-blog-more:active h4 {
     flex: 0 0 100% !important;
   }
 
-  body.page-work section.hpt120px ~ main#main .owl_blog .owl-carousel .owl-item img,
-  body.page-work section.hpt120px ~ main#main .owl_blog .div_blog img,
-  body.page-work section.hpt120px ~ main#main .owl_blog .div_blog img.img-responsive {
+  body.page-work section.hpt120px~main#main .owl_blog .owl-carousel .owl-item img,
+  body.page-work section.hpt120px~main#main .owl_blog .div_blog img,
+  body.page-work section.hpt120px~main#main .owl_blog .div_blog img.img-responsive {
     width: 100% !important;
     max-width: 100% !important;
     height: 156.26px !important;
@@ -3271,7 +3279,7 @@ body.page-work .work-blog-more:active h4 {
   }
 
   /* Caption: padding only on the col (not the row) — avoids double 20px gap under image */
-  body.page-work section.hpt120px ~ main#main .owl_blog .div_blog > .row:last-child {
+  body.page-work section.hpt120px~main#main .owl_blog .div_blog>.row:last-child {
     height: 86.28px !important;
     min-height: 86.28px !important;
     max-height: 86.28px !important;
@@ -3281,7 +3289,7 @@ body.page-work .work-blog-more:active h4 {
     border-radius: 0 0 10px 10px !important;
   }
 
-  body.page-work section.hpt120px ~ main#main .owl_blog .div_blog > .row:last-child [class^="col-"] {
+  body.page-work section.hpt120px~main#main .owl_blog .div_blog>.row:last-child [class^="col-"] {
     display: block !important;
     height: 86.28px !important;
     min-height: 86.28px !important;
@@ -3296,9 +3304,9 @@ body.page-work .work-blog-more:active h4 {
   }
 
   /* Beat About-Us #main h4 { 12px } + a[href*=blog] centering */
-  body.page-work section.hpt120px ~ main#main .owl_blog .div_blog h4,
-  body.page-work section.hpt120px ~ main#main .owl_blog .div_blog h4.fs_18px,
-  body.page-work section.hpt120px ~ main#main .owl_blog .div_blog h4.mtb0px.fs_18px.fw_500.lh_150p.fc_000000 {
+  body.page-work section.hpt120px~main#main .owl_blog .div_blog h4,
+  body.page-work section.hpt120px~main#main .owl_blog .div_blog h4.fs_18px,
+  body.page-work section.hpt120px~main#main .owl_blog .div_blog h4.mtb0px.fs_18px.fw_500.lh_150p.fc_000000 {
     margin: 0 !important;
     padding: 0 !important;
     height: auto !important;
@@ -3334,7 +3342,7 @@ body.page-work .work-blog-more:active h4 {
   }
 
   /* Blog → site footer: Figma ~34px. main#main gap is 60px; work.css cancels the extra. */
-  body.page-work main#main > .dfooter,
+  body.page-work main#main>.dfooter,
   body.page-work .dfooter {
     margin-top: calc(34px - 60px) !important;
   }
@@ -3357,7 +3365,7 @@ body.page-education main#main .section-header.edu-blog-header {
 
 body.page-education .edu-blog-title,
 body.page-education main#main .edu-blog-header .edu-blog-title,
-body.page-education section.hpt120px ~ main#main .edu-blog-header h2.edu-blog-title {
+body.page-education section.hpt120px~main#main .edu-blog-header h2.edu-blog-title {
   font-family: 'Poppins', sans-serif !important;
   font-size: 36px !important;
   font-weight: 600 !important;
@@ -3367,7 +3375,7 @@ body.page-education section.hpt120px ~ main#main .edu-blog-header h2.edu-blog-ti
   margin: 0 auto !important;
 }
 
-body.page-education .edu-blog-section > .row.center_flex {
+body.page-education .edu-blog-section>.row.center_flex {
   width: 100%;
   margin: 0 !important;
 }
@@ -3383,13 +3391,14 @@ body.page-education .edu-blog-section .owl_blog {
   position: relative;
 }
 
-body.page-education .owl_blog > .owl-carousel > .owl-nav,
-body.page-education .owl_blog > .owl-carousel > .owl-dots {
+body.page-education .owl_blog>.owl-carousel>.owl-nav,
+body.page-education .owl_blog>.owl-carousel>.owl-dots {
   display: none !important;
 }
 
 @media (min-width: 768px) {
-  body.page-education .owl_blog > .owl-carousel > .owl-stage-outer,
+
+  body.page-education .owl_blog>.owl-carousel>.owl-stage-outer,
   body.page-education .owl_blog .owl-carousel .owl-stage-outer {
     margin-left: max(50px, calc((100% - 980px) / 2)) !important;
     overflow: hidden !important;
@@ -3522,7 +3531,7 @@ body.page-education .edu-blog-more:active h4 {
   }
 
   /* Figma mobile “Explore our blog”: Poppins 600 / 24 / 140% / center */
-  body.page-education section.hpt120px ~ main#main .edu-blog-header h2.edu-blog-title,
+  body.page-education section.hpt120px~main#main .edu-blog-header h2.edu-blog-title,
   body.page-education main#main .edu-blog-title {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
@@ -3537,7 +3546,7 @@ body.page-education .edu-blog-more:active h4 {
     padding-bottom: 0 !important;
   }
 
-  body.page-education .owl_blog > .owl-carousel > .owl-stage-outer,
+  body.page-education .owl_blog>.owl-carousel>.owl-stage-outer,
   body.page-education .owl_blog .owl-carousel .owl-stage-outer {
     overflow-x: auto !important;
     overflow-y: hidden !important;
@@ -3582,8 +3591,8 @@ body.page-education .edu-blog-more:active h4 {
     box-sizing: border-box !important;
   }
 
-  body.page-education .owl_blog .div_blog > .row:first-child,
-  body.page-education .owl_blog .div_blog > .row:first-child [class^="col-"] {
+  body.page-education .owl_blog .div_blog>.row:first-child,
+  body.page-education .owl_blog .div_blog>.row:first-child [class^="col-"] {
     height: 156.26px !important;
     min-height: 156.26px !important;
     max-height: 156.26px !important;
@@ -3601,8 +3610,8 @@ body.page-education .edu-blog-more:active h4 {
   }
 
   /* Figma caption: 306×86.28, padding 20 */
-  body.page-education .owl_blog .div_blog > .row:last-child,
-  body.page-education .owl_blog .div_blog > .row:last-child [class^="col-"] {
+  body.page-education .owl_blog .div_blog>.row:last-child,
+  body.page-education .owl_blog .div_blog>.row:last-child [class^="col-"] {
     height: 86.28px !important;
     min-height: 86.28px !important;
     max-height: 86.28px !important;
@@ -3678,8 +3687,9 @@ body.page-education .edu-blog-more:active h4 {
 
 /* Education hero — Figma: black title 36/600/140%, left-aligned, ~383px */
 @media screen and (min-width: 768px) {
-  body.page-education .healthcare-hero-shell .absolute_desc_m > .edu-hero-copy,
-  body.page-education .healthcare-hero-shell .absolute_desc > .edu-hero-copy {
+
+  body.page-education .healthcare-hero-shell .absolute_desc_m>.edu-hero-copy,
+  body.page-education .healthcare-hero-shell .absolute_desc>.edu-hero-copy {
     max-width: 383px !important;
     width: 383px !important;
     flex: 0 0 383px !important;
@@ -3732,6 +3742,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
 }
 
 @media (min-width: 1400px) {
+
   body.page-work .healthcare-hero-shell .wide-screen-only,
   body.page-education .healthcare-hero-shell .wide-screen-only,
   body.page-teenagers .healthcare-hero-shell .wide-screen-only,
@@ -3786,6 +3797,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
 }
 
 @media screen and (max-width: 1599px) {
+
   body.page-work .mt3rem,
   body.page-education .mt3rem,
   body.page-teenagers .mt3rem,
@@ -3824,6 +3836,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
 
   /* Keep Figma 384px copy column on tablet/desktop only (do not stretch to 50%) */
   @media screen and (min-width: 768px) {
+
     body.page-work .flex_block .col-lg-6.w-384px.work-desc-copy,
     body.page-healthcare .flex_block .col-lg-6.w-384px.hc-desc-copy,
     body.page-education .flex_block .col-lg-6.w-384px.edu-desc-copy {
@@ -3854,8 +3867,8 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     flex: 0 0 100% !important;
   }
 
-  body.page-work .email-w980px .input_parent > [class^="col-"],
-  body.page-education .email-w980px .input_parent > [class^="col-"] {
+  body.page-work .email-w980px .input_parent>[class^="col-"],
+  body.page-education .email-w980px .input_parent>[class^="col-"] {
     width: auto !important;
     max-width: none !important;
     flex: 1 0 0 !important;
@@ -3979,6 +3992,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
 .pt-20px {
   padding-top: 20px;
 }
+
 .pt-10px {
   padding-top: 10px;
 }
@@ -4122,7 +4136,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     display: none !important
   }
 
-  .orcha-banner-text{
+  .orcha-banner-text {
     text-align: center !important;
   }
 
@@ -5115,6 +5129,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   .pb_15px {
     padding-bottom: 15px !important;
   }
+
   .pr_14px {
     padding-right: 14px !important;
   }
@@ -5174,7 +5189,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     float: none !important;
   }
 
-  .email-w980px .input_parent > [class^="col-"] {
+  .email-w980px .input_parent>[class^="col-"] {
     width: 100% !important;
     max-width: 100% !important;
     flex: 0 0 100% !important;
@@ -5232,9 +5247,9 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     padding-right: 20px !important;
   }
 
-  body.page-work .healthcare-hero-shell .absolute_desc_m > [class*="col-"],
-  body.page-education .healthcare-hero-shell .absolute_desc_m > [class*="col-"],
-  body.page-healthcare .healthcare-hero-shell .absolute_desc_m > [class*="col-"] {
+  body.page-work .healthcare-hero-shell .absolute_desc_m>[class*="col-"],
+  body.page-education .healthcare-hero-shell .absolute_desc_m>[class*="col-"],
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m>[class*="col-"] {
     width: 100% !important;
     max-width: calc(100% - 40px) !important;
     flex: 0 0 100% !important;
@@ -5273,18 +5288,18 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
 
   body.page-work .price-demo-row,
   body.page-education .price-demo-row,
-  body.page-healthcare main#main > section:first-child > .row.center_flex.mt40px {
+  body.page-healthcare main#main>section:first-child>.row.center_flex.mt40px {
     width: 100% !important;
     display: flex !important;
     justify-content: center !important;
   }
 
-  body.page-work .price-demo-row > [class*="col-"],
-  body.page-work .price-demo-row > [class*="col-"] > [class*="col-"],
-  body.page-education .price-demo-row > [class*="col-"],
-  body.page-education .price-demo-row > [class*="col-"] > [class*="col-"],
-  body.page-healthcare main#main > section:first-child > .row.center_flex.mt40px > [class*="col-"],
-  body.page-healthcare main#main > section:first-child > .row.center_flex.mt40px > [class*="col-"] > [class*="col-"] {
+  body.page-work .price-demo-row>[class*="col-"],
+  body.page-work .price-demo-row>[class*="col-"]>[class*="col-"],
+  body.page-education .price-demo-row>[class*="col-"],
+  body.page-education .price-demo-row>[class*="col-"]>[class*="col-"],
+  body.page-healthcare main#main>section:first-child>.row.center_flex.mt40px>[class*="col-"],
+  body.page-healthcare main#main>section:first-child>.row.center_flex.mt40px>[class*="col-"]>[class*="col-"] {
     width: 100% !important;
     max-width: 100% !important;
     flex: 0 0 100% !important;
@@ -5297,7 +5312,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
 
   body.page-work .price-demo-row a,
   body.page-education .price-demo-row a,
-  body.page-healthcare main#main > section:first-child > .row.center_flex.mt40px a[href="#bring_happierme"] {
+  body.page-healthcare main#main>section:first-child>.row.center_flex.mt40px a[href="#bring_happierme"] {
     display: flex !important;
     justify-content: center !important;
     width: 100% !important;
@@ -5334,9 +5349,9 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     align-items: center !important;
   }
 
-  body.page-work .flex_block.w-1245px > [class*="col-"],
-  body.page-education .flex_block.w-1245px > [class*="col-"],
-  body.page-healthcare .flex_block.w-1245px > [class*="col-"],
+  body.page-work .flex_block.w-1245px>[class*="col-"],
+  body.page-education .flex_block.w-1245px>[class*="col-"],
+  body.page-healthcare .flex_block.w-1245px>[class*="col-"],
   body.page-work .flex_block .w-384px,
   body.page-education .flex_block .w-384px,
   body.page-healthcare .flex_block .w-384px,
@@ -5432,12 +5447,12 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   /* Figma mobile title: Poppins 600 / 24 / 140% / center — width 335 */
-  body.page-work section.hpt120px ~ main#main .flex_block .work-desc-title,
+  body.page-work section.hpt120px~main#main .flex_block .work-desc-title,
   body.page-work main#main .flex_block .work-desc-title,
-  body.page-healthcare section.hpt120px ~ main#main .flex_block .hc-desc-title,
-  body.page-healthcare section.hpt120px ~ main#main .hc-desc-heading-mobile h2,
+  body.page-healthcare section.hpt120px~main#main .flex_block .hc-desc-title,
+  body.page-healthcare section.hpt120px~main#main .hc-desc-heading-mobile h2,
   body.page-healthcare main#main .flex_block .hc-desc-title,
-  body.page-education section.hpt120px ~ main#main .flex_block .edu-desc-title,
+  body.page-education section.hpt120px~main#main .flex_block .edu-desc-title,
   body.page-education main#main .flex_block .edu-desc-title {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
@@ -5448,16 +5463,16 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin: 0 auto !important;
   }
 
-  body.page-work section.hpt120px ~ main#main .flex_block .work-desc-title,
+  body.page-work section.hpt120px~main#main .flex_block .work-desc-title,
   body.page-work main#main .flex_block .work-desc-title {
     width: 335px !important;
     max-width: 335px !important;
   }
 
   /* Beat About-Us `section.hpt120px ~ main#main section span { 12px }` on title spans */
-  body.page-work section.hpt120px ~ main#main .flex_block .work-desc-title,
-  body.page-work section.hpt120px ~ main#main .flex_block .work-desc-title span,
-  body.page-work section.hpt120px ~ main#main .flex_block .work-desc-title .display_d_none,
+  body.page-work section.hpt120px~main#main .flex_block .work-desc-title,
+  body.page-work section.hpt120px~main#main .flex_block .work-desc-title span,
+  body.page-work section.hpt120px~main#main .flex_block .work-desc-title .display_d_none,
   body.page-work main#main .flex_block .work-desc-title span {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
@@ -5467,11 +5482,11 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   /* Figma mobile subtitle: Poppins 400 / 12 / 150% / center — width 335 */
-  body.page-work section.hpt120px ~ main#main .flex_block .work-desc-subtitle,
+  body.page-work section.hpt120px~main#main .flex_block .work-desc-subtitle,
   body.page-work main#main .flex_block .work-desc-subtitle,
-  body.page-healthcare section.hpt120px ~ main#main .flex_block .hc-desc-subtitle,
+  body.page-healthcare section.hpt120px~main#main .flex_block .hc-desc-subtitle,
   body.page-healthcare main#main .flex_block .hc-desc-subtitle,
-  body.page-education section.hpt120px ~ main#main .flex_block .edu-desc-subtitle,
+  body.page-education section.hpt120px~main#main .flex_block .edu-desc-subtitle,
   body.page-education main#main .flex_block .edu-desc-subtitle {
     font-family: 'Poppins', sans-serif !important;
     font-size: 15px !important;
@@ -5482,7 +5497,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin: 0 auto !important;
   }
 
-  body.page-work section.hpt120px ~ main#main .flex_block .work-desc-subtitle,
+  body.page-work section.hpt120px~main#main .flex_block .work-desc-subtitle,
   body.page-work main#main .flex_block .work-desc-subtitle {
     width: 335px !important;
     max-width: 335px !important;
@@ -5550,58 +5565,58 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
 
   /* All main headings 18px (override responsive.css 27px on hpt120px ~ main#main)
      Work page section titles are Figma 24px — excluded via :not() below */
-  body.page-work section.hpt120px ~ main#main h1,
-  body.page-work section.hpt120px ~ main#main h2:not(.work-testimonials-title):not(.work-section-title):not(.work-blog-title):not(.work-demo-title),
-  body.page-work section.hpt120px ~ main#main h3,
-  body.page-work section.hpt120px ~ main#main section h1,
-  body.page-work section.hpt120px ~ main#main section h2:not(.work-testimonials-title):not(.work-section-title):not(.work-blog-title):not(.work-demo-title),
-  body.page-work section.hpt120px ~ main#main section h3,
-  body.page-work section.hpt120px ~ main#main h1.fs_36px,
-  body.page-work section.hpt120px ~ main#main h1.fs_30px,
-  body.page-work section.hpt120px ~ main#main h1.fs_24px,
-  body.page-work section.hpt120px ~ main#main h2.fs_36px:not(.work-testimonials-title):not(.work-section-title):not(.work-blog-title):not(.work-demo-title),
-  body.page-work section.hpt120px ~ main#main h2.fs_30px:not(.work-testimonials-title):not(.work-section-title):not(.work-blog-title):not(.work-demo-title),
-  body.page-work section.hpt120px ~ main#main h2.fs_24px:not(.work-testimonials-title):not(.work-section-title):not(.work-blog-title):not(.work-demo-title),
-  body.page-work section.hpt120px ~ main#main h3.fs_36px,
-  body.page-work section.hpt120px ~ main#main h3.fs_30px,
-  body.page-work section.hpt120px ~ main#main h3.fs_24px,
-  body.page-work section.hpt120px ~ main#main .section-header h2:not(.work-testimonials-title):not(.work-blog-title),
-  body.page-work section.hpt120px ~ main#main .flex_block h2,
-  body.page-education section.hpt120px ~ main#main h1,
-  body.page-education section.hpt120px ~ main#main h2,
-  body.page-education section.hpt120px ~ main#main h3,
-  body.page-education section.hpt120px ~ main#main section h1,
-  body.page-education section.hpt120px ~ main#main section h2,
-  body.page-education section.hpt120px ~ main#main section h3,
-  body.page-education section.hpt120px ~ main#main h1.fs_36px,
-  body.page-education section.hpt120px ~ main#main h1.fs_30px,
-  body.page-education section.hpt120px ~ main#main h1.fs_24px,
-  body.page-education section.hpt120px ~ main#main h2.fs_36px,
-  body.page-education section.hpt120px ~ main#main h2.fs_30px,
-  body.page-education section.hpt120px ~ main#main h2.fs_24px,
-  body.page-education section.hpt120px ~ main#main h3.fs_36px,
-  body.page-education section.hpt120px ~ main#main h3.fs_30px,
-  body.page-education section.hpt120px ~ main#main h3.fs_24px,
-  body.page-education section.hpt120px ~ main#main .section-header h2,
-  body.page-education section.hpt120px ~ main#main .flex_block h2,
-  body.page-healthcare section.hpt120px ~ main#main h1,
-  body.page-healthcare section.hpt120px ~ main#main h2,
-  body.page-healthcare section.hpt120px ~ main#main h3,
-  body.page-healthcare section.hpt120px ~ main#main section h1,
-  body.page-healthcare section.hpt120px ~ main#main section h2,
-  body.page-healthcare section.hpt120px ~ main#main section h3,
-  body.page-healthcare section.hpt120px ~ main#main h1.fs_36px,
-  body.page-healthcare section.hpt120px ~ main#main h1.fs_30px,
-  body.page-healthcare section.hpt120px ~ main#main h1.fs_24px,
-  body.page-healthcare section.hpt120px ~ main#main h2.fs_36px,
-  body.page-healthcare section.hpt120px ~ main#main h2.fs_30px,
-  body.page-healthcare section.hpt120px ~ main#main h2.fs_24px,
-  body.page-healthcare section.hpt120px ~ main#main h3.fs_36px,
-  body.page-healthcare section.hpt120px ~ main#main h3.fs_30px,
-  body.page-healthcare section.hpt120px ~ main#main h3.fs_24px,
-  body.page-healthcare section.hpt120px ~ main#main .section-header h2,
-  body.page-healthcare section.hpt120px ~ main#main .flex_block h2,
-  body.page-healthcare section.hpt120px ~ main#main .hc-desc-heading-mobile h2 {
+  body.page-work section.hpt120px~main#main h1,
+  body.page-work section.hpt120px~main#main h2:not(.work-testimonials-title):not(.work-section-title):not(.work-blog-title):not(.work-demo-title),
+  body.page-work section.hpt120px~main#main h3,
+  body.page-work section.hpt120px~main#main section h1,
+  body.page-work section.hpt120px~main#main section h2:not(.work-testimonials-title):not(.work-section-title):not(.work-blog-title):not(.work-demo-title),
+  body.page-work section.hpt120px~main#main section h3,
+  body.page-work section.hpt120px~main#main h1.fs_36px,
+  body.page-work section.hpt120px~main#main h1.fs_30px,
+  body.page-work section.hpt120px~main#main h1.fs_24px,
+  body.page-work section.hpt120px~main#main h2.fs_36px:not(.work-testimonials-title):not(.work-section-title):not(.work-blog-title):not(.work-demo-title),
+  body.page-work section.hpt120px~main#main h2.fs_30px:not(.work-testimonials-title):not(.work-section-title):not(.work-blog-title):not(.work-demo-title),
+  body.page-work section.hpt120px~main#main h2.fs_24px:not(.work-testimonials-title):not(.work-section-title):not(.work-blog-title):not(.work-demo-title),
+  body.page-work section.hpt120px~main#main h3.fs_36px,
+  body.page-work section.hpt120px~main#main h3.fs_30px,
+  body.page-work section.hpt120px~main#main h3.fs_24px,
+  body.page-work section.hpt120px~main#main .section-header h2:not(.work-testimonials-title):not(.work-blog-title),
+  body.page-work section.hpt120px~main#main .flex_block h2,
+  body.page-education section.hpt120px~main#main h1,
+  body.page-education section.hpt120px~main#main h2,
+  body.page-education section.hpt120px~main#main h3,
+  body.page-education section.hpt120px~main#main section h1,
+  body.page-education section.hpt120px~main#main section h2,
+  body.page-education section.hpt120px~main#main section h3,
+  body.page-education section.hpt120px~main#main h1.fs_36px,
+  body.page-education section.hpt120px~main#main h1.fs_30px,
+  body.page-education section.hpt120px~main#main h1.fs_24px,
+  body.page-education section.hpt120px~main#main h2.fs_36px,
+  body.page-education section.hpt120px~main#main h2.fs_30px,
+  body.page-education section.hpt120px~main#main h2.fs_24px,
+  body.page-education section.hpt120px~main#main h3.fs_36px,
+  body.page-education section.hpt120px~main#main h3.fs_30px,
+  body.page-education section.hpt120px~main#main h3.fs_24px,
+  body.page-education section.hpt120px~main#main .section-header h2,
+  body.page-education section.hpt120px~main#main .flex_block h2,
+  body.page-healthcare section.hpt120px~main#main h1,
+  body.page-healthcare section.hpt120px~main#main h2,
+  body.page-healthcare section.hpt120px~main#main h3,
+  body.page-healthcare section.hpt120px~main#main section h1,
+  body.page-healthcare section.hpt120px~main#main section h2,
+  body.page-healthcare section.hpt120px~main#main section h3,
+  body.page-healthcare section.hpt120px~main#main h1.fs_36px,
+  body.page-healthcare section.hpt120px~main#main h1.fs_30px,
+  body.page-healthcare section.hpt120px~main#main h1.fs_24px,
+  body.page-healthcare section.hpt120px~main#main h2.fs_36px,
+  body.page-healthcare section.hpt120px~main#main h2.fs_30px,
+  body.page-healthcare section.hpt120px~main#main h2.fs_24px,
+  body.page-healthcare section.hpt120px~main#main h3.fs_36px,
+  body.page-healthcare section.hpt120px~main#main h3.fs_30px,
+  body.page-healthcare section.hpt120px~main#main h3.fs_24px,
+  body.page-healthcare section.hpt120px~main#main .section-header h2,
+  body.page-healthcare section.hpt120px~main#main .flex_block h2,
+  body.page-healthcare section.hpt120px~main#main .hc-desc-heading-mobile h2 {
     font-size: 18px !important;
     line-height: 140% !important;
   }
@@ -5628,14 +5643,14 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     padding-top: 0;
   }
 
-  body.page-healthcare main#main > section {
+  body.page-healthcare main#main>section {
     padding-top: 0 !important;
     padding-bottom: 0 !important;
     margin-top: 0 !important;
     margin-bottom: 0 !important;
   }
 
-  body.page-healthcare main#main > section + section {
+  body.page-healthcare main#main>section+section {
     margin-top: 0 !important;
   }
 
@@ -5654,7 +5669,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     bottom: 0 !important;
   }
 
-  body.page-healthcare .healthcare-hero-shell .absolute_desc_m > [class*="col-"] {
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m>[class*="col-"] {
     display: flex !important;
     flex-direction: column !important;
     align-items: center !important;
@@ -5664,17 +5679,17 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     padding: 0 !important;
   }
 
-  body.page-healthcare .healthcare-hero-shell .absolute_desc_m > [class*="col-"] > [class*="col-"]:nth-child(1) {
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m>[class*="col-"]>[class*="col-"]:nth-child(1) {
     margin: 0 !important;
     padding: 0 !important;
   }
 
-  body.page-healthcare .healthcare-hero-shell .absolute_desc_m > [class*="col-"] > [class*="col-"]:nth-child(2) {
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m>[class*="col-"]>[class*="col-"]:nth-child(2) {
     margin: 15px 0 0 !important;
     padding: 0 !important;
   }
 
-  body.page-healthcare .healthcare-hero-shell .absolute_desc_m > [class*="col-"] > [class*="col-"]:nth-child(3) {
+  body.page-healthcare .healthcare-hero-shell .absolute_desc_m>[class*="col-"]>[class*="col-"]:nth-child(3) {
     margin: 24px 0 0 !important;
     padding: 0 !important;
   }
@@ -5697,7 +5712,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   body.page-healthcare .flex_block .hc-desc-title.display_m_none,
-  body.page-healthcare section.hpt120px ~ main#main .flex_block .hc-desc-title.display_m_none {
+  body.page-healthcare section.hpt120px~main#main .flex_block .hc-desc-title.display_m_none {
     display: block !important;
   }
 
@@ -5712,9 +5727,9 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     flex: 0 0 auto !important;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main .flex_block .hc-desc-title,
+  body.page-healthcare section.hpt120px~main#main .flex_block .hc-desc-title,
   body.page-healthcare main#main .flex_block .hc-desc-title,
-  body.page-healthcare section.hpt120px ~ main#main .flex_block h2.hc-desc-title {
+  body.page-healthcare section.hpt120px~main#main .flex_block h2.hc-desc-title {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -5726,7 +5741,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin: 0 auto !important;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main .flex_block .hc-desc-subtitle,
+  body.page-healthcare section.hpt120px~main#main .flex_block .hc-desc-subtitle,
   body.page-healthcare main#main .flex_block .hc-desc-subtitle {
     font-family: 'Poppins', sans-serif !important;
     font-size: 12px !important;
@@ -5739,9 +5754,9 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin: 0 auto !important;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main .hc-dyk-title,
+  body.page-healthcare section.hpt120px~main#main .hc-dyk-title,
   body.page-healthcare main#main .hc-dyk-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.hc-dyk-title {
+  body.page-healthcare section.hpt120px~main#main h2.hc-dyk-title {
     font-size: 24px !important;
     font-weight: 600 !important;
     line-height: 140% !important;
@@ -5777,7 +5792,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     display: none;
   }
 
-  body.page-healthcare .div_dyk_l1 > [class^="col-"] {
+  body.page-healthcare .div_dyk_l1>[class^="col-"] {
     flex: 0 0 120px !important;
     width: 120px !important;
     max-width: 120px !important;
@@ -5789,11 +5804,11 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     border-right: 1px solid rgba(0, 0, 0, 0.2);
   }
 
-  body.page-healthcare .div_dyk_l1 > [class^="col-"]:last-child {
+  body.page-healthcare .div_dyk_l1>[class^="col-"]:last-child {
     border-right: none;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main .div_dyk_l1 h2,
+  body.page-healthcare section.hpt120px~main#main .div_dyk_l1 h2,
   body.page-healthcare main#main .div_dyk_l1 h2 {
     font-size: 18px !important;
     font-weight: 600 !important;
@@ -5801,7 +5816,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin: 0 0 3px !important;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main .div_dyk_l1 h5,
+  body.page-healthcare section.hpt120px~main#main .div_dyk_l1 h5,
   body.page-healthcare main#main .div_dyk_l1 h5 {
     font-size: 12px !important;
     font-weight: 400 !important;
@@ -5809,8 +5824,8 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin: 0 !important;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main .hc-dyk-header h2.hc-dyk-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.hc-dyk-title.fs_30px,
+  body.page-healthcare section.hpt120px~main#main .hc-dyk-header h2.hc-dyk-title,
+  body.page-healthcare section.hpt120px~main#main h2.hc-dyk-title.fs_30px,
   body.page-healthcare main#main .hc-dyk-title {
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -5821,9 +5836,9 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin-right: auto !important;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main .work-testimonials-header h2.work-testimonials-title,
-  body.page-healthcare section.hpt120px ~ main#main .work-testimonials-header h2.work-testimonials-title.fs_30px,
-  body.page-healthcare section.hpt120px ~ main#main h2.work-testimonials-title,
+  body.page-healthcare section.hpt120px~main#main .work-testimonials-header h2.work-testimonials-title,
+  body.page-healthcare section.hpt120px~main#main .work-testimonials-header h2.work-testimonials-title.fs_30px,
+  body.page-healthcare section.hpt120px~main#main h2.work-testimonials-title,
   body.page-healthcare main#main .work-testimonials-title {
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -5834,9 +5849,9 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin-right: auto !important;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main .hc-inspire-header h2.hc-inspire-title,
-  body.page-healthcare section.hpt120px ~ main#main .hc-inspire-header h2.hc-inspire-title.fs_30px,
-  body.page-healthcare section.hpt120px ~ main#main h2.hc-inspire-title,
+  body.page-healthcare section.hpt120px~main#main .hc-inspire-header h2.hc-inspire-title,
+  body.page-healthcare section.hpt120px~main#main .hc-inspire-header h2.hc-inspire-title.fs_30px,
+  body.page-healthcare section.hpt120px~main#main h2.hc-inspire-title,
   body.page-healthcare main#main .hc-inspire-title {
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -5847,9 +5862,9 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin-right: auto !important;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main .work-blog-header h2.work-blog-title,
-  body.page-healthcare section.hpt120px ~ main#main .work-blog-header h2.work-blog-title.fs_30px,
-  body.page-healthcare section.hpt120px ~ main#main h2.work-blog-title,
+  body.page-healthcare section.hpt120px~main#main .work-blog-header h2.work-blog-title,
+  body.page-healthcare section.hpt120px~main#main .work-blog-header h2.work-blog-title.fs_30px,
+  body.page-healthcare section.hpt120px~main#main h2.work-blog-title,
   body.page-healthcare main#main .work-blog-title {
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -5860,8 +5875,8 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin-right: auto !important;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main #bring_happierme h2.work-demo-title,
-  body.page-healthcare section.hpt120px ~ main#main #bring_happierme h2.work-demo-title.fs_30px,
+  body.page-healthcare section.hpt120px~main#main #bring_happierme h2.work-demo-title,
+  body.page-healthcare section.hpt120px~main#main #bring_happierme h2.work-demo-title.fs_30px,
   body.page-healthcare main#main #bring_happierme .work-demo-title {
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -5875,13 +5890,13 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     padding-bottom: 24px !important;
   }
 
-  body.page-healthcare .hc-inspire-section > .row.center_flex {
+  body.page-healthcare .hc-inspire-section>.row.center_flex {
     width: 100% !important;
     margin-left: 0 !important;
     margin-right: 0 !important;
   }
 
-  body.page-healthcare .hc-inspire-section > .row.center_flex + .row.center_flex {
+  body.page-healthcare .hc-inspire-section>.row.center_flex+.row.center_flex {
     margin-top: 30px !important;
   }
 
@@ -5897,7 +5912,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     float: none !important;
   }
 
-  body.page-healthcare .div_inspire > [class^="col-"] {
+  body.page-healthcare .div_inspire>[class^="col-"] {
     width: 100% !important;
     max-width: 335px !important;
     float: none !important;
@@ -5912,7 +5927,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     display: block !important;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main .div_inspire h3,
+  body.page-healthcare section.hpt120px~main#main .div_inspire h3,
   body.page-healthcare main#main .div_inspire h3 {
     font-size: 18px !important;
     font-weight: 500 !important;
@@ -5921,7 +5936,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     text-align: center !important;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main .div_inspire h5,
+  body.page-healthcare section.hpt120px~main#main .div_inspire h5,
   body.page-healthcare main#main .div_inspire h5 {
     font-size: 12px !important;
     font-weight: 400 !important;
@@ -5974,9 +5989,9 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     line-height: 140% !important;
   }
 
-  body.page-healthcare section.hpt120px ~ main#main .work-blog-title,
+  body.page-healthcare section.hpt120px~main#main .work-blog-title,
   body.page-healthcare main#main .work-blog-title,
-  body.page-healthcare section.hpt120px ~ main#main h2.work-blog-title {
+  body.page-healthcare section.hpt120px~main#main h2.work-blog-title {
     font-size: 24px !important;
     font-weight: 600 !important;
     line-height: 120% !important;
@@ -6013,7 +6028,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   /* Education mobile hero — Figma: 335px stack, 24px gap, no inner padding */
-  body.page-education .healthcare-hero-shell .absolute_desc_m > .edu-hero-copy,
+  body.page-education .healthcare-hero-shell .absolute_desc_m>.edu-hero-copy,
   body.page-education section.hpt120px .row.center_flex .edu-hero-copy.col-sm-10,
   body.page-education section.hpt120px .row.center_flex .edu-hero-copy.col-10 {
     display: flex !important;
@@ -6030,7 +6045,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     text-align: center !important;
   }
 
-  body.page-education .healthcare-hero-shell .absolute_desc_m > .edu-hero-copy > [class*="col-"] {
+  body.page-education .healthcare-hero-shell .absolute_desc_m>.edu-hero-copy>[class*="col-"] {
     width: 335px !important;
     max-width: 335px !important;
     flex: 0 0 auto !important;
@@ -6076,7 +6091,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     justify-content: center !important;
   }
 
-  body.page-work .healthcare-hero-shell .absolute_desc_m > .work-hero-stack {
+  body.page-work .healthcare-hero-shell .absolute_desc_m>.work-hero-stack {
     display: flex !important;
     flex-direction: column !important;
     align-items: stretch !important;
@@ -6087,7 +6102,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     box-sizing: border-box !important;
   }
 
-  body.page-work .healthcare-hero-shell .absolute_desc_m > .work-hero-stack > [class*="col-"] {
+  body.page-work .healthcare-hero-shell .absolute_desc_m>.work-hero-stack>[class*="col-"] {
     width: 335px !important;
     max-width: 335px !important;
     flex: 0 0 auto !important;
@@ -6208,9 +6223,9 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   /* Figma mobile “Did you know?”: Poppins 600 / 24 / 140% / center */
-  body.page-education section.hpt120px ~ main#main .edu-dyk-header h2.edu-dyk-title,
+  body.page-education section.hpt120px~main#main .edu-dyk-header h2.edu-dyk-title,
   body.page-education main#main .edu-dyk-title,
-  body.page-education section.hpt120px ~ main#main .edu-dyk-header h2.edu-dyk-title.fs_30px {
+  body.page-education section.hpt120px~main#main .edu-dyk-header h2.edu-dyk-title.fs_30px {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -6225,9 +6240,9 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   /* Figma mobile “The HappierMe impact…”: Poppins 600 / 24 / 150% / center — 335×72 */
-  body.page-education section.hpt120px ~ main#main .edu-testimonials-header h2.edu-testimonials-title,
+  body.page-education section.hpt120px~main#main .edu-testimonials-header h2.edu-testimonials-title,
   body.page-education main#main .edu-testimonials-title,
-  body.page-education section.hpt120px ~ main#main .edu-testimonials-header h2.edu-testimonials-title.fs_30px {
+  body.page-education section.hpt120px~main#main .edu-testimonials-header h2.edu-testimonials-title.fs_30px {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -6249,9 +6264,9 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   /* Figma mobile “Inspiring fresh ways of thinking”: Poppins 600 / 24 / 140% / center — 335×68 */
-  body.page-education section.hpt120px ~ main#main .edu-inspire-header h2.edu-inspire-title,
+  body.page-education section.hpt120px~main#main .edu-inspire-header h2.edu-inspire-title,
   body.page-education main#main .edu-inspire-title,
-  body.page-education section.hpt120px ~ main#main .edu-inspire-header h2.edu-inspire-title.fs_30px {
+  body.page-education section.hpt120px~main#main .edu-inspire-header h2.edu-inspire-title.fs_30px {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -6267,7 +6282,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   /* Figma mobile “Explore our blog”: 24 / 600 / 140% */
-  body.page-education section.hpt120px ~ main#main .edu-blog-header h2.edu-blog-title,
+  body.page-education section.hpt120px~main#main .edu-blog-header h2.edu-blog-title,
   body.page-education main#main .edu-blog-title {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
@@ -6278,7 +6293,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   /* Figma mobile “Did you know?”: Poppins 600 / 24 / 140% / center */
-  body.page-work section.hpt120px ~ main#main .work-dyk-header h2.work-dyk-title,
+  body.page-work section.hpt120px~main#main .work-dyk-header h2.work-dyk-title,
   body.page-work main#main .work-dyk-title {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
@@ -6288,9 +6303,9 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     text-align: center !important;
   }
 
-  body.page-education section.hpt120px ~ main#main .edu-dyk-header h2.edu-dyk-title,
+  body.page-education section.hpt120px~main#main .edu-dyk-header h2.edu-dyk-title,
   body.page-education main#main .edu-dyk-title,
-  body.page-education section.hpt120px ~ main#main .edu-dyk-header h2.edu-dyk-title.fs_30px {
+  body.page-education section.hpt120px~main#main .edu-dyk-header h2.edu-dyk-title.fs_30px {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -6307,7 +6322,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   /* Figma mobile inspire title: 24 / 600 / 140% */
-  body.page-work section.hpt120px ~ main#main .work-inspire-header h2.work-inspire-title,
+  body.page-work section.hpt120px~main#main .work-inspire-header h2.work-inspire-title,
   body.page-work main#main .work-inspire-title {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
@@ -6318,7 +6333,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   /* Figma mobile “Explore our blog”: 24 / 600 / 140% */
-  body.page-work section.hpt120px ~ main#main .work-blog-header h2.work-blog-title,
+  body.page-work section.hpt120px~main#main .work-blog-header h2.work-blog-title,
   body.page-work main#main .work-blog-title {
     font-family: 'Poppins', sans-serif !important;
     font-size: 24px !important;
@@ -6329,7 +6344,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   /* Figma mobile testimonials title: 24 / 600 / 150% */
-  body.page-work section.hpt120px ~ main#main .work-testimonials-header h2.work-testimonials-title,
+  body.page-work section.hpt120px~main#main .work-testimonials-header h2.work-testimonials-title,
   body.page-work main#main .work-testimonials-title {
     font-size: 24px !important;
     font-weight: 600 !important;
@@ -6345,21 +6360,22 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     background: rgba(255, 247, 230, 1) !important;
   }
 
-  body.page-work section.hpt120px ~ main#main .flex_block h2,
-  body.page-education section.hpt120px ~ main#main .flex_block h2,
-  body.page-healthcare section.hpt120px ~ main#main .flex_block h2 {
+  body.page-work section.hpt120px~main#main .flex_block h2,
+  body.page-education section.hpt120px~main#main .flex_block h2,
+  body.page-healthcare section.hpt120px~main#main .flex_block h2 {
     margin-bottom: 24px !important;
   }
 
-  body.page-work section.hpt120px ~ main#main .flex_block .work-desc-title,
-  body.page-healthcare section.hpt120px ~ main#main .flex_block .hc-desc-title,
-  body.page-education section.hpt120px ~ main#main .flex_block .edu-desc-title {
+  body.page-work section.hpt120px~main#main .flex_block .work-desc-title,
+  body.page-healthcare section.hpt120px~main#main .flex_block .hc-desc-title,
+  body.page-education section.hpt120px~main#main .flex_block .edu-desc-title {
     margin-bottom: 0 !important;
   }
 }
 
 /* Landing blog (education, teenagers, work): Figma 40px gap between 470px tiles */
 @media screen and (min-width: 768px) {
+
   body.page-education .owl_blog .owl-carousel .owl-stage-outer .owl-item,
   body.page-teenagers .owl_blog .owl-carousel .owl-stage-outer .owl-item,
   body.page-work .owl_blog .owl-carousel .owl-stage-outer .owl-item {
@@ -6411,22 +6427,22 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     justify-content: flex-start;
   }
 
-  .healthcare-hero-shell .absolute_desc > [class*="col-"] {
+  .healthcare-hero-shell .absolute_desc>[class*="col-"] {
     /* flex: 0 0 440px; */
     max-width: 440px;
     width: 440px;
     margin-left: 34px;
   }
 
-  body.page-healthcare .healthcare-hero-shell .absolute_desc > [class*="col-"] {
+  body.page-healthcare .healthcare-hero-shell .absolute_desc>[class*="col-"] {
     flex: 0 0 383px;
     max-width: 383px;
     width: 383px;
     margin-left: 0;
   }
 
-  body.page-work .price-demo-row > [class*="col-"],
-  body.page-education .price-demo-row > [class*="col-"] {
+  body.page-work .price-demo-row>[class*="col-"],
+  body.page-education .price-demo-row>[class*="col-"] {
     width: 980px !important;
     max-width: calc(100% - 40px) !important;
     flex: 0 1 980px !important;
@@ -6436,8 +6452,8 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin-right: auto !important;
   }
 
-  body.page-work .price-demo-row > [class*="col-"] > [class*="col-"],
-  body.page-education .price-demo-row > [class*="col-"] > [class*="col-"] {
+  body.page-work .price-demo-row>[class*="col-"]>[class*="col-"],
+  body.page-education .price-demo-row>[class*="col-"]>[class*="col-"] {
     width: auto !important;
     max-width: none !important;
     flex: 0 0 auto !important;
@@ -6451,6 +6467,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     margin-left: auto !important;
     margin-right: auto !important;
   }
+
   /* Keep audience-page blog arrows visible (do not inherit global .owl-controls hide) */
   body.page-work .owl_blog .work-blog-footer .owl-controls,
   body.page-work .work-blog-footer .work-blog-nav .owl-controls,
@@ -6469,9 +6486,9 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   /* Keep Figma 2+peek inset on wide screens (do not zero margin-left) */
-  body.page-work .owl_blog > .owl-carousel > .owl-stage-outer,
-  body.page-education .owl_blog > .owl-carousel > .owl-stage-outer,
-  body.page-teenagers .owl_blog > .owl-carousel > .owl-stage-outer {
+  body.page-work .owl_blog>.owl-carousel>.owl-stage-outer,
+  body.page-education .owl_blog>.owl-carousel>.owl-stage-outer,
+  body.page-teenagers .owl_blog>.owl-carousel>.owl-stage-outer {
     margin-left: max(50px, calc((100% - 980px) / 2)) !important;
   }
 
@@ -6502,8 +6519,8 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
     flex: 0 0 205px !important;
   }
 
-  body.page-work #bring_happierme .row.center_flex.mt40px > [class*="col-"],
-  body.page-education #bring_happierme .row.center_flex.mt40px > [class*="col-"] {
+  body.page-work #bring_happierme .row.center_flex.mt40px>[class*="col-"],
+  body.page-education #bring_happierme .row.center_flex.mt40px>[class*="col-"] {
     display: flex !important;
     justify-content: center !important;
   }

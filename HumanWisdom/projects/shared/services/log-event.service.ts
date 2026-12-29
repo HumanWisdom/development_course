@@ -43,7 +43,8 @@ export class LogEventService {
       if (!eventName) return;
       this.setUserEngagementIdentity();
       const deviceInfo: any = this.deviceService.getDeviceInfo();
-      const isFromApp = localStorage.getItem('fromapp') === 'T';
+      const appPlatform = this.getAppPlatform(deviceInfo);
+      const isFromApp = appPlatform !== 'Web';
 
       // Clean and sanitize event name for GA4 (letters, numbers, underscores only)
       let sanitized = (eventName || '').trim()
@@ -56,11 +57,11 @@ export class LogEventService {
         sanitized = sanitized.replace('_Continue', '__Continue');
       }
 
-      if (!isFromApp) {
+      if (appPlatform === 'Web') {
         sanitized = /_Android(?=_|$)/i.test(sanitized)
           ? sanitized.replace(/_Android(?=_|$)/gi, '_Web')
           : (/_Web$/i.test(sanitized) ? sanitized : `${sanitized}_Web`);
-      } else if (/ios/i.test(deviceInfo?.os || '')) {
+      } else if (appPlatform === 'Ios') {
         sanitized = /_Android(?=_|$)/i.test(sanitized)
           ? sanitized.replace(/_Android(?=_|$)/gi, '_Ios')
           : (/_Ios$/i.test(sanitized) ? sanitized : `${sanitized}_Ios`);
@@ -76,9 +77,10 @@ export class LogEventService {
 
       const payload = {
         platform: isFromApp ? 'App' : 'Web',
-        device_os: deviceInfo?.os,
+        device_os: appPlatform !== 'Web' ? (appPlatform === 'Ios' ? 'iOS' : 'Android') : deviceInfo?.os,
         device_browser: deviceInfo?.browser,
         debug_mode: true,
+        OrganisationID: this.getStoredOrganisationId(),
         ...params
       };
 
@@ -278,6 +280,24 @@ export class LogEventService {
     }
   }
 
+  private getAppPlatform(deviceInfo: any): 'Web' | 'Android' | 'Ios' {
+    const win = window as any;
+    const ua = (typeof navigator !== 'undefined' ? navigator.userAgent : '') || '';
+    const isAndroidNative = !!win?.AndroidHandler || /\bwv\b/i.test(ua);
+    const isIosNative = !!win?.webkit?.messageHandlers?.nativeActionHandler
+      || (/iPhone|iPod|iPad/i.test(ua) && !/Safari/i.test(ua));
+    const isFromApp = localStorage.getItem('fromapp') === 'T'
+      || localStorage.getItem('isPWA') === 'APP'
+      || isAndroidNative
+      || isIosNative;
+
+    if (!isFromApp) {
+      return 'Web';
+    }
+    const isIosDevice = isIosNative || /ios/i.test(deviceInfo?.os || '') || SharedService.isIOSApp();
+    return isIosDevice ? 'Ios' : 'Android';
+  }
+
   private getStoredUserId(): string {
     if (localStorage.getItem('isloggedin') !== 'T') {
       return '';
@@ -290,6 +310,23 @@ export class LogEventService {
       return String(JSON.parse(raw));
     } catch {
       return raw;
+    }
+  }
+
+  private getStoredOrganisationId(): string {
+    if (localStorage.getItem('isloggedin') !== 'T') {
+      return '';
+    }
+    const raw = localStorage.getItem('loginResponse');
+    if (!raw) {
+      return '';
+    }
+    try {
+      const loginData = JSON.parse(raw);
+      const orgId = loginData?.OrganisationID;
+      return orgId != null ? String(orgId).trim() : '';
+    } catch {
+      return '';
     }
   }
 
