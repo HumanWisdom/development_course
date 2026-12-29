@@ -540,10 +540,13 @@
               <span class="teen-link-text">View all success stories</span>
               <span class="chevron-pink"><span style="-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
             </a>
-            <div class="owl-theme teen-testimonials-nav">
-              <div class="owl-controls">
-                <div class="owl-nav owl-nav-w"></div>
-              </div>
+            <div class="teen-testimonials-nav coaches-nav-btns" aria-label="Testimonial carousel controls">
+              <button type="button" class="coach-arrow coach-arrow-left" id="teen-testimonials-prev" aria-label="Previous">
+                <i class="bi bi-chevron-left"></i>
+              </button>
+              <button type="button" class="coach-arrow coach-arrow-right" id="teen-testimonials-next" aria-label="Next">
+                <i class="bi bi-chevron-right"></i>
+              </button>
             </div>
           </div>
         </div>
@@ -855,22 +858,38 @@
         $el.append($items);
       }
 
+      function teenTestimonialsStep(el) {
+        var card = el.querySelector('.item');
+        if (!card) return 450;
+        var width = card.getBoundingClientRect().width;
+        var styles = window.getComputedStyle(el);
+        var gap = parseFloat(styles.columnGap || styles.gap) || 20;
+        return Math.round((width || 430) + gap);
+      }
+
+      function syncTeenTestimonialsArrows(el) {
+        var prev = document.getElementById('teen-testimonials-prev');
+        var next = document.getElementById('teen-testimonials-next');
+        if (!el || !prev || !next) return;
+        var max = el.scrollWidth - el.clientWidth;
+        var atStart = el.scrollLeft <= 1;
+        prev.disabled = atStart;
+        next.disabled = max > 1 && el.scrollLeft >= max - 1;
+        var wrap = el.closest('.teen-testimonials-wrap');
+        if (wrap) wrap.classList.toggle('is-scrolled', !atStart);
+      }
+
+      /* Native horizontal scroll — match index Explore our blog (full L→R) */
       function initTeenTestimonialsCarousel() {
         if (typeof window.jQuery === 'undefined') return;
         var $ = window.jQuery;
         var $tc = $('body.page-teenagers .owl_testimonials .owl-carousel');
-        var $nav = $('body.page-teenagers .teen-testimonials-nav .owl-nav');
         if (!$tc.length) return;
+        var el = $tc[0];
 
-        var isMobile = window.matchMedia('(max-width: 767px)').matches;
-        var nextMode = isMobile ? 'mobile' : 'desktop';
-
-        if (teenTestimonialsMode === nextMode) {
-          if (nextMode === 'desktop' && !$tc.hasClass('owl-loaded') && typeof $.fn.owlCarousel === 'function') {
-            // Owl loaded after first attempt — continue
-          } else {
-            return;
-          }
+        if (teenTestimonialsMode === 'native' && $tc.hasClass('teen-testimonials-native') && !$tc.hasClass('owl-loaded')) {
+          syncTeenTestimonialsArrows(el);
+          return;
         }
 
         if ($tc.hasClass('owl-loaded')) {
@@ -880,40 +899,27 @@
         }
 
         flattenItems($tc);
-        $tc.removeClass('teen-testimonials-native owl-loaded owl-drag owl-grab');
-        $tc.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '' });
+        $tc.removeClass('owl-loaded owl-drag owl-grab');
+        $tc.addClass('teen-testimonials-native');
+        $tc.css({ display: '', flexDirection: '', flexWrap: '', overflowX: '', overflowY: '', padding: '', transform: '' });
 
-        if (isMobile) {
-          $tc.addClass('teen-testimonials-native');
-          teenTestimonialsMode = 'mobile';
-          return;
+        teenBlogWheelPassthrough(el);
+        syncTeenTestimonialsArrows(el);
+        if (!el.dataset.hwNavInit) {
+          el.dataset.hwNavInit = '1';
+          el.addEventListener('scroll', function () { syncTeenTestimonialsArrows(el); }, { passive: true });
+          window.addEventListener('resize', function () { syncTeenTestimonialsArrows(el); });
         }
 
-        if (typeof $.fn.owlCarousel !== 'function') {
-          teenTestimonialsMode = null;
-          return;
-        }
-
-        $tc.owlCarousel({
-          stagePadding: 0,
-          loop: false,
-          margin: 20,
-          nav: true,
-          autoWidth: false,
-          dots: false,
-          touchDrag: true,
-          mouseDrag: true,
-          pullDrag: true,
-          navText: ['<i class="bi bi-chevron-left"></i>', '<i class="bi bi-chevron-right"></i>'],
-          navContainer: $nav.length ? $nav : false,
-          slideBy: 1,
-          responsive: {
-            0: { items: 1 },
-            768: { items: 2 },
-            1100: { items: 3 }
-          }
+        $('#teen-testimonials-prev').off('click.teenTestimonials').on('click.teenTestimonials', function () {
+          el.scrollBy({ left: -teenTestimonialsStep(el), behavior: 'smooth' });
+          setTimeout(function () { syncTeenTestimonialsArrows(el); }, 120);
         });
-        teenTestimonialsMode = 'desktop';
+        $('#teen-testimonials-next').off('click.teenTestimonials').on('click.teenTestimonials', function () {
+          el.scrollBy({ left: teenTestimonialsStep(el), behavior: 'smooth' });
+          setTimeout(function () { syncTeenTestimonialsArrows(el); }, 120);
+        });
+        teenTestimonialsMode = 'native';
       }
 
       /* Native horizontal scroll — match index Explore our blog */
