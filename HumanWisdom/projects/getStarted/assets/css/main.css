@@ -356,7 +356,7 @@ label>input[type="checkbox"]+*::before {
 --------------------------------------------------------------*/
 @media screen and (max-width: 768px) {
   [data-aos-delay] {
-    transition-delay: 0 !important;
+    transition-delay: 0s !important;
   }
 }
 
@@ -1334,7 +1334,7 @@ div.scroll-container img {
 
 .events .event-item {
   background-size: cover;
-  background-position: cente;
+  background-position: center;
   min-height: 600px;
   padding: 30px;
 }
@@ -3618,7 +3618,7 @@ audio::-webkit-media-controls-play-button::after {
   left: 50%;
   transform: translate(-50%, -50%);
   font-size: 22px;
-  color: 000;
+  color: #000;
 }
 
 /* Custom pause button */
@@ -4315,7 +4315,7 @@ audio::-webkit-media-controls-enclosure {
   height: 80px;
   display: flex;
   align-items: center;
-  justify-content: let;
+  justify-content: flex-start;
 }
 
 .web_home_divcircle {
