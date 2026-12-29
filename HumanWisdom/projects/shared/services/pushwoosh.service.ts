@@ -40,10 +40,10 @@ export class PushwooshService {
   }
 
   /**
-   * Links the browser HWID to the logged-in user ID in Pushwoosh.
+   * Links the browser/app HWID to the logged-in user ID in Pushwoosh.
    */
   setUserId(userId: string): void {
-    if (!userId || typeof Pushwoosh === 'undefined' || localStorage.getItem('fromapp') === 'T') {
+    if (!userId || typeof Pushwoosh === 'undefined') {
       return;
     }
     Pushwoosh.push((api: any) => {
@@ -57,7 +57,7 @@ export class PushwooshService {
    * Sets user/device tags in Pushwoosh for segmentation.
    */
   setTags(tags: Record<string, any>): void {
-    if (!tags || typeof Pushwoosh === 'undefined' || localStorage.getItem('fromapp') === 'T') {
+    if (!tags || typeof Pushwoosh === 'undefined') {
       return;
     }
     Pushwoosh.push((api: any) => {
@@ -73,7 +73,7 @@ export class PushwooshService {
    * Posts a custom event and attributes to Pushwoosh.
    */
   postEvent(eventName: string, attributes: Record<string, any> = {}): void {
-    if (!eventName || localStorage.getItem('fromapp') === 'T') {
+    if (!eventName) {
       return;
     }
     const win = window as any;

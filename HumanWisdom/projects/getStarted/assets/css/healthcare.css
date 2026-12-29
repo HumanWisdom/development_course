@@ -1101,11 +1101,11 @@ body.page-healthcare .hc-blog-footer .hc-blog-nav .coach-arrow:disabled {
     float: none !important;
   }
 
-  /* No trailing spacer — the index-matched scrollport already leaves the small right inset */
+  /* Trailing inset after the last card so it is not flush with the viewport edge */
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native::after {
-    content: none !important;
-    display: none !important;
-    flex: 0 0 0 !important;
+    content: "";
+    display: block;
+    flex: 0 0 max(20px, calc((100vw - 980px) / 2));
   }
 
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native .div_blog {
@@ -2704,6 +2704,12 @@ body.page-healthcare .hc-copy-mobile:not(.display_d_none) {
 
   body.page-healthcare .owl_blog .owl-carousel.hc-blog-native > .item:first-child {
     margin-left: 0 !important;
+  }
+
+  body.page-healthcare .owl_blog .owl-carousel.hc-blog-native::after {
+    content: none;
+    display: none;
+    flex: 0 0 0;
   }
 }
 

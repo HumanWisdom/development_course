@@ -114,7 +114,7 @@
 
  <h4 class="mtb0px blog_desc">The future will belong to those who can think critically about information, not simply consume it.</h4>
 
- <h4 class="mtb0px blog_desc"><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~18.mp3/18/T/Asking%20questions">This podcast</a> explores the importance of asking questions.</h4>
+ <h4 class="mtb0px blog_desc"><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~18.mp3/18/T/Asking%20questions" aria-label="this podcast">This podcast</a> explores the importance of asking questions.</h4>
 
  <h4 class="mtb0px blog_sub_title">4. Creativity</h4>
 
@@ -139,7 +139,7 @@
 
  <h4 class="mtb0px blog_desc">Whether presenting ideas, collaborating with teams, or resolving conflicts, effective communication is essential in every profession.</h4>
 
- <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://staging.happierme.app/adults/communication">Communication resources.</a></h4>
+ <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://staging.happierme.app/adults/communication" aria-label="communication">Communication resources.</a></h4>
 
  <h4 class="mtb0px blog_sub_title">6. Empathy and Compassion</h4>
 
@@ -148,7 +148,9 @@
  <h4 class="mtb0px blog_desc">It is increasingly recognised as a critical workplace skill.</h4>
 
  <h4 class="mtb0px blog_desc"><span class="blog_highlight_black">
-  89% of CEOs and 74% of employees believe empathy is directly linked to financial performance. </span><a class="blog_highlight_peach td_underline fs_12px" href="https://businessolver.com/workplace-empathy/">Reference</a></h4>
+  89% of CEOs and 74% of employees believe empathy is directly linked to financial performance. 
+</span><a class="blog_highlight_peach td_underline fs_12px" 
+href="https://businessolver.com/workplace-empathy/" aria-label="reference">Reference</a></h4>
 
  <h4 class="mtb0px blog_desc">Empathy helps leaders build trust, teams collaborate effectively, and organisations create cultures where people can thrive.</h4>
 
@@ -195,7 +197,7 @@
 
  <h4 class="mtb0px blog_desc">As AI takes over more individual tasks, our ability to work effectively with other human beings may become even more valuable.</h4>
 
- <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/explore#relationships">Relationship section</a>.</h4>
+ <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/explore#relationships" aria-label="relationship section">Relationship section</a>.</h4>
 
  <h4 class="mtb0px blog_sub_title">How HappierMe Can Help</h4>
 
