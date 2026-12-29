@@ -533,9 +533,22 @@ body.page-teenagers .teen-diff-body p {
 }
 
 /* ---------- 7. Users love HappierMe — Figma 13522:13266 (#eff8f9 cards) ---------- */
+body.page-teenagers main#main .teen-testimonials-section {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  overflow-x: clip;
+  overflow-y: visible;
+}
+
 body.page-teenagers .teen-testimonials-wrap {
-  width: min(1340px, 100%);
+  width: 100%;
   margin: 0 auto;
+  box-sizing: border-box;
+}
+
+body.page-teenagers .teen-testimonials-section .teen-section-head {
+  padding-left: 50px;
+  padding-right: 50px;
   box-sizing: border-box;
 }
 
@@ -566,55 +579,95 @@ body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) > .it
   max-width: 100%;
 }
 
-/* Tablet: 2 cards, matching the other landing pages */
+/* Desktop native scroll — same end-to-end strip as index #blog-scroll */
 @media (min-width: 768px) {
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) {
+    --teen-t-inset: max(50px, calc((100% - 1340px) / 2));
+    --teen-t-gap: 20px;
+    --teen-t-card: calc((100% - 2 * var(--teen-t-inset) - var(--teen-t-gap)) / 2);
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    gap: var(--teen-t-gap) !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-behavior: smooth;
+    overscroll-behavior-x: contain;
+    overscroll-behavior-y: auto;
+    touch-action: pan-x pan-y;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+    -webkit-overflow-scrolling: touch;
+    /* Rest: keep the 1340px row. Scroll: cards travel to the viewport edges. */
+    clip-path: inset(0 var(--teen-t-inset));
+  }
+
+  body.page-teenagers .teen-testimonials-wrap.is-scrolled .owl-carousel.teen-testimonials-native,
+  body.page-teenagers .teen-testimonials-wrap.is-scrolled .owl-carousel:not(.owl-loaded) {
+    clip-path: none;
+  }
+
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native::-webkit-scrollbar,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded)::-webkit-scrollbar {
+    display: none !important;
+    height: 0 !important;
+  }
+
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native .owl-stage-outer,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native .owl-stage {
+    display: contents !important;
+    width: auto !important;
+    transform: none !important;
+  }
+
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native > .item:first-child,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) > .item:first-child {
+    margin-left: var(--teen-t-inset) !important;
+  }
+
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native > .item,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native .owl-item,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native .owl-item > .item,
   body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) > .item {
-    flex: 0 0 calc((100% - 20px) / 2);
-    max-width: calc((100% - 20px) / 2);
+    flex: 0 0 var(--teen-t-card) !important;
+    width: var(--teen-t-card) !important;
+    max-width: var(--teen-t-card) !important;
+    margin-right: 0 !important;
+    float: none !important;
+  }
+
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native::after,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded)::after {
+    content: "";
+    flex: 0 0 var(--teen-t-inset);
+    margin-left: calc(-1 * var(--teen-t-gap));
   }
 }
 
 /* Figma 13522:13268 — 3 cards, 20px gap, ~433px each on the 1340px row */
 @media (min-width: 1100px) {
-  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) > .item {
-    flex: 0 0 calc((100% - 40px) / 3);
-    max-width: calc((100% - 40px) / 3);
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) {
+    --teen-t-card: calc((100% - 2 * var(--teen-t-inset) - 2 * var(--teen-t-gap)) / 3);
   }
 }
 
-body.page-teenagers .teen-testimonials-wrap .owl-carousel.owl-loaded {
-  display: block !important;
-}
+@media (max-width: 1024px) and (min-width: 768px) {
+  body.page-teenagers .teen-testimonials-section .teen-section-head {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
 
-body.page-teenagers .teen-testimonials-wrap .owl-stage-outer,
-body.page-teenagers .teen-testimonials-wrap .owl_testimonials > .owl-carousel > .owl-stage-outer {
-  overflow: hidden !important;
-  width: 100% !important;
-  margin-left: 0 !important;
-  scrollbar-width: none;
-}
-
-body.page-teenagers .teen-testimonials-wrap .owl-stage-outer::-webkit-scrollbar {
-  display: none;
-}
-
-body.page-teenagers .teen-testimonials-wrap .owl-stage {
-  display: flex !important;
-  align-items: stretch !important;
-  left: 0 !important;
-}
-
-body.page-teenagers .teen-testimonials-wrap .owl-item {
-  display: flex !important;
-  float: none !important;
-  height: auto !important;
-  margin-right: 20px !important;
-}
-
-body.page-teenagers .teen-testimonials-wrap .owl-item > .item {
-  display: flex !important;
-  width: 100% !important;
-  height: auto !important;
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) {
+    --teen-t-inset: max(28px, calc((100% - 1340px) / 2));
+  }
 }
 
 body.page-teenagers .teen-testimonial-card {
@@ -748,23 +801,13 @@ body.page-teenagers .teen-testimonials-nav {
   z-index: 2;
 }
 
-body.page-teenagers .teen-testimonials-nav .owl-controls,
-body.page-teenagers .teen-testimonials-nav .owl-nav,
-body.page-teenagers .teen-testimonials-nav .owl-nav-w {
-  position: static !important;
-  transform: none !important;
+body.page-teenagers .teen-testimonials-nav.coaches-nav-btns {
   display: flex !important;
   align-items: center;
-  justify-content: flex-end !important;
-  width: auto !important;
-  max-width: none !important;
-  margin: 0 !important;
   gap: 12px;
-  float: none !important;
 }
 
-body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-prev,
-body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-next {
+body.page-teenagers .teen-testimonials-nav .coach-arrow {
   width: 26px !important;
   height: 26px !important;
   min-width: 26px;
@@ -783,8 +826,7 @@ body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-next {
   cursor: pointer;
 }
 
-body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-prev.disabled,
-body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-next.disabled {
+body.page-teenagers .teen-testimonials-nav .coach-arrow:disabled {
   background: rgba(173, 173, 173, 0.5) !important;
   opacity: 1;
   cursor: default;
@@ -1231,6 +1273,11 @@ body.page-teenagers .dfooter {
     padding-right: 28px !important;
   }
 
+  body.page-teenagers main#main .teen-testimonials-section {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
   body.page-teenagers .teen-stats-grid,
   body.page-teenagers .teen-diff-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1499,19 +1546,23 @@ body.page-teenagers .dfooter {
     box-sizing: border-box;
   }
 
-  /* Figma 13557:17708 — testimonial cards gap 20 */
+  /* Figma 13557:17708 — testimonial cards gap 20; strip scrolls edge to edge */
   body.page-teenagers .teen-testimonials-wrap .owl-carousel {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
     align-items: stretch !important;
     gap: 20px;
-    padding: 0 20px;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 0 0 20px;
     box-sizing: border-box;
     overflow-x: auto !important;
     overflow-y: hidden !important;
     -webkit-overflow-scrolling: touch;
     scroll-snap-type: x proximity;
+    scroll-padding-left: 20px;
+    scroll-padding-right: 20px;
     scrollbar-width: none;
   }
 
@@ -1525,6 +1576,12 @@ body.page-teenagers .dfooter {
     max-width: 315px !important;
     display: flex !important;
     scroll-snap-align: start;
+  }
+
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel::after {
+    content: "";
+    flex: 0 0 20px;
+    margin-left: -20px;
   }
 
   body.page-teenagers .teen-testimonial-card {
@@ -1555,7 +1612,8 @@ body.page-teenagers .dfooter {
     font-size: 15px !important;
   }
 
-  body.page-teenagers .teen-testimonials-nav {
+  body.page-teenagers .teen-testimonials-nav,
+  body.page-teenagers .teen-testimonials-nav.coaches-nav-btns {
     display: none !important;
   }
 
