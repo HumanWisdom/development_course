@@ -60,7 +60,7 @@ The healthcare industry is facing a growing mental health crisis. According to r
 
                 <h4 class="mtb0px blog_desc">
                  A 
-                  <a href="https://www.who.int/news/item/25-04-2024-202404_protecthw_mentalhealth" class="blog_highlight_peach td_underline" target="_blank">
+                  <a href="https://www.who.int/news/item/25-04-2024-202404_protecthw_mentalhealth" aria-label="2024 report" class="blog_highlight_peach td_underline" target="_blank">
                      2024 report </a> from the World Health Organization (WHO) revealed stark statistics about the mental health challenges healthcare workers face. Nearly 40% reported symptoms of anxiety or depression, and over 25% experienced burnout severe enough to affect their ability to perform their duties. The ongoing effects of the COVID-19 pandemic further exacerbated these struggles, leaving healthcare systems stretched thin and their workers emotionally drained.
                 </h4>
 

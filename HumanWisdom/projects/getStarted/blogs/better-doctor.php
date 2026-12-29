@@ -87,9 +87,9 @@
 
                 <h4 class="mtb0px blog_desc">
                     Explore the
-                    <a href="https://happierme.app/adults/stress" class="blog_highlight_peach td_underline" target="_blank">stress</a>
+                    <a href="https://happierme.app/adults/stress" class="blog_highlight_peach td_underline"  aria-label="stress"target="_blank">stress</a>
                     and
-                    <a href="https://happierme.app/adults/fear-anxiety" class="blog_highlight_peach td_underline" target="_blank">anxiety</a>
+                    <a href="https://happierme.app/adults/fear-anxiety" aria-label="anxiety" class="blog_highlight_peach td_underline" target="_blank">anxiety</a>
                     modules to find out more.
                 </h4>
 <!-- <iframe width="560" height="315" src="https://www.youtube.com/embed/9xMbiLx7y1g?si=xGqYXDbawz0m5o13" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
