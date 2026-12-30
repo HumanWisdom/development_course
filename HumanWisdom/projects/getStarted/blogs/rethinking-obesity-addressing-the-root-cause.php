@@ -69,7 +69,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">What makes the human mind prone to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health">obesity</a>, despite knowing the problems it can cause? Why are we unable to stop ourselves from eating the wrong type of food or too much of it?
+                  <span class="blog_highlight_black">What makes the human mind prone to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health" >obesity</a>, despite knowing the problems it can cause? Why are we unable to stop ourselves from eating the wrong type of food or too much of it?
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
