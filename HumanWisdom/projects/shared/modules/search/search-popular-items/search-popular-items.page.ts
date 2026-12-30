@@ -114,12 +114,25 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
     } as SearchDataModel;
   }
 
+  resetViewMoreFlags() {
+    this.enableBlogViewMore = false;
+    this.enableShortViewMore = false;
+    this.enableEventsViewMore = false;
+    this.enableStoryViewMore = false;
+    this.enableModuleViewMore = false;
+    this.enablePodcastViewMore = false;
+    this.enableAudioMedViewMore = false;
+    this.enableMLMViewMore = false;
+    this.enableSoundscapesViewMore = false;
+  }
+
   searchEvent(moduleName:string) {
     this.isSearchActive = false;
     this.commonService.setSearchActive(false);
     this.filterApplied = false;
     this.post = [];
     this.jrList = [];
+    this.resetViewMoreFlags();
     this.initializeSearchObject();
     this.search = moduleName;
     setTimeout(() => {
@@ -294,6 +307,7 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
     let searchInpt = regexp;
     searchInpt = searchInpt.replace(/[^a-zA-Z 0-9-]/g, "");
     this.isLoading = true;
+    this.resetViewMoreFlags();
     this.commonService.getSearchDataForSearchSite(searchInpt).subscribe(res => {
       if (res) {
         if (res.ModuleRes) {
