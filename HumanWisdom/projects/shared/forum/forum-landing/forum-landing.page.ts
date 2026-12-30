@@ -488,7 +488,7 @@ export class ForumLandingPage implements OnInit, OnChanges {
     }, 100);
     this.serivce.getposts(0, null, this.UserID).subscribe((res) => {
       if (res) {
-        const filteredData = res.filter(x=>parseInt(x.TagIds) == tagId);
+        const filteredData = res.filter(x=> Number.parseInt(x.TagIds) == tagId);
       this.posts =  this.serivce.FormatForumPostData(filteredData);
 
       }
