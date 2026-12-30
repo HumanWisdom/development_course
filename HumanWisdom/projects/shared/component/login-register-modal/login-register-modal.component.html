@@ -31,12 +31,14 @@
             <div class="mtb30px mregister">
               <div class="row mb10px">
                 <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                  <input type="text" class="sp_fc" formControlName="fname" placeholder="First Name" required>
+                  <label for="register-fname" class="visually-hidden">First Name</label>
+                  <input type="text" id="register-fname" class="sp_fc" formControlName="fname" placeholder="First Name"
+                    required>
                   <div class="fc_img">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/svg_user.svg"
-                      class="img-responsive" *ngIf="!isAdults">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/svg_user.svg"
-                      class="img-responsive" *ngIf="isAdults">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/svg_user.svg" alt=""
+                      aria-hidden="true" class="img-responsive" *ngIf="!isAdults">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/svg_user.svg" alt=""
+                      aria-hidden="true" class="img-responsive" *ngIf="isAdults">
                   </div>
                 </div>
                 <div *ngIf="fname.invalid && fname.touched">
@@ -48,12 +50,13 @@
 
               <div class="row mb10px">
                 <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
+                  <label for="name" class="visually-hidden">Last Name</label>
                   <input type="text" id="name" class="sp_fc" placeholder="Last Name" formControlName="lname" required>
                   <div class="fc_img">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/svg_user.svg"
-                      class="img-responsive" *ngIf="!isAdults">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/svg_user.svg"
-                      class="img-responsive" *ngIf="isAdults">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/svg_user.svg" alt=""
+                      aria-hidden="true" class="img-responsive" *ngIf="!isAdults">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/svg_user.svg" alt=""
+                      aria-hidden="true" class="img-responsive" *ngIf="isAdults">
                   </div>
                 </div>
                 <div *ngIf="lname.invalid && lname.touched">
@@ -65,13 +68,14 @@
 
               <div class="row mb10px">
                 <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                  <input type="text" class="sp_fc" placeholder="Email Address" formControlName="email"
-                    autocomplete="new-password" required>
+                  <label for="register-email" class="visually-hidden">Email Address</label>
+                  <input type="text" id="register-email" class="sp_fc" placeholder="Email Address"
+                    formControlName="email" autocomplete="new-password" required>
                   <div class="fc_img">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/svg_email.svg"
-                      class="img-responsive" *ngIf="!isAdults">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/svg_email.svg"
-                      class="img-responsive" *ngIf="isAdults">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/svg_email.svg" alt=""
+                      aria-hidden="true" class="img-responsive" *ngIf="!isAdults">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/svg_email.svg" alt=""
+                      aria-hidden="true" class="img-responsive" *ngIf="isAdults">
 
                   </div>
                 </div>
@@ -83,20 +87,24 @@
 
               <div class="row mb10px">
                 <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                  <input class="sp_fc" placeholder="Password" [type]="passwordhide ? 'password' : 'text'"
-                    autocomplete="on" (keydown.space)="$event.preventDefault();" formControlName="password" required>
-                  <div class="fc_img" (click)="hideFunction('password')" *ngIf="passwordhide">
+                  <label for="register-password" class="visually-hidden">Password</label>
+                  <input id="register-password" class="sp_fc" placeholder="Password"
+                    [type]="passwordhide ? 'password' : 'text'" autocomplete="on"
+                    (keydown.space)="$event.preventDefault();" formControlName="password" required>
+                  <div class="fc_img" role="button" tabindex="0" (click)="hideFunction('password')"
+                    (keydown)="onPasswordToggleKeydown($event, 'password')" *ngIf="passwordhide">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/password_hide.svg"
-                      class="img-responsive" *ngIf="!isAdults">
+                      alt="Show password" class="img-responsive" *ngIf="!isAdults">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/password_hide.svg"
-                      class="img-responsive opacity-50" *ngIf="isAdults">
+                      alt="Show password" class="img-responsive opacity-50" *ngIf="isAdults">
 
                   </div>
-                  <div class="fc_img" (click)="hideFunction('password')" *ngIf="!passwordhide">
+                  <div class="fc_img" role="button" tabindex="0" (click)="hideFunction('password')"
+                    (keydown)="onPasswordToggleKeydown($event, 'password')" *ngIf="!passwordhide">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/password_show.svg"
-                      class="img-responsive" *ngIf="!isAdults">
+                      alt="Hide password" class="img-responsive" *ngIf="!isAdults">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/password_show.svg"
-                      class="img-responsive" *ngIf="isAdults">
+                      alt="Hide password" class="img-responsive" *ngIf="isAdults">
                   </div>
                 </div>
                 <div *ngIf="passwordvalid.invalid && passwordvalid.touched">
@@ -108,26 +116,30 @@
 
               <div class="row">
                 <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                  <input class="sp_fc" placeholder="Confirm Password" [type]="confirmpasswordhide ? 'password' : 'text'"
-                    autocomplete="on" (keydown.space)="$event.preventDefault();" formControlName="confirmPassword"
-                    required>
-                  <div class="fc_img" (click)="hideFunction('')" *ngIf="confirmpasswordhide">
+                  <label for="register-confirm-password" class="visually-hidden">Confirm Password</label>
+                  <input id="register-confirm-password" class="sp_fc" placeholder="Confirm Password"
+                    [type]="confirmpasswordhide ? 'password' : 'text'" autocomplete="on"
+                    (keydown.space)="$event.preventDefault();" formControlName="confirmPassword" required>
+                  <div class="fc_img" role="button" tabindex="0" (click)="hideFunction('')"
+                    (keydown)="onPasswordToggleKeydown($event, '')" *ngIf="confirmpasswordhide">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/password_hide.svg"
-                      class="img-responsive" *ngIf="!isAdults">
+                      alt="Show confirm password" class="img-responsive" *ngIf="!isAdults">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/password_hide.svg"
-                      class="img-responsive opacity-50" *ngIf="isAdults">
+                      alt="Show confirm password" class="img-responsive opacity-50" *ngIf="isAdults">
                   </div>
-                  <div class="fc_img" (click)="hideFunction('')" *ngIf="!confirmpasswordhide">
+                  <div class="fc_img" role="button" tabindex="0" (click)="hideFunction('')"
+                    (keydown)="onPasswordToggleKeydown($event, '')" *ngIf="!confirmpasswordhide">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/password_show.svg"
-                      class="img-responsive" *ngIf="!isAdults">
+                      alt="Hide confirm password" class="img-responsive" *ngIf="!isAdults">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/password_show.svg"
-                      class="img-responsive" *ngIf="isAdults">
+                      alt="Hide confirm password" class="img-responsive" *ngIf="isAdults">
                   </div>
                 </div>
                 <div *ngIf="confirmpasswordvalid.invalid && confirmpasswordvalid.touched">
                   <small *ngIf="confirmpasswordvalid.errors?.required" class="text danger">Please enter Repeat
                     password</small>
-                  <small *ngIf="confirmpasswordvalid.errors?.minlength" class="text danger">Repeat password must be at
+                  <small *ngIf="confirmpasswordvalid.errors?.minlength" class="text danger">Repeat password must
+                    be at
                     least 3 characters</small>
                 </div>
               </div>
@@ -235,10 +247,11 @@
             <div class="mtb30px mregister">
               <div class="row">
                 <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                  <input type="text" placeholder="{{email}}" disabled class="sp_fc active">
+                  <label for="verify-email" class="visually-hidden">Email Address</label>
+                  <input type="text" id="verify-email" placeholder="{{email}}" disabled class="sp_fc active">
                   <div class="fc_img">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/svg_email.svg"
-                      class="img-responsive">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/svg_email.svg" alt=""
+                      aria-hidden="true" class="img-responsive">
                   </div>
                 </div>
               </div>
@@ -254,7 +267,9 @@
 
               <div class="row">
                 <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                  <input type="text" [(ngModel)]="verificationCode" class="sp_fc" placeholder="Enter OTP">
+                  <label for="verification-code" class="visually-hidden">Enter OTP</label>
+                  <input type="text" id="verification-code" [(ngModel)]="verificationCode" class="sp_fc"
+                    placeholder="Enter OTP">
                 </div>
               </div>
             </div>
@@ -306,31 +321,35 @@
           <div class="mtb30px mregister">
             <div class="row mb10px">
               <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                <input type="text" class="sp_fc" placeholder="Email" [(ngModel)]="this.loginemail">
+                <label for="login-email" class="visually-hidden">Email</label>
+                <input type="text" id="login-email" class="sp_fc" placeholder="Email" [(ngModel)]="this.loginemail">
                 <div class="fc_img">
-                  <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/svg_email.svg" class="img-responsive"
-                    *ngIf="!isAdults">
-                  <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/svg_email.svg"
-                    class="img-responsive" *ngIf="isAdults">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/svg_email.svg" alt=""
+                    aria-hidden="true" class="img-responsive" *ngIf="!isAdults">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/svg_email.svg" alt=""
+                    aria-hidden="true" class="img-responsive" *ngIf="isAdults">
                 </div>
               </div>
             </div>
 
             <div class="row mb10px">
               <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                <input type="password" class="sp_fc" [type]="passwordhide ? 'password' : 'text'" placeholder="Password"
-                  [(ngModel)]="this.loginpassword">
-                <div class="fc_img" (click)="hideFunction('password')" *ngIf="passwordhide">
+                <label for="login-password" class="visually-hidden">Password</label>
+                <input type="password" id="login-password" class="sp_fc" [type]="passwordhide ? 'password' : 'text'"
+                  placeholder="Password" [(ngModel)]="this.loginpassword">
+                <div class="fc_img" role="button" tabindex="0" (click)="hideFunction('password')"
+                  (keydown)="onPasswordToggleKeydown($event, 'password')" *ngIf="passwordhide">
                   <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/password_hide.svg"
-                    class="img-responsive" *ngIf="!isAdults">
+                    alt="Show password" class="img-responsive" *ngIf="!isAdults">
                   <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/password_hide.svg"
-                    class="img-responsive opacity-50" *ngIf="isAdults">
+                    alt="Show password" class="img-responsive opacity-50" *ngIf="isAdults">
                 </div>
-                <div class="fc_img" (click)="hideFunction('password')" *ngIf="!passwordhide">
+                <div class="fc_img" role="button" tabindex="0" (click)="hideFunction('password')"
+                  (keydown)="onPasswordToggleKeydown($event, 'password')" *ngIf="!passwordhide">
                   <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/password_show.svg"
-                    class="img-responsive" *ngIf="!isAdults">
+                    alt="Hide password" class="img-responsive" *ngIf="!isAdults">
                   <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/password_show.svg"
-                    class="img-responsive" *ngIf="isAdults">
+                    alt="Hide password" class="img-responsive" *ngIf="isAdults">
                 </div>
               </div>
             </div>
