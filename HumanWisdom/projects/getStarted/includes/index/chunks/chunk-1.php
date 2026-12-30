@@ -118,11 +118,10 @@
       <!-- ===== OLLY AI ===== -->
       <div class="frame-wrapper-3 index-lazy-section" id="olly-ai-section">
         <div class="div-11">
-          <!-- <img class="group-3" src="https://d1tenzemoxuh75.cloudfront.net/website/secowly.svg" alt="Olly AI" /> -->
           <img
             id="olly-ai-poster"
             class="group-3"
-            src="https://d1tenzemoxuh75.cloudfront.net/website/meetolly.webp"
+            src="https://d1tenzemoxuh75.cloudfront.net/website/secowly.svg"
             data-video-src="https://d1tenzemoxuh75.cloudfront.net/onboarding/olly_AI.mp4"
             alt="Olly AI" />
           <div class="div-12">

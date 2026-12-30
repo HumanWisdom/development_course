@@ -65,7 +65,7 @@
               <a href="/pages/splash-options.php" id="transformStartTrial">
                 <div class="div-wrapper-4 transform-cta-btn"><div class="text-wrapper-5">Start your free trial</div></div>
               </a>
-              <p class="try-free-no-card">(No credit card needed)</p>
+              <p class="try-free-no-card">No credit card required</p>
             </div>
             <a href="https://happierme.app/pages/splash-options.php" id="transformDownloadApp">
               <div class="transform-cta-btn transform-cta-btn-outline"><div class="text-wrapper-5">Download the app</div></div>
