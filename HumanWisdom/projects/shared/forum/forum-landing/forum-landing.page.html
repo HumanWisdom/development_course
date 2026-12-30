@@ -159,7 +159,7 @@
                       </div>
 
                       <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6 p0 tright dflex_01">
-                        <div class="" *ngIf="item.UserName != userName" (click)="follow(item,index)">
+                        <div class="" *ngIf="item.UserName != userName" (click)="follow(item,index)" (keydown.enter)="follow(item,index)">
                           <button type="button" class="btn fs_12px fw_600 lh_140p"
                             [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'" *ngIf="item.Followed=='0'">
                             <i class="fa fa-plus fa-xs mr3px"></i>
@@ -177,7 +177,7 @@
                           </button>
                         </div>
 
-                        <div class="" *ngIf="item.UserName == userName" (click)="follow(item,index)">
+                        <div class="" *ngIf="item.UserName == userName" (click)="follow(item,index)" (keydown.enter)="follow(item,index)">
                           <button type="button" class="btn fs_12px fw_600 lh_140p "
                             [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'" *ngIf="item.Followed=='0'">
                             <i class="fa fa-plus fa-xs mr3px"></i>
@@ -201,9 +201,9 @@
                               id="dropdownMenuButton{{index}}" (click)="toggleDropdown(index, $event)"
                               aria-haspopup="true" [attr.aria-expanded]="openDropdownIndex===index">
                               <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/forum_v3_more.svg"
-                                class="img-responsive" *ngIf="!isAdults">
+                                class="img-responsive" *ngIf="!isAdults" alt="MorePostsTeens">
                               <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/forum_v4_more.svg"
-                                class="img-responsive" *ngIf="isAdults">
+                                class="img-responsive" *ngIf="isAdults" alt="MorePostsAdults">
                             </button>
                             <div class="dropdown-menu cfdm" [attr.aria-labelledby]="'dropdownMenuButton' + index"
                               [class.show]="openDropdownIndex===index"
@@ -219,7 +219,7 @@
                                         </h4>
                                       </div>
                                       <div class="col-lg-2 col-md-2 col-sm-2 col-xs-2 p0 tright">
-                                        <img
+                                        <img alt="EditPost"
                                           src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dropdown_edit.svg"
                                           class="img-responsive">
                                       </div>
@@ -242,7 +242,7 @@
                                         </h4>
                                       </div>
                                       <div class="col-lg-2 col-md-2 col-sm-2 col-xs-2 p0 tright">
-                                        <img
+                                        <img alt="DeletePost"
                                           src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dropdown_trash.svg"
                                           class="img-responsive">
                                       </div>
@@ -326,7 +326,7 @@
                   <div (click)="postnavigate(item)" class="row mb10px" *ngIf="item.ImagePath!=''">
                     <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 tcenter">
                       <img src="https://d1tenzemoxuh75.cloudfront.net{{item.ImagePath}}"
-                        class="img-responsive h-250 img-forum">
+                        class="img-responsive h-250 img-forum" alt="">
                     </div>
                   </div>
 
@@ -336,6 +336,7 @@
                         class="mtb0px fs_15px fw_400 lh_150p " [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
                         {{item.POST}}
                       </h4>
+                     <label for="Post" class="sr-only"></label>
                       <textarea *ngIf="item.isEditPost" (focusout)="editPost(item,index)" type="text" name="Post"
                         id="Post" [(ngModel)]="item.POST" required="required" class="txtarea_fl_comment"
                         placeholder="Edit Post" rows="5"></textarea>
@@ -350,10 +351,10 @@
                             [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'">
                             <img *ngIf="item.Liked=='0'" (click)="like(item,index)"
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/like_teen.svg"
-                              class="img-responsive mr5px">
+                              class="img-responsive mr5px" alt="Like Post">
                             <img *ngIf="item.Liked=='1'" (click)="like(item,index)"
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/like_filledteen.svg"
-                              class="img-responsive mr5px">
+                              class="img-responsive mr5px" alt="Unlike Post">
                             {{item.PostLikeCount}}
                           </button>
                         </div>
@@ -362,10 +363,10 @@
                             [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'">
                             <img *ngIf="item.Liked=='0'" (click)="like(item,index)" (keydown.enter)="like(item,index)"
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/forum_heart.svg"
-                              class="img-responsive mr5px">
+                              class="img-responsive mr5px" alt="Like Post">
                             <img *ngIf="item.Liked=='1'" (click)="like(item,index)" (keydown.enter)="like(item,index)"
                               src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/forum_like_filled.svg"
-                              class="img-responsive mr5px">
+                              class="img-responsive mr5px" alt="Unlike Post">
                             {{item.PostLikeCount}}
                           </button>
                         </div>
@@ -376,10 +377,10 @@
                             [disabled]="DisabledComment(item)" (click)="reportpost(item,'comment')">
                             <img
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/comment_teen.svg"
-                              class="img-responsive mr5px" *ngIf="!isAdults">
+                              class="img-responsive mr5px" *ngIf="!isAdults" alt="CommentTeens">
                             <img
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/forum_comment.svg"
-                              class="img-responsive mr5px" style="height:24px; width:24px" *ngIf="isAdults">
+                              class="img-responsive mr5px" style="height:24px; width:24px" *ngIf="isAdults" alt="Comment">
                             {{item.ReplyCount}}
                           </button>
                         </div>
@@ -388,10 +389,10 @@
                           <button (click)="shareOnThread(item)" type="button" class="btn fs_12px fw_400 lh_140p "
                             [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'">
                             <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/shre_teen.svg"
-                              class="img-responsive mr5px" *ngIf="!isAdults">
+                              class="img-responsive mr5px" *ngIf="!isAdults" alt="ShareTeens">
                             <img
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/forum_share.svg"
-                              class="img-responsive mr5px" *ngIf="isAdults">
+                              class="img-responsive mr5px" *ngIf="isAdults" alt="Share">
                             Share
                           </button>
                         </div>
@@ -400,9 +401,9 @@
                         <button type="button" class="btn fs_12px fw_400 lh_140p"
                           [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'" (click)="reportpost(item,'report')">
                           <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/report_teens.svg"
-                            class="img-responsive mr5px" *ngIf="!isAdults">
+                            class="img-responsive mr5px" *ngIf="!isAdults" alt="ReportTeens">
                           <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/forum_report.svg"
-                            class="img-responsive mr5px" *ngIf="isAdults">
+                            class="img-responsive mr5px" *ngIf="isAdults" alt="Report">
                           Report
                         </button>
                       </div>
@@ -415,10 +416,12 @@
                       <div class="col-md-12 col-sm-12 col-xs-12"> -->
 
                     <div class="col-md-12 col-sm-12 col-xs-12 p0 " *ngIf="actionType=='report'">
+                                       <label for="commenttext1" class="sr-only"></label>
                       <input type="text" name="commenttext1" id="commenttext1" [(ngModel)]="commenttext"
                         required="required" class="form-control fc_comment" placeholder="Let us know what’s wrong">
                     </div>
                     <div class="col-md-12 col-sm-12 col-xs-12 p0" *ngIf="isLoggedIn && actionType=='comment'">
+                      <label for="PostComment" class="sr-only"></label>
                       <textarea type="text" name="PostComment" id="PostComment" [(ngModel)]="PostComment"
                         required="required" class="txtarea_fl_comment" placeholder="Comment here" rows="5"></textarea>
                     </div>
@@ -535,24 +538,24 @@
                   (click)="toggleDropdown(index, $event)" aria-haspopup="true"
                   [attr.aria-expanded]="openDropdownIndex===index">
                   <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/forum_v3_more.svg"
-                    class="img-responsive" *ngIf="!isAdults">
+                    class="img-responsive" *ngIf="!isAdults" alt="MorePostsTeens">
                   <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/forum_v4_more.svg"
-                    class="img-responsive" *ngIf="isAdults">
+                    class="img-responsive" *ngIf="isAdults" alt="MorePostsAdults">
                 </button>
                 <div class="dropdown-menu cfdm" [attr.aria-labelledby]="'dropdownMenuButton' + index"
                   [class.show]="openDropdownIndex===index" [style.display]="openDropdownIndex===index ? 'block' : null">
                   <div class="">
-                    <a class="dropdown-item" href="#" (click)="onEditClick($event, item, index)">
+                    <a class="dropdown-item" href="#" (click)="onEditClick($event, item, index)" >
                       <div class="row">
                         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-                          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0" (click)="callEditPost(item,index)">
+                          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 p0" (click)="callEditPost(item,index)" (keydown.enter)="callEditPost(item,index)">
                             <h4 class="mtb0px fs_12px fw_400 lh_140p" [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
                               Edit
                             </h4>
                           </div>
                           <div class="col-lg-2 col-md-2 col-sm-2 col-xs-2 p0 tright">
                             <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/dropdown_edit.svg"
-                              class="img-responsive">
+                              class="img-responsive" alt="EditPost">
                           </div>
                         </div>
                       </div>
@@ -574,7 +577,7 @@
                           </div>
                           <div class="col-lg-2 col-md-2 col-sm-2 col-xs-2 p0 tright">
                             <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/dropdown_trash.svg"
-                              class="img-responsive">
+                              class="img-responsive" alt="DeletePost">
                           </div>
                         </div>
                       </div>
@@ -600,7 +603,7 @@
 
       <div (click)="postnavigate(item)" class="row mb10px" *ngIf="item.ImagePath!=''">
         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 tcenter">
-          <img src="https://d1tenzemoxuh75.cloudfront.net{{item.ImagePath}}" class="img-responsive h-250 img-forum">
+          <img src="https://d1tenzemoxuh75.cloudfront.net{{item.ImagePath}}" class="img-responsive h-250 img-forum" alt="Post Image">
         </div>
       </div>
 
@@ -610,6 +613,7 @@
             class="mtb0px fs_15px fw_400 lh_150p " [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
             {{item.POST}}
           </h4>
+          <label for="Post1" class="sr-only"></label>
           <textarea *ngIf="item.isEditPost" (focusout)="editPost(item,index)" type="text" name="Post1" id="Post1"
             [(ngModel)]="item.POST" required="required" class="mtb0px ta_new_thread " maxlength="256"
             placeholder="Edit Post" rows="5"></textarea>
@@ -624,10 +628,10 @@
                 [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'">
                 <img *ngIf="item.Liked=='0'" (click)="like(item,index)"
                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/like_teen.svg"
-                  class="img-responsive mr5px">
+                  class="img-responsive mr5px" alt="LikeTeens">
                 <img *ngIf="item.Liked=='1'" (click)="like(item,index)"
                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/like_filledteen.svg"
-                  class="img-responsive mr5px">
+                  class="img-responsive mr5px" alt="LikedTeens">
                 {{item.PostLikeCount}}
               </button>
             </div>
@@ -636,10 +640,10 @@
                 [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'">
                 <img *ngIf="item.Liked=='0'" (click)="like(item,index)" (keydown.enter)="like(item,index)"
                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/forum_heart.svg"
-                  class="img-responsive mr5px">
+                  class="img-responsive mr5px" alt="LikeAdults">
                 <img *ngIf="item.Liked=='1'" (click)="like(item,index)" (keydown.enter)="like(item,index)"
                   src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/forum_like_filled.svg"
-                  class="img-responsive mr5px">
+                  class="img-responsive mr5px" alt="LikedAdults">
                 {{item.PostLikeCount}}
               </button>
             </div>
@@ -649,9 +653,9 @@
                 class="btn fs_12px fw_400 lh_140p " [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'"
                 [disabled]="DisabledComment(item)" (click)="reportpost(item,'comment')">
                 <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/comment_teen.svg"
-                  class="img-responsive mr5px" *ngIf="!isAdults">
+                  class="img-responsive mr5px" *ngIf="!isAdults" alt="CommentTeens">
                 <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/forum_comment.svg"
-                  class="img-responsive mr5px" style="height:24px; width:24px" *ngIf="isAdults">
+                  class="img-responsive mr5px" style="height:24px; width:24px" *ngIf="isAdults" alt="CommentAdults">
                 {{item.ReplyCount}}
               </button>
             </div>
@@ -660,9 +664,9 @@
               <button (click)="shareOnThread(item)" type="button" class="btn fs_12px fw_400 lh_140p "
                 [ngClass]="isAdults ? 'fc_000000' : 'fc_#EE9596'">
                 <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/shre_teen.svg"
-                  class="img-responsive mr5px" *ngIf="!isAdults">
+                  class="img-responsive mr5px" *ngIf="!isAdults" alt="ShareTeens">
                 <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/forum_share.svg"
-                  class="img-responsive mr5px" *ngIf="isAdults">
+                  class="img-responsive mr5px" *ngIf="isAdults" alt="ShareAdults">
                 Share
               </button>
             </div>
@@ -672,9 +676,9 @@
             <button type="button" class="btn fs_12px fw_400 lh_140p " [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'"
               (click)="reportpost(item,'report')">
               <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/report_teens.svg"
-                class="img-responsive mr5px" *ngIf="!isAdults">
+                class="img-responsive mr5px" *ngIf="!isAdults" alt="ReportTeens">
               <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/forum_report.svg"
-                class="img-responsive mr5px" *ngIf="isAdults">
+                class="img-responsive mr5px" *ngIf="isAdults" alt="ReportAdults">
               Report
             </button>
           </div>
@@ -687,10 +691,12 @@
           <div class="col-md-12 col-sm-12 col-xs-12 "> -->
 
         <div class="col-md-12 col-sm-12 col-xs-12 p0" *ngIf="actionType=='report'">
+          <label for="commenttext" class="sr-only"></label>
           <input type="text" name="commenttext" id="commenttext" [(ngModel)]="commenttext" required="required"
             class="form-control fc_comment" placeholder="Let us know what’s wrong">
         </div>
         <div class="col-md-12 col-sm-12 col-xs-12 " *ngIf="isLoggedIn && actionType=='comment'">
+          <label for="PostComment1" class="sr-only"></label>
           <textarea type="text" name="PostComment1" id="PostComment1" [(ngModel)]="PostComment1" required="required"
             class="mtb0px ta_new_thread " maxlength="256" placeholder="Comment Here" rows="5"></textarea>
         </div>
@@ -744,7 +750,7 @@
             aria-label="close">
             <img
               src="{{ isAdults ? 'https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/close.svg' : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/v3_close_modal.svg' }}"
-              class="img-responsive fright">
+              class="img-responsive fright" alt="Close">
           </button>
         </div>
       </div>
@@ -752,7 +758,7 @@
       <div class="row">
         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 tcenter">
           <img *ngIf="submissionState==='success'"
-            src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/v3_tick_successfull.svg" class="img-responsive">
+            src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/v3_tick_successfull.svg" class="img-responsive" alt="Success">
           <div *ngIf="submissionState!=='success'" class="modal-spinner"></div>
         </div>
       </div>
@@ -814,19 +820,19 @@
                 <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4 pl0 tcenter">
                   <button type="button" class="btn btn-default btn_as_sl">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/facebook_as.svg"
-                      (click)="fbLogin()" class="img-responsive">
+                      (click)="fbLogin()" (keydown.enter)="fbLogin()" class="img-responsive" alt="Facebook">
                   </button>
                 </div>
                 <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4 p0 tcenter">
                   <button type="button" class="btn btn-default btn_as_sl">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/google_as.svg"
-                      (click)="googleLogin()" class="img-responsive">
+                      (click)="googleLogin()" (keydown.enter)="googleLogin()" class="img-responsive" alt="Google">
                   </button>
                 </div>
                 <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4 pr0 tcenter">
                   <button type="button" class="btn btn-default btn_as_sl">
                     <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/apple_as.svg"
-                      (click)="signInWithApple()" class="img-responsive">
+                      (click)="signInWithApple()" (keydown.enter)="signInWithApple()" class="img-responsive" alt="Apple">
                   </button>
                 </div>
               </div>
@@ -859,7 +865,7 @@
               aria-label="close">
               <img
                 src="{{ isAdults ? 'https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/close.svg' : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/v3_close_modal.svg' }}"
-                class="img-responsive fright">
+                class="img-responsive fright" alt="Close">
             </button>
           </div>
         </div>
@@ -1313,8 +1319,9 @@
 
       <div class="row mb10px">
         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
+          <label for="editPosttext" class="sr-only"></label>
           <textarea [(ngModel)]="editingPostText" class="mtb0px ta_new_thread" maxlength="256" rows="5"
-            placeholder="Edit Post"></textarea>
+            placeholder="Edit Post" id="editPosttext"></textarea>
         </div>
       </div>
 
@@ -1331,7 +1338,7 @@
 </div>
 
 <!-- Forum Popup -->
-<div class="forum-popup-overlay" *ngIf="showForumPopup" (click)="closeForumPopup()">
+<div class="forum-popup-overlay" *ngIf="showForumPopup" (click)="closeForumPopup()" (onkeydown.enter)="closeForumPopup()">
   <div class="forum-popup-container col-lg-4 col-md-6 col-sm-6 col-xs-12 col_cw" (click)="$event.stopPropagation()">
     <div class="forum-popup-card" [ngClass]="{'popup-teens': !isAdults}">
       <div class="forum-popup-header">

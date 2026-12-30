@@ -698,6 +698,89 @@
       color: #000;
     }
 
+    /* CTA button – pink/red (matches .btn_tff / .btn_popup) */
+    .start-your-free-wrapper-2,
+    .div-wrapper-4 {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 54px;
+      border-radius: 36px;
+      cursor: pointer;
+      background: linear-gradient(180deg, #ed7d6f 0%, #d7586b 100%);
+    }
+
+    .start-your-free-wrapper-2:hover,
+    .div-wrapper-4:hover {
+      background: linear-gradient(180deg, #da7d71 0%, #bf5061 100%);
+    }
+
+    .try-free-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      align-self: flex-start;
+      width: fit-content;
+      max-width: 100%;
+      gap: 8px;
+    }
+
+    .try-free-no-card {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      font-family: "Poppins", Helvetica, sans-serif;
+      font-size: 15px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 1.4;
+      color: #000;
+      text-align: center;
+    }
+
+    #AnnualType {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+    }
+
+    #AnnualType #PricingSelectBtn {
+      display: flex;
+      justify-content: center;
+    }
+
+    #OllyChatBtn,
+    #OllyChatBtn:hover,
+    #OllyChatBtn:focus,
+    #OllyChatBtn:active,
+    #OllyChatBtn:visited,
+    #OllyChatBtn .start-your-free-wrapper-2,
+    #OllyChatBtn .text-wrapper-5 {
+      text-decoration: none !important;
+    }
+
+    #OllyChatBtn:hover .text-wrapper-5,
+    #OllyChatBtn:focus .text-wrapper-5 {
+      color: #fff !important;
+    }
+
+    #OllyChatBtn {
+      display: inline-flex;
+      width: fit-content;
+    }
+
+    @media (min-width: 769px) {
+      #OllyChatBtn {
+        align-self: flex-start;
+      }
+    }
+
+    #OllyChatBtn .start-your-free-wrapper-2:hover {
+      background: linear-gradient(180deg, #2D5392 0%, #0E2E64 100%);
+    }
+
     .text-wrapper-4 {
       font-size: 18px;
       font-weight: 400;
@@ -769,7 +852,7 @@
       padding: 0;
       width: 100%;
       font-family: "Poppins", Helvetica, sans-serif;
-      font-size: 12px;
+      font-size: 15px;
       font-style: normal;
       font-weight: 500;
       line-height: 1.4;
@@ -4243,11 +4326,11 @@
         min-width: 20px !important;
       }
 
-      /* Popup CTA — Figma mobile frame is 295 wide, button fills it at 55 tall */
+      /* Popup CTA — Figma mobile frame is 335 wide, button is 295×55 */
       .modal-dialog:has(.modal-content1),
       .modal-dialog.modal-dialog-centered:has(.modal-content1) {
-        width: min(295px, calc(100% - 32px)) !important;
-        max-width: min(295px, calc(100% - 32px)) !important;
+        width: min(335px, calc(100% - 40px)) !important;
+        max-width: min(335px, calc(100% - 40px)) !important;
       }
 
       .modal-content1 .btn_popup {
