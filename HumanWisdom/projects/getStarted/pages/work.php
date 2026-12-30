@@ -911,7 +911,7 @@
           $blog.owlCarousel({
             stagePadding: 0,
             loop: false,
-            margin: 40,
+            margin: 20,
             nav: true,
             autoWidth: true,
             dots: false,

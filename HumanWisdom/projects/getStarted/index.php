@@ -186,7 +186,7 @@ if (!headers_sent()) {
                       <div class="text-wrapper-5">Try HappierMe for free</div>
                     </div>
                   </a>
-                  <p class="hero-no-card-note">(No credit card needed)</p>
+                  <p class="hero-no-card-note">No credit card required</p>
                 </div>
               </div>
             </div>

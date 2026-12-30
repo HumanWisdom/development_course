@@ -566,7 +566,7 @@ p:hover {
   padding: 0;
   width: 100%;
   font-family: "Poppins", Helvetica, sans-serif;
-  font-size: 12px;
+  font-size: 15px;
   font-style: normal;
   font-weight: 500;
   line-height: 1.4;
@@ -2884,11 +2884,11 @@ nav a:hover {
         min-width: 20px !important;
   }
 
-  /* Popup CTA — Figma mobile frame is 295 wide, button fills it at 55 tall */
+  /* Popup CTA — Figma mobile frame is 335 wide, button is 295×55 */
   .modal-dialog:has(.modal-content1),
   .modal-dialog.modal-dialog-centered:has(.modal-content1) {
-    width: min(295px, calc(100% - 32px)) !important;
-    max-width: min(295px, calc(100% - 32px)) !important;
+    width: min(335px, calc(100% - 40px)) !important;
+    max-width: min(335px, calc(100% - 40px)) !important;
   }
 
   .modal-content1 .btn_popup {
