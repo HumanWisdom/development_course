@@ -6119,12 +6119,12 @@
                                                                                     <a class="accordion-toggle"
                                                                                         data-toggle="collapse"
                                                                                         data-parent="#accordion_faq1"
-                                                                                        href="#c21">
+                                                                                        href="#c21_faq1">
                                                                                         1. What is overthinking?
                                                                                     </a>
                                                                                 </h4>
                                                                             </div>
-                                                                            <div id="c21"
+                                                                            <div id="c21_faq1"
                                                                                 class="panel-collapse collapse in">
                                                                                 <div class="panel-body">
                                                                                     Self-awareness is a simple way of
@@ -6152,13 +6152,13 @@
                                                                                     <a class="accordion-toggle"
                                                                                         data-toggle="collapse"
                                                                                         data-parent="#accordion_faq1"
-                                                                                        href="#c22">
+                                                                                        href="#c22_faq1">
                                                                                         How can the app help me manage
                                                                                         my own mental health?
                                                                                     </a>
                                                                                 </h4>
                                                                             </div>
-                                                                            <div id="c22"
+                                                                            <div id="c22_faq1"
                                                                                 class="panel-collapse collapse">
                                                                                 <div class="panel-body">
                                                                                     Our mind is reactive and we are
@@ -6190,13 +6190,13 @@
                                                                                     <a class="accordion-toggle"
                                                                                         data-toggle="collapse"
                                                                                         data-parent="#accordion_faq1"
-                                                                                        href="#c23">
+                                                                                        href="#c23_faq1">
                                                                                         How can the app help me to have
                                                                                         happier relationships?
                                                                                     </a>
                                                                                 </h4>
                                                                             </div>
-                                                                            <div id="c23"
+                                                                            <div id="c23_faq1"
                                                                                 class="panel-collapse collapse">
                                                                                 <div class="panel-body">
                                                                                     By understanding ourselves, our
@@ -6237,14 +6237,14 @@
                                                                                     <a class="accordion-toggle"
                                                                                         data-toggle="collapse"
                                                                                         data-parent="#accordion_faq1"
-                                                                                        href="#c24">
+                                                                                        href="#c24_faq1">
                                                                                         How can the app help me to avoid
                                                                                         addiction and build better
                                                                                         habits?
                                                                                     </a>
                                                                                 </h4>
                                                                             </div>
-                                                                            <div id="c24"
+                                                                            <div id="c24_faq1"
                                                                                 class="panel-collapse collapse">
                                                                                 <div class="panel-body">
                                                                                     Many of our unconscious habits which

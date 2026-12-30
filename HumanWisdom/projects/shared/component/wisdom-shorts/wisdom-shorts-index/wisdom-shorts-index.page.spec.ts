@@ -462,4 +462,51 @@ describe('WisdomShortsIndexPage', () => {
       expect(mockRouter.navigate).not.toHaveBeenCalled();
     });
   });
+
+  describe('library helpers', () => {
+    it('should map an object response into typed shorts', fakeAsync(() => {
+      component.isAdults = true;
+      mockCommonService.GetWisdomShorts.and.returnValue(of({
+        shorts: [{ ProgIDs: [ProgramType.Adults], Title: 'Clip', IsVoices: '0', isFree: '1', PreferenceIDs: '1' }],
+        voices: [{ ProgIDs: [ProgramType.Adults], Title: 'Tip', IsVoices: '1', PreferenceIDs: '1' }],
+        hwpallevents: [{ ProgIDs: [ProgramType.Adults], Title: 'Talk', YoutubeLink: 'https://www.youtube.com/watch?v=abc123', PreferenceIDs: '1' }],
+        conversations: [{ ProgIDs: [ProgramType.Adults], Title: 'Hope', PreferenceIDs: '1' }],
+        teentalks: [{ ProgIDs: [ProgramType.Teenagers], Title: 'Teen', PreferenceIDs: '1' }]
+      }));
+      component.getwisdomshorts();
+      tick(500);
+      expect(component.allwisdomshorts.length).toBeGreaterThan(0);
+      expect(component.allwisdomshorts.some((item: any) => item.Type === 'Expert tips')).toBeTrue();
+    }));
+
+    it('should format timing, orientation, and header titles', () => {
+      expect(component.formatTiming('')).toBe('');
+      expect(component.formatTiming('00:01:05')).toBe('01:05');
+      expect(component.formatTiming('1:05')).toBe('1:05');
+      expect(component.formatTiming(1.5)).toBe('01:30');
+      expect(component.getCardSubtext({ Type: 'Short videos', Timing: '00:00:12' })).toContain('00:12');
+      expect(component.computeOrientation({ Type: 'In-depth conversation' })).toBe('landscape');
+      expect(component.computeOrientation({ Type: 'Short videos' })).toBe('portrait');
+      expect(component.computeHeaderTitle({ Type: 'Expert tips' })).toBe('Expert tips');
+      expect(component.computeHeaderTitle({ Type: 'Stories of hope' })).toBe('Stories of hope');
+      component.selectedType = 'short_videos';
+      expect(component.computeHeaderTitle({})).toBe('Short videos');
+      expect(component.getTypeDescription()).toBeDefined();
+    });
+
+    it('should select a type and record click variants', fakeAsync(() => {
+      component.allwisdomshorts = [{ Title: 'Clip', Type: 'Short videos', PreferenceIDs: '1' }];
+      component.selectType('short_videos');
+      tick(100);
+      expect(component.selectedType).toBe('short_videos');
+      component.recordClick({ Type: 'Stories of hope' }, 4);
+      component.recordClick({ Type: 'In-depth conversation' }, 5);
+      component.recordClick({ Type: 'Short videos' }, 6);
+      expect(mockCommonService.clickConversationVideos).toHaveBeenCalledWith(4);
+      expect(mockCommonService.clickEvents).toHaveBeenCalledWith(5);
+      expect(mockCommonService.clickShorts).toHaveBeenCalledWith(6);
+      expect(component.isSubjectDisabled('1')).toBeFalse();
+    }));
+  });
 });
+

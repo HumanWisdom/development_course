@@ -759,6 +759,90 @@ describe('S3VideoComponent', () => {
       expect(component.videoTitle).toBe('Clip One');
       expect(component.isSubscriber).toBeTrue();
     });
+
+    it('should build a swipe list from stored shorts', () => {
+      component.wisdomshort = true;
+      localStorage.setItem('Subscriber', '1');
+      localStorage.setItem('fromIndex', 'true');
+      localStorage.setItem('wisdomvideolink', 'clip.123.mp4');
+      localStorage.setItem('wisdomShortData', JSON.stringify([
+        { VideoUrl: 'https://cdn.example.com/clip.123.mp4', Title: 'Clip', Type: 'Short videos' },
+        { YoutubeLink: 'https://www.youtube.com/watch?v=abc', Title: 'Talk', Type: 'In-depth conversation' }
+      ]));
+      (component as any).initializeData();
+      expect(component.isSwipeAllow).toBeTrue();
+      expect(component.wisdomShortOrderList.length).toBe(2);
+      expect(component.currentIndex).toBe(0);
+    });
+  });
+
+  describe('ngOnInit wisdom shorts', () => {
+    it('should render a free short', fakeAsync(() => {
+      localStorage.setItem('wisdomvideolink', 'clip.123.mp4');
+      localStorage.setItem('wisdomvideotitle', 'Clip');
+      mockCommonService.CheckShortsIsFree.and.returnValue(of(true));
+      component.ngOnInit();
+      tick(200);
+      expect(component.canRender).toBeTrue();
+      expect(component.videoLink).toBeTruthy();
+      component.ngOnDestroy();
+    }));
+
+    it('should send a locked unpaid short to the trial page', fakeAsync(() => {
+      localStorage.setItem('wisdomvideolink', 'clip.123.mp4');
+      localStorage.removeItem('isloggedin');
+      localStorage.removeItem('Subscriber');
+      mockCommonService.CheckShortsIsFree.and.returnValue(of(false));
+      component.ngOnInit();
+      tick(200);
+      expect(mockRouter.navigate).toHaveBeenCalled();
+      expect(component.canRender).toBeFalse();
+      component.ngOnDestroy();
+    }));
+
+    it('should render a paid short for a subscriber', fakeAsync(() => {
+      localStorage.setItem('isloggedin', 'T');
+      localStorage.setItem('Subscriber', '1');
+      localStorage.setItem('wisdomvideolink', 'clip.123.mp4');
+      mockCommonService.CheckShortsIsFree.and.returnValue(of(false));
+      component.ngOnInit();
+      tick(200);
+      expect(component.canRender).toBeTrue();
+      component.ngOnDestroy();
+    }));
+  });
+
+  describe('player helpers', () => {
+    it('should report nearby slides and swipe prompt timing', () => {
+      component.currentIndex = 2;
+      expect(component.isSlideVisible(1)).toBeTrue();
+      expect(component.isSlideVisible(5)).toBeFalse();
+      const video = { currentTime: 8, duration: 10, ended: false } as HTMLVideoElement;
+      component.onTimeUpdate({ target: video });
+      expect(component.showSwipePrompt).toBeTrue();
+    });
+
+    it('should mute, unmute, and update header titles', () => {
+      const video = document.createElement('video');
+      video.muted = true;
+      spyOn(video, 'play').and.returnValue(Promise.resolve());
+      (component as any).activeVideoElement = video;
+      component.toggleAudio();
+      expect(component.isMuted).toBeFalse();
+      component.toggleAudio();
+      expect(component.isMuted).toBeTrue();
+      component.onVolumeChange({ target: { muted: true } });
+      expect(component.isMuted).toBeTrue();
+
+      component.isSwipeAllow = true;
+      component.currentIndex = 0;
+      component.wisdomShortOrderList = [{ type: 'Expert tips' }];
+      component.updateHeaderTitle();
+      expect(component.headerTitle).toBe('Expert tips');
+      component.onPopState();
+      component.onUnload();
+    });
   });
 });
+
 

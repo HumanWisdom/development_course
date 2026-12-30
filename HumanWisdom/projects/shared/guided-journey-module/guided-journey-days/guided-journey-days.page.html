@@ -49,7 +49,9 @@
 
                 <!-- ── TRANSCRIPT VIEW: only Back To Audio + transcript text ── -->
                 <ng-container *ngIf="showTranscript">
-                  <div class="row tcenter read-text-row back-to-audio-row" (click)="closeTranscript()">
+                  <div class="row tcenter read-text-row back-to-audio-row" role="button" tabindex="0"
+                    (click)="closeTranscript()" (keydown.enter)="closeTranscript()"
+                    (keydown.space)="$event.preventDefault(); closeTranscript()">
                     <a class="read-text-link">
                       <h6 class="fw_400 lh_140p underline read-text-label back-to-audio-label"
                         [ngClass]="isAdults ? 'fc_D7586B' : 'fc_EE9596'">Back To Audio</h6>
@@ -109,7 +111,9 @@
                   </div>
 
                   <!-- Read Text Link -->
-                  <div class="row tcenter read-text-row" (click)="loadTranscript()">
+                  <div class="row tcenter read-text-row" role="button" tabindex="0"
+                    (click)="loadTranscript()" (keydown.enter)="loadTranscript()"
+                    (keydown.space)="$event.preventDefault(); loadTranscript()">
                     <a class="read-text-link">
                       <h6 class="fw_400 lh_140p underline read-text-label read-text-main"
                         [ngClass]="isAdults ? 'fc_D7586B' : 'fc_EE9596'">Read text</h6>
@@ -161,8 +165,9 @@
                   {{exercise.Description}}
                 </p>
                 <!-- Type 1: Horizontal Card (Image Left, Content Right) -->
-                <div *ngIf="exercise.Type === 1 || !exercise.Type" class="card_type1" role="button"
-                  (click)="onExerciseClick(exercise)">
+                <div *ngIf="exercise.Type === 1 || !exercise.Type" class="card_type1" role="button" tabindex="0"
+                  (click)="onExerciseClick(exercise)" (keydown.enter)="onExerciseClick(exercise)"
+                  (keydown.space)="$event.preventDefault(); onExerciseClick(exercise)">
                   <div class="card_type1_img_container">
                     <img [src]="exercise.imgPath.split(',')[0]" alt="">
                     <div class="icon_overlay" *ngIf="getSectionIcon(exercise)">
@@ -221,8 +226,9 @@
                 </div>
 
                 <!-- Type 2: Vertical Card (Large Image Top) -->
-                <div *ngIf="exercise.Type === 2" class="exercise_card" role="button"
-                  (click)="onExerciseClick(exercise)">
+                <div *ngIf="exercise.Type === 2" class="exercise_card" role="button" tabindex="0"
+                  (click)="onExerciseClick(exercise)" (keydown.enter)="onExerciseClick(exercise)"
+                  (keydown.space)="$event.preventDefault(); onExerciseClick(exercise)">
                   <div class="card_image_container">
                     <img [src]="exercise.imgPath.split(',')[0]" class="card_img" alt="">
                     <div class="icon_overlay" *ngIf="getSectionIcon(exercise)">
@@ -288,11 +294,18 @@
                     <div class="journal_header_divider"></div>
                   </div>
 
-                  <h4 class="journal_title">{{exercise.DisplayTitle}}</h4>
+                  <label *ngIf="isSubscriber || exercise.isFree === '1' || exercise.isFree === 1"
+                    class="journal_title" style="display: block;"
+                    for="journal-response-{{dayNum}}-{{i}}">{{exercise.DisplayTitle}}</label>
+                  <label *ngIf="!isSubscriber && (exercise.isFree === '0' || exercise.isFree === 0)"
+                    class="journal_title" style="display: block;"
+                    for="journal-response-locked-{{dayNum}}-{{i}}">{{exercise.DisplayTitle}}</label>
 
                   <textarea *ngIf="isSubscriber || exercise.isFree === '1' || exercise.isFree === 1"
+                    id="journal-response-{{dayNum}}-{{i}}"
                     placeholder="Tap to answer" [(ngModel)]="exercise.Response" (input)="autoResize($event)"></textarea>
                   <textarea *ngIf="!isSubscriber && (exercise.isFree === '0' || exercise.isFree === 0)"
+                    id="journal-response-locked-{{dayNum}}-{{i}}"
                     [disabled]="true" [readonly]="true" [value]="'Subscribe to use this feature'"></textarea>
 
                   <button class="btn_journal" (click)="submitJournal(exercise)"
@@ -398,14 +411,16 @@
         <div class="col-lg-4 col-md-6 col-sm-6 col-xs-12 footer_days col_cw"
           [ngClass]="isAdults ? 'bg_FFF7E6' : 'bg_stake'">
           <div class="odiv">
-            <div class="day_circle intro_circle"
+            <div class="day_circle intro_circle" role="button" tabindex="0"
               [ngClass]="{'active': currentDay === 0, 'visited': isVisited(0) && currentDay !== 0}"
-              (click)="navigateToDay(0)">
+              (click)="navigateToDay(0)" (keydown.enter)="navigateToDay(0)"
+              (keydown.space)="$event.preventDefault(); navigateToDay(0)">
               <span>Intro</span>
             </div>
-            <div *ngFor="let dayNum of getDaysArray()" class="day_circle"
+            <div *ngFor="let dayNum of getDaysArray()" class="day_circle" role="button" tabindex="0"
               [ngClass]="{'active': currentDay === dayNum, 'visited': isVisited(dayNum) && currentDay !== dayNum, 'none-accessed': !isVisited(dayNum) && currentDay !== dayNum}"
-              (click)="navigateToDay(dayNum)">
+              (click)="navigateToDay(dayNum)" (keydown.enter)="navigateToDay(dayNum)"
+              (keydown.space)="$event.preventDefault(); navigateToDay(dayNum)">
               <span>Day {{dayNum}}</span>
               <span class="none-accessed-dot" *ngIf="!isVisited(dayNum) && currentDay !== dayNum"></span>
             </div>

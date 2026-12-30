@@ -383,14 +383,14 @@ No. HappierMe is a mental wellness and personal growth app and is not intended t
                   </div>
 
                   <div class="accordion-item">
-                    <h2 class="accordion-header" id="heading_c12">
+                    <h2 class="accordion-header" id="heading_c12_about">
                       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#c12" aria-expanded="false" aria-controls="c12">
+                        data-bs-target="#c12_about" aria-expanded="false" aria-controls="c12_about">
                         2. What does the HappierMe app help with?
 
                       </button>
                     </h2>
-                    <div id="c12" class="accordion-collapse collapse" aria-labelledby="heading_c12"
+                    <div id="c12_about" class="accordion-collapse collapse" aria-labelledby="heading_c12_about"
                       data-bs-parent="#accordion_faq_about">
                       <div class="accordion-body">
                        HappierMe helps users work on a wide range of everyday challenges, including     <span class="blog_highlight_black" style="font-size:15px;"> stress, anxiety, overthinking, emotional difficulties, relationships, unhealthy habits, sleep, confidence, self-awareness, focus, and personal growth.</span> The app provides educational content and practical exercises to help users better understand their thoughts, emotions, behaviors, and relationships.
@@ -446,13 +446,13 @@ No. HappierMe is a mental wellness and personal growth app and is not intended t
 
 
                   <div class="accordion-item">
-                    <h2 class="accordion-header" id="heading_c13">
+                    <h2 class="accordion-header" id="heading_c13_dup1">
                       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#c13" aria-expanded="false" aria-controls="c13">
+                        data-bs-target="#c13_dup1" aria-expanded="false" aria-controls="c13_dup1">
 3. Is HappierMe a mental wellness app or a meditation app?
                       </button>
                     </h2>
-                    <div id="c13" class="accordion-collapse collapse" aria-labelledby="heading_c13"
+                    <div id="c13_dup1" class="accordion-collapse collapse" aria-labelledby="heading_c13_dup1"
                       data-bs-parent="#accordion_faq_about">
                       <div class="accordion-body">
                        HappierMe is more than a meditation app. While it includes meditation, breathing exercises, and mindfulness practices, it also provides podcasts, short videos, blogs, journaling, microlearning, wellness surveys, emotional intelligence resources, relationship guidance, habit-building tools, coaching access, community experiences, and AI-guided content discovery through Olly AI.
@@ -467,13 +467,13 @@ No. HappierMe is a mental wellness and personal growth app and is not intended t
                     </div>
                   </div>
                   <div class="accordion-item">
-                    <h2 class="accordion-header" id="heading_c13">
+                    <h2 class="accordion-header" id="heading_c13_dup2">
                       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#c13" aria-expanded="false" aria-controls="c13">
+                        data-bs-target="#c13_dup2" aria-expanded="false" aria-controls="c13_dup2">
 3. Is HappierMe a mental wellness app or a meditation app?
                       </button>
                     </h2>
-                    <div id="c13" class="accordion-collapse collapse" aria-labelledby="heading_c13"
+                    <div id="c13_dup2" class="accordion-collapse collapse" aria-labelledby="heading_c13_dup2"
                       data-bs-parent="#accordion_faq_about">
                       <div class="accordion-body">
                        HappierMe is more than a meditation app. While it includes meditation, breathing exercises, and mindfulness practices, it also provides podcasts, short videos, blogs, journaling, microlearning, wellness surveys, emotional intelligence resources, relationship guidance, habit-building tools, coaching access, community experiences, and AI-guided content discovery through Olly AI.
@@ -488,13 +488,13 @@ No. HappierMe is a mental wellness and personal growth app and is not intended t
                     </div>
                   </div>
                   <div class="accordion-item">
-                    <h2 class="accordion-header" id="heading_c13">
+                    <h2 class="accordion-header" id="heading_c13_dup3">
                       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#c13" aria-expanded="false" aria-controls="c13">
+                        data-bs-target="#c13_dup3" aria-expanded="false" aria-controls="c13_dup3">
 3. Is HappierMe a mental wellness app or a meditation app?
                       </button>
                     </h2>
-                    <div id="c13" class="accordion-collapse collapse" aria-labelledby="heading_c13"
+                    <div id="c13_dup3" class="accordion-collapse collapse" aria-labelledby="heading_c13_dup3"
                       data-bs-parent="#accordion_faq_about">
                       <div class="accordion-body">
                        HappierMe is more than a meditation app. While it includes meditation, breathing exercises, and mindfulness practices, it also provides podcasts, short videos, blogs, journaling, microlearning, wellness surveys, emotional intelligence resources, relationship guidance, habit-building tools, coaching access, community experiences, and AI-guided content discovery through Olly AI.
@@ -509,13 +509,13 @@ No. HappierMe is a mental wellness and personal growth app and is not intended t
                     </div>
                   </div>
                   <div class="accordion-item">
-                    <h2 class="accordion-header" id="heading_c13">
+                    <h2 class="accordion-header" id="heading_c13_dup4">
                       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#c13" aria-expanded="false" aria-controls="c13">
+                        data-bs-target="#c13_dup4" aria-expanded="false" aria-controls="c13_dup4">
 3. Is HappierMe a mental wellness app or a meditation app?
                       </button>
                     </h2>
-                    <div id="c13" class="accordion-collapse collapse" aria-labelledby="heading_c13"
+                    <div id="c13_dup4" class="accordion-collapse collapse" aria-labelledby="heading_c13_dup4"
                       data-bs-parent="#accordion_faq_about">
                       <div class="accordion-body">
                        HappierMe is more than a meditation app. While it includes meditation, breathing exercises, and mindfulness practices, it also provides podcasts, short videos, blogs, journaling, microlearning, wellness surveys, emotional intelligence resources, relationship guidance, habit-building tools, coaching access, community experiences, and AI-guided content discovery through Olly AI.
@@ -530,13 +530,13 @@ No. HappierMe is a mental wellness and personal growth app and is not intended t
                     </div>
                   </div>
                   <div class="accordion-item">
-                    <h2 class="accordion-header" id="heading_c13">
+                    <h2 class="accordion-header" id="heading_c13_dup5">
                       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#c13" aria-expanded="false" aria-controls="c13">
+                        data-bs-target="#c13_dup5" aria-expanded="false" aria-controls="c13_dup5">
 3. Is HappierMe a mental wellness app or a meditation app?
                       </button>
                     </h2>
-                    <div id="c13" class="accordion-collapse collapse" aria-labelledby="heading_c13"
+                    <div id="c13_dup5" class="accordion-collapse collapse" aria-labelledby="heading_c13_dup5"
                       data-bs-parent="#accordion_faq_about">
                       <div class="accordion-body">
                        HappierMe is more than a meditation app. While it includes meditation, breathing exercises, and mindfulness practices, it also provides podcasts, short videos, blogs, journaling, microlearning, wellness surveys, emotional intelligence resources, relationship guidance, habit-building tools, coaching access, community experiences, and AI-guided content discovery through Olly AI.

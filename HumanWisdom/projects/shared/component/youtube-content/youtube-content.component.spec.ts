@@ -1,4 +1,4 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { ComponentFixture, TestBed, fakeAsync, tick } from '@angular/core/testing';
 import { YoutubeContentComponent } from './youtube-content.component';
 import { ActivatedRoute, Router } from '@angular/router';
 import { DomSanitizer } from '@angular/platform-browser';
@@ -36,8 +36,9 @@ describe('YoutubeContentComponent', () => {
       }
     };
 
-    mockRouter = jasmine.createSpyObj('Router', ['navigate']);
+    mockRouter = jasmine.createSpyObj('Router', ['navigate', 'navigateByUrl'], { url: '/adults/events/event' });
     mockRouter.navigate.and.returnValue(Promise.resolve(true));
+    mockRouter.navigateByUrl.and.returnValue(Promise.resolve(true));
 
     mockDomSanitizer = jasmine.createSpyObj('DomSanitizer', ['bypassSecurityTrustResourceUrl']);
     mockDomSanitizer.bypassSecurityTrustResourceUrl.and.returnValue('safe-url' as any);
@@ -227,15 +228,42 @@ describe('YoutubeContentComponent', () => {
     it('should navigate to back link when available', () => {
       mockNavigationService.navigateToBackLink.and.returnValue('/back-url');
       component.goBack();
-      expect(mockRouter.navigate).toHaveBeenCalledWith(['/back-url']);
+      expect(mockRouter.navigateByUrl).toHaveBeenCalledWith('/back-url');
     });
 
     it('should call location.back when no back link available', () => {
       mockNavigationService.navigateToBackLink.and.returnValue(null);
+      component.headerTitle = 'Other';
       component.goBack();
       expect(mockLocation.back).toHaveBeenCalled();
     });
+
+    it('should return to events for the Events header', () => {
+      mockNavigationService.navigateToBackLink.and.returnValue(null);
+      component.headerTitle = 'Events';
+      component.isAdults = true;
+      component.goBack();
+      expect(mockRouter.navigate).toHaveBeenCalledWith(['/adults/events/events-index']);
+    });
+
+    it('should skip home back links and return through stored navigation', () => {
+      mockNavigationService.navigateToBackLink.and.returnValue('/adults/home');
+      spyOn(SharedService, 'getDataFromLocalStorage').and.returnValue('/adults/search');
+      component.goBack();
+      expect(mockRouter.navigateByUrl).toHaveBeenCalledWith('/adults/search');
+    });
+
+    it('should return to relationships after a curated event', () => {
+      mockNavigationService.navigateToBackLink.and.returnValue(null);
+      spyOn(SharedService, 'getDataFromLocalStorage').and.returnValue(null);
+      localStorage.setItem('relationshipsEventSource', 'true');
+      component.headerTitle = 'Other';
+      component.isAdults = true;
+      component.goBack();
+      expect(mockRouter.navigate).toHaveBeenCalledWith(['/adults/relationships/s47000']);
+    });
   });
+
 
   describe('getclcickevent', () => {
     it('should click enablepopup element when event is enablepopup', () => {
@@ -255,6 +283,81 @@ describe('YoutubeContentComponent', () => {
       component.getclcickevent('other-event');
       expect(mockElement.click).not.toHaveBeenCalled();
     });
+  });
+
+  describe('player controls', () => {
+    it('should format time and build a thumbnail url', () => {
+      expect(component.formatTime(0)).toBe('0:00');
+      expect(component.formatTime(75)).toBe('1:15');
+      component.imgUrl = '';
+      component.linkcode = 'abc123';
+      expect(component.getThumbnailUrl()).toContain('abc123');
+      component.imgUrl = 'https://cdn.example.com/a.jpg';
+      expect(component.getThumbnailUrl()).toBe('https://cdn.example.com/a.jpg');
+    });
+
+    it('should fall back to a YouTube thumbnail on image error', () => {
+      component.linkcode = 'abc123';
+      const event = { target: { src: 'https://cdn.example.com/missing.jpg' } };
+      component.onThumbnailError(event);
+      expect(event.target.src).toContain('abc123');
+    });
+
+    it('should show and hide player controls', fakeAsync(() => {
+      component.isPaused = false;
+      component.onPlayerAreaMouseMove();
+      expect(component.showControls).toBeTrue();
+      tick(2500);
+      expect(component.showControls).toBeFalse();
+      component.isPaused = true;
+      component.onPlayerAreaMouseLeave();
+      expect(component.showControls).toBeFalse();
+    }));
+
+    it('should toggle play, captions, and progress', () => {
+      (component as any).ytPlayer = {
+        pauseVideo: jasmine.createSpy('pauseVideo'),
+        playVideo: jasmine.createSpy('playVideo'),
+        loadModule: jasmine.createSpy('loadModule'),
+        setOption: jasmine.createSpy('setOption'),
+        unloadModule: jasmine.createSpy('unloadModule')
+      };
+      component.isPaused = false;
+      component.togglePlayPause();
+      expect((component as any).ytPlayer.pauseVideo).toHaveBeenCalled();
+      component.toggleCc();
+      expect(component.isCcOn).toBeTrue();
+      component.toggleCc();
+      expect(component.isCcOn).toBeFalse();
+      component.duration = 100;
+      const bar = document.createElement('div');
+      spyOn(bar, 'getBoundingClientRect').and.returnValue({ left: 0, width: 100 } as DOMRect);
+      component.onProgressBarClick({ currentTarget: bar, clientX: 40 } as any);
+      expect(component.progressPercent).toBe(40);
+    });
+
+    it('should handle YouTube postMessage state updates', () => {
+      component.ngOnInit();
+      window.dispatchEvent(new MessageEvent('message', { data: JSON.stringify({ event: 'onStateChange', info: 1 }) }));
+      expect(component.isPaused).toBeFalse();
+      window.dispatchEvent(new MessageEvent('message', { data: JSON.stringify({ event: 'onStateChange', info: 2 }) }));
+      expect(component.isPaused).toBeTrue();
+      window.dispatchEvent(new MessageEvent('message', { data: JSON.stringify({ event: 'infoDelivery', info: { currentTime: 12, duration: 40 } }) }));
+      expect(component.currentTime).toBe(12);
+      expect(component.duration).toBe(40);
+      component.ngOnDestroy();
+    });
+
+    it('should load YouTube title details', fakeAsync(() => {
+      spyOn(window, 'fetch').and.returnValue(Promise.resolve({
+        json: () => Promise.resolve({ title: 'Talk', author_name: 'Host' })
+      } as any));
+      component.linkcode = 'abc123';
+      component.fetchYouTubeDetails();
+      tick();
+      expect(component.ytVideoTitle).toBe('Talk');
+      expect(component.ytAuthorName).toBe('Host');
+    }));
   });
 });
 

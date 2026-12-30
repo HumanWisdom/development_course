@@ -87,9 +87,9 @@
 
                 <h4 class="mtb0px blog_desc">
                     Explore the
-                    <a href="https://happierme.app/adults/stress" class="blog_highlight_peach td_underline" target="_blank">stress</a>
+                    <a href="https://happierme.app/adults/stress" class="blog_highlight_peach td_underline"  aria-label="stress"target="_blank">stress</a>
                     and
-                    <a href="https://happierme.app/adults/fear-anxiety" class="blog_highlight_peach td_underline" target="_blank">anxiety</a>
+                    <a href="https://happierme.app/adults/fear-anxiety" aria-label="anxiety" class="blog_highlight_peach td_underline" target="_blank">anxiety</a>
                     modules to find out more.
                 </h4>
 <!-- <iframe width="560" height="315" src="https://www.youtube.com/embed/9xMbiLx7y1g?si=xGqYXDbawz0m5o13" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
@@ -131,7 +131,7 @@
 
                 <h4 class="mtb0px blog_desc">
                     Explore the
-                    <a href="https://happierme.app/adults/making-better-decisions" class="blog_highlight_peach td_underline" target="_blank">Making Better Decisions</a>
+                    <a href="https://happierme.app/adults/making-better-decisions" class="blog_highlight_peach td_underline" target="_blank" aria-label="making better desicion">Making Better Decisions</a>
                     module to find out more.
                 </h4>
 
@@ -169,10 +169,10 @@
 
                 <h4 class="mtb0px blog_desc">
                     To find out more, explore the modules on
-                    <a href="https://happierme.app/adults/conditioning" class="blog_highlight_peach td_underline" target="_blank">Conditioning</a>,
-                    <a href="https://happierme.app/adults/communication" class="blog_highlight_peach td_underline" target="_blank">Communication</a>,
+                    <a href="https://happierme.app/adults/conditioning" class="blog_highlight_peach td_underline" target="_blank" aria-label="conditioning">Conditioning</a>,
+                    <a href="https://happierme.app/adults/communication" class="blog_highlight_peach td_underline" target="_blank" aria-label="communication">Communication</a>,
                     and
-                    <a href="https://happierme.app/adults/relationships" class="blog_highlight_peach td_underline" target="_blank">Relationships</a>.
+                    <a href="https://happierme.app/adults/relationships" class="blog_highlight_peach td_underline" target="_blank" aria-label="relationship">Relationships</a>.
                 </h4>
 
                 <!-- 4 -->
@@ -208,10 +208,10 @@
 
                 <h4 class="mtb0px blog_desc">
                     To find out more, explore the modules on
-                    <a href="https://happierme.app/adults/comparison" class="blog_highlight_peach td_underline" target="_blank">Comparison</a>,
-                    <a href="https://happierme.app/adults/emotional-needs" class="blog_highlight_peach td_underline" target="_blank">Emotional Needs</a>,
+                    <a href="https://happierme.app/adults/comparison" class="blog_highlight_peach td_underline" target="_blank" aria-label="comparsion">Comparison</a>,
+                    <a href="https://happierme.app/adults/emotional-needs" class="blog_highlight_peach td_underline" target="_blank" aria-label="emotional needs">Emotional Needs</a>,
                     and a
-                    <a href="https://happierme.app/adults/audiopage/~podcasts~7.mp3/7/T/The-positive-mindset" class="blog_highlight_peach td_underline" target="_blank">Positive Mindset</a>.
+                    <a href="https://happierme.app/adults/audiopage/~podcasts~7.mp3/7/T/The-positive-mindset" class="blog_highlight_peach td_underline" target="_blank" aria-label="positive mindset">Positive Mindset</a>.
                 </h4>
 
                 <!-- 5 -->
@@ -243,10 +243,10 @@
 
                 <h4 class="mtb0px blog_desc">
                     To find out more, explore the modules on
-                    <a href="https://happierme.app/adults/happiness" class="blog_highlight_peach td_underline" target="_blank">Happiness</a>,
-                    <a href="https://happierme.app/adults/pathway/develop-a-calm-mind" class="blog_highlight_peach td_underline" target="_blank">A Calm Mind</a>,
+                    <a href="https://happierme.app/adults/happiness" class="blog_highlight_peach td_underline" target="_blank" aria-label="happiness">Happiness</a>,
+                    <a href="https://happierme.app/adults/pathway/develop-a-calm-mind" class="blog_highlight_peach td_underline" target="_blank" aria-label="calm mind">A Calm Mind</a>,
                     and
-                    <a href="https://happierme.app/adults/work" class="blog_highlight_peach td_underline" target="_blank">Work</a>.
+                    <a href="https://happierme.app/adults/work" class="blog_highlight_peach td_underline" target="_blank" aria-label="work">Work</a>.
                 </h4>
 
                 <!-- links -->
@@ -256,20 +256,20 @@
 
                 <h4 class="mtb0px blog_desc">
                     1. HappierMe
-                    <a href="https://happierme.app/" class="blog_highlight_peach td_underline" target="_blank">Website</a>
+                    <a href="https://happierme.app/" class="blog_highlight_peach td_underline" target="_blank" aria-label="website">Website</a>
                     <br>
-                    2. <a href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php" class="blog_highlight_peach td_underline" target="_blank">How to manage your own mental health</a>
+                    2. <a href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php" class="blog_highlight_peach td_underline" target="_blank" aria-label="mental health"> How to manage your own mental health</a>
                     <br>
                     3. Subscribe to our
-                    <a href="https://happierme.app/pages/newsletter.php" class="blog_highlight_peach td_underline" target="_blank">newsletter</a>
+                    <a href="https://happierme.app/pages/newsletter.php" class="blog_highlight_peach td_underline" target="_blank" aria-label ="newsletter">newsletter</a>
                     <br>
                     4. Follow us on
-                    <a href="https://www.instagram.com/happierme_app/" class="blog_highlight_peach td_underline" target="_blank">social media</a>
+                    <a href="https://www.instagram.com/happierme_app/" class="blog_highlight_peach td_underline" target="_blank" aria-label="social media">social media</a>
                     <br>
                     5. Join our
-                    <a href="https://www.facebook.com/groups/humanwisdom.me/" class="blog_highlight_peach td_underline" target="_blank">Facebook group</a>
+                    <a href="https://www.facebook.com/groups/humanwisdom.me/" class="blog_highlight_peach td_underline" target="_blank" aria-label="facebook group">Facebook group</a>
                     and
-                    <a href="https://www.linkedin.com/groups/12541157/" class="blog_highlight_peach td_underline" target="_blank">LinkedIn Group</a>
+                    <a href="https://www.linkedin.com/groups/12541157/" class="blog_highlight_peach td_underline" target="_blank" aria-label="linkedin group">LinkedIn Group</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
