@@ -28,7 +28,7 @@ describe('NavigationService', () => {
       providers: [
         NavigationService,
         { provide: Router, useValue: mockRouter },
-        { provide: Location, useValue: jasmine.createSpyObj('Location', ['back']) }
+        { provide: Location, useValue: jasmine.createSpyObj('Location', ['back', 'replaceState', 'go']) }
       ]
     });
 
@@ -236,4 +236,57 @@ describe('NavigationService', () => {
       expect(service.getBackLink()).toBe('/adults/micro-learning');
     });
   });
+
+  describe('direct entry and fallbacks', () => {
+    it('should inject events history on a first direct visit', () => {
+      (service as any).isFirstNavigation = true;
+      (service as any).history = [];
+      mockRouter.getCurrentNavigation.and.returnValue(null);
+      service.addToHistory('/adults/events/event');
+      expect(service.getHistoryLength()).toBeGreaterThan(1);
+    });
+
+    it('should inject find-answers history on a first direct visit', () => {
+      (service as any).isFirstNavigation = true;
+      (service as any).hasInjectedFindAnswersHistory = false;
+      (service as any).history = [];
+      mockRouter.getCurrentNavigation.and.returnValue(null);
+      service.addToHistory('/adults/find-answers/why-do-i-a12');
+      expect(service.getHistoryLength()).toBeGreaterThan(1);
+    });
+
+    it('should return listing fallbacks when history is empty', () => {
+      const cases: Array<[string, string]> = [
+        ['/adults/blog-article/1', '/adults/blogs'],
+        ['/adults/blogs', '/adults/search'],
+        ['/adults/events/event', '/adults/events'],
+        ['/adults/events', '/adults/search'],
+        ['/adults/feel-better-now/clip', '/adults/feel-better-now'],
+        ['/adults/coach/profile/1', '/adults/coach'],
+        ['/adults/wisdom-stories/1', '/adults/wisdom-stories'],
+        ['/adults/wellness-survey', '/adults/wisdom-survey'],
+        ['/adults/audio-meditation/audiopage/a', '/adults/audio-meditation'],
+        ['/adults/wisdom-shorts/clip', '/adults/wisdom-shorts'],
+        ['/adults/micro-learning/inner/3', '/adults/micro-learning'],
+        ['/adults/guided-journeys/day/1', '/adults/guided-journeys'],
+        ['/adults/onboarding/myprogram', '/adults/today']
+      ];
+      cases.forEach(([url, expected]) => {
+        Object.defineProperty(mockRouter, 'url', { get: () => url, configurable: true });
+        (service as any).history = [];
+        expect(service.navigateToBackLink()).toBe(expected);
+      });
+    });
+
+    it('should leave guided-journey and find-answers listings through history', () => {
+      Object.defineProperty(mockRouter, 'url', { get: () => '/adults/guided-journeys', configurable: true });
+      (service as any).history = ['/adults/search', '/adults/guided-journeys/day/1', '/adults/guided-journeys'];
+      expect(service.navigateToBackLink()).toBe('/adults/search');
+
+      Object.defineProperty(mockRouter, 'url', { get: () => '/adults/find-answers/why-do-i', configurable: true });
+      (service as any).history = ['/adults/search', '/adults/find-answers/why-do-i-a12', '/adults/find-answers/why-do-i'];
+      expect(service.navigateToBackLink()).toBe('/adults/search');
+    });
+  });
 });
+
