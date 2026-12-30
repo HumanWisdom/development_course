@@ -225,7 +225,7 @@ meditation
 
                 <h4 class="mtb0px blog_desc">
                     1. Benefits of mindfulness:
-                    <a href="https://happierme.app/blogs/10-ways-understanding-your-mind-could-transform-your-life.php" class="blog_highlight_peach td_underline" target="_blank">10 ways understanding your mind could transform your life</a>
+                    <a href="https://happierme.app/blogs/10-ways-understanding-your-mind-could-transform-your-life.php" class="blog_highlight_peach td_underline" target="_blank" aria-label="10 ways understanding your mind">10 ways understanding your mind could transform your life</a>
                     <br>
                     2. Emotional intelligence and relationships:
                     <a href="https://happierme.app/blogs/self-Awareness-can-help-relationships-flourish.php" class="blog_highlight_peach td_underline" target="_blank" aria-label="self awarness">Self-awareness can help relationships flourish</a>
