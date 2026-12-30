@@ -160,23 +160,23 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  1. HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app">Website</a>
+                  1. HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="website">Website</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  2. <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php">How to manage your own mental health</a>
+                  2. <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php" aria-label="mental health">How to manage your own mental health</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  3. <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter.php">Subscribe to our newsletter</a>
+                  3. <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter.php" aria-label="newsletter">Subscribe to our newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  4. <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank">Follow us on social media</a>
+                  4. <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank" aria-label="social media">Follow us on social media</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  5. Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/share/g/14UB1G6M97/?mibextid=K35XfP" target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank">LinkedIn Group</a>
+                  5. Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/share/g/14UB1G6M97/?mibextid=K35XfP" target="_blank" aria-label="facebook">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank" aria-label="linkdin">LinkedIn Group</a>
                 </h4>
               </div>
             </div>
