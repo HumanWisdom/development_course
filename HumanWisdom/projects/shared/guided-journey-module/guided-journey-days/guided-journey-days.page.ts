@@ -75,7 +75,7 @@ export class GuidedJourneyDaysPage implements OnInit {
       
       let dayChanged = false;
       if (dayParam !== undefined && dayParam !== null && dayParam !== '') {
-        const newDay = parseInt(dayParam);
+        const newDay = Number.parseInt(dayParam, 10);
         if (this.currentDay !== newDay) {
           this.currentDay = newDay;
           dayChanged = true;
@@ -211,13 +211,13 @@ export class GuidedJourneyDaysPage implements OnInit {
             id: journeyId,
             title: journey.Title || journey.title || journey.JourneyName || journey.Name,
             subtitle: journey.Subtitle || journey.subtitle,
-            description: (journey.Description || journey.description || '').replace(/\s*\(\d+\s*days?\)\s*$/i, '').trim(),
+            description: (journey.Description || journey.description || '').trim().replace(/\(\d+\s*days?\)$/i, '').trim(),
             imgUrl: this.getImgUrl(journey.ImageUrl || journey.ImgUrl || journey.imgUrl || journey.imageUrl),
             audioUrl: journey.AudioUrl || journey.audioUrl || journey.Audio || journey.audio
                       || `https://d1tenzemoxuh75.cloudfront.net/guided_journeys/intro/${journeyId}.mp3`,
           };
           if (journey.Days && this.totalDays === 0 && this.allDaysData.length === 0) {
-            this.totalDays = parseInt(journey.Days);
+            this.totalDays = Number.parseInt(journey.Days, 10);
           }
         }
       }
@@ -233,11 +233,11 @@ export class GuidedJourneyDaysPage implements OnInit {
       if (res && Array.isArray(res)) {
         // Exclude Day 100 items from guided-journey-days completely (only for end screen)
         const filteredRes = res.filter(item => {
-          const dayNum = parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day);
+          const dayNum = Number.parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day, 10);
           return dayNum !== 100;
         });
 
-        const dayNumbers = filteredRes.map(item => parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day)).filter(n => !isNaN(n));
+        const dayNumbers = filteredRes.map(item => Number.parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day, 10)).filter(n => !Number.isNaN(n));
         if (dayNumbers.length > 0) {
           this.totalDays = Math.max(...dayNumbers);
         }
@@ -258,7 +258,7 @@ export class GuidedJourneyDaysPage implements OnInit {
           }
 
           if (timing && subTitle) {
-            subTitle = subTitle.replace(timing, '').replace(/^[,\s•–-]+|[,\s•–-]+$/g, '').trim();
+            subTitle = this.trimEdgeChars(subTitle.replace(timing, ''), ',•–-', ',•–-', true);
           }
 
           const section = (item.Section || '').toUpperCase().trim();
@@ -269,7 +269,7 @@ export class GuidedJourneyDaysPage implements OnInit {
           return {
             ...item,
             Description: item.Description ? item.Description.trim() : item.Description,
-            Type: item.type ? parseInt(item.type) : 1,
+            Type: item.type ? Number.parseInt(item.type, 10) : 1,
             Title: rawTitle,
             DisplayTitle: (isQuoteSection && parsedQuote.quoteText) ? parsedQuote.quoteText : mainTitle,
             DisplaySubtitle: subTitle,
@@ -337,8 +337,8 @@ export class GuidedJourneyDaysPage implements OnInit {
       }
     }
 
-    quoteText = quoteText.replace(/^[“"']+|[”"']+$/g, '').trim();
-    quoteAuthor = quoteAuthor.replace(/^[.\s—–-]+|[.\s—–-]+$/g, '').trim();
+    quoteText = this.trimEdgeChars(quoteText, '“"\'', '”"\'', false).trim();
+    quoteAuthor = this.trimEdgeChars(quoteAuthor, '.—–-', '.—–-', true);
 
     return { quoteText, quoteAuthor };
   }
@@ -356,7 +356,7 @@ export class GuidedJourneyDaysPage implements OnInit {
       const timingMatch = subTitle.match(/\b(?:\d{1,2}:)?\d{1,2}:\d{2}\b|\b\d+\s*(?:mins?|minutes?|sec|seconds?)\b/i);
       if (timingMatch) {
         extractedTiming = timingMatch[0];
-        subTitle = subTitle.replace(timingMatch[0], '').replace(/^[,\s•–-]+|[,\s•–-]+$/g, '').trim();
+        subTitle = this.trimEdgeChars(subTitle.replace(timingMatch[0], ''), ',•–-', ',•–-', true);
       }
       
       let separator = '';
@@ -393,7 +393,7 @@ export class GuidedJourneyDaysPage implements OnInit {
       
       if (sessionName) {
         if (extractedTiming) {
-          sessionName = sessionName.replace(extractedTiming, '').replace(/^[,\s•–-]+|[,\s•–-]+$/g, '').trim();
+          sessionName = this.trimEdgeChars(sessionName.replace(extractedTiming, ''), ',•–-', ',•–-', true);
         }
         if (sessionName) {
           sessionName = sessionName.charAt(0).toUpperCase() + sessionName.slice(1).toLowerCase();
@@ -455,7 +455,7 @@ export class GuidedJourneyDaysPage implements OnInit {
       text = parsed.quoteText || raw;
     }
     text = text.trim();
-    text = text.replace(/^[“"']+|[”"']+$/g, '').trim();
+    text = this.trimEdgeChars(text, '“"\'', '”"\'', false).trim();
     if (text) {
       text = `“${text}”`;
     }
@@ -469,10 +469,10 @@ export class GuidedJourneyDaysPage implements OnInit {
       return '';
     }
     if (exercise.Author || exercise.author) {
-      return (exercise.Author || exercise.author).replace(/^[.\s—–-]+|[.\s—–-]+$/g, '').trim();
+      return this.trimEdgeChars(exercise.Author || exercise.author, '.—–-', '.—–-', true);
     }
     if (exercise.QuoteAuthor) {
-      return exercise.QuoteAuthor.replace(/^[.\s—–-]+|[.\s—–-]+$/g, '').trim();
+      return this.trimEdgeChars(exercise.QuoteAuthor, '.—–-', '.—–-', true);
     }
     let raw = exercise.Title || exercise.DisplayTitle || exercise.Description || '';
     const parsed = this.parseQuoteTitle(raw);
@@ -520,7 +520,7 @@ export class GuidedJourneyDaysPage implements OnInit {
 
     if (!/<[a-z][\s\S]*>/i.test(html)) {
       const lines = html.split('\n')
-        .map(l => l.replace(/^[\s\u00A0\u200B]+/, '').replace(/[\s\u00A0\u200B]+$/, ''))
+        .map(l => this.trimEdgeChars(l, '\u00A0\u200B', '\u00A0\u200B', true))
         .filter(l => l.length > 0);
       if (lines.length > 1) {
         html = lines.map((line, idx) => `<p style="${idx === lines.length - 1 ? 'margin-bottom: 0;' : 'margin-bottom: 14px;'}">${escapeHtml(line)}</p>`).join('');
@@ -701,12 +701,12 @@ export class GuidedJourneyDaysPage implements OnInit {
 
   updateDisplayData() {
     this.displayExercises = this.allDaysData.filter(item => {
-      const dayNum = parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day);
+      const dayNum = Number.parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day, 10);
       return dayNum === this.currentDay;
     });
     
     // Calculate total days excluding 100
-    const days = this.allDaysData.map(item => parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day)).filter(n => !isNaN(n) && n !== 100);
+    const days = this.allDaysData.map(item => Number.parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day, 10)).filter(n => !Number.isNaN(n) && n !== 100);
     if (days.length > 0) {
       this.totalDays = Math.max(...days);
     }
@@ -742,7 +742,7 @@ export class GuidedJourneyDaysPage implements OnInit {
     if (day === 0) return true; 
 
     const dayExercises = this.allDaysData.filter(item => {
-      const dayNum = parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day);
+      const dayNum = Number.parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day, 10);
       return dayNum === day;
     });
 
@@ -753,7 +753,7 @@ export class GuidedJourneyDaysPage implements OnInit {
 
   getExercisesForDay(day: number) {
     return this.allDaysData.filter(item => {
-      const dayNum = parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day);
+      const dayNum = Number.parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day, 10);
       return dayNum === day;
     });
   }
@@ -918,5 +918,31 @@ export class GuidedJourneyDaysPage implements OnInit {
 
   getDaysArray() {
     return Array.from({ length: this.totalDays }, (_, i) => i + 1);
+  }
+
+  private trimEdgeChars(value: string, startChars: string, endChars: string, includeWhitespace = false): string {
+    if (!value) return '';
+    let start = 0;
+    let end = value.length;
+
+    while (start < end) {
+      const ch = value[start];
+      if (startChars.includes(ch) || (includeWhitespace && ch.trim() === '')) {
+        start++;
+      } else {
+        break;
+      }
+    }
+
+    while (end > start) {
+      const ch = value[end - 1];
+      if (endChars.includes(ch) || (includeWhitespace && ch.trim() === '')) {
+        end--;
+      } else {
+        break;
+      }
+    }
+
+    return value.slice(start, end);
   }
 }
