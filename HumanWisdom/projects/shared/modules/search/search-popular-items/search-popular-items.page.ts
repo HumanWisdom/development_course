@@ -80,11 +80,13 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
 
     this.search = decodeURIComponent(this.route.snapshot.paramMap.get('word'))
     let rem = localStorage.getItem('remember');
-    if (!rem || rem === 'F' && localStorage.getItem("isloggedin") === 'T') {
+    /* if (!rem || rem === 'F' && localStorage.getItem("isloggedin") === 'T') {
       this.UserID = JSON.parse(localStorage.getItem("userId"))
     } else {
       this.UserID = JSON.parse(localStorage.getItem("userId"))
-    }
+    } */
+    this.UserID = JSON.parse(localStorage.getItem("userId"))
+
     if (this.UserID == null) {
       this.UserID = JSON.parse(sessionStorage.getItem("userId"))
     }
@@ -275,7 +277,7 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
       return;
     }
     const id = Number(item['ScenarioID']);
-    if (!isNaN(id)) {
+    if (!Number.isNaN(id)) {
       this.onboardingService.clickStory(id).subscribe({ next: () => {}, error: () => {} });
     }
     this.router.navigateByUrl(SharedService.getprogramName() + item['url']);
@@ -390,7 +392,7 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
     if (this.searchData && this.searchData.WisdomStoriesRes && this.searchData.WisdomStoriesRes.length > 0) {
       this.searchData.WisdomStoriesRes.forEach((s: any) => {
         const id = Number(s['ScenarioID']);
-        if (!isNaN(id)) {
+        if (!Number.isNaN(id)) {
           this.onboardingService.CheckStoryIsFree(id).subscribe({
             next: (res) => { this.storyFreeMap[id] = !!res; },
             error: () => { this.storyFreeMap[id] = false; }
@@ -619,7 +621,10 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
       error: () => {}
     });
     let media = (data.MediaUrl || '').toString().trim();
-    media = media.replace(/`/g, '');
+    // media = media.replace(/`/g, '');
+        // media = media.replaceAll(/`/g, '');
+        media = media.replaceAll('`', '');
+
     if (media.includes('https://d1tenzemoxuh75.cloudfront.net/')) {
       media = media.replaceAll('https://d1tenzemoxuh75.cloudfront.net/', '/');
     }
@@ -686,8 +691,8 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
       return;
     }
     const idPart = (video || '').split('/')[3] || '';
-    const id = val['RowID'] || (!isNaN(Number(idPart.split('.')[1])) ? Number(idPart.split('.')[1]) : null);
-    if (id !== null && id !== undefined && !isNaN(id)) {
+    const id = val['RowID'] || (!Number.isNaN(Number(idPart.split('.')[1])) ? Number(idPart.split('.')[1]) : null);
+    if (id !== null && id !== undefined && !Number.isNaN(id)) {
       const itemType = (val['Type'] || val['type'] || val['Category'] || val['category'] || '').toString().toLowerCase();
       if (itemType === 'real-life stories' || itemType === 'real_life' || itemType === 'conversations' || itemType === 'conversation' || itemType === 'teentalks' || itemType === 'teentalk' || itemType === 'realstories') {
         this.commonService.clickConversationVideos(id).subscribe({ next: () => {}, error: () => {} });
