@@ -91,7 +91,7 @@ export class GuidedJourneyIntroPage implements OnInit {
             imgUrl: this.getImgUrl(journey.ImageUrl || journey.ImgUrl || journey.imgUrl || journey.imageUrl),
           };
           if (journey.Days) {
-            this.totalDays = parseInt(journey.Days);
+            this.totalDays = Number.parseInt(journey.Days, 10);
           }
         }
       }
@@ -109,7 +109,7 @@ export class GuidedJourneyIntroPage implements OnInit {
       if (res && Array.isArray(res)) {
         this.allDaysData = res;
         if (this.totalDays === 0) {
-          const days = res.map(item => parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day)).filter(n => !isNaN(n));
+          const days = res.map(item => Number.parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day, 10)).filter(n => !Number.isNaN(n));
           this.totalDays = days.length > 0 ? Math.max(...days) : 0;
         }
       }
@@ -158,7 +158,7 @@ export class GuidedJourneyIntroPage implements OnInit {
     if (day === 0) return true;
 
     const dayExercises = this.allDaysData.filter(item => {
-      const dayNum = parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day);
+      const dayNum = Number.parseInt(item.Days_No || item.DayNo || item.dayNo || item.Day_No || item.day, 10);
       return dayNum === day;
     });
 
