@@ -2969,18 +2969,18 @@ body.page-healthcare #bring_happierme #Request-Demo:active {
   }
 }
 
-/* Work — Explore our blog (Figma 13522:13063: title 36/600/120%, 60px to cards; link #d7586b → hover #803358) */
+/* Work — Explore our blog: match index title-to-cards gap (40px) */
 body.page-work .work-blog-section {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 60px;
-  padding-bottom: 80px !important;
+  gap: 40px;
+  padding-bottom: 60px !important;
 }
 
 @media (min-width: 768px) {
   body.page-work .work-blog-section {
-    padding-bottom: 80px !important;
+    padding-bottom: 60px !important;
     margin-bottom: 0 !important;
   }
 
@@ -3014,7 +3014,7 @@ body.page-work .work-blog-section>.row.center_flex {
   margin: 0 !important;
 }
 
-/* Figma: 470×370 tiles, 40px gap, 2 visible + peek */
+/* Match index Explore our blog: 470×370 tiles, 20px gap, 2 visible + peek */
 body.page-work .work-blog-wrap,
 body.page-work .work-blog-section .owl_blog {
   width: 100%;
@@ -3053,7 +3053,7 @@ body.page-work .owl_blog>.owl-carousel>.owl-dots {
   }
 
   body.page-work .owl_blog .owl-carousel .owl-item {
-    margin-right: 40px !important;
+    margin-right: 20px !important;
     padding-left: 0 !important;
     padding-right: 0 !important;
   }
@@ -3070,7 +3070,7 @@ body.page-work .owl_blog>.owl-carousel>.owl-dots {
   }
 }
 
-/* Footer: "View all blogs" centered; arrows aligned to end of 2nd card (470+40+470) */
+/* Footer: "View all blogs" centered; arrows aligned to end of 2nd card (470+20+470) */
 body.page-work .work-blog-footer {
   display: flex;
   align-items: center;
@@ -4554,7 +4554,7 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 
   /* Set main illustration image dimensions (the two people jumping) */
-  .modal-content1 .modal-header img,
+  .modal-content1 .modal-header img:not(.cross_btn),
   .modal-content1 .tcenter img,
   .modal-content1 .modal-header .tcenter img {
     width: 90.67px !important;
@@ -6373,13 +6373,20 @@ body.page-healthcare .healthcare-hero-shell .wide-screen-only {
   }
 }
 
-/* Landing blog (education, teenagers, work): Figma 40px gap between 470px tiles */
+/* Landing blog (education, teenagers): Figma 40px gap between 470px tiles */
 @media screen and (min-width: 768px) {
 
   body.page-education .owl_blog .owl-carousel .owl-stage-outer .owl-item,
-  body.page-teenagers .owl_blog .owl-carousel .owl-stage-outer .owl-item,
-  body.page-work .owl_blog .owl-carousel .owl-stage-outer .owl-item {
+  body.page-teenagers .owl_blog .owl-carousel .owl-stage-outer .owl-item {
     margin-right: 40px !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Work blog: match index Explore our blog 20px gap */
+  body.page-work .owl_blog .owl-carousel .owl-stage-outer .owl-item {
+    margin-right: 20px !important;
     padding-left: 0 !important;
     padding-right: 0 !important;
     box-sizing: border-box !important;
