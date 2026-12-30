@@ -622,7 +622,8 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
     });
     let media = (data.MediaUrl || '').toString().trim();
     // media = media.replace(/`/g, '');
-        media = media.replaceAll(/`/g, '');
+        // media = media.replaceAll(/`/g, '');
+        media = media.replaceAll('`', '');
 
     if (media.includes('https://d1tenzemoxuh75.cloudfront.net/')) {
       media = media.replaceAll('https://d1tenzemoxuh75.cloudfront.net/', '/');
