@@ -7,6 +7,7 @@
         if (section.dataset.lazyPrepared === "1") return;
         section.dataset.lazyPrepared = "1";
         section.querySelectorAll("img[src]:not([data-src])").forEach(function (img) {
+            if (img.id === "olly-ai-poster") return;
             var url = img.getAttribute("src");
             if (!url || url.indexOf("data:") === 0) return;
             img.setAttribute("data-src", url);

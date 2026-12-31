@@ -57,7 +57,7 @@
 
                 <h4 class="mtb0px blog_desc">
                     The legal profession, often idealised as a path to prestige and influence, conceals a harsh reality: its practitioners face one of the highest rates of mental health issues across industries. According to
-                    <a href="https://www.bloomberglaw.com/external/document/X710UK8S000000/legal-profession-professional-perspective-why-lawyers-are-the-mo" class="blog_highlight_peach td_underline" target="_blank">this survey</a>,
+                    <a href="https://www.bloomberglaw.com/external/document/X710UK8S000000/legal-profession-professional-perspective-why-lawyers-are-the-mo" class="blog_highlight_peach td_underline" target="_blank" aria-label="this survey">this survey</a>,
                     <span class="blog_highlight_black">36% of lawyers report problematic alcohol use</span>,
                     and
                     <span class="blog_highlight_black">28% struggle with depression</span>.
@@ -117,7 +117,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    <a href="https://happierme.app/" class="blog_highlight_peach td_underline" target="_blank">HappierMe</a>
+                    <a href="https://happierme.app/" class="blog_highlight_peach td_underline" target="_blank" aria-label="happierme">HappierMe</a>
                     is a personal development digital platform that helps users feel better now, and empowers them to develop their emotional intelligence and apply that to lead a happier life.
                 </h4>
 

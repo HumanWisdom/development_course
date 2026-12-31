@@ -638,7 +638,7 @@
     flex-shrink: 0;
   }
 
-  .modal-content1 .modal-header img,
+  .modal-content1 .modal-header img:not(.cross_btn),
   .modal-content1 .tcenter img,
   .modal-content1 .modal-header .tcenter img {
     width: 90.67px !important;

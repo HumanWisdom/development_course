@@ -240,41 +240,41 @@ The separate section for teenagers allows workers to also ensure the wellbeing o
                   </a>
                   <br>
                   2.
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/6-ways-to-transform-organisations.php">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/6-ways-to-transform-organisations.php" aria-label="organasation">
                     6 ways to transform organisations
                   </a>
                   <br>
                   3.
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-can-organizations-reduce-workplace-conflict-and-boost-collaboration.php">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-can-organizations-reduce-workplace-conflict-and-boost-collaboration.php" aria-label="collabrators">
                     Reducing workplace conflict and boosting collaboration
                   </a>
                   <br>
                   4.
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/to-succeed-as-a-leader-you-need-self-awareness.php">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/to-succeed-as-a-leader-you-need-self-awareness.php" aria-label="self-awarness">
                     Self-awareness helps leaders succeed
                   </a>
                   <br>
                   5.
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php" aria-label="mental health">
                     How to manage your own mental health
                   </a>
                   <br>
                   6. Subscribe to our
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter.php">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter.php" aria-label="newsletter">
                     newsletter
                   </a>
                   <br>
                   7. Follow us on
-                  <a class="blog_highlight_peach td_underline" href="https://www.instagram.com/happierme_app/">
+                  <a class="blog_highlight_peach td_underline" href="https://www.instagram.com/happierme_app/" aria-label="social media">
                     social media
                   </a>
                   <br>
                   8. Join our
-                  <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/">
+                  <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" aria-label="facebook">
                     Facebook group
                   </a>
                   and
-                  <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/">
+                  <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" aria-label="linkdn">
                     LinkedIn Group
                   </a>
                 </h4>
