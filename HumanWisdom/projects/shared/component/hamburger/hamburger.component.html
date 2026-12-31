@@ -1,17 +1,21 @@
 <nav class="lh0">
   <input type="checkbox" id="menu" name="menu" class="m-menu__checkbox mc_main">
-  <label class="m-menu__toggle m0px ihamburger" for="menu" (click)="disableClick ? $event.preventDefault() : null"
-    *ngIf="isAdults">
+    <label class="m-menu__toggle m0px ihamburger" for="menu" aria-label="Open menu"
+    (click)="disableClick ? $event.preventDefault() : null"
+    (keydown.enter)="disableClick ? $event.preventDefault() : getmenuevent()" *ngIf="isAdults">
     <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/menu.svg" class="" alt=""
-      (click)="getmenuevent()">
+    (click)="getmenuevent()" (keydown.enter)="getmenuevent()">
   </label>
 
-  <label class="m-menu__toggle m0px ihamburger" for="menu" (click)="disableClick ? $event.preventDefault() : null"
-    *ngIf="!isAdults">
+    <label class="m-menu__toggle m0px ihamburger" for="menu" aria-label="Open menu"
+    (click)="disableClick ? $event.preventDefault() : null"
+    (keydown.enter)="disableClick ? $event.preventDefault() : getmenuevent()" *ngIf="!isAdults">
     <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/tn_hamburger.svg" class="" alt=""
-      (click)="getmenuevent()">
+    (click)="getmenuevent()" (keydown.enter)="getmenuevent()">
   </label>
-  <label class="m-menu__overlay m-menu__toggle" #closemodal (click)="closemenuevent()"></label>
+  <label class="m-menu__overlay m-menu__toggle" for="menu" aria-label="Close menu" #closemodal
+    (click)="$event.preventDefault(); closemenuevent()"
+    (keydown.enter)="$event.preventDefault(); closemenuevent()"></label>
   <!-- submenu -->
   <div class="m-menu menu_parent" [ngClass]="isAdults ? 'bg_FFF7E6' : 'bg_stake'">
     <div class="m-menu__header" [ngClass]="isAdults ? 'bg_FFF7E6' : 'bg_stake'">
@@ -91,15 +95,15 @@
                   <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai">
                     <div class="sft-hover-group">
                       <div class="col-md-1 col-sm-1 col-xs-1 p0  image-box">
-                        <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/hb_stp.svg" class="img1"
+                          src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/hb_stp.svg" class="img1" alt=""
                           *ngIf="!isAdults">
-                        <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/teenfree_hov.svg" class="img2"
-                          *ngIf="!isAdults">
+                          <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/teenfree_hov.svg"
+                          class="img2" alt="" *ngIf="!isAdults">
 
-                        <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/trial_ad.svg" class="img1"
-                          *ngIf="isAdults">
-                        <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/start_hov.svg" class="img2"
-                          *ngIf="isAdults">
+                          <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/trial_ad.svg" class="img1"
+                          alt="" *ngIf="isAdults">
+                          <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/start_hov.svg" class="img2"
+                          alt="" *ngIf="isAdults">
                       </div>
                       <div class="col-md-11 col-sm-11 col-xs-11 pl10px login1 ">
                         <div class="login1" style="font-size:15px;" [ngClass]="isAdults ? 'fc_D7586B' : 'fc_EE9596'">
@@ -140,29 +144,30 @@
       <li>
         <a class="p0 b0px" id="liProgSwap">
           <div class="row">
-            <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai" (click)="onProgramChange()">
-              <div class="col-md-1 col-sm-1 col-xs-1 p0 image-box">
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/tlogo.svg" alt=""
-                  class="img-responsive" *ngIf="!isAdults">
+              <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai" (click)="onProgramChange()"
+                (keydown.enter)="onProgramChange()">
+                <div class="col-md-1 col-sm-1 col-xs-1 p0 image-box">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/tlogo.svg" alt=""
+                    class="img-responsive" *ngIf="!isAdults">
 
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dhamburger/logo_blackadult.svg" alt=""
-                  class="p0" *ngIf="isAdults">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dhamburger/logo_blackadult.svg"
+                    alt="" class="p0" *ngIf="isAdults">
 
-              </div>
-              <div class="col-md-10 col-sm-10 col-xs-10 pl10px">
-                <h4 class="fw_500 fs_14px lh_16px  mtb0px" [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                  {{isAdults ? "HappierMe for Teenagers" : "HappierMe for Adults" }}
-                </h4>
-              </div>
-              <div class="col-md-1 col-sm-1 col-xs-1  p0 ">
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/toggle.svg" alt=""
-                  class="img-fluid " *ngIf="!isAdults">
+                </div>
+                <div class="col-md-10 col-sm-10 col-xs-10 pl10px">
+                  <h4 class="fw_500 fs_14px lh_16px  mtb0px" [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
+                    {{isAdults ? "HappierMe for Teenagers" : "HappierMe for Adults" }}
+                  </h4>
+                </div>
+                <div class="col-md-1 col-sm-1 col-xs-1  p0 ">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/toggle.svg" alt=""
+                    class="img-fluid " *ngIf="!isAdults">
 
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/atooggle.svg" alt="" class="img-fluid"
-                  *ngIf="isAdults">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/atooggle.svg" alt=""
+                    class="img-fluid" *ngIf="isAdults">
+                </div>
               </div>
             </div>
-          </div>
         </a>
       </li>
       <!-- <li *ngIf="subscriber"> -->
@@ -192,7 +197,7 @@
           <div class="row">
             <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai">
               <div class="col-md-1 col-sm-1 col-xs-1 p0 image-box">
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/06.svg"
+                  src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/06.svg" alt=""
                   class="img-responsive" *ngIf="!isAdults">
                 <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/subsad.svg" alt="" class="p0"
                   *ngIf="isAdults">
@@ -218,11 +223,11 @@
           <div class="row">
             <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai">
               <div class="col-md-1 col-sm-1 col-xs-1 p0 image-box">
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dhamburger/guide_adu.svg"
+                  src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dhamburger/guide_adu.svg" alt=""
                   class="img-responsive" *ngIf="isAdults">
 
 
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/guide_teen1.svg"
+                  src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/guide_teen1.svg" alt=""
                   class="img-responsive" *ngIf="!isAdults">
 
               </div>
@@ -242,7 +247,7 @@
           <div class="row">
             <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai">
               <div class="col-md-1 col-sm-1 col-xs-1 p0 image-box">
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/03.svg"
+                  src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/03.svg" alt=""
                   class="img-responsive" *ngIf="!isAdults">
                 <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dhamburger/testimonial_blackad.svg"
                   alt="" class="p0" *ngIf="isAdults">
@@ -264,30 +269,31 @@
       <li *ngIf="isAdults">
         <label class="a-label__chevron title_p" for="item-partnership">
           <!-- Item 2 -->
-          <div class="row" (click)="setLogevent('click_Partnership_Program')">
-            <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai">
-              <div class="col-md-1 col-sm-1 col-xs-1 p0 image-box">
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/17.svg"
-                  class="img-responsive" *ngIf="!isAdults">
+            <div class="row" (click)="setLogevent('click_Partnership_Program')"
+              (keydown.enter)="setLogevent('click_Partnership_Program')">
+              <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai">
+                <div class="col-md-1 col-sm-1 col-xs-1 p0 image-box">
+                    src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/17.svg" alt=""
+                    class="img-responsive" *ngIf="!isAdults">
 
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dhamburger/partnership_blackad.svg"
-                  alt="" class="p0" *ngIf="isAdults">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dhamburger/partnership_blackad.svg"
+                    alt="" class="p0" *ngIf="isAdults">
 
-              </div>
-              <div class="col-md-10 col-sm-10 col-xs-10  pl10px">
-                <h4 class="fw_500 fs_14px lh_16px  mtb0px" [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                  Partnership Program
-                </h4>
-              </div>
-              <div class="col-md-1 col-sm-1 col-xs-1  p0">
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/chevron_right_white.svg" alt=""
-                  class="img-fluid" *ngIf="!isAdults">
+                </div>
+                <div class="col-md-10 col-sm-10 col-xs-10  pl10px">
+                  <h4 class="fw_500 fs_14px lh_16px  mtb0px" [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
+                    Partnership Program
+                  </h4>
+                </div>
+                <div class="col-md-1 col-sm-1 col-xs-1  p0">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/chevron_right_white.svg" alt=""
+                    class="img-fluid" *ngIf="!isAdults">
 
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/right_iconnew.svg" alt=""
-                  class="img-fluid" *ngIf="isAdults">
+                  <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/right_iconnew.svg" alt=""
+                    class="img-fluid" *ngIf="isAdults">
+                </div>
               </div>
             </div>
-          </div>
         </label>
         <input type="checkbox" id="item-partnership" name="item-partnership" class="m-menu__checkbox">
 
@@ -415,7 +421,7 @@
               </div>
               <div class="col-md-11 col-sm-11 col-xs-11 pl10px">
                 <h4 class="fw_500 fs_14px lh_16px  mtb0px" [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'"
-                  (click)="giftwisdom()">
+                  (click)="giftwisdom()" (keydown.enter)="giftwisdom()">
                   Subscribe for family & friends
                 </h4>
               </div>
@@ -597,26 +603,26 @@
       </li> -->
 
       <li *ngIf="!ios">
-          <a href="https://happierme.app/pages/newsletter.php" target="_blank"
-            (click)="Logevent('', '', 'click_newsletter')" class="p0 b0px hc_sfn">
-            <div class="row">
-              <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai">
-                <div class="col-md-1 col-sm-1 col-xs-1 p0 image-box">
-                  <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/15.svg" alt=""
-                    class="img-responsive" *ngIf="!isAdults">
+        <a href="https://happierme.app/pages/newsletter.php" target="_blank"
+          (click)="Logevent('', '', 'click_newsletter')" class="p0 b0px hc_sfn">
+          <div class="row">
+            <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai">
+              <div class="col-md-1 col-sm-1 col-xs-1 p0 image-box">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/15.svg" alt=""
+                  class="img-responsive" *ngIf="!isAdults">
 
-                  <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dhamburger/news_blackad.svg " alt=""
-                    class="p0" *ngIf="isAdults">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dhamburger/news_blackad.svg " alt=""
+                  class="p0" *ngIf="isAdults">
 
-                </div>
-                <div class="col-md-11 col-sm-11 col-xs-11 pl10px">
-                  <h4 class="fw_500 fs_14px lh_16px  mtb0px" [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
-                    Sign up for our newsletter
-                  </h4>
-                </div>
+              </div>
+              <div class="col-md-11 col-sm-11 col-xs-11 pl10px">
+                <h4 class="fw_500 fs_14px lh_16px  mtb0px" [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
+                  Sign up for our newsletter
+                </h4>
               </div>
             </div>
-          </a>
+          </div>
+        </a>
       </li>
 
       <!-- <li *ngIf="!ios">
@@ -744,7 +750,10 @@
         <label class="a-label__chevron title_hs" for="item-2">
           <!-- Item 2 -->
           <div class="row"
-            (click)="!isAdults ? setLogevent('teenager_click_helpandsupport') : setLogevent('adult_click_helpandsupport')">
+            (click)="!isAdults ? setLogevent('teenager_click_helpandsupport') :
+            setLogevent('adult_click_helpandsupport')"
+            (keydown.enter)="!isAdults ? setLogevent('teenager_click_helpandsupport') :
+            setLogevent('adult_click_helpandsupport')">
             <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai">
               <div class="col-md-1 col-sm-1 col-xs-1 p0 image-box">
                 <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/12.svg" alt=""
@@ -1027,7 +1036,7 @@
         <div class="col-md-12 col-sm-12 col-xs-12">
           <button type="submit" class="btn btn_ctdout center_flex" data-toggle="modal"
             (click)="!isAdults ? setLogevent('teenager_click_logout') : null; logout()" data-target="#modal_logout">
-            <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dhamburger/log_ad.svg"
+              src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dhamburger/log_ad.svg" alt=""
               class="img-responsive mr5px" *ngIf="isAdults">
 
             <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/btn_logout.svg" alt=""
@@ -1041,10 +1050,10 @@
         <div class="col-md-12 col-sm-12 col-xs-12 ">
           <button type="submit" class="btn btn_ctdhov center_flex" data-toggle="modal" (click)="loginroute()"
             data-target="#modal_logout">
-            <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/btn_logout.svg"
+              src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/btn_logout.svg" alt=""
               class="img-responsive mr5px" *ngIf="!isAdults">
-            <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/login_ad.svg" class="img-responsive mr5px"
-              *ngIf="isAdults">
+            <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/login_ad.svg" alt=""
+              class="img-responsive mr5px" *ngIf="isAdults">
 
             Login
 
