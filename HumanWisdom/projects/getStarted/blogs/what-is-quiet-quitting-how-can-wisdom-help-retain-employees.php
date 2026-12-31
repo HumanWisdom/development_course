@@ -73,7 +73,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  Employers can support the mental health of employees by offering training in preventing problems from arising in the first place and then active support if someone is struggling. Unfortunately, 70% of staff do not seek help for their <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">mental health</a> problems because of the stigma attached and because they are worried about what employers will think of them. We also need to realise the division between home and work does not exist — in that people carry the problems from home to work, and vice versa — so supporting staff in all aspects of their personal and professional lives is crucial. <span class="blog_highlight_black">This is where wellness apps, like the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php">HappierMe app</a><span class="blog_highlight_black">, can play an important role. It is a low-cost solution for most staff to help them be happy and manage their mental health, with counselling support offered to those who need it.</span>
+                  Employers can support the mental health of employees by offering training in preventing problems from arising in the first place and then active support if someone is struggling. Unfortunately, 70% of staff do not seek help for their <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health">mental health</a> problems because of the stigma attached and because they are worried about what employers will think of them. We also need to realise the division between home and work does not exist — in that people carry the problems from home to work, and vice versa — so supporting staff in all aspects of their personal and professional lives is crucial. <span class="blog_highlight_black">This is where wellness apps, like the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php" aria-label="happierme">HappierMe app</a><span class="blog_highlight_black">, can play an important role. It is a low-cost solution for most staff to help them be happy and manage their mental health, with counselling support offered to those who need it.</span>
                 </h4>
 
                 <!-- <div class="row mt20px rmb80px">
@@ -84,7 +84,7 @@
                   <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('GYbpYnkGJ0U', 'Wisdom for a Happier Life', 'https://i.ytimg.com/vi/GYbpYnkGJ0U/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
                 <h4 class="mtb0px blog_desc">
-                  All the core <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Leadership">leadership</a> skills managers need to excel at their jobs and make staff feel valued and supported. A deeper self-understanding, which leads to wisdom, can help managers boost their <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Communication">communication</a> skills, empathy, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Relationships">relationship</a> skills and their resilience to cope with the many challenges they face.
+                  All the core <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Leadership" aria-label="leadership">leadership</a> skills managers need to excel at their jobs and make staff feel valued and supported. A deeper self-understanding, which leads to wisdom, can help managers boost their <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Communication" aria-label="communication">communication</a> skills, empathy, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Relationships" aria-label="relationship">relationship</a> skills and their resilience to cope with the many challenges they face.
                 </h4>
 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
@@ -96,7 +96,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">To have healthy relationships at work, acceptance and</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Awareness">self-awareness</a> <span class="blog_highlight_black">are essential.</span> We must broaden our idea of what ‘normal’ is beyond our conditioning. This allows us to respond compassionately to people we regard as different.
+                  <span class="blog_highlight_black">To have healthy relationships at work, acceptance and</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Awareness" aria-label="self-awarness">self-awareness</a> <span class="blog_highlight_black">are essential.</span> We must broaden our idea of what ‘normal’ is beyond our conditioning. This allows us to respond compassionately to people we regard as different.
                 </h4>
 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
@@ -104,15 +104,15 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/work">Workplace Relationships</a>
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/work" aria-label="workplace">Workplace Relationships</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">The</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/">HappierMe</a> <span class="blog_highlight_black">app can help you to manage your mental health, have happier relationships with colleagues, deal with challenges without getting anxious or</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress">stressed</a><span class="blog_highlight_black">, and work with a positive attitude.</span> In addition, we can learn to thrive at work by understanding ourselves better through wisdom.
+                  <span class="blog_highlight_black">The</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">HappierMe</a> <span class="blog_highlight_black">app can help you to manage your mental health, have happier relationships with colleagues, deal with challenges without getting anxious or</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress">stressed</a><span class="blog_highlight_black">, and work with a positive attitude.</span> In addition, we can learn to thrive at work by understanding ourselves better through wisdom.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  Download and explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/">HappierMe</a> app for free. In addition, we have curated a separate section called Wisdom for the workplace. Here you will find modules on stress, anxiety, communication, leadership, relationships, and more.
+                  Download and explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">HappierMe</a> app for free. In addition, we have curated a separate section called Wisdom for the workplace. Here you will find modules on stress, anxiety, communication, leadership, relationships, and more.
                 </h4>
 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
@@ -120,19 +120,19 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/">Website</a>
+                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="website">Website</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter" aria-label="newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank">social media</a>
+                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank" aria-label="social">social media</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank">LinkedIn Group</a>
+                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" target="_blank" aria-label="facebook">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/"  aria-label="linkdin"target="_blank">LinkedIn Group</a>
                 </h4>
               </div>
             </div>
