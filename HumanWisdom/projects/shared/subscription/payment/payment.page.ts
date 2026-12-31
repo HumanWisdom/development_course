@@ -10,6 +10,8 @@ import { Location } from '@angular/common';
 import { ProgramType, SubscriptionType } from '../../models/program-model';
 import { OnboardingService } from '../../services/onboarding.service';
 
+declare var Stripe: any;
+
 @Component({
   selector: 'app-payment',
   templateUrl: './payment.page.html',

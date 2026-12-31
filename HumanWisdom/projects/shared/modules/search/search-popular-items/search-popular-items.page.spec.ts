@@ -369,6 +369,26 @@ describe('SearchPopularItemsPage', () => {
       expect(mockRouter.navigate).toHaveBeenCalledWith(['/adults/pathway/develop-a-calm-mind'], { fragment: '' });
     });
 
+    it('should navigate remaining listing and pathway search terms', () => {
+      const cases: Array<[string, string, string | undefined]> = [
+        ['microlearning', '/adults/micro-learning', undefined],
+        ['guided audio meditation', '/adults/audio-meditation', undefined],
+        ['soundscapes', '/adults/soundscapes', undefined],
+        ['self awareness', '/adults/explore', 'self-awareness'],
+        ['self-awareness', '/adults/explore', 'self-awareness'],
+        ['understand yourself', '/adults/pathway/understand-yourself', undefined],
+        ['understand how your mind works', '/adults/pathway/understand-how-your-mind-works', undefined],
+        ['manage your emotions', '/adults/pathway/manage-your-emotions', undefined],
+        ['succeed in life', '/adults/pathway/live-your-best-life', undefined],
+        ['mental health', '/adults/curated/overcome-stress-anxiety', undefined]
+      ];
+      cases.forEach(([term, url, fragment]) => {
+        mockRouter.navigate.calls.reset();
+        component.getinp(term);
+        expect(mockRouter.navigate).toHaveBeenCalledWith([url], { fragment });
+      });
+    });
+
     it('should call searchEvent and navigate for default case', () => {
       component.getinp('unknown search term!@#');
       expect(component.searchEvent).toHaveBeenCalled();
