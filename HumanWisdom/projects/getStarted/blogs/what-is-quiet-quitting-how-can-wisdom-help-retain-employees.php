@@ -108,7 +108,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">The</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">HappierMe</a> <span class="blog_highlight_black">app can help you to manage your mental health, have happier relationships with colleagues, deal with challenges without getting anxious or</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress">stressed</a><span class="blog_highlight_black">, and work with a positive attitude.</span> In addition, we can learn to thrive at work by understanding ourselves better through wisdom.
+                  <span class="blog_highlight_black">The</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">HappierMe</a> <span class="blog_highlight_black">app can help you to manage your mental health, have happier relationships with colleagues, deal with challenges without getting anxious or</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress" aria-label="stressed">stressed</a><span class="blog_highlight_black">, and work with a positive attitude.</span> In addition, we can learn to thrive at work by understanding ourselves better through wisdom.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">

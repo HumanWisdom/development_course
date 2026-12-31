@@ -59,11 +59,11 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  In this blog we will explore how the <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php">HappierMe</a> app can help you be happier at work.
+                  In this blog we will explore how the <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php " aria-label="work">HappierMe</a> app can help you be happier at work.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  We spend a third of our time at <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" target="_blank">work</a> so it’s worth exploring what we can do to make the most of it. Is our place of <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" target="_blank">work</a> meant to make us happy, or at least not make us unhappy? Is that a reasonable expectation to have of our employers? If we are happy, we are much more productive, creative and engaged. According to a global Gallup poll, only 15% of the world’s 1 billion employees are engaged at <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" target="_blank">work</a>. A separate UK study suggested 36% of people were unhappy at <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" target="_blank">work</a>. The <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" target="_blank">module on Work</a> in the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/adult-dashboard">HappierMe</a> app explores how wisdom can make workplaces healthier.
+                  We spend a third of our time at <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" aria-label="work" target="_blank">work</a> so it’s worth exploring what we can do to make the most of it. Is our place of <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" aria-label="work" target="_blank">work</a> meant to make us happy, or at least not make us unhappy? Is that a reasonable expectation to have of our employers? If we are happy, we are much more productive, creative and engaged. According to a global Gallup poll, only 15% of the world’s 1 billion employees are engaged at <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001"  aria-label="work"target="_blank">work</a>. A separate UK study suggested 36% of people were unhappy at <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" aria-label="work" target="_blank">work</a>. The <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001"  aria-label="work" target="_blank">module on Work</a> in the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/adult-dashboard">HappierMe</a> app explores how wisdom can make workplaces healthier.
                 </h4>
 
              <div class="row mtb20px rm80px">
@@ -99,7 +99,7 @@
                 </div>
 
                 <h4 class="mtb0px blog_desc">
-                  To be <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/happiness/s23001" target="_blank">happy</a> at <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" target="_blank">work</a> and create a healthy workplace, we need to do what we like. But we forget that we can also <em>choose</em> to like what we do. A positive attitude goes a long way in contributing to our happiness at the workplace. How can we do this?
+                  To be <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/happiness/s23001" target="_blank">happy</a> at <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001"  aria-label="work" target="_blank">work</a> and create a healthy workplace, we need to do what we like. But we forget that we can also <em>choose</em> to like what we do. A positive attitude goes a long way in contributing to our happiness at the workplace. How can we do this?
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -175,7 +175,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  To find out more about being happier, at home and at work, explore the <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/happiness/s23001" target="_blank">Happiness</a> and <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" target="_blank">Work</a> modules on the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/adult-dashboard">HappierMe</a> App, or visit <a class="blog_highlight_peach td_underline" href="https://happierme.app/">happierme.app</a>
+                  To find out more about being happier, at home and at work, explore the <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/happiness/s23001" target="_blank">Happiness</a> and <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/work/s58001" aria-label="work" target="_blank">Work</a> modules on the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/adult-dashboard"  aria-label="happier ">HappierMe</a> App, or visit <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">happierme.app</a>
                 </h4>
 
              <div class="row mtb20px rm80px">
@@ -189,19 +189,19 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/">Website</a>
+                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="website">Website</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/newsletter">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/newsletter" aria-label="newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://www.instagram.com/happierme_app/" target="_blank">social media</a>
+                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://www.instagram.com/happierme_app/" target="_blank" aria-label="social">social media</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank">LinkedIn Group</a>
+                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" target="_blank" aria-label="facebook">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" aria-label="linkdin" target="_blank">LinkedIn Group</a>
                 </h4>
               </div>
             </div>

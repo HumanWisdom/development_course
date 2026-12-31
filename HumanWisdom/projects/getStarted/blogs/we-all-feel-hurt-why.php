@@ -131,7 +131,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  As a result of this understanding, which is simple but not easy to accept, we may free ourselves from so much suffering and respond with wisdom, which may boost all our relationships. To explore all these topics in depth, visit <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank">https://linktr.ee/HappierMe.app</a>, or download the <a class="blog_highlight_peach td_underline" href="https://happierme.app/">HappierMe</a> App from the Google or Apple store.
+                  As a result of this understanding, which is simple but not easy to accept, we may free ourselves from so much suffering and respond with wisdom, which may boost all our relationships. To explore all these topics in depth, visit <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app"  aria-label="happierme"target="_blank">https://linktr.ee/HappierMe.app</a>, or download the <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">HappierMe</a> App from the Google or Apple store.
                 </h4>
 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
@@ -139,19 +139,19 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/">Website</a>
+                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="website">Website</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/newsletter">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/newsletter" aria-label="newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank">social media</a>
+                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank" aria-label="social">social media</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank">LinkedIn Group</a>
+                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" target="_blank" aria-label="facebook">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank" aria-label="linkdin">LinkedIn Group</a>
                 </h4>
               </div>
             </div>

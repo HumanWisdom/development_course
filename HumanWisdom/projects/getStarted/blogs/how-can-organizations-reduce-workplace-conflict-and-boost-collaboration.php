@@ -97,7 +97,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  Organizations can help by <span class="blog_highlight_black">training staff in</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Awareness">self-awareness</a> — for their own personal growth. A natural by-product of this is better collaboration and reduced conflict. To be effective this training cannot be done as a one-off event because it is quickly forgotten. It also not effective imparted as pure information, though that is a good start. Regular group discussions combined with the use of the app and the built in online journal help users go on a journey of self-awareness, and it is this that brings transformation.
+                  Organizations can help by <span class="blog_highlight_black">training staff in</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Awareness" aria-label="self-awarness">self-awareness</a> — for their own personal growth. A natural by-product of this is better collaboration and reduced conflict. To be effective this training cannot be done as a one-off event because it is quickly forgotten. It also not effective imparted as pure information, though that is a good start. Regular group discussions combined with the use of the app and the built in online journal help users go on a journey of self-awareness, and it is this that brings transformation.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
