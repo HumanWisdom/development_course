@@ -89,7 +89,9 @@ describe('HomeComponent', () => {
       'clickSoundscapes',
       'clickTeenTalk',
       'GetAudioMeditation',
-      'getAllEvents'
+      'getAllEvents',
+      'setSearchActive',
+      'verifytoken'
     ]);
 
     mockHomeStateService = jasmine.createSpyObj('HomeStateService', [
@@ -107,8 +109,11 @@ describe('HomeComponent', () => {
 
     mockOnboardingService = jasmine.createSpyObj('OnboardingService', [
       'clickBlog',
-      'clickStory'
+      'clickStory',
+      'getuser',
+      'setDataRecievedState'
     ]);
+    (mockOnboardingService as any).getUserDetails = new Subject();
 
     routerEventsSubject = new Subject();
     mockRouter = jasmine.createSpyObj('Router', ['navigate', 'navigateByUrl'], {
@@ -130,9 +135,12 @@ describe('HomeComponent', () => {
     mockCommonService.clickTeenTalk.and.returnValue(of({}));
     mockCommonService.GetAudioMeditation.and.returnValue(of([]));
     mockCommonService.getAllEvents.and.returnValue(of({ FutureEvents: [], PastEvents: [] }));
+    mockCommonService.verifytoken.and.returnValue(of(null));
+    mockCommonService.setSearchActive.and.returnValue(undefined);
 
     mockOnboardingService.clickBlog.and.returnValue(of({}));
     mockOnboardingService.clickStory.and.returnValue(of({}));
+    mockOnboardingService.getuser.and.returnValue(of([]));
 
     mockHomeStateService.getCurrentState.and.returnValue({
       showAllCards: {},
@@ -1879,4 +1887,41 @@ describe('HomeComponent', () => {
       expect(mockRouter.navigateByUrl).not.toHaveBeenCalled();
     });
   });
+
+  describe('crisis search and auth token', () => {
+    it('should open the crisis popup for a crisis search', () => {
+      component.getinp('i want to kill myself');
+      expect(component.showCrisisPopup).toBeTrue();
+      expect(component.pendingCrisisSearchTerm).toBe('i want to kill myself');
+    });
+
+    it('should continue the pending search after closing the crisis popup', () => {
+      component.getinp('i want to kill myself');
+      spyOn(component, 'executeGetInp');
+      component.closeCrisisPopup();
+      expect(component.showCrisisPopup).toBeFalse();
+      expect(component.executeGetInp).toHaveBeenCalledWith('i want to kill myself', false);
+    });
+
+    it('should store a verified auth token response', () => {
+      mockCommonService.verifytoken.and.returnValue(of({
+        Email: 'pat@example.com',
+        Name: 'Pat Lee',
+        Subscriber: '1'
+      }));
+      (localStorage.getItem as jasmine.Spy).and.callFake((key: string) => key === 'name' ? 'Pat Lee' : null);
+      spyOn(component as any, 'loadUsername');
+      spyOn(component as any, 'fetchUserNameFromApi');
+      (component as any).handleAuthToken('token-1');
+      expect(localStorage.setItem).toHaveBeenCalledWith('email', 'pat@example.com');
+      expect(localStorage.setItem).toHaveBeenCalledWith('FnName', 'Pat');
+      expect(mockOnboardingService.setDataRecievedState).toHaveBeenCalledWith(true);
+    });
+
+    it('should ignore an empty auth token', () => {
+      (component as any).handleAuthToken('   ');
+      expect(mockCommonService.verifytoken).not.toHaveBeenCalled();
+    });
+  });
 });
+

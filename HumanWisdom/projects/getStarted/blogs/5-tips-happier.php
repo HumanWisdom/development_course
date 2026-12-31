@@ -99,7 +99,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                To find out more, explore the modules on <a class="blog_highlight_peach" href="https://happierme.app/adults/happiness">Happiness</a>, <a class="blog_highlight_peach" href="https://happierme.app/adults/pleasure">Pleasure</a> and <a class="blog_highlight_peach" href="https://happierme.app/adults/living-with-peace">Peace</a> in the app.
+                To find out more, explore the modules on <a class="blog_highlight_peach" href="https://happierme.app/adults/happiness" aria-label="happiness">Happiness</a>, <a class="blog_highlight_peach" href="https://happierme.app/adults/pleasure" aria-label="pleasure">Pleasure</a> and <a class="blog_highlight_peach" href="https://happierme.app/adults/living-with-peace" aria-label="peace">Peace</a> in the app.
                 </h4>
 
                 <h4 class="mtb0px blog_sub_title">
@@ -119,7 +119,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                To find out more, explore the <a class="blog_highlight_peach" href="https://happierme.app/adults/wisdom-exercise">Awareness exercises</a> section.
+                To find out more, explore the <a class="blog_highlight_peach" href="https://happierme.app/adults/wisdom-exercise" aria-label="awarness exercise">Awareness exercises</a> section.
                 </h4>
 
 
@@ -147,7 +147,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                To find out more, explore the modules on <a class="blog_highlight_peach" href="https://happierme.app/adults/conditioning">Conditioning</a> and <a class="blog_highlight_peach" href="https://happierme.app/adults/questions-are-key">Asking Questions</a>.
+                To find out more, explore the modules on <a class="blog_highlight_peach" href="https://happierme.app/adults/conditioning" aria-labal="conditioning">Conditioning</a> and <a class="blog_highlight_peach" href="https://happierme.app/adults/questions-are-key" aria-label="asking questions">Asking Questions</a>.
                 </h4>
 
                 <h4 class="mtb0px blog_sub_title">
@@ -215,9 +215,9 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

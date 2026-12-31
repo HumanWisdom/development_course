@@ -41,7 +41,8 @@ describe('HamburgerComponent', () => {
 
     // Create mock Router
     mockRouter = jasmine.createSpyObj('Router', ['navigate'], {
-      url: '/adults/adult-dashboard'
+      url: '/adults/adult-dashboard',
+      events: new Subject()
     });
     mockRouter.navigate.and.returnValue(Promise.resolve(true));
 
@@ -1243,5 +1244,69 @@ describe('HamburgerComponent', () => {
       expect(typeof result).toBe('string');
     });
   });
+
+  describe('menu and session helpers', () => {
+    it('should open the menu and hide the profile link on the user-profile route', () => {
+      Object.defineProperty(mockRouter, 'url', { value: '/onboarding/user-profile', configurable: true });
+      component.getmenuevent();
+      expect(component.enableprofile).toBeFalse();
+      expect(sessionStorage.getItem('openHamburger')).toBe('true');
+      expect(mockLogEventService.logEvent).toHaveBeenCalledWith('adult_click_hamburgermenu');
+    });
+
+    it('should close the menu and uncheck the checkbox', () => {
+      const checkbox = { checked: true } as HTMLInputElement;
+      spyOn(document, 'getElementById').and.callFake((id: string) => id === 'menu' ? checkbox : null);
+      component.closemenuevent();
+      expect(sessionStorage.getItem('openHamburger')).toBe('false');
+      expect(checkbox.checked).toBeFalse();
+    });
+
+    it('should close the menu when clicking outside', () => {
+      const checkbox = { checked: true } as HTMLInputElement;
+      spyOn(document, 'getElementById').and.callFake((id: string) => id === 'menu' ? checkbox : null);
+      spyOn(component, 'closemenuevent');
+      component.onDocumentClick({ target: document.body } as any);
+      expect(component.closemenuevent).toHaveBeenCalled();
+    });
+
+    it('should ignore document clicks when the menu is already closed', () => {
+      spyOn(component, 'closemenuevent');
+      component.onDocumentClick({ target: document.body } as any);
+      expect(component.closemenuevent).not.toHaveBeenCalled();
+    });
+
+    it('should load the stored name and show the logout alert', () => {
+      localStorage.setItem('name', 'Pat');
+      component.getevent();
+      expect(component.name).toBe('Pat');
+      component.logout();
+      expect(component.content).toContain('logout');
+      expect(component.enableAlert).toBeTrue();
+    });
+
+    it('should initialize social icons and swap hover sources', () => {
+      component.isAdults = true;
+      component.initSocialIcons();
+      expect(component.socialIcons.length).toBeGreaterThan(0);
+      const icon = component.socialIcons[0];
+      component.onSocialHover(icon);
+      expect(icon.currentSrc).toBe(icon.hoverSrc);
+      component.onSocialLeave(icon);
+      expect(icon.currentSrc).toBe(icon.defaultSrc);
+    });
+
+    it('should complete a web logout', () => {
+      component.isWeb = true;
+      component.isAdults = true;
+      component.enableAlert = true;
+      component.enablebecomepartner = false;
+      component.getAlertcloseEvent('ok');
+      expect(mockChatbotService.clearMessages).toHaveBeenCalled();
+      expect(mockOnboardingService.guestEmailLogin).toHaveBeenCalled();
+      expect(mockRouter.navigate).toHaveBeenCalled();
+    });
+  });
 });
+
 

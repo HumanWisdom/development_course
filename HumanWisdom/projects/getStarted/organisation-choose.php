@@ -17,7 +17,7 @@ $homeUrl = (hw_org_base() === '' ? '' : hw_org_base()) . '/';
   <title>Your HappierMe journey starts here</title>
   <meta name="description" content="Choose the experience that's right for you. You can always change it later.">
   <meta name="robots" content="noindex, follow">
-  <link rel="icon" href="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/images/logo/logo_favicon_transparent.png">
+  <link rel="icon" href="https://d1tenzemoxuh75.cloudfront.net/assets/images/logo/logo_favicon_transparent.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
@@ -39,7 +39,7 @@ $homeUrl = (hw_org_base() === '' ? '' : hw_org_base()) . '/';
 
       <div class="program-choice__cards">
         <a class="program-card" href="<?= hw_org_h($signupUrl) ?>" data-program="teenagers">
-          <img class="program-card__photo" src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/webteen.svg" alt="Teenagers smiling together">
+          <img class="program-card__photo" src="https://d1tenzemoxuh75.cloudfront.net/website/webp/webteen.svg" alt="Teenagers smiling together">
           <span class="program-card__copy">
             <span class="program-card__name">Teenagers (13+ yrs)</span>
             <span class="program-card__text">Understand your feelings, build confidence and navigate relationships.</span>
@@ -53,7 +53,7 @@ $homeUrl = (hw_org_base() === '' ? '' : hw_org_base()) . '/';
         </a>
 
         <a class="program-card" href="<?= hw_org_h($signupUrl) ?>" data-program="adults">
-          <img class="program-card__photo" src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/website/webp/webad.svg" alt="HappierMe for Adults">
+          <img class="program-card__photo" src="https://d1tenzemoxuh75.cloudfront.net/website/webp/webad.svg" alt="HappierMe for Adults">
           <span class="program-card__copy">
             <span class="program-card__name">Adults (18+ yrs)</span>
             <span class="program-card__text">Understand yourself, manage emotions and build happier relationships.</span>

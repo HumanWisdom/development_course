@@ -97,10 +97,10 @@ Just like muscles, the mind becomes stronger with practice. Training the mind ca
                 
 
                 <h4 class="mtb0px blog_desc">Explore the 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#self-awareness">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#self-awareness" aria-label="self-awarness">
 
 Self-Awareness </a>and
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions" aria-label="making better desicion">
  Decision making</a> modules in the HappierMe app to begin building mental strength.
 
                 </h4>
@@ -140,7 +140,7 @@ These practices are widely used in sports psychology training.
                 <h4 class="mtb0px blog_desc">
                  
 Explore the 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing" aria-label="breathing exercise">
 Breathing exercises</a> in the HappierMe app to stay composed in high-pressure situations.
 
                 </h4>
@@ -167,7 +167,7 @@ Meditation and mindfulness exercises can strengthen concentration over time.
 </h4>
 
                 <h4 class="mtb0px blog_desc">
-Explore the                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#meditation">
+Explore the                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#meditation" aria-label="meditation">
 
 Meditation</a>   module in the HappierMe app to improve concentration and stay present.
 
@@ -193,7 +193,7 @@ Learning emotional regulation in sports allows athletes to channel emotions in a
                
 
                 <h4 class="mtb0px blog_desc">
-Explore the                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#emotions">
+Explore the                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#emotions" aria-label="managing-emotions">
  
 Managing emotions</a> section in the HappierMe app to better understand and manage your reactions.
 
@@ -217,7 +217,7 @@ Understanding where fear comes from and learning to manage it can help athletes 
  </h4>
 
                 <h4 class="mtb0px blog_desc">
-Listen to this mini podcast on                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~185.mp3/185/F/Performance%20anxiety%20in%20sports/podcast">
+Listen to this mini podcast on                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~185.mp3/185/F/Performance%20anxiety%20in%20sports/podcast" aria-label="podcast">
 Performance anxiety in sport.</a>
 
    </h4>
@@ -256,7 +256,7 @@ Developing mental toughness in sports helps athletes bounce back stronger and st
 
                 <h4 class="mtb0px blog_desc">
 Listen to this mini-podcast on
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~200.mp3/200/F/Dealing%20with%20failure/podcast">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~200.mp3/200/F/Dealing%20with%20failure/podcast" aria-label="dealing with failure">
  Dealing with failure </a>in sport.
 
 
@@ -290,8 +290,8 @@ Self-awareness helps athletes separate effort from results and focus on the proc
 
                 <h4 class="mtb0px blog_desc">
 Explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
- Stress</a> and                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/expectation">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress">
+ Stress</a> and                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/expectation" aria-label="expection">
 Expectations </a>modules in the HappierMe app to develop clarity and reduce pressure.
 
 
@@ -310,8 +310,8 @@ Developing emotional intelligence helps athletes build healthy relationships wit
                 </h4>
                 <h4 class="mtb0px blog_desc">
 
-Explore the                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">
-Communication</a> and                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#relationships">
+Explore the                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication" aria-label="communication">
+Communication</a> and                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/home#relationships" aria-label="relationship">
 Relationships</a> modules in the HappierMe app to strengthen connection and teamwork.
 
 </h4>
@@ -332,7 +332,7 @@ Preventing burnout helps athletes sustain long and healthy careers.
 </h4>
 
 <h4 class="mtb0px blog_desc">
-Listen to this podcast on                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~63.mp3/63/T/Avoiding%20burnout">
+Listen to this podcast on                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~63.mp3/63/T/Avoiding%20burnout" aria-label="avoiding burnout">
 Avoiding burnout.</a>
 
 </h4>
@@ -353,7 +353,7 @@ When athletes enjoy the journey, performance often improves naturally.
 </h4>
 
       <h4 class="mtb0px blog_desc">
-Explore the                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/happiness">
+Explore the                   <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/happiness" aria-label="happiness">
 Happiness</a> section in the HappierMe app to reconnect with your love for the sport.
 
 
@@ -389,7 +389,7 @@ Self-awareness exercises to understand emotions and reactions
 Modules on fear, conditioning, and the reactive mind
 
     </li>
-    <li>                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/podcast#sports">
+    <li>                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/podcast#sports" aria-label="Podcasts for athletes and coaches">
 
       Podcasts for athletes and coaches</a>
     </li>
@@ -463,7 +463,7 @@ newsletter </a>for fresh stories and updates.
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="Try HappierMe for free">
                   Try HappierMe for free
                 </a>
               </div>

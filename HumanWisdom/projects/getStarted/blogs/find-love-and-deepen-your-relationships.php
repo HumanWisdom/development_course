@@ -95,7 +95,7 @@
                           learn.
                       </h4>
                       <h4 class="mtb0px blog_desc">It can transform our relationships. To dive deeper and sharpen your
-                          communication skills, explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">Guided program on Communication</a> in the app. </h4>
+                          communication skills, explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication" aria-label="communication">Guided program on Communication</a> in the app. </h4>
                       <h4 class="mtb0px blog_sub_title">
                             2. How well do you understand your own ego? 
                        </h4>
@@ -113,7 +113,7 @@
                           end up losing the person you love. 
                         </h4>
                       <h4 class="mtb0px blog_desc">To understand your own ego so it does not operate in ways that don’t
-                          serve you, explore this <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/nature-of-i">guided program on The Nature of the I</a>, in the app.</h4>
+                          serve you, explore this <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/nature-of-i " aria-label="nature">guided program on The Nature of the I</a>, in the app.</h4>
                       <h4 class="mtb0px blog_sub_title">
                             3. How reactive are you?
                     </h4>
@@ -126,7 +126,7 @@
                           By doing the work of actively calming our own mind we can create a pause between the trigger and
                           our reaction, allowing our intelligence to act.</h4>
                       <h4 class="mtb0px blog_desc">
-                          Explore this <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind">Guided program on the Reactive Mind</a> to dive deeper and regain control over your
+                          Explore this <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind" aria-label="reactive mind">Guided program on the Reactive Mind</a> to dive deeper and regain control over your
                           emotions.</h4>
                       <h4 class="mtb0px blog_sub_title">
                          4. How do you respond when you feel hurt? 
@@ -145,7 +145,7 @@
                       </h4>
                       <h4 class="mtb0px blog_desc">
 
-                          To explore a more intelligent way to respond, explore this <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">Guided program on responding to hurt
+                          To explore a more intelligent way to respond, explore this <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships" aria-label="relationship">Guided program on responding to hurt
                           with intelligence.</a></h4>
 
                       <h4 class="mtb0px blog_sub_title">
@@ -169,7 +169,7 @@
                       </h4>
                       <h4 class="mtb0px blog_desc">
 
-                          Listen to this <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~57.mp3/57/T/Managing%20expectations">podcast on Managing Expectations</a> to dive deeper.</h4>
+                          Listen to this <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~57.mp3/57/T/Managing%20expectations" aria-label="managing">podcast on Managing Expectations</a> to dive deeper.</h4>
 
 
                       <h4 class="mtb0px blog_sub_title">
@@ -186,7 +186,7 @@
                       </h4>
                       <h4 class="mtb0px blog_desc">
 
-                          Explore this <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/love">Guided program on Love</a> for more insights.
+                          Explore this <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/love" aria-label="love">Guided program on Love</a> for more insights.
 
                       </h4>
                       <h4 class="mtb0px blog_sub_title">
@@ -206,7 +206,7 @@
                           easily strained and not able to cope with adversity.
                       </h4>
                       <h4 class="mtb0px blog_desc">
-                          Explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/self-interest">Guided program on Self-interest</a> to find out more.
+                          Explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/self-interest" aria-label="self interest">Guided program on Self-interest</a> to find out more.
                       </h4>
                       <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('VLQJKIf0n8k', 'Deepening Relationships and Resolving Interpersonal Conflict', 'https://i.ytimg.com/vi/VLQJKIf0n8k/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
                       <h4 class="mtb0px blog_sub_title">
@@ -227,7 +227,7 @@
                           But they invariably do.
                       </h4>
                       <h4 class="mtb0px blog_desc">
-                          That’s why commitment is important. Explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/manage-your-emotions">Guided program on Desire</a>, to understand how
+                          That’s why commitment is important. Explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/manage-your-emotions" aria-label="manage your emotions">Guided program on Desire</a>, to understand how
                           powerful this force is, and how to navigate it with intelligence.
                       </h4>
                       <h4 class="mtb0px blog_sub_title"> 9. Do you believe in changing others so you can feel more comfortable, or can you accept people as they are?
@@ -250,7 +250,7 @@
                           for so long that they have become part of our identity.
                       </h4>
                       <h4 class="mtb0px blog_desc">
-                          Explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">Guided program on
+                          Explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships" aria-label="relationship">Guided program on
                               Relationships</a> to explore this further.
                       </h4>
                       <h4 class="mtb0px blog_sub_title">
@@ -270,7 +270,7 @@
                           of maturity and strength, not one of weakness.
                       </h4>
                       <h4 class="mtb0px blog_desc">
-                          Listen to this podcast on <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~167.mp3/167/T/Saying%20sorry">The
+                          Listen to this podcast on <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~167.mp3/167/T/Saying%20sorry" aria-label="sorry">The
                               importance of saying Sorry.</a>
                       </h4>
                       <h4 class="mtb0px blog_sub_title">
@@ -286,7 +286,7 @@
                           that sense of peace within yourself.
                       </h4>
                       <h4 class="mtb0px blog_desc">
-                          Explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise">Self-awareness section of the app</a>
+                          Explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise" aria-label="awarness">Self-awareness section of the app</a>
                           for more information.
                       </h4>
                       <h4 class="mtb0px blog_sub_title">
@@ -309,10 +309,10 @@
                           anger wisely.
                       </h4>
                       <h4 class="mtb0px blog_desc">
-                          Explore this <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/anger">Guided program on Anger</a> for more insights.
+                          Explore this <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/anger" aria-label="anger">Guided program on Anger</a> for more insights.
                       </h4>
                       <h4 class="mtb0px blog_desc">
-                          To find out more, visit the HappierMe website <a class="blog_highlight_peach td_underline" href="https://happierme.app">https://happierme.app
+                          To find out more, visit the HappierMe website <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happier">https://happierme.app
                         </a></h4>
                   </div>
               </div>
@@ -344,8 +344,8 @@
 
               <div class="row">
                   <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                      <a href="https://happierme.app/adults/intro/intro-carousel"
-                          class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                      <a href="/organisation-choose.php/happierme"
+                          class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happier me for free">
                           Try HappierMe for free
                       </a>
                   </div>

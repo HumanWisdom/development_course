@@ -221,20 +221,20 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php" aria-label="happier me website">
                         HappierMe website
                     </a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace" aria-label="work leadership">
                         Work and Leadership section
                     </a>
                     in app
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/blog-article?sId=40">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/blog-article?sId=40" aria-label="Healing strained relationships">
                         Healing strained relationships
                     </a>
                 </h4>
@@ -266,9 +266,9 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

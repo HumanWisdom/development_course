@@ -47352,7 +47352,7 @@ p:hover {
   padding: 0;
   width: 100%;
   font-family: "Poppins", Helvetica, sans-serif;
-  font-size: 12px;
+  font-size: 15px;
   font-style: normal;
   font-weight: 500;
   line-height: 1.4;
@@ -49670,10 +49670,10 @@ nav a:hover {
         min-width: 20px !important;
   }
 
-  /* Popup CTA — Figma mobile: 295 fill × 55 hug */
+  /* Popup CTA — Figma mobile: 295×55 */
   .modal-content1 .btn_popup {
-    width: 295px !important;
-    max-width: 100% !important;
+    width: 100% !important;
+    max-width: 295px !important;
     height: 55px !important;
   }
 }

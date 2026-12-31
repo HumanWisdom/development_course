@@ -8,6 +8,7 @@ import { SharedService } from '../../services/shared.service';
 import { ActivatedRoute, Router } from '@angular/router';
 import { trigger, transition, style, animate } from '@angular/animations';
 import { environment } from "../../../environments/environment";
+import { openSafeWindow } from '../../utils/safe-content.util';
 
 declare var $: any;
 declare var google: any;
@@ -1347,7 +1348,7 @@ export class IntroCarouselPage implements OnInit, AfterViewInit, OnDestroy {
   routetoUrl(url) {
 
     // this.router.navigate(["/" + SharedService.getprogramName() + url]);
-    window.open("/" + SharedService.getprogramName() + url, "_blank");
+    openSafeWindow("/" + SharedService.getprogramName() + url);
   }
 
   signInWithApple(reqtype) {

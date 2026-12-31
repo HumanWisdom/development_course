@@ -53,7 +53,7 @@
             <div class="row">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress">Stress</a> is everywhere. Many feel it at work. Deadlines loom, expectations rise, and tasks multiply. <span class="blog_highlight_black">In a recent LinkedIn poll of 2057 professionals conducted by HappierMe, 77% of professionals said stress directly impacts their performance at work.</span> But stress doesn’t stop at missed deadlines. It seeps into relationships, both at work and home, and can affect our overall success. Long term stress also impacts our health and is linked to more than 50% of diseases.
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress" aria-label="stress"" aria-label="stress">Stress</a> is everywhere. Many feel it at work. Deadlines loom, expectations rise, and tasks multiply. <span class="blog_highlight_black">In a recent LinkedIn poll of 2057 professionals conducted by HappierMe, 77% of professionals said stress directly impacts their performance at work.</span> But stress doesn’t stop at missed deadlines. It seeps into relationships, both at work and home, and can affect our overall success. Long term stress also impacts our health and is linked to more than 50% of diseases.
                 </h4>
 
                 <h4 class="mtb0px blog_sub_title">
@@ -73,7 +73,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • <span class="blog_highlight_black">Concentration becomes a luxury</span>: Even simple tasks feel monumental when your focus is scattered. <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress">Stress</a> transforms routine work into overwhelming challenges.
+                  • <span class="blog_highlight_black">Concentration becomes a luxury</span>: Even simple tasks feel monumental when your focus is scattered. <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress" aria-label="stress"" aria-label="stress">Stress</a> transforms routine work into overwhelming challenges.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -97,7 +97,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress">Stress</a> impacts personal and professional <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">relationships</a> in subtle but damaging ways:
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress" aria-label="stress">Stress</a> impacts personal and professional <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">relationships</a> in subtle but damaging ways:
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -105,7 +105,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">Communication</a> <span class="blog_highlight_black">breaks down</span>: Misunderstandings and ineffective conversations become more common.
+                  • <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication" aria-label="communication">Communication</a> <span class="blog_highlight_black">breaks down</span>: Misunderstandings and ineffective conversations become more common.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -129,7 +129,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  It is difficult to quantify the impact on productivity due to chronic stress, but a well known <a class="blog_highlight_peach td_underline" href="https://www.hrpolicy.org/insight-and-research/resources/2024/hr_workforce/public/01/gallup-survey-reveals-declining-employee-engagemen/" target="_blank">Gallup poll</a> <span class="blog_highlight_black">found that 67% of people in organisations were not engaged and this resulted in a productivity loss of $8.8 trillion</span>. Stress may well be a contributing factor.
+                  It is difficult to quantify the impact on productivity due to chronic stress, but a well known <a class="blog_highlight_peach td_underline" href="https://www.hrpolicy.org/insight-and-research/resources/2024/hr_workforce/public/01/gallup-survey-reveals-declining-employee-engagemen/" target="_blank" aria-label="gallup">Gallup poll</a> <span class="blog_highlight_black">found that 67% of people in organisations were not engaged and this resulted in a productivity loss of $8.8 trillion</span>. Stress may well be a contributing factor.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -163,11 +163,11 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  1. <span class="blog_highlight_black">Deal with the acute event</span>: The <a class="blog_highlight_peach td_underline" href="https://happierme.app">HappierMe</a> app offers <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing">breathing</a> exercises, audio <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation">meditations</a>, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">journaling</a>, tapping, and <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Nature">nature</a> mediations to help you calm your mind when you feel stressed. Find one that works for you and practice it regularly. You can call on this when you are feeling stressed.
+                  1. <span class="blog_highlight_black">Deal with the acute event</span>: The <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">HappierMe</a> app offers <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing">breathing</a> exercises, audio <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation"  aria-label="meditation">meditations</a>, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">journaling</a>, tapping, and <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Nature">nature</a> mediations to help you calm your mind when you feel stressed. Find one that works for you and practice it regularly. You can call on this when you are feeling stressed.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  2. <span class="blog_highlight_black">Change how you react:</span> Our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Reactive%20Mind">mind reacts</a> automatically to its challenges, and it is this reaction that creates the feeling of <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress">stress</a>. We assume its the event that is causing our stress, but in fact its our reaction that creates the stress. Often, we cannot change the events around us, but we can change the way we react to them. To do that, we need to develop our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Awareness">self-awareness</a> and emotional intelligence and understand where our reactions come from. The more we learn, the more we can be in charge of our own reactions and learn to deal with challenges with calm. The <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress">Stress</a> module offers practical tips on how to do so — for lasting change. The <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Awareness">Awareness</a> exercise module offers bit-sized exercises to learn about yourself and apply that to be in charge of your own emotions.
+                  2. <span class="blog_highlight_black">Change how you react:</span> Our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Reactive%20Mind" aria-label="mind reacts">mind reacts</a> automatically to its challenges, and it is this reaction that creates the feeling of <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress" aria-label="stress">stress</a>. We assume its the event that is causing our stress, but in fact its our reaction that creates the stress. Often, we cannot change the events around us, but we can change the way we react to them. To do that, we need to develop our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Awareness" aria-label="selfawarness">self-awareness</a> and emotional intelligence and understand where our reactions come from. The more we learn, the more we can be in charge of our own reactions and learn to deal with challenges with calm. The <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress" aria-label="stress">Stress</a> module offers practical tips on how to do so — for lasting change. The <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Awareness" aria-label="awarness">Awareness</a> exercise module offers bit-sized exercises to learn about yourself and apply that to be in charge of your own emotions.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -175,7 +175,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  4. <span class="blog_highlight_black">EQ + Relationships:</span> Managers who are emotionally intelligent can be <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/leadership">better leaders</a> and can understand and support staff better. Staff who are emotionally intelligent can have healthier relationships with each other, with much less conflict. This can create a less stressful work environment for everyone.
+                  4. <span class="blog_highlight_black">EQ + Relationships:</span> Managers who are emotionally intelligent can be <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/leadership" aria-label="better leaders">better leaders</a> and can understand and support staff better. Staff who are emotionally intelligent can have healthier relationships with each other, with much less conflict. This can create a less stressful work environment for everyone.
                 </h4>
 
                 <div class="row mtb20px rm80px">
@@ -189,7 +189,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  The challenges of life will keep coming, but we can learn how to deal with them in a more effective way, without getting stressed. <a class="blog_highlight_peach td_underline" href="https://happierme.app">HappierMe</a> offers many resources to help you deal with the immediate challenge and then to develop your <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Awareness">self-awareness</a> and emotional intelligence so you can avoid <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress">stress</a> and deal with circumstances without getting stressed.
+                  The challenges of life will keep coming, but we can learn how to deal with them in a more effective way, without getting stressed. <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">HappierMe</a> offers many resources to help you deal with the immediate challenge and then to develop your <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Awareness" aria-label="self awarness">self-awareness</a> and emotional intelligence so you can avoid <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress" aria-label="stress"">stress</a> and deal with circumstances without getting stressed.
                 </h4>
                 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
@@ -197,27 +197,27 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://medium.com/@happierme/6-barriers-to-overcome-stress-53e97baef6c8" target="_blank">#6 barriers to overcome stress</a>
+                  <a class="blog_highlight_peach td_underline" href="https://medium.com/@happierme/6-barriers-to-overcome-stress-53e97baef6c8"  aria-label="overcome stress"target="_blank">#6 barriers to overcome stress</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php">How to manage your own mental health</a>
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php" aria-label="mental health">How to manage your own mental health</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/6-ways-to-transform-organisations.php">#6 ways to transform organisations</a>
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/6-ways-to-transform-organisations.php" aria-label="organisation">#6 ways to transform organisations</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php">HappierMe for work</a>
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php" aria-label="work ">HappierMe for work</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter.php">Sign up to our newsletter</a>
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter.php" aria-label="newsletter">Sign up to our newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank">Follow us on Social Media</a>
+                  <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" aria-label="social media" target="_blank">Follow us on Social Media</a>
                 </h4>
               </div>
             </div>
@@ -246,9 +246,9 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

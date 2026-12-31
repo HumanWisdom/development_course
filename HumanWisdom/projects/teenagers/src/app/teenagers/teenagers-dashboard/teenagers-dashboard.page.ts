@@ -11,6 +11,7 @@ import { LogEventService } from '../../../../../shared/services/log-event.servic
 import { AnalyticsEvents } from '../../../../../shared/services/analytics-events';
 import { OnboardingService } from '../../../../../shared/services/onboarding.service';
 import { CommonService } from '../../../../../shared/services/common.service';
+import { openSafeWindow } from '../../../../../shared/utils/safe-content.util';
 
 @Component({
   selector: 'app-dashboard',
@@ -1152,7 +1153,7 @@ closeCookies() {
 
 
   opennewTab() {
-    window.open('/teenagers/cookies-policy', '_blank');
+    openSafeWindow('/teenagers/cookies-policy');
   }
 
   socialLogin() {

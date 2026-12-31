@@ -69,17 +69,17 @@
                 <h4 class="mtb0px blog_desc">
                 The impact of work doesn’t stop when you leave the office. For many professionals,               
 
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress"  aria-label="stress">
                 stress
                   </a>and
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety" aria-label="anxiety">
                   anxiety
                   </a>
 
                
                   
                   follow them home, affecting one of the most critical aspects of well-being: 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-shorts/1.122.mp4/T/Here%20are%20some%20tips%20to%20help%20you%20sleep%20better">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-shorts/1.122.mp4/T/Here%20are%20some%20tips%20to%20help%20you%20sleep%20better" aria-label="sleep">
                   sleep.
                   </a>
                                 </h4>
@@ -90,7 +90,7 @@
 
                 <h4 class="mtb0px blog_desc">
                  
-                A recent <a class="blog_highlight_peach td_underline" href="https://happierme.app">
+                A recent <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">
                   
                   
                 HappierMe </a>poll of 4115 people found that 44% of respondents experience significant sleep disturbance due to work-related stress and anxiety. Another 32% report moderate effects, while only 16% say their sleep is minimally or not at all affected.                </h4>
@@ -103,15 +103,15 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                Adequate sleep is essential for focus, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~6.mp3/6/T/Better%20Decision-Making">
+                Adequate sleep is essential for focus, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~6.mp3/6/T/Better%20Decision-Making" aria-label="desicion making">
                     decision-making,
                   </a>  and 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/emotional-needs">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/emotional-needs" aria-label="emotional-needs">
                   emotional regulation.
                   </a> 
                   emotional regulation. However, stress and anxiety can keep the mind racing, making it difficult to unwind. When sleep deprivation becomes chronic, it affects cognitive function, 
                   
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/youtubelink/8zqPEQhWPMI%3Dvncbxdfchgvxd">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/youtubelink/8zqPEQhWPMI%3Dvncbxdfchgvxd" aria-label="productivity">
                   productivity,
                   </a> productivity, and long-term health.
                 </h4>
@@ -125,14 +125,14 @@
 
                     <li>
                     Frequent wake-ups:
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety" aria-label="anxiety">
                   
                    
                     Anxiety </a>keeps the body in a state of alertness, leading to disrupted sleep.                    </li>
 
                     <li>
                     Early morning awakenings: 
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress">
                   
                    
                   
@@ -151,12 +151,12 @@
 
                 <h4 class="mtb0px blog_desc">
                 When work stress disrupts sleep, it creates a vicious cycle. Poor sleep leads to decreased 
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-shorts/1.119.mp4/T/5%20tips%20to%20improve%20your%20focus">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-shorts/1.119.mp4/T/5%20tips%20to%20improve%20your%20focus" aria-label="focus">
                   
                    
                   
                 focus,</a> higher irritability, and increased stress levels the next day. Over time, this can lead to 
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-shorts/1.82.mp4/T/Burnout">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-shorts/1.82.mp4/T/Burnout" aria-label="burnout">
                   
                    
                   
@@ -169,7 +169,7 @@
 
                 <h4 class="mtb0px blog_desc">
                 This survey has many implications for organisations. 76% of employees report disturbed sleep as a result of work-related issues and this is impacting their performance, and their physical and mental health, leading to burnout, days off work and 
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/youtubelink/FIAb3U28OOY%3Dvncbxdfchgvxd">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/youtubelink/FIAb3U28OOY%3Dvncbxdfchgvxd" aria-label="productivity">
                   
                    
                   
@@ -177,7 +177,7 @@
 
                 <h4 class="mtb0px blog_desc">
                 Enlightened organisations will proactively support the wellbeing of their staff by creating a 
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/youtubelink/FIAb3U28OOY%3Dvncbxdfchgvxd">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/youtubelink/FIAb3U28OOY%3Dvncbxdfchgvxd" aria-label="happier work">
                   
                    
                   
@@ -189,7 +189,7 @@
                 How to improve sleep despite work stress
                 </h4>
                 <h4 class="mtb0px blog_desc">
-                Managing stress effectively is key to improving sleep quality. The                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+                Managing stress effectively is key to improving sleep quality. The                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">
                 HappierMe</a> app offers science-backed techniques to help users break the stress-sleep cycle and regain control of their well-being.
               
               </h4>
@@ -202,15 +202,15 @@
                
                   <ul>
                     <li>
-                    <a class="blog_highlight_peach td_underline" href="https://happierme.app//adults/breathing">Breathing exercises </a>to activate the body’s relaxation response                    </li>
+                    <a class="blog_highlight_peach td_underline" href="https://happierme.app//adults/breathing" aria-label="breathing exercise">Breathing exercises </a>to activate the body’s relaxation response                    </li>
 
-                    <li><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation/audiopage/https_~~d1tenzemoxuh75.cloudfront.net~guided-meditation~audios~guided-meditation%252B1.7.mp3/Releasing-Fear-a-Meditation/7/Audio">
+                    <li><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation/audiopage/https_~~d1tenzemoxuh75.cloudfront.net~guided-meditation~audios~guided-meditation%252B1.7.mp3/Releasing-Fear-a-Meditation/7/Audio" aria-label="guided meditation">
                     Guided meditations</a> to calm an anxious mind before bedtime                    </li>
 
-                    <li><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">
+                    <li><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal" aria-label="journling">
                     Journaling </a>prompts to release worries and promote mental clarity                    </li>
 
-                   <li><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise">
+                   <li><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise" aria-label="tapping exercise">
                    Tapping exercises</a> to calm the mind
                 </li>
                   </ul>
@@ -225,15 +225,15 @@
                
                   <ul>
                     <li>
-                    Building<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/awareness"> self-awareness:</a> Recognizing stress triggers and reframing responses
+                    Building<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/awareness" aria-label="self-awarness"> self-awareness:</a> Recognizing stress triggers and reframing responses
                     </li>
 
-                    <li><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise">
+                    <li><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-exercise" aria-label="emotional intelligence">
                     Emotional intelligence </a>training: Learning how to manage stress more effectively
                     </li>
 
                     <li> A regular
-                      <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation">
+                      <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation" aria-label="guided meditation">
                     meditation practice:</a> This can help make the mind less reactive and better able to cope with the challenges of work
                     </li>
 
@@ -246,30 +246,30 @@
                 The HappierMe Approach              
                 
                 <h4 class="mtb0px blog_desc">
-                At                 <a class="blog_highlight_peach td_underline" href="https://happierme.app">
+                At                 <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">
                 HappierMe, </a>we believe that
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-shorts/1.122.mp4/T/Here%20are%20some%20tips%20to%20help%20you%20sleep%20better">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/wisdom-shorts/1.122.mp4/T/Here%20are%20some%20tips%20to%20help%20you%20sleep%20better" aria-label="sleep">
 
                 sleep </a>and 
-                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">
+                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental-wellbeing">
                 mental well-being </a>are deeply connected.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                We cannot always control our work environment, but we can take charge of how we                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind">
+                We cannot always control our work environment, but we can take charge of how we                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/reactive-mind" aria-label="reactive-mind">
                 react </a>to those challenges, and this can create lasting change.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
                  
-                The HappierMe app has many resources to help including a detailed                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">
-                mental health section,</a> a                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/feel-better-now">
+                The HappierMe app has many resources to help including a detailed                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="mental health">
+                mental health section,</a> a                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/feel-better-now" aria-label="feel better now">
                 feel better now </a> section, and mini workouts for developing a healthy mind.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
                  
-                Sleep shouldn’t be a casualty of work-related                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress">
+                Sleep shouldn’t be a casualty of work-related                 <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/stress" aria-label="stress">
                 stress.</a> With the right tools and mindset, professionals can regain control, sleep better, and wake up ready to face the day with clarity and confidence.
                 </h4>
                 <!-- <h4 class="mtb0px blog_title">
@@ -301,7 +301,7 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happier for free">
                   Try HappierMe for free
                 </a>
               </div>

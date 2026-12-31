@@ -160,23 +160,23 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  1. HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app">Website</a>
+                  1. HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="website">Website</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  2. <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php">How to manage your own mental health</a>
+                  2. <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php" aria-label="mental health">How to manage your own mental health</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  3. <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter.php">Subscribe to our newsletter</a>
+                  3. <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter.php" aria-label="newsletter">Subscribe to our newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  4. <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank">Follow us on social media</a>
+                  4. <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank" aria-label="social media">Follow us on social media</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  5. Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/share/g/14UB1G6M97/?mibextid=K35XfP" target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank">LinkedIn Group</a>
+                  5. Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/share/g/14UB1G6M97/?mibextid=K35XfP" target="_blank" aria-label="facebook">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank" aria-label="linkdin">LinkedIn Group</a>
                 </h4>
               </div>
             </div>
@@ -205,9 +205,9 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

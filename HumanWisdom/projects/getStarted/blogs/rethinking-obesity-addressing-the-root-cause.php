@@ -57,7 +57,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">According to a recent study from the WHO, published in</span> <a class="blog_highlight_peach td_underline" href="https://www.thelancet.com/journals/lancet/home" target="_blank">The Lancet</a>, <span class="blog_highlight_black">there are a billion obese people in the world. 75% of people in the US are overweight or obese and diabetes rates are 11%, the vast majority linked to being overweight. The numbers in urban India are similar. Its a global problem.</span>
+                  <span class="blog_highlight_black">According to a recent study from the WHO, published in</span> <a class="blog_highlight_peach td_underline" href="https://www.thelancet.com/journals/lancet/home" target="_blank" aria-label="lancet">The Lancet</a>, <span class="blog_highlight_black">there are a billion obese people in the world. 75% of people in the US are overweight or obese and diabetes rates are 11%, the vast majority linked to being overweight. The numbers in urban India are similar. Its a global problem.</span>
                 </h4>
 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
@@ -69,7 +69,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">What makes the human mind prone to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health">obesity</a>, despite knowing the problems it can cause? Why are we unable to stop ourselves from eating the wrong type of food or too much of it?
+                  <span class="blog_highlight_black">What makes the human mind prone to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health" >obesity</a>, despite knowing the problems it can cause? Why are we unable to stop ourselves from eating the wrong type of food or too much of it?
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -147,9 +147,9 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

@@ -169,7 +169,7 @@
                 For workers, taking self-care seriously and reaching out for help when needed can change everything. Together, these efforts can help build an industry that truly looks after its most valuable asset: its people.
                 <br><br>
                 To find out more, visit
-                <a class="blog_highlight_peach" href="https://happierme.app">https://happierme.app</a>, or download HappierMe from the app stores. There is a free trial.
+                <a class="blog_highlight_peach" href="https://happierme.app" aria-label="happierme">https://happierme.app</a>, or download HappierMe from the app stores. There is a free trial.
                 </h4>
 
               </div>
@@ -200,9 +200,9 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

@@ -66,8 +66,8 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  There is a mental health crisis affecting teenagers the world over. 29% have poor mental health, 22% think of suicide, 19% report being bullied and 40% are persistently sad <a class="blog_highlight_peach td_underline" href="https://www.cdc.gov/yrbs/dstr/pdf/YRBS-2023-Data-Summary-Trend-Report.pdf" target="_blank">(CDC)</a>. 26% of secondary students are persistently absent 
-                  <a class="blog_highlight_peach td_underline" href="https://explore-education-statistics.service.gov.uk/find-statistics/pupil-attendance-in-schools/2024-week-29">(DOE)</a>.
+                  There is a mental health crisis affecting teenagers the world over. 29% have poor mental health, 22% think of suicide, 19% report being bullied and 40% are persistently sad <a class="blog_highlight_peach td_underline" href="https://www.cdc.gov/yrbs/dstr/pdf/YRBS-2023-Data-Summary-Trend-Report.pdf" target="_blank" aria-label="CDC">(CDC)</a>. 26% of secondary students are persistently absent 
+                  <a class="blog_highlight_peach td_underline" href="https://explore-education-statistics.service.gov.uk/find-statistics/pupil-attendance-in-schools/2024-week-29" aria-label="DOE">(DOE)</a>.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -120,9 +120,9 @@
 
                 <h4 class="mtb0px blog_desc">
                   Conversations like this inspired us to set up the 
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/" target="_blank">HappierMe </a> Project
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/" target="_blank" aria-label="happierme">HappierMe </a> Project
                   to share this understanding more widely. 
-                  <a class="blog_highlight_peach td_underline" href="https://bit.ly/3uf25jV" target="_blank">Our mission</a> 
+                  <a class="blog_highlight_peach td_underline" href="https://bit.ly/3uf25jV" target="_blank" aria-label="our mission">Our mission</a> 
                   is to help young people lead happier and more successful lives, and make the world a better place.
                 </h4>
 
@@ -132,10 +132,10 @@
 
                 <h4 class="mtb0px blog_desc">
                   <strong><em>Links to explore:</em></strong><br>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/" target="_blank"><em>HappierMe Website</em></a><br>
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/teenager-dashboard" target="_blank"><em>HappierMe app for Teenagers</em></a><br>
-                  <a class="blog_highlight_peach td_underline" href="https://youtu.be/_U1XwH27Zjg" target="_blank"><em>Talk at World Education Summit 2024</em></a><br>
-                  <a class="blog_highlight_peach td_underline" href="https://youtu.be/8clTAjUeYaw" target="_blank"><em>Conversation with Brenda McChesney, Director, National Family Support Network, USA</em></a>
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/" target="_blank" aria-label="website"><em>HappierMe Website</em></a><br>
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/teenager-dashboard" target="_blank" aria-label="happier me teenagers"><em>HappierMe app for Teenagers</em></a><br>
+                  <a class="blog_highlight_peach td_underline" href="https://youtu.be/_U1XwH27Zjg" target="_blank" aria-label="summit 2042"><em>Talk at World Education Summit 2024</em></a><br>
+                  <a class="blog_highlight_peach td_underline" href="https://youtu.be/8clTAjUeYaw" target="_blank" aria-label="brenda"><em>Conversation with Brenda McChesney, Director, National Family Support Network, USA</em></a>
                 </h4>
 
               </div>
@@ -165,9 +165,9 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

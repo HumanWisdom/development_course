@@ -32,8 +32,9 @@ describe('ViewcartPage', () => {
       configurable: true
     });
 
-    mockRouter = jasmine.createSpyObj('Router', ['navigate']);
+    mockRouter = jasmine.createSpyObj('Router', ['navigate', 'navigateByUrl'], { events: of() });
     mockRouter.navigate.and.returnValue(Promise.resolve(true));
+    mockRouter.navigateByUrl.and.returnValue(Promise.resolve(true));
 
     mockOnboardingService = jasmine.createSpyObj('OnboardingService', [
       'viewCart',

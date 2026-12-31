@@ -291,7 +291,7 @@ describe('IntroCarouselPage', () => {
       spyOn(window, 'open');
       (SharedService.getprogramName as jasmine.Spy).and.returnValue('adults');
       component.routetoUrl('/help-support/terms');
-      expect(window.open).toHaveBeenCalledWith('/adults/help-support/terms', '_blank');
+      expect(window.open).toHaveBeenCalledWith('/adults/help-support/terms', '_blank', 'noopener,noreferrer');
     });
   });
 });

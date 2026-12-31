@@ -60,7 +60,7 @@ The healthcare industry is facing a growing mental health crisis. According to r
 
                 <h4 class="mtb0px blog_desc">
                  A 
-                  <a href="https://www.who.int/news/item/25-04-2024-202404_protecthw_mentalhealth" class="blog_highlight_peach td_underline" target="_blank">
+                  <a href="https://www.who.int/news/item/25-04-2024-202404_protecthw_mentalhealth" aria-label="2024 report" class="blog_highlight_peach td_underline" target="_blank">
                      2024 report </a> from the World Health Organization (WHO) revealed stark statistics about the mental health challenges healthcare workers face. Nearly 40% reported symptoms of anxiety or depression, and over 25% experienced burnout severe enough to affect their ability to perform their duties. The ongoing effects of the COVID-19 pandemic further exacerbated these struggles, leaving healthcare systems stretched thin and their workers emotionally drained.
                 </h4>
 
@@ -78,7 +78,7 @@ Unique Stressors in Healthcare
 
                 <h4 class="mtb0px blog_desc">
                  2 in 5 healthcare workers feel ill because of work stress according to this 
-                  <a href="https://www.nhsstaffsurveys.com/" class="blog_highlight_peach td_underline" target="_blank">
+                  <a href="https://www.nhsstaffsurveys.com/" class="blog_highlight_peach td_underline" target="_blank" aria-label="NHS survey">
                  NHS survey</a>. Healthcare professionals encounter unique challenges that contribute to their mental health struggles. These include emotionally taxing patient interactions, frequent exposure to suffering or death, and a persistent fear of making critical errors. Such conditions, coupled with inadequate staffing and organizational support, lead to burnout. In fact, a recent WHO report revealed that workplace stress and bullying are prevalent in healthcare, further exacerbating mental health issues.
 
 
@@ -235,46 +235,46 @@ The separate section for teenagers allows workers to also ensure the wellbeing o
 
                 <h4 class="mtb0px blog_desc">
                   1. HappierMe
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="website">
                     Website
                   </a>
                   <br>
                   2.
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/6-ways-to-transform-organisations.php">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/6-ways-to-transform-organisations.php" aria-label="organasation">
                     6 ways to transform organisations
                   </a>
                   <br>
                   3.
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-can-organizations-reduce-workplace-conflict-and-boost-collaboration.php">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-can-organizations-reduce-workplace-conflict-and-boost-collaboration.php" aria-label="collabrators">
                     Reducing workplace conflict and boosting collaboration
                   </a>
                   <br>
                   4.
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/to-succeed-as-a-leader-you-need-self-awareness.php">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/to-succeed-as-a-leader-you-need-self-awareness.php" aria-label="self-awarness">
                     Self-awareness helps leaders succeed
                   </a>
                   <br>
                   5.
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/blogs/how-to-manage-your-own-mental-health.php" aria-label="mental health">
                     How to manage your own mental health
                   </a>
                   <br>
                   6. Subscribe to our
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter.php">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter.php" aria-label="newsletter">
                     newsletter
                   </a>
                   <br>
                   7. Follow us on
-                  <a class="blog_highlight_peach td_underline" href="https://www.instagram.com/happierme_app/">
+                  <a class="blog_highlight_peach td_underline" href="https://www.instagram.com/happierme_app/" aria-label="social media">
                     social media
                   </a>
                   <br>
                   8. Join our
-                  <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/">
+                  <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" aria-label="facebook">
                     Facebook group
                   </a>
                   and
-                  <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/">
+                  <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" aria-label="linkdn">
                     LinkedIn Group
                   </a>
                 </h4>
@@ -306,9 +306,9 @@ The separate section for teenagers allows workers to also ensure the wellbeing o
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

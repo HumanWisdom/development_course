@@ -270,5 +270,5 @@
         <div class="div-wrapper-4" style="margin:0 auto;"><div class="text-wrapper-5">Try HappierMe for free</div></div>
       </a>
         </div>
-        <p class="try-free-no-card">(No credit card needed)</p>
+        <p class="try-free-no-card">No credit card required</p>
       </div>

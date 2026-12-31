@@ -6,6 +6,7 @@ import { CommonService } from '../../services/common.service';
 import { NavigationService } from '../../services/navigation.service';
 import { Location } from '@angular/common';
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
+import { escapeHtml, trustSanitizedHtml } from '../../utils/safe-content.util';
 import { ProgramType } from '../../models/program-model';
 
 
@@ -280,16 +281,16 @@ export class SingleAudioContentComponent implements OnInit {
           result += '<ul style="padding-left: 20px;">';
           inList = true;
         }
-        result += '<li style="margin-bottom: 5px;">' + trimmed.substring(2) + '</li>';
+        result += '<li style="margin-bottom: 5px;">' + escapeHtml(trimmed.substring(2)) + '</li>';
       } else if (trimmed.startsWith('### ')) {
         if (inList) { result += '</ul>'; inList = false; }
-        result += '<h3>' + trimmed.substring(4) + '</h3>';
+        result += '<h3>' + escapeHtml(trimmed.substring(4)) + '</h3>';
       } else if (trimmed.startsWith('## ')) {
         if (inList) { result += '</ul>'; inList = false; }
-        result += '<h2>' + trimmed.substring(3) + '</h2>';
+        result += '<h2>' + escapeHtml(trimmed.substring(3)) + '</h2>';
       } else if (trimmed.startsWith('# ')) {
         if (inList) { result += '</ul>'; inList = false; }
-        result += '<h2>' + trimmed.substring(2) + '</h2>';
+        result += '<h2>' + escapeHtml(trimmed.substring(2)) + '</h2>';
       } else {
         if (inList) {
           result += '</ul>';
@@ -298,7 +299,7 @@ export class SingleAudioContentComponent implements OnInit {
         if (trimmed === '') {
           result += '<br/>';
         } else {
-          result += line + '<br/>';
+          result += escapeHtml(line) + '<br/>';
         }
       }
     }
@@ -329,7 +330,7 @@ export class SingleAudioContentComponent implements OnInit {
     result = result.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
     result = result.replace(/\*([^*]+?)\*/g, '<em>$1</em>');
 
-    return this.sanitizer.bypassSecurityTrustHtml(result);
+    return trustSanitizedHtml(this.sanitizer, result);
   }
 
   titleCase(str) {

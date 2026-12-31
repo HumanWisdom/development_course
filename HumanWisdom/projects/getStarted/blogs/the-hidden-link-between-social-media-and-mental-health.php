@@ -59,7 +59,7 @@
             <div class="row">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/social-media">Social media</a> has become an intrinsic part of daily life, revolutionizing communication, self-expression, and access to information. However, it has also raised concerns about its impact on mental health. Platforms like Instagram, TikTok, and Facebook can foster both connection and isolation, empowerment and anxiety. This dual nature of social media calls for a nuanced understanding of how it shapes our mental health, and vice versa.
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/social-media" aria-label="social media">Social media</a> has become an intrinsic part of daily life, revolutionizing communication, self-expression, and access to information. However, it has also raised concerns about its impact on mental health. Platforms like Instagram, TikTok, and Facebook can foster both connection and isolation, empowerment and anxiety. This dual nature of social media calls for a nuanced understanding of how it shapes our mental health, and vice versa.
                 </h4>
 
                 <h4 class="mtb0px blog_sub_title">
@@ -81,7 +81,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  The <a class="blog_highlight_peach td_underline" href="https://www.happierme.app/">HappierMe app</a> emphasizes the importance of self-awareness and emotional intelligence to counter these negative effects. Its tools, such as guided journaling and meditations, help users recognize emotional triggers and cultivate resilience.
+                  The <a class="blog_highlight_peach td_underline" href="https://www.happierme.app/" aria-label="happierme">HappierMe app</a> emphasizes the importance of self-awareness and emotional intelligence to counter these negative effects. Its tools, such as guided journaling and meditations, help users recognize emotional triggers and cultivate resilience.
                 </h4>
 
                 <h4 class="mtb0px blog_sub_title">
@@ -93,7 +93,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  Programs like <a class="blog_highlight_peach td_underline" href="https://www.happierme.app/">HappierMe</a> address such challenges by promoting mindfulness and helping users detach from unhealthy digital habits. Its meditative tools and expert-curated modules provide long-term solutions for managing social media anxiety effectively.
+                  Programs like <a class="blog_highlight_peach td_underline" href="https://www.happierme.app/" aria-label="happierme">HappierMe</a> address such challenges by promoting mindfulness and helping users detach from unhealthy digital habits. Its meditative tools and expert-curated modules provide long-term solutions for managing social media anxiety effectively.
                 </h4>
 
                 <h4 class="mtb0px blog_sub_title">
@@ -147,7 +147,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  The <a class="blog_highlight_peach td_underline" href="https://www.happierme.app/">HappierMe app</a> embodies a comprehensive approach to mental health, offering features that align seamlessly with modern challenges. From guided journaling that fosters introspection to resources for managing anxiety, the app empowers users to navigate the complexities of the digital age.
+                  The <a class="blog_highlight_peach td_underline" href="https://www.happierme.app/" aria-label="happierme">HappierMe app</a> embodies a comprehensive approach to mental health, offering features that align seamlessly with modern challenges. From guided journaling that fosters introspection to resources for managing anxiety, the app empowers users to navigate the complexities of the digital age.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -197,11 +197,11 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Benefits of mindfulness [<a class="blog_highlight_peach td_underline" href="https://www.happierme.app/blogs/10_ways_understanding_your_mind_could_transform_your_life.php">10 ways understanding your mind could transform your life</a>]
+                  • Benefits of mindfulness [<a class="blog_highlight_peach td_underline" href="https://www.happierme.app/blogs/10_ways_understanding_your_mind_could_transform_your_life.php" aria-label="transform">10 ways understanding your mind could transform your life</a>]
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Emotional intelligence and relationships [<a class="blog_highlight_peach td_underline" href="https://www.happierme.app/blogs/self_Awareness_can_help_relationships_flourish.php">Self Awareness Can Help Relationships</a>]
+                  • Emotional intelligence and relationships [<a class="blog_highlight_peach td_underline" href="https://www.happierme.app/blogs/self_Awareness_can_help_relationships_flourish.php" aria-label="relationship">Self Awareness Can Help Relationships</a>]
                 </h4>
 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
@@ -209,11 +209,11 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • <a class="blog_highlight_peach td_underline" href="https://happierme.app/">Learn more about HappierMe</a>
+                  • <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">Learn more about HappierMe</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • <a class="blog_highlight_peach td_underline" href="https://www.happierme.app/blogs/a_fresh_way_to_avoid_and_overcome_addiction.php">Supporting mental health digitally</a>
+                  • <a class="blog_highlight_peach td_underline" href="https://www.happierme.app/blogs/a_fresh_way_to_avoid_and_overcome_addiction.php" aria-label="addicition">Supporting mental health digitally</a>
                 </h4>
               </div>
             </div>
@@ -242,9 +242,9 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

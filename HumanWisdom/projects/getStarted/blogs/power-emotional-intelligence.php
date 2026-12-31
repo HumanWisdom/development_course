@@ -202,7 +202,7 @@ meditation
                 <h4 class="mtb0px blog_desc">
                     <span class="blog_highlight_black">What tools does HappierMe offer for achieving success?</span>
                     <br>
-                    <a href="https://happierme.app/" class="blog_highlight_peach td_underline" target="_blank">HappierMe</a>
+                    <a href="https://happierme.app/" class="blog_highlight_peach td_underline" target="_blank" aria-label="happierme">HappierMe</a>
                     provides journaling prompts, meditation guides, and expert-curated programmes to enhance emotional intelligence and resilience, fostering a path to success.
                 </h4>
 
@@ -225,14 +225,14 @@ meditation
 
                 <h4 class="mtb0px blog_desc">
                     1. Benefits of mindfulness:
-                    <a href="https://happierme.app/blogs/10-ways-understanding-your-mind-could-transform-your-life.php" class="blog_highlight_peach td_underline" target="_blank">10 ways understanding your mind could transform your life</a>
+                    <a href="https://happierme.app/blogs/10-ways-understanding-your-mind-could-transform-your-life.php" class="blog_highlight_peach td_underline" target="_blank" aria-label="10 ways understanding your mind">10 ways understanding your mind could transform your life</a>
                     <br>
                     2. Emotional intelligence and relationships:
-                    <a href="https://happierme.app/blogs/self-Awareness-can-help-relationships-flourish.php" class="blog_highlight_peach td_underline" target="_blank">Self-awareness can help relationships flourish</a>
+                    <a href="https://happierme.app/blogs/self-Awareness-can-help-relationships-flourish.php" class="blog_highlight_peach td_underline" target="_blank" aria-label="self awarness">Self-awareness can help relationships flourish</a>
                     <br>
-                    3. <a href="https://happierme.app/blogs/a-fresh-way-to-avoid-and-overcome-addiction.php" class="blog_highlight_peach td_underline" target="_blank">Supporting mental health digitally</a>
+                    3. <a href="https://happierme.app/blogs/a-fresh-way-to-avoid-and-overcome-addiction.php" class="blog_highlight_peach td_underline" target="_blank" aria-label="mental health">Supporting mental health digitally</a>
                     <br>
-                    4. <a href="https://happierme.app/" class="blog_highlight_peach td_underline" target="_blank">Learn more about HappierMe</a>
+                    4. <a href="https://happierme.app/" class="blog_highlight_peach td_underline" target="_blank" aria-label="happierme">Learn more about HappierMe</a>
                 </h4>
 
               </div>
@@ -262,9 +262,9 @@ meditation
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

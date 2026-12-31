@@ -1806,7 +1806,9 @@ async function fetchData() {
     const e = await fetch(HW_IP_LOOKUP_URL);
     if (!e.ok) throw new Error("Network response was not ok " + e.statusText);
     const t = await e.json();
-    console.log(t), t.in_eu ? (this.countryCode = "EUR") : (this.countryCode = t.country_code_iso3);
+    const rawCountry = t && t.in_eu ? "EUR" : (t && t.country_code_iso3);
+    const safeCountry = String(rawCountry || "").toUpperCase().replace(/[^A-Z]/g, "");
+    this.countryCode = /^[A-Z]{3}$/.test(safeCountry) ? safeCountry : "USA";
     const n = await fetch(hwApiUrl("CountryRates/" + this.countryCode));
     if (!n.ok) throw new Error("Network response was not ok " + n.statusText);
     {
@@ -1927,6 +1929,7 @@ function prepareIndexLazySection(section) {
     if (section.dataset.lazyPrepared === "1") return;
     section.dataset.lazyPrepared = "1";
     section.querySelectorAll("img[src]:not([data-src])").forEach(function (img) {
+        if (img.id === "olly-ai-poster") return;
         var url = img.getAttribute("src");
         if (!url || url.indexOf("data:") === 0) return;
         img.setAttribute("data-src", url);
@@ -2058,7 +2061,7 @@ function initIndexPageGa() {
             v.setAttribute("playsinline", "");
             v.setAttribute("webkit-playsinline", "");
             v.preload = "metadata";
-            v.poster = ollyPoster.src;
+            v.poster = ollyPoster.getAttribute("data-src") || ollyPoster.src;
             v.setAttribute("aria-label", ollyPoster.alt || "Olly AI");
             var s = document.createElement("source");
             s.src = videoSrc;

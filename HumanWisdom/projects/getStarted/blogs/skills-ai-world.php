@@ -77,19 +77,21 @@
 
 			 <h4 class="mtb0px blog_desc">AI can provide information, but it cannot truly understand who we are or what drives our choices.</h4>
 
-			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">54% of employers say graduates fall short of expectations in self-awareness.</span> <a class="blog_highlight_peach td_underline fs_12px " href="https://ise.org.uk/knowledge/insights/416/employers_concerned_student_use_of_ai_misrepresents_skills/" target="_blank">Reference</a></h4>
+			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">54% of employers say graduates fall short of expectations in self-awareness.</span> <a class="blog_highlight_peach td_underline fs_12px " href="https://ise.org.uk/knowledge/insights/416/employers_concerned_student_use_of_ai_misrepresents_skills/"  aria-label="reference" target="_blank">Reference</a></h4>
 
 			 <h4 class="mtb0px blog_desc">Students who develop self-awareness are better equipped to manage stress and anxiety, make thoughtful decisions, build stronger relationships and have fulfilling careers.</h4>
 
 			 <h4 class="mtb0px blog_desc">In a rapidly changing world, knowing yourself becomes a competitive advantage.</h4>
 
-			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/explore#self-awareness" target="_blank">Self-awareness</a> section</h4>
+			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/explore#self-awareness" target="_blank" aria-label="self-awarness">Self-awareness</a> section</h4>
 
 			 <h4 class="mtb0px blog_sub_title">2. Emotional Intelligence</h4>
 
 			 <h4 class="mtb0px blog_desc">Success in life is often determined by how well we manage emotions, not simply by how much we know.</h4>
 
-			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">71% of employers say they value emotional intelligence more than IQ.</span> <a  style="font-size:12px;"class="blog_highlight_peach td_underline" href="https://www.hrreporter.com/news/hr-news/71-per-cent-of-employers-value-emotional-intelligence-over-iq/284219" target="_blank">Reference</a></h4>
+			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">71% of employers say they value emotional intelligence more than IQ.</span> <a  style="font-size:12px;"class="blog_highlight_peach td_underline" href="https://www.hrreporter.com/news/hr-news/71-per-cent-of-employers-value-emotional-intelligence-over-iq/284219" aria-label="reference
+       
+       " target="_blank">Reference</a></h4>
 
 			 <h4 class="mtb0px blog_desc">Emotional intelligence helps us recognise emotions, respond rather than react, navigate challenges, communicate effectively, and maintain healthy relationships.</h4>
 
@@ -97,7 +99,7 @@
 
 			 <h4 class="mtb0px blog_desc">These remain uniquely human capacities that help people thrive.</h4>
 
-			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://staging.happierme.app/adults/guided-journeys/days?journeyId=6&day=0" target="_blank">Emotional Intelligence</a> guided program.</h4>
+			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://staging.happierme.app/adults/guided-journeys/days?journeyId=6&day=0"  aria-label="emotional intelligence"target="_blank">Emotional Intelligence</a> guided program.</h4>
 
 			 <h4 class="mtb0px blog_sub_title">3. Critical Thinking</h4>
 
@@ -105,7 +107,8 @@
 
 			 <h4 class="mtb0px blog_desc">The challenge is knowing whether those answers are accurate, ethical, relevant, or complete.</h4>
 
-			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">Analytical thinking and good judgement are core skills for employers, with 7 out of 10 regarding it as essential</span> <a  style="font-size:12px;"class="blog_highlight_peach td_underline" href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/" target="_blank">Reference</a></h4>
+			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">Analytical thinking and good judgement are core skills for employers, with 7 out of 10 regarding it as essential</span> <a  style="font-size:12px;"class="blog_highlight_peach td_underline" href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/"  aria-label="reference
+        "target="_blank">Reference</a></h4>
 
 			 <h4 class="mtb0px blog_desc">Students must learn to question assumptions, evaluate evidence, recognise bias, and think independently.
 
@@ -113,7 +116,7 @@
 
 			 <h4 class="mtb0px blog_desc">The future will belong to those who can think critically about information, not simply consume it.</h4>
 
-			 <h4 class="mtb0px blog_desc"><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~18.mp3/18/T/Asking%20questions" target="_blank">This podcast</a> explores the importance of asking questions.</h4>
+			 <h4 class="mtb0px blog_desc"><a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~18.mp3/18/T/Asking%20questions"  aria-label="this podcast" target="_blank">This podcast</a> explores the importance of asking questions.</h4>
 
 			 <h4 class="mtb0px blog_sub_title">4. Creativity</h4>
 
@@ -131,11 +134,11 @@
 
 			 <!-- <h4 class="mtb0px blog_desc">It is the ability to listen well, understand different perspectives, ask thoughtful questions, present ideas clearly, and build understanding with others.</h4> -->
 
-			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">Communication is consistently ranked as a top workplace skill, yet poor communication remains a significant organisational challenge.</span> <a class="blog_highlight_peach td_underline fs_12px" href="https://www.zoom.com/en/blog/workplace-communication-statistics/" >Reference </a></h4>
+			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">Communication is consistently ranked as a top workplace skill, yet poor communication remains a significant organisational challenge.</span> <a class="blog_highlight_peach td_underline fs_12px" href="https://www.zoom.com/en/blog/workplace-communication-statistics/" aria-label="reference" >Reference </a></h4>
 
 			 <h4 class="mtb0px blog_desc">Whether presenting ideas, collaborating with teams, or resolving conflicts, effective communication is essential in every profession.</h4>
 
-			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://staging.happierme.app/adults/communication" target="_blank">Communication resources.</a></h4>
+			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://staging.happierme.app/adults/communication" aria-label="Communication resources" target="_blank">Communication resources.</a></h4>
 
 			 <h4 class="mtb0px blog_sub_title">6. Empathy and Compassion</h4>
 
@@ -143,7 +146,7 @@
 
 			 <!-- <h4 class="mtb0px blog_desc">It is increasingly recognised as a critical workplace skill.</h4> -->
 
-			 <h4 class="mtb0px blog_desc">It is a skill employers are looking for. <span class="blog_highlight_black">89% of CEOs and 74% of employees believe empathy is important.</span> <a class ="blog_highlight_peach td_underline fs_12px" href="https://businessolver.com/workplace-empathy/" target="_blank">Reference</a></h4>
+			 <h4 class="mtb0px blog_desc">It is a skill employers are looking for. <span class="blog_highlight_black">89% of CEOs and 74% of employees believe empathy is important.</span> <a class ="blog_highlight_peach td_underline fs_12px" href="https://businessolver.com/workplace-empathy/" aria-label="reference" target="_blank">Reference</a></h4>
 
 			 <h4 class="mtb0px blog_desc">Healthcare professionals, teachers, leaders, counsellors, and countless others rely on empathy to build meaningful relationships and support others through challenges.</h4>
 
@@ -151,7 +154,7 @@
 
 			 
              			 <h4 class="mtb0px blog_desc">Listen to this podcast on
-                             <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~9.mp3/9/T/Living%20with%20Compassion" target="_blank"> Living with compassion.</a></h4>
+                             <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/audiopage/~podcasts~9.mp3/9/T/Living%20with%20Compassion" aria-label="living with compassion" target="_blank"> Living with compassion.</a></h4>
 
              <h4 class="mtb0px blog_sub_title">7. Resilience</h4>
 
@@ -159,11 +162,11 @@
 
 			 <h4 class="mtb0px blog_desc">Many jobs will evolve, industries will change, and people will need to continuously learn and adapt throughout their careers.</h4>
 
-			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">Research from AON suggests only 30% of employees are resilient and it is a core skill employers are looking for.</span> <a class="blog_highlight_peach td_underline fs_12px" href="https://www.aon.com/unitedkingdom/media-room/articles/employees-motivated-productive-if-resilient" target="_blank">Reference</a></h4>
+			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">Research from AON suggests only 30% of employees are resilient and it is a core skill employers are looking for.</span> <a class="blog_highlight_peach td_underline fs_12px" href="https://www.aon.com/unitedkingdom/media-room/articles/employees-motivated-productive-if-resilient" aria-label="reference" target="_blank">Reference</a></h4>
 
 			 <h4 class="mtb0px blog_desc">Resilience cannot be automated. It must be developed through experience, reflection, and self-understanding.</h4>
 
-			 <h4 class="mtb0px blog_desc">Explore the HappierMe section on <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/feel-better-now/stress" target="_blank">Dealing with Stress</a>.</h4>
+			 <h4 class="mtb0px blog_desc">Explore the HappierMe section on <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/feel-better-now/stress"  aria-label="dealing with stress" target="_blank">Dealing with Stress</a>.</h4>
 
 			 <h4 class="mtb0px blog_sub_title">8. Ethical Decision-Making</h4>
 
@@ -175,7 +178,7 @@
 
 			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">As technology becomes more powerful and influential, human judgement and ethical leadership will become increasingly important.</span></h4>
 
-			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions" target="_blank">Decision making</a> resources.</h4>
+			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/making-better-decisions"  aria-label="decsion making" target="_blank">Decision making</a> resources.</h4>
 
 			 <h4 class="mtb0px blog_sub_title">9. Relationships and Teamwork</h4>
 
@@ -185,11 +188,11 @@
 
 			 <!-- <h4 class="mtb0px blog_desc">Yet these skills are rarely taught explicitly in education or workplace training.</h4> -->
 
-			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">Nearly half (48%) of workplace skills gaps identified by UK employers involve teamwork skills, while 44% involve difficulties managing emotions and relationships with others.</span> <a class="blog_highlight_peach td_underline fs_12px" href="https://www.dropbox.com/scl/fi/k0yawj6zuw4wu2kyolhc8/Employer_Skills_Survey_2024_UK_report.pdf" target="_blank">Reference</a></h4>
+			 <h4 class="mtb0px blog_desc"> <span class="blog_highlight_black">Nearly half (48%) of workplace skills gaps identified by UK employers involve teamwork skills, while 44% involve difficulties managing emotions and relationships with others.</span> <a class="blog_highlight_peach td_underline fs_12px" href="https://www.dropbox.com/scl/fi/k0yawj6zuw4wu2kyolhc8/Employer_Skills_Survey_2024_UK_report.pdf"  aria-label="reference" target="_blank">Reference</a></h4>
 
 			 <!-- <h4 class="mtb0px blog_desc">As AI takes over more individual tasks, our ability to work effectively with other human beings may become even more valuable.</h4> -->
 
-			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/explore#relationships" target="_blank">Relationship section</a>.</h4>
+			 <h4 class="mtb0px blog_desc">Explore the HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/explore#relationships"  aria-label=" relationship section" target="_blank">Relationship section</a>.</h4>
 
 			 <h4 class="mtb0px blog_sub_title">How HappierMe Can Help</h4>
 
@@ -234,9 +237,9 @@
            
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                             <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happierme for free">
                   Try HappierMe for free
-                </a>
+                </a>   
               </div>
             </div>
 

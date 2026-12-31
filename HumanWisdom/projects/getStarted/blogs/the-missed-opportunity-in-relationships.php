@@ -97,7 +97,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   To find out more explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/emotional-needs">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/emotional-needs" aria-label="emotional needs">
                     Emotional Needs
                   </a>
                   module in the app.
@@ -121,7 +121,7 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   To find out more explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/love">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/love"  aria-label="Love">
                     Love
                   </a>
                   module in the app
@@ -141,7 +141,7 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   To find out more explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships"  aria-label="relationship">
                     Relationship
                   </a>
                   module in the app.
@@ -161,11 +161,11 @@
 
                 <h4 class="mtb0px blog_sub_title">
                   To find out more explore the
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/communication"  aria-label="communication">
                     Communication
                   </a>
                   and
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety">
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/fear-anxiety"  aria-label="fear-anxiety">
                     Fear and Anxiety
                   </a>
                   modules in the app.
@@ -201,7 +201,7 @@
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex">
                   Try HappierMe for free
                 </a>
               </div>

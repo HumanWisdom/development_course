@@ -36,7 +36,7 @@
 
         <div class="row">
           <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0  dfooter_links">
-            <a id="ourStory" href="../pages/about-us.php">
+            <a id="ourStory" href="../pages/about-us.php" aria-label="our story">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Our story
               </p>
@@ -48,25 +48,25 @@
             </p>
             </a> -->
 
-            <a id="testimonialFooter" href="https://happierme.app/adults/testimonials">
+            <a id="testimonialFooter" href="https://happierme.app/adults/testimonials" aria-label="Success stories">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Success stories
               </p>
             </a>
 
-            <a href="https://happierme.app/adults/blogs">
+            <a href="https://happierme.app/adults/blogs" aria-label="Blogs">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Blog
               </p>
             </a>
 
-            <a href="../watch.php">
+            <a href="../watch.php" aria-label="videos">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Videos
               </p>
             </a>
 
-            <a id="partnershipfooter" href="../pages/partnership.php">
+            <a id="partnershipfooter" href="../pages/partnership.php" aria-label=" Partnership Program">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Partnership Program
 </p>
@@ -88,37 +88,37 @@
 
         <div class="row">
           <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0 dfooter_links">
-            <a href="https://happierme.app/adults/onboarding/add-to-cart">
+            <a href="https://happierme.app/adults/onboarding/add-to-cart" aria-label="Gift HappierMe">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Gift HappierMe
 </p>
             </a>
 
-            <a href="https://happierme.app/adults/redeem-subscription-landing">
+            <a href="https://happierme.app/adults/redeem-subscription-landing" aria-label="Redeem a gift">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Redeem a gift
 </p>
             </a>
 
-            <a href="../pages/work.php">
+            <a href="../pages/work.php" aria-label="work">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 HappierMe for Work
 </p>
             </a>
 
-            <a href="../pages/education.php">
+            <a href="../pages/education.php" aria-label="education">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 HappierMe for Education
 </p>
             </a>
 
-            <a href="../pages/healthcare.php">
+            <a href="../pages/healthcare.php" aria-label="healthcare">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 HappierMe for Healthcare
 </p>
             </a>
 
-            <a href="https://happierme.app/pages/newsletter.php">
+            <a href="https://happierme.app/pages/newsletter.php" aria-label="newsletter">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Sign up for our newsletter
 </p>
@@ -146,25 +146,25 @@
 </p>
             </a>
 
-            <a href="../pages/terms-conditions.php">
+            <a href="../pages/terms-conditions.php"  aria-label="user Agreement">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 User Agreement
 </p>
             </a>
 
-            <a href="../pages/privacy-policy.php">
+            <a href="../pages/privacy-policy.php"  aria-label="privacy">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Privacy policy
 </p>
             </a>
 
-            <a href="../pages/cookie-policy.php">
+            <a href="../pages/cookie-policy.php"  aria-label="policy">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Cookie policy
 </p>
             </a>
 
-            <a href="../pages/accessibility.php">
+            <a href="../pages/accessibility.php" aria-label="Accessibility">
               <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                 Accessibility Statement
 </p>
@@ -204,7 +204,7 @@
 
         <div class="row mtb20px">
           <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12  tright">
-            <a href="https://apps.apple.com/in/app/humanwisdom/id1588535567" target="_blank">
+            <a href="https://apps.apple.com/in/app/humanwisdom/id1588535567" target="_blank" aria-label="appstore">
               <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/web_appstore.svg" class="img-responsive"
                 alt="appstore">
             </a>
@@ -213,7 +213,7 @@
 
         <div class="row">
           <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12  tright">
-            <a href="https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US" target="_blank">
+            <a href="https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US" target="_blank" aria-label="playstore">
               <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/web_playstore.svg" class="img-responsive"
                 alt="playstore">
             </a>
@@ -232,7 +232,7 @@
           <div class="panel-heading">
             <p class="panel-title">
               <a class="accordion-toggle" data-bs-toggle="collapse" data-bs-parent="#accordion_footer" href="#about_us"
-                aria-expanded="true" aria-controls="about_us">
+                aria-expanded="true" aria-controls="about_us" aria-label="About us">
                 About us
               </a>
           </p>
@@ -242,7 +242,7 @@
               <!-- links -->
               <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 p0  dfooter_links">
-                  <a href="../pages/about-us.php">
+                  <a href="../pages/about-us.php" aria-label="Our story">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Our story
 </p>
@@ -254,25 +254,25 @@
                   </p>
                   </a> -->
 
-                  <a href="https://happierme.app/adults/testimonials">
+                  <a href="https://happierme.app/adults/testimonials"aria-label="Success stories ">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Success stories 
 </p>
                   </a>
 
-                  <a href="https://happierme.app/adults/blogs">
+                  <a href="https://happierme.app/adults/blogs" aria-label="Blog">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Blog
 </p>
                   </a>
 
-                  <a href="../watch.php">
+                  <a href="../watch.php" aria-label="videos">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Videos
                     </p>
                   </a>
 
-                  <a href="../pages/partnership.php">
+                  <a href="../pages/partnership.php" aria-label="Partnership Program">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Partnership Program
 </p>
@@ -299,7 +299,7 @@
         <div class="panel panel-default">
           <div class="panel-heading">
             <p class="panel-title">
-              <a class="accordion-toggle" data-bs-toggle="collapse" data-bs-parent="#accordion_footer"
+              <a class="accordion-toggle" data-bs-toggle="collapse" data-bs-parent="#accordion_footer"aria-label="get happierMe"
                 href="#get_happierme" aria-expanded="false" aria-controls="get_happierme">
                 Get HappierMe
               </a>
@@ -310,37 +310,37 @@
               <!-- links -->
               <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 dfooter_links">
-                  <a href="https://happierme.app/adults/onboarding/add-to-cart">
+                  <a href="https://happierme.app/adults/onboarding/add-to-cart" aria-label="gift Happierme">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Gift HappierMe
 </p>
                   </a>
 
-                  <a href="https://happierme.app/adults/redeem-subscription-landing">
+                  <a href="https://happierme.app/adults/redeem-subscription-landing" aria-label="gift">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Redeem a gift
 </p>
                   </a>
 
-                  <a href="../pages/work.php">
+                  <a href="../pages/work.php" aria-label="work">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       HappierMe for Work
 </p>
                   </a>
 
-                  <a href="../pages/education.php">
+                  <a href="../pages/education.php" aria-label="education">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       HappierMe for Education
 </p>
                   </a>
 
-                  <a href="../pages/healthcare.php">
+                  <a href="../pages/healthcare.php" aria-label="healthcare">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       HappierMe for Healthcare
                   </p>
                   </a>
 
-                  <a href="https://happierme.app/pages/newsletter.php">
+                  <a href="https://happierme.app/pages/newsletter.php" aria-label="newsletter">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Sign up for our newsletter
                   </p>
@@ -362,7 +362,7 @@
           <div class="panel-heading">
             <p class="panel-title">
               <a class="accordion-toggle" data-bs-toggle="collapse" data-bs-parent="#accordion_footer" href="#asupport"
-                aria-expanded="false" aria-controls="asupport">
+                aria-expanded="false" aria-controls="asupport" aria-label="support">
                 Support
               </a>
           </p>
@@ -373,37 +373,37 @@
               <div class="row">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12  dfooter_links">
 
-                  <a href="../pages/faq.php">
+                  <a href="../pages/faq.php" aria-label="faq">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       FAQ
                   </p>
                   </a>
 
-                  <a href="https://happierme.app/adults/contact-us">
+                  <a href="https://happierme.app/adults/contact-us"  aria-label="contact">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Contact us
                   </p>
                   </a>
 
-                  <a href="../pages/terms-conditions.php">
+                  <a href="../pages/terms-conditions.php"  aria-label="user Agreement">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       User Agreement
                   </p>
                   </a>
 
-                  <a href="../pages/privacy-policy.php">
+                  <a href="../pages/privacy-policy.php"  aria-label="privacy">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Privacy policy
                   </p>
                   </a>
 
-                  <a href="../pages/cookie-policy.php">
+                  <a href="../pages/cookie-policy.php"  aria-label="policy">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Cookie policy
                   </p>
                   </a>
 
-                  <a href="../pages/accessibility.php">
+                  <a href="../pages/accessibility.php" aria-label="Accessibility">
                     <p class="mtb0px fs_12px fw_400 lh_150p fc_ffffff">
                       Accessibility
                   </p>
@@ -420,7 +420,7 @@
 
   <div class="row center_flex mt40px display_df_none">
     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  tcenter display_flex">
-      <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6 col-6 pl0px">
+      <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6 col-6 pl0px" aria-label="appstore">
         <a href="https://apps.apple.com/in/app/humanwisdom/id1588535567">
           <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/web_appstore.svg" class="img-responsive"
             alt="appstore">
@@ -428,7 +428,7 @@
       </div>
 
       <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6 col-6 pr0px display_flex">
-        <a href="https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US">
+        <a href="https://play.google.com/store/apps/details?id=io.humanwisdom.me&hl=en&gl=US" aria-label="playstore">
           <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/web_playstore.svg" class="img-responsive"
             alt="playstore">
         </a>
@@ -438,26 +438,26 @@
 
   <div class="row center_flex mtb30px display_df_none">
     <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10  tcenter dfooter_social_links_ext">
-      <a href="https://facebook.com/happiermeapp/">
+      <a href="https://facebook.com/happiermeapp/" aria-label="facebook">
         <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/web_facebook.svg" class="img-responsive"
           alt="facebook">
       </a>
 
-      <a href="https://www.instagram.com/happierme_app/">
+      <a href="https://www.instagram.com/happierme_app/" aria-label="instgram">
         <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/web_instagram.svg" class="img-responsive"
           alt="instagram">
       </a>
 
-      <a href="https://www.linkedin.com/company/humanwisdom">
+      <a href="https://www.linkedin.com/company/humanwisdom" aria-label="linkdn">
         <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/web_linkedin.svg" class="img-responsive"
           alt="linkdn">
       </a>
 
-      <a href="https://twitter.com/happiermeapp">
+      <a href="https://twitter.com/happiermeapp" aria-label="twitter">
         <img src="https://d1tenzemoxuh75.cloudfront.net/website/x-icon.svg" class="img-responsive" alt="X">
       </a>
 
-      <a href="https://www.youtube.com/channel/UCdNujB6X0slYKxLSdWuqCrA">
+      <a href="https://www.youtube.com/channel/UCdNujB6X0slYKxLSdWuqCrA" aria-label="youtube">
         <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/web_youtube.svg" class="img-responsive"
           alt="youtube">
       </a>

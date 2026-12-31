@@ -1,6 +1,7 @@
 import { Location } from '@angular/common';
 import { Component, OnInit, OnDestroy } from '@angular/core';
 import { DomSanitizer } from '@angular/platform-browser';
+import { sanitizePodbeanId, trustAllowedResourceUrl } from '../../../utils/safe-content.util';
 import { ActivatedRoute, Router } from '@angular/router';
 import * as moment from 'moment';
 import { AdultsService } from '../../../../adults/src/app/adults/adults.service';
@@ -79,11 +80,13 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
 
     this.search = decodeURIComponent(this.route.snapshot.paramMap.get('word'))
     let rem = localStorage.getItem('remember');
-    if (!rem || rem === 'F' && localStorage.getItem("isloggedin") === 'T') {
+    /* if (!rem || rem === 'F' && localStorage.getItem("isloggedin") === 'T') {
       this.UserID = JSON.parse(localStorage.getItem("userId"))
     } else {
       this.UserID = JSON.parse(localStorage.getItem("userId"))
-    }
+    } */
+    this.UserID = JSON.parse(localStorage.getItem("userId"))
+
     if (this.UserID == null) {
       this.UserID = JSON.parse(sessionStorage.getItem("userId"))
     }
@@ -111,12 +114,25 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
     } as SearchDataModel;
   }
 
+  resetViewMoreFlags() {
+    this.enableBlogViewMore = false;
+    this.enableShortViewMore = false;
+    this.enableEventsViewMore = false;
+    this.enableStoryViewMore = false;
+    this.enableModuleViewMore = false;
+    this.enablePodcastViewMore = false;
+    this.enableAudioMedViewMore = false;
+    this.enableMLMViewMore = false;
+    this.enableSoundscapesViewMore = false;
+  }
+
   searchEvent(moduleName:string) {
     this.isSearchActive = false;
     this.commonService.setSearchActive(false);
     this.filterApplied = false;
     this.post = [];
     this.jrList = [];
+    this.resetViewMoreFlags();
     this.initializeSearchObject();
     this.search = moduleName;
     setTimeout(() => {
@@ -274,19 +290,24 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
       return;
     }
     const id = Number(item['ScenarioID']);
-    if (!isNaN(id)) {
+    if (!Number.isNaN(id)) {
       this.onboardingService.clickStory(id).subscribe({ next: () => {}, error: () => {} });
     }
     this.router.navigateByUrl(SharedService.getprogramName() + item['url']);
   }
   getSourceForPodBin(url) {
-    return this.sanitizer.bypassSecurityTrustResourceUrl("https://www.podbean.com/player-v2/?from=embed&i=" + url + "&square=0&share=0&download=0&fonts=Times%20New%20Roman&skin=1b1b1b&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=60a0c8&size=300");
+    const episodeId = sanitizePodbeanId(url);
+    return trustAllowedResourceUrl(
+      this.sanitizer,
+      "https://www.podbean.com/player-v2/?from=embed&i=" + episodeId + "&square=0&share=0&download=0&fonts=Times%20New%20Roman&skin=1b1b1b&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=60a0c8&size=300"
+    );
   }
   getSearchData() {
     let regexp =  this.search.repeat(1);
     let searchInpt = regexp;
     searchInpt = searchInpt.replace(/[^a-zA-Z 0-9-]/g, "");
     this.isLoading = true;
+    this.resetViewMoreFlags();
     this.commonService.getSearchDataForSearchSite(searchInpt).subscribe(res => {
       if (res) {
         if (res.ModuleRes) {
@@ -385,7 +406,7 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
     if (this.searchData && this.searchData.WisdomStoriesRes && this.searchData.WisdomStoriesRes.length > 0) {
       this.searchData.WisdomStoriesRes.forEach((s: any) => {
         const id = Number(s['ScenarioID']);
-        if (!isNaN(id)) {
+        if (!Number.isNaN(id)) {
           this.onboardingService.CheckStoryIsFree(id).subscribe({
             next: (res) => { this.storyFreeMap[id] = !!res; },
             error: () => { this.storyFreeMap[id] = false; }
@@ -614,7 +635,10 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
       error: () => {}
     });
     let media = (data.MediaUrl || '').toString().trim();
-    media = media.replace(/`/g, '');
+    // media = media.replace(/`/g, '');
+        // media = media.replaceAll(/`/g, '');
+        media = media.replaceAll('`', '');
+
     if (media.includes('https://d1tenzemoxuh75.cloudfront.net/')) {
       media = media.replaceAll('https://d1tenzemoxuh75.cloudfront.net/', '/');
     }
@@ -681,8 +705,8 @@ export class SearchPopularItemsPage implements OnInit, OnDestroy {
       return;
     }
     const idPart = (video || '').split('/')[3] || '';
-    const id = val['RowID'] || (!isNaN(Number(idPart.split('.')[1])) ? Number(idPart.split('.')[1]) : null);
-    if (id !== null && id !== undefined && !isNaN(id)) {
+    const id = val['RowID'] || (!Number.isNaN(Number(idPart.split('.')[1])) ? Number(idPart.split('.')[1]) : null);
+    if (id !== null && id !== undefined && !Number.isNaN(id)) {
       const itemType = (val['Type'] || val['type'] || val['Category'] || val['category'] || '').toString().toLowerCase();
       if (itemType === 'real-life stories' || itemType === 'real_life' || itemType === 'conversations' || itemType === 'conversation' || itemType === 'teentalks' || itemType === 'teentalk' || itemType === 'realstories') {
         this.commonService.clickConversationVideos(id).subscribe({ next: () => {}, error: () => {} });

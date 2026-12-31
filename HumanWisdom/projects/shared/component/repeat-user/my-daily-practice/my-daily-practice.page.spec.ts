@@ -30,7 +30,14 @@ describe('MyDailyPracticePage - ngOnInit', () => {
       'getDailypractiseQuestionmeditation',
       'getDailypractiseQuestiontoday',
       'submitDailypractiseQuestion',
-      'getModuleList'
+      'getModuleList',
+      'setFooterOwlVisible',
+      'setPopupActive',
+      'setNavVisible',
+      'verifytoken',
+      'loginadult',
+      'checkFreedays',
+      'getTodayDailyPractise'
     ]);
     mockCommonService.getDailypractiseQuestion.and.returnValue(of('1:Test Question'));
     mockCommonService.getDailypractiseQuestionbreath.and.returnValue(of('Breathing Title;video-link;5'));
@@ -40,6 +47,9 @@ describe('MyDailyPracticePage - ngOnInit', () => {
     mockCommonService.getDailypractiseQuestiontoday.and.returnValue(of('Try this today'));
     mockCommonService.submitDailypractiseQuestion.and.returnValue(of({ success: true }));
     mockCommonService.getModuleList.and.returnValue(of([]));
+    mockCommonService.verifytoken.and.returnValue(of(null));
+    mockCommonService.checkFreedays.and.returnValue(of(false));
+    mockCommonService.getTodayDailyPractise.and.returnValue(of([]));
 
     mockLogEventService = jasmine.createSpyObj('LogEventService', ['logEvent']);
 
@@ -1227,5 +1237,121 @@ describe('MyDailyPracticePage - ngOnInit', () => {
       expect(mockRouter.navigate).toHaveBeenCalledWith(['/teenagers/wisdom-survey'], { state: { isUseCloseButton: true } });
     });
   });
+
+  describe('account helpers', () => {
+    it('should normalize a quoted user id', () => {
+      localStorage.setItem('userId', '"42"');
+      expect(component.getNormalizedUserId()).toBe('42');
+    });
+
+    it('should detect login, guest, paid, trial, and first signup states', () => {
+      localStorage.setItem('isloggedin', 'T');
+      localStorage.setItem('guest', 'T');
+      localStorage.setItem('SubscriberType', 'Annual');
+      expect(component.isUserLoggedIn()).toBeTrue();
+      expect(component.isGuestUser()).toBeTrue();
+      expect(component.isPaidSubscriber()).toBeTrue();
+      localStorage.setItem('Subscriber', '1');
+      localStorage.setItem('SubscriberType', 'free trial');
+      expect(component.isFreeTrial()).toBeTrue();
+      localStorage.setItem('justSignedUp', 'true');
+      localStorage.removeItem('hasSeenTourPopup');
+      expect(component.isFirstTimeSignup()).toBeTrue();
+    });
+  });
+
+  describe('practice routing', () => {
+    it('should pick fallback images by practice type', () => {
+      expect(component.getPracticeImg({ DailyPractise: 'breathing exercise' })).toContain('29.png');
+      expect(component.getPracticeImg({ DailyPractise: 'audio meditation' })).toContain('51.webp');
+      expect(component.getPracticeImg({ DailyPractise: 'podcast' })).toContain('podcast');
+      expect(component.getPracticeImg({ imgPath: 'https://cdn.example.com/a.webp' })).toBe('https://cdn.example.com/a.webp');
+      expect(component.getPracticeImg({ imgPath: 'assets/a.webp' })).toContain('assets/a.webp');
+    });
+
+    it('should open coach, forum, check-in, and guided journeys', () => {
+      component.isAdults = true;
+      component.routeToCoach();
+      component.routeToForum();
+      component.routeToDailyCheckIn();
+      component.routeToGuidedJourneys();
+      expect(mockRouter.navigate).toHaveBeenCalled();
+    });
+
+    it('should gate locked practice items for free users', () => {
+      component.isSubscriber = false;
+      component.routePracticeItem({ isFree: '0', DailyPractise: 'podcast', dailyPractTypeID: 9 });
+      expect(component.showModal).toBeTrue();
+    });
+
+    it('should route unlocked practice items', () => {
+      component.isSubscriber = true;
+      component.routePracticeItem({ isFree: '1', DailyPractise: 'micro-learning', dailyPractTypeID: 7, Text_URL: '12' });
+      component.routePracticeItem({ isFree: '1', DailyPractise: 'podcast', dailyPractTypeID: 9 });
+      component.routeDailyPractice(0);
+      component.selectedExerciseType = 'breathing';
+      component.routeActiveExercise();
+      expect(mockRouter.navigate).toHaveBeenCalled();
+    });
+  });
+
+  describe('popups and media helpers', () => {
+    it('should read the banner flag and format urls', () => {
+      localStorage.removeItem('enablebanner');
+      expect(component.checkBanner()).toBeTrue();
+      localStorage.setItem('enablebanner', 'F');
+      expect(component.checkBanner()).toBeFalse();
+      expect(component.getFormattedUrl('today', 'teenagers')).toBe('/teenagers/today');
+      expect(component.getFormattedUrl('/adults/home', 'teenagers')).toBe('/adults/home');
+    });
+
+    it('should resolve video and audio media urls', () => {
+      expect(component.resolveMediaUrl('')).toBe('');
+      expect(component.resolveMediaUrl('adults/videopage/breathing-videos-clip~one')).toContain('cloudfront.net');
+      expect(component.resolveMediaUrl('adults/audiopage/folder~clip')).toContain('folder/clip');
+    });
+
+    it('should parse free-trial days and show the spread popup', () => {
+      localStorage.setItem('isloggedin', 'T');
+      localStorage.removeItem('guest');
+      localStorage.setItem('userId', '9');
+      localStorage.setItem('Subscriber', '1');
+      localStorage.setItem('SubscriberType', 'free trial');
+      localStorage.removeItem('hasSeenSpreadHappinessPopup');
+      mockCommonService.checkFreedays.and.returnValue(of({ days: 5 }));
+      component.checkFreeTrialDays();
+      expect(component.freeDaysRemaining).toBe(5);
+      expect(component.showSpreadHappinessPopup).toBeTrue();
+    });
+
+    it('should show the trial-ended popup and close helpers', () => {
+      localStorage.setItem('isloggedin', 'T');
+      localStorage.removeItem('guest');
+      localStorage.setItem('userId', '9');
+      localStorage.setItem('Subscriber', '1');
+      localStorage.setItem('SubscriberType', 'free trial');
+      component.freeTrialDaysChecked = true;
+      component.freeDaysRemaining = 0;
+      component.evaluatePopups();
+      expect(component.showFreeTrialEndedPopup).toBeTrue();
+      component.subscribeNowFreeTrialEnded();
+      expect(mockRouter.navigate).toHaveBeenCalled();
+      component.closeFreeTrialEndedPopup();
+      component.closeSpreadHappinessPopup();
+      component.closeTourPopup();
+      component.onOllyBubbleComplete();
+      expect(component.isOllyBubbleCompleted).toBeTrue();
+    });
+
+    it('should fall back to the refer-friend page when sharing is unavailable', () => {
+      const originalShare = (navigator as any).share;
+      (navigator as any).share = undefined;
+      component.isAdults = false;
+      component.shareNowSpreadHappiness();
+      expect(mockRouter.navigate).toHaveBeenCalledWith(['/teenagers/refer-friend']);
+      (navigator as any).share = originalShare;
+    });
+  });
 });
+
 

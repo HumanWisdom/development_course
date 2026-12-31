@@ -1,6 +1,11 @@
 export const environment = {
     production: false,
     gaMeasurementId: "G-WSR7YLMYXV",
+    pushwoosh: {
+        applicationCode: 'YOUR_PUSHWOOSH_APP_CODE',
+        apiToken: 'YOUR_PUSHWOOSH_DEVICE_API_TOKEN',
+        defaultNotificationTitle: 'HappierMe'
+    },
     apiURL: "https://staging.humanwisdom.info/api",
     clientUrl: "https://staging.happierme.app/",
     appleSignInAPIAdults: "https://staging.humanwisdom.info/api/verifyAppleToken_htmlAdults",

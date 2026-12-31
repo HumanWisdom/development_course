@@ -533,9 +533,22 @@ body.page-teenagers .teen-diff-body p {
 }
 
 /* ---------- 7. Users love HappierMe — Figma 13522:13266 (#eff8f9 cards) ---------- */
+body.page-teenagers main#main .teen-testimonials-section {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  overflow-x: clip;
+  overflow-y: visible;
+}
+
 body.page-teenagers .teen-testimonials-wrap {
-  width: min(1340px, 100%);
+  width: 100%;
   margin: 0 auto;
+  box-sizing: border-box;
+}
+
+body.page-teenagers .teen-testimonials-section .teen-section-head {
+  padding-left: 50px;
+  padding-right: 50px;
   box-sizing: border-box;
 }
 
@@ -549,6 +562,7 @@ body.page-teenagers .teen-testimonials-wrap .owl_testimonials {
 body.page-teenagers .teen-testimonials-wrap .owl-carousel {
   width: 100%;
   overflow: hidden;
+  padding-bottom: 0;
 }
 
 body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) {
@@ -561,48 +575,105 @@ body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) {
 }
 
 body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) > .item {
-  flex: 0 0 calc((100% - 40px) / 3);
-  max-width: calc((100% - 40px) / 3);
+  flex: 0 0 100%;
+  max-width: 100%;
 }
 
-body.page-teenagers .teen-testimonials-wrap .owl-carousel.owl-loaded {
-  display: block !important;
+/* Desktop native scroll — same end-to-end strip as index #blog-scroll */
+@media (min-width: 768px) {
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) {
+    --teen-t-inset: max(50px, calc((100% - 1340px) / 2));
+    --teen-t-gap: 20px;
+    --teen-t-card: calc((100% - 2 * var(--teen-t-inset) - var(--teen-t-gap)) / 2);
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    gap: var(--teen-t-gap) !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-behavior: smooth;
+    overscroll-behavior-x: contain;
+    overscroll-behavior-y: auto;
+    touch-action: pan-x pan-y;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+    -webkit-overflow-scrolling: touch;
+    /* Rest: keep the 1340px row. Scroll: cards travel to the viewport edges. */
+    clip-path: inset(0 var(--teen-t-inset));
+  }
+
+  body.page-teenagers .teen-testimonials-wrap.is-scrolled .owl-carousel.teen-testimonials-native,
+  body.page-teenagers .teen-testimonials-wrap.is-scrolled .owl-carousel:not(.owl-loaded) {
+    clip-path: none;
+  }
+
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native::-webkit-scrollbar,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded)::-webkit-scrollbar {
+    display: none !important;
+    height: 0 !important;
+  }
+
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native .owl-stage-outer,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native .owl-stage {
+    display: contents !important;
+    width: auto !important;
+    transform: none !important;
+  }
+
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native > .item:first-child,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) > .item:first-child {
+    margin-left: var(--teen-t-inset) !important;
+  }
+
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native > .item,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native .owl-item,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native .owl-item > .item,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) > .item {
+    flex: 0 0 var(--teen-t-card) !important;
+    width: var(--teen-t-card) !important;
+    max-width: var(--teen-t-card) !important;
+    margin-right: 0 !important;
+    float: none !important;
+  }
+
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native::after,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded)::after {
+    content: "";
+    flex: 0 0 var(--teen-t-inset);
+    margin-left: calc(-1 * var(--teen-t-gap));
+  }
 }
 
-body.page-teenagers .teen-testimonials-wrap .owl-stage-outer,
-body.page-teenagers .teen-testimonials-wrap .owl_testimonials > .owl-carousel > .owl-stage-outer {
-  overflow: hidden !important;
-  width: 100% !important;
-  margin-left: 0 !important;
-  scrollbar-width: none;
+/* Figma 13522:13268 — 3 cards, 20px gap, ~433px each on the 1340px row */
+@media (min-width: 1100px) {
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) {
+    --teen-t-card: calc((100% - 2 * var(--teen-t-inset) - 2 * var(--teen-t-gap)) / 3);
+  }
 }
 
-body.page-teenagers .teen-testimonials-wrap .owl-stage-outer::-webkit-scrollbar {
-  display: none;
-}
+@media (max-width: 1024px) and (min-width: 768px) {
+  body.page-teenagers .teen-testimonials-section .teen-section-head {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
 
-body.page-teenagers .teen-testimonials-wrap .owl-stage {
-  display: flex !important;
-  align-items: stretch !important;
-  left: 0 !important;
-}
-
-body.page-teenagers .teen-testimonials-wrap .owl-item {
-  display: flex !important;
-  float: none !important;
-  height: auto !important;
-}
-
-body.page-teenagers .teen-testimonials-wrap .owl-item > .item {
-  display: flex !important;
-  width: 100% !important;
-  height: auto !important;
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel.teen-testimonials-native,
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel:not(.owl-loaded) {
+    --teen-t-inset: max(28px, calc((100% - 1340px) / 2));
+  }
 }
 
 body.page-teenagers .teen-testimonial-card {
   width: 100% !important;
   max-width: 100% !important;
-  min-height: 305px;
+  min-height: 0;
   height: 100%;
   background: #eff8f9 !important;
   background-image: none !important;
@@ -611,6 +682,7 @@ body.page-teenagers .teen-testimonial-card {
   box-sizing: border-box;
   display: flex !important;
   flex-direction: column !important;
+  align-items: flex-start;
   gap: 15px;
   opacity: 1 !important;
   visibility: visible !important;
@@ -622,12 +694,15 @@ body.page-teenagers .teen-testimonial-header {
   align-items: center;
   gap: 15px;
   width: 100%;
+  min-height: 80px;
 }
 
 body.page-teenagers .teen-testimonial-avatar {
-  width: 80px;
-  height: 80px;
-  min-width: 80px;
+  width: 80px !important;
+  height: 80px !important;
+  min-width: 80px !important;
+  max-width: 80px !important;
+  flex-shrink: 0;
   border-radius: 50%;
   object-fit: cover;
   display: block;
@@ -636,6 +711,8 @@ body.page-teenagers .teen-testimonial-avatar {
 body.page-teenagers .teen-testimonial-meta {
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  flex: 1 1 auto;
   min-width: 0;
   text-align: left;
 }
@@ -648,6 +725,12 @@ body.page-teenagers .teen-testimonial-name {
   line-height: 1.3 !important;
   color: #000000 !important;
   text-align: left !important;
+}
+
+@media (min-width: 1440px) {
+  body.page-teenagers .teen-testimonial-name {
+    white-space: nowrap;
+  }
 }
 
 body.page-teenagers .teen-testimonial-role {
@@ -718,23 +801,13 @@ body.page-teenagers .teen-testimonials-nav {
   z-index: 2;
 }
 
-body.page-teenagers .teen-testimonials-nav .owl-controls,
-body.page-teenagers .teen-testimonials-nav .owl-nav,
-body.page-teenagers .teen-testimonials-nav .owl-nav-w {
-  position: static !important;
-  transform: none !important;
+body.page-teenagers .teen-testimonials-nav.coaches-nav-btns {
   display: flex !important;
   align-items: center;
-  justify-content: flex-end !important;
-  width: auto !important;
-  max-width: none !important;
-  margin: 0 !important;
   gap: 12px;
-  float: none !important;
 }
 
-body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-prev,
-body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-next {
+body.page-teenagers .teen-testimonials-nav .coach-arrow {
   width: 26px !important;
   height: 26px !important;
   min-width: 26px;
@@ -753,8 +826,7 @@ body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-next {
   cursor: pointer;
 }
 
-body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-prev.disabled,
-body.page-teenagers .teen-testimonials-nav .owl-nav button.owl-next.disabled {
+body.page-teenagers .teen-testimonials-nav .coach-arrow:disabled {
   background: rgba(173, 173, 173, 0.5) !important;
   opacity: 1;
   cursor: default;
@@ -855,6 +927,34 @@ body.page-teenagers #teenagersPricing .text-wrapper-5 {
   white-space: nowrap !important;
 }
 
+/* Index mobile Subscribe now: 335×48, 15px label, 24px radius (≤768px) */
+@media (max-width: 768px) {
+  body.page-teenagers #teenagers-AnnualType {
+    display: flex !important;
+    justify-content: center !important;
+  }
+
+  body.page-teenagers #teenagersPricing {
+    display: flex !important;
+    width: 335px !important;
+    max-width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  body.page-teenagers #teenagersPricing .div-wrapper-4 {
+    width: 100% !important;
+    height: 48px !important;
+    padding: 0 20px !important;
+    border-radius: 24px !important;
+  }
+
+  body.page-teenagers #teenagersPricing .text-wrapper-5 {
+    font-size: 15px !important;
+    line-height: 18px !important;
+  }
+}
+
 body.page-teenagers #div_subscription .after-your-free a,
 body.page-teenagers #div_subscription .after-your-free a:visited {
   color: #ffffff !important;
@@ -914,7 +1014,8 @@ body.page-teenagers main#main .teen-blog-section {
   padding-left: 0 !important;
   padding-right: 0 !important;
   padding-bottom: 0 !important;
-  overflow-x: hidden;
+  /* overflow-x:hidden forces overflow-y to compute to auto and paints a second page scrollbar */
+  overflow-x: clip;
   overflow-y: visible;
 }
 
@@ -1170,6 +1271,11 @@ body.page-teenagers .dfooter {
   body.page-teenagers main#main .teen-blog-section {
     padding-left: 28px !important;
     padding-right: 28px !important;
+  }
+
+  body.page-teenagers main#main .teen-testimonials-section {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
   }
 
   body.page-teenagers .teen-stats-grid,
@@ -1440,19 +1546,23 @@ body.page-teenagers .dfooter {
     box-sizing: border-box;
   }
 
-  /* Figma 13557:17708 — testimonial cards gap 20 */
+  /* Figma 13557:17708 — testimonial cards gap 20; strip scrolls edge to edge */
   body.page-teenagers .teen-testimonials-wrap .owl-carousel {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
     align-items: stretch !important;
     gap: 20px;
-    padding: 0 20px;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 0 0 20px;
     box-sizing: border-box;
     overflow-x: auto !important;
     overflow-y: hidden !important;
     -webkit-overflow-scrolling: touch;
     scroll-snap-type: x proximity;
+    scroll-padding-left: 20px;
+    scroll-padding-right: 20px;
     scrollbar-width: none;
   }
 
@@ -1468,27 +1578,42 @@ body.page-teenagers .dfooter {
     scroll-snap-align: start;
   }
 
+  body.page-teenagers .teen-testimonials-wrap .owl-carousel::after {
+    content: "";
+    flex: 0 0 20px;
+    margin-left: -20px;
+  }
+
   body.page-teenagers .teen-testimonial-card {
     padding: 24px;
-    min-height: 260px;
+    min-height: 0;
+  }
+
+  /* Figma mobile testimonials: 60px avatar, 18px name, 15px role/quote */
+  body.page-teenagers .teen-testimonial-header {
+    min-height: 60px;
+    gap: 15px;
   }
 
   body.page-teenagers .teen-testimonial-avatar {
-    width: 60px;
-    height: 60px;
-    min-width: 60px;
+    width: 60px !important;
+    height: 60px !important;
+    min-width: 60px !important;
+    max-width: 60px !important;
   }
 
   body.page-teenagers .teen-testimonial-name {
     font-size: 18px !important;
+    white-space: normal;
   }
 
   body.page-teenagers .teen-testimonial-role,
   body.page-teenagers .teen-testimonial-quote {
-    font-size: 12px !important;
+    font-size: 15px !important;
   }
 
-  body.page-teenagers .teen-testimonials-nav {
+  body.page-teenagers .teen-testimonials-nav,
+  body.page-teenagers .teen-testimonials-nav.coaches-nav-btns {
     display: none !important;
   }
 

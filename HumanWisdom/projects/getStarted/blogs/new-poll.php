@@ -84,9 +84,9 @@
                 <h4 class="mtb0px blog_desc">
                  
 $166 billion is spent annually on leadership training in the US alone                  
-<a class="blog_highlight_peach td_underline" href="https://www.forbes.com/sites/chriswestfall/2019/06/20/leadership-development-why-most-programs-dont-work/">
+<a class="blog_highlight_peach td_underline" href="https://www.forbes.com/sites/chriswestfall/2019/06/20/leadership-development-why-most-programs-dont-work/" aria-label="forbes">
 (Forbes),</a> and yet 60% of new managers fail within 2 years 
-                 <a class="blog_highlight_peach td_underline" href="https://www.forbes.com/sites/williamarruda/2023/02/15/why-most-new-managers-fail-and-how-to-prevent-it/">
+                 <a class="blog_highlight_peach td_underline" href="https://www.forbes.com/sites/williamarruda/2023/02/15/why-most-new-managers-fail-and-how-to-prevent-it/" aria-label="cBT">
 
 (CEB). </a> This poll from HappierMe offers clues as to the reasons why. </h4>
 
@@ -299,7 +299,7 @@ At
 <span class="blog_highlight_black">
 HappierMe,</span> we believe leadership starts with self-awareness. You can’t lead others well if you don’t understand your own mind or can manage your own emotions.</h4>
 <h4 class="mtb0px blog_desc">
-That’s why our                                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace">
+That’s why our                                <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace" aria-label="workplace">
 work and leadership section </a>focuses on emotional intelligence, mindfulness, and relationship-building, giving leaders the skills they often missed in traditional leadership training.</h4>
 
 <h4 class="mtb0px blog_desc">
@@ -395,7 +395,7 @@ With the right tools, like those provided by   It’s time to shift the narrativ
 </h4>
  <h4 class="mtb0px blog_desc">
 Want to learn more about our tools for successful leadership?
-                               <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults">
+                               <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults" aria-label="happier">
 
 Download the Happierme app </a>and explore it for free.
                 </h4>
@@ -409,20 +409,20 @@ Download the Happierme app </a>and explore it for free.
             </h4>
              <ul>
             <li>
-           <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php">
+           <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php" aria-label="happierme">
 
            HappierMe website
  </a>
  </li>
  <li>
- <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace">
+ <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/wisdom-for-workplace" aria-label="workplace">
 
 
  Work and Leadership section  
 </a><b>in app</b></li>
 
 <li>
-<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/blog-article?sId=40">
+<a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/blog-article?sId=40" aria-label="relationship">
 
 Healing strained relationships
 </a>
@@ -462,7 +462,7 @@ Healing strained relationships
 
             <div class="row">
               <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 p0">
-                <a href="https://happierme.app/adults/intro/intro-carousel" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup">
+                <a href="/organisation-choose.php/happierme" class="btn btn_tff fs_15px fw_600 lh_140p fc_ffffff center_flex btn_popup" aria-label="try happier me for free">
                   Try HappierMe for free
                 </a>
               </div>

@@ -135,7 +135,7 @@
               <h5>Build self-awareness and emotional skills to manage stress, improve resilience, develop healthier habits and strengthen relationships.</h5>
               <div class="hc-hero-ctas">
                 <div class="hc-hero-try">
-                  <a href="../organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff hc-hero-btn" aria-label="Try free for 10 days">
+                  <a href="/organisation-choose.php/happierme" class="fs_18px fw_600 lh_140p fc_ffffff btn_tff hc-hero-btn" aria-label="Try free for 10 days">
                     Try free for 10 days
                   </a>
                   <p class="hc-hero-note">No credit card required</p>
@@ -676,6 +676,7 @@
               <div class="hc-blog-footer">
                 <a class="sap hc-blog-more" href="https://happierme.app/adults/blogs">
                   <h4 class="mtb0px fs_18px fw_500 lh_150p td_underline">View all blogs</h4>
+                  <span class="chevron-pink"><span style="-webkit-text-stroke: 1px;" class="bi bi-chevron-right"></span></span>
                 </a>
                 <div class="hc-blog-nav coaches-nav-btns" aria-label="Blog carousel controls">
                   <button type="button" class="coach-arrow coach-arrow-left" id="hc-blog-prev" aria-label="Previous">
@@ -905,8 +906,11 @@
         function syncHcBlogArrows(el) {
           var prev = document.getElementById('hc-blog-prev');
           var next = document.getElementById('hc-blog-next');
+          var nav = document.querySelector('.hc-blog-nav');
           if (!el || !prev || !next) return;
           var max = el.scrollWidth - el.clientWidth;
+          var canScroll = max > 2;
+          if (nav) nav.classList.toggle('is-idle', !canScroll);
           prev.disabled = el.scrollLeft <= 1;
           next.disabled = max > 1 && el.scrollLeft >= max - 1;
         }
@@ -1032,6 +1036,16 @@
             }
             hcCover.style.display = 'none';
           });
+        }
+
+        /* Keep hero CTA destinations after render.js rewrites .btn_tff hrefs */
+        var tryFreeBtn = document.querySelector('.hc-hero-try a.hc-hero-btn');
+        if (tryFreeBtn) {
+          tryFreeBtn.setAttribute('href', '/organisation-choose.php/happierme');
+        }
+        var demoBtnRestore = document.getElementById('requestDemoForHealthcare');
+        if (demoBtnRestore) {
+          demoBtnRestore.setAttribute('href', '/healthcare/demo');
         }
 
         /* Hero “Request a demo” → smooth scroll to #bring_happierme */

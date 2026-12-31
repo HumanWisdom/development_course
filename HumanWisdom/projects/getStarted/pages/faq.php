@@ -446,7 +446,7 @@
                                                                                         resources and practical tools
                                                                                         for managing everyday <a
                                                                                             class="blog_highlight_peach td_underline fs_15px"
-                                                                                            href="https://happierme.app/adults/stress">stress</a>,
+                                                                                            href="https://happierme.app/adults/stress" aria-label="stress">stress</a>,
                                                                                         anxiety, overthinking, and
                                                                                         emotional challenges.</b> Users
                                                                                     can explore mindfulness practices,
@@ -471,7 +471,7 @@
                                                                                 <h6 class="hs_desc">
                                                                                     Yes. HappierMe includes <a
                                                                                         class="blog_highlight_peach td_underline fs_15px"
-                                                                                        href="https://happierme.app/adults/explore#relationships">
+                                                                                        href="https://happierme.app/adults/explore#relationships" aria-label="relationship">
                                                                                         relationship</a> <b style="font-weight:600";> - focused
                                                                                         educational content and
                                                                                         practical resources </b>
@@ -500,7 +500,7 @@
                                                                                     Yes. Personal growth is a core part
                                                                                     of HappierMe. The app helps users
                                                                                     develop <a
-                                                                                        class="blog_highlight_peach td_underline fs_15px"
+                                                                                        class="blog_highlight_peach td_underline fs_15px" aria-label="self-awareness"
                                                                                         href="https://happierme.app/adults/explore#self-awareness">self-awareness</a>,
                                                                                     <b style="font-weight:600";>emotional intelligence,
                                                                                         confidence, resilience,
@@ -527,7 +527,7 @@
                                                                                 <h6 class="hs_desc">
                                                                                     Yes. HappierMe can provide <a
                                                                                         class="blog_highlight_peach td_underline fs_15px"
-                                                                                        href="https://happierme.app/adults/chat-bot">personalized
+                                                                                        href="https://happierme.app/adults/chat-bot" aria-label="personalized">personalized
                                                                                         guidance through Olly AI</a>,
                                                                                     which helps users reflect on their
                                                                                     needs and directs them toward
@@ -6119,12 +6119,12 @@
                                                                                     <a class="accordion-toggle"
                                                                                         data-toggle="collapse"
                                                                                         data-parent="#accordion_faq1"
-                                                                                        href="#c21">
+                                                                                        href="#c21_faq1">
                                                                                         1. What is overthinking?
                                                                                     </a>
                                                                                 </h4>
                                                                             </div>
-                                                                            <div id="c21"
+                                                                            <div id="c21_faq1"
                                                                                 class="panel-collapse collapse in">
                                                                                 <div class="panel-body">
                                                                                     Self-awareness is a simple way of
@@ -6152,13 +6152,13 @@
                                                                                     <a class="accordion-toggle"
                                                                                         data-toggle="collapse"
                                                                                         data-parent="#accordion_faq1"
-                                                                                        href="#c22">
+                                                                                        href="#c22_faq1">
                                                                                         How can the app help me manage
                                                                                         my own mental health?
                                                                                     </a>
                                                                                 </h4>
                                                                             </div>
-                                                                            <div id="c22"
+                                                                            <div id="c22_faq1"
                                                                                 class="panel-collapse collapse">
                                                                                 <div class="panel-body">
                                                                                     Our mind is reactive and we are
@@ -6190,13 +6190,13 @@
                                                                                     <a class="accordion-toggle"
                                                                                         data-toggle="collapse"
                                                                                         data-parent="#accordion_faq1"
-                                                                                        href="#c23">
+                                                                                        href="#c23_faq1">
                                                                                         How can the app help me to have
                                                                                         happier relationships?
                                                                                     </a>
                                                                                 </h4>
                                                                             </div>
-                                                                            <div id="c23"
+                                                                            <div id="c23_faq1"
                                                                                 class="panel-collapse collapse">
                                                                                 <div class="panel-body">
                                                                                     By understanding ourselves, our
@@ -6237,14 +6237,14 @@
                                                                                     <a class="accordion-toggle"
                                                                                         data-toggle="collapse"
                                                                                         data-parent="#accordion_faq1"
-                                                                                        href="#c24">
+                                                                                        href="#c24_faq1">
                                                                                         How can the app help me to avoid
                                                                                         addiction and build better
                                                                                         habits?
                                                                                     </a>
                                                                                 </h4>
                                                                             </div>
-                                                                            <div id="c24"
+                                                                            <div id="c24_faq1"
                                                                                 class="panel-collapse collapse">
                                                                                 <div class="panel-body">
                                                                                     Many of our unconscious habits which
