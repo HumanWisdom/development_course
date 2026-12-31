@@ -97,7 +97,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress" aria-label="stress">Stress</a> impacts personal and professional <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships">relationships</a> in subtle but damaging ways:
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress" aria-label="stress">Stress</a> impacts personal and professional <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/relationships" aria-label="relationship">relationships</a> in subtle but damaging ways:
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -163,7 +163,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  1. <span class="blog_highlight_black">Deal with the acute event</span>: The <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">HappierMe</a> app offers <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing">breathing</a> exercises, audio <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation"  aria-label="meditation">meditations</a>, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal">journaling</a>, tapping, and <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Nature">nature</a> mediations to help you calm your mind when you feel stressed. Find one that works for you and practice it regularly. You can call on this when you are feeling stressed.
+                  1. <span class="blog_highlight_black">Deal with the acute event</span>: The <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">HappierMe</a> app offers <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/breathing"  aria-label="breathing">breathing</a> exercises, audio <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/guided-meditation"  aria-label="meditation">meditations</a>, <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/journal" aria-label="journal">journaling</a>, tapping, and <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Nature" aria-label="nature">nature</a> mediations to help you calm your mind when you feel stressed. Find one that works for you and practice it regularly. You can call on this when you are feeling stressed.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">

@@ -69,7 +69,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">What makes the human mind prone to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health" >obesity</a>, despite knowing the problems it can cause? Why are we unable to stop ourselves from eating the wrong type of food or too much of it?
+                  <span class="blog_highlight_black">What makes the human mind prone to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health" aria-label="obesity">obesity</a>, despite knowing the problems it can cause? Why are we unable to stop ourselves from eating the wrong type of food or too much of it?
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -82,7 +82,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  Let us explore some of these hidden drivers in our thinking that contribute to <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health">obesity</a>.
+                  Let us explore some of these hidden drivers in our thinking that contribute to <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health" aria-label="obesity">obesity</a>.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -90,7 +90,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">Our mind is constantly searching for</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Pleasure">pleasure</a><span class="blog_highlight_black">.</span> This search for pleasure comes from inner boredom or restlessness which we are usually not aware of. Food is a convenient way for us to get this pleasure. Dining out is all about pleasure and is considered a treat for most of us. A lot of emphasis goes into the presentation and taste of the food. <em>The problem with eating for pleasure is that we tend to overeat because our appetite for pleasure is much more than our appetite for food. Pleasure is not ‘wrong’, but operates at the moment without our oversight, so often times does not serve us, as in this instance.</em>
+                  <span class="blog_highlight_black">Our mind is constantly searching for</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Pleasure" aria-label="pleasure">pleasure</a><span class="blog_highlight_black">.</span> This search for pleasure comes from inner boredom or restlessness which we are usually not aware of. Food is a convenient way for us to get this pleasure. Dining out is all about pleasure and is considered a treat for most of us. A lot of emphasis goes into the presentation and taste of the food. <em>The problem with eating for pleasure is that we tend to overeat because our appetite for pleasure is much more than our appetite for food. Pleasure is not ‘wrong’, but operates at the moment without our oversight, so often times does not serve us, as in this instance.</em>
                 </h4>
 
                 <!-- <div class="row mt20px rmb80px">
@@ -102,7 +102,7 @@
                  <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('MgsYk1SZh-w', 'Discover HappierMe in Just 1 Minute', 'https://d1tenzemoxuh75.cloudfront.net/website/yt_coverimg.webp', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
                 <h4 class="mtb20px blog_desc">
-                  <span class="blog_highlight_black">We also eat in response to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress">stress</a>, to make us feel good. 80% of people report feeling moderate to severely stressed so eating in response to stress is quite common. The food we eat in response to stress is comfort food. You are more likely to eat a pudding, rather than a banana when stressed. When we are stressed we also make bad decisions, around what we eat and how much, or what we drink, and how much.
+                  <span class="blog_highlight_black">We also eat in response to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress" aria-label="stress">stress</a>, to make us feel good. 80% of people report feeling moderate to severely stressed so eating in response to stress is quite common. The food we eat in response to stress is comfort food. You are more likely to eat a pudding, rather than a banana when stressed. When we are stressed we also make bad decisions, around what we eat and how much, or what we drink, and how much.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -114,11 +114,11 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  If we want to address the problem, we need to go to the root of it and <span class="blog_highlight_black">explore the many hidden drivers in our thinking that contribute to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health">obesity</a><span class="blog_highlight_black">.</span> For this we need a deeper awareness and understanding of ourselves and how our minds work. By becoming more aware of our body and the signals of hunger and thirst, we can eat when we need to and stop eating when we are almost full. <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Awareness">Self-awareness</a> can also help us be less stressed, which can reduce our need to eat just to feel good about ourselves. Questioning our narratives around our food habits can help us break them. Understanding our hidden conditioning influences and our need for pleasure can ensure that we respond with <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom">wisdom</a>.
+                  If we want to address the problem, we need to go to the root of it and <span class="blog_highlight_black">explore the many hidden drivers in our thinking that contribute to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health" aria-label="obesity">obesity</a><span class="blog_highlight_black">.</span> For this we need a deeper awareness and understanding of ourselves and how our minds work. By becoming more aware of our body and the signals of hunger and thirst, we can eat when we need to and stop eating when we are almost full. <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Awareness">Self-awareness</a> can also help us be less stressed, which can reduce our need to eat just to feel good about ourselves. Questioning our narratives around our food habits can help us break them. Understanding our hidden conditioning influences and our need for pleasure can ensure that we respond with <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom">wisdom</a>.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">To find out more about how we can have a greater understanding of our own mind and develop healthy habits around food, explore the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health">Food and Health</a> <span class="blog_highlight_black">module in the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/">HappierMe app</a><span class="blog_highlight_black">. Download and browse it for free.</span>
+                  <span class="blog_highlight_black">To find out more about how we can have a greater understanding of our own mind and develop healthy habits around food, explore the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health" aria-label="food and health">Food and Health</a> <span class="blog_highlight_black">module in the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="food and health">HappierMe app</a><span class="blog_highlight_black">. Download and browse it for free.</span>
                 </h4>
               </div>
             </div>
