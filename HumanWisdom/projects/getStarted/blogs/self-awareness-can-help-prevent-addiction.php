@@ -103,7 +103,7 @@
                   <span class="blog_highlight_black">
                     The first of these is our
                   </span>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/conditioning">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/conditioning" aria-label="conditioning">
                     conditioning.
                   </a>
                   We are not aware that our past has conditioned our opinions, beliefs, and narratives about ourselves and how attached we have become to that conditioning. If we grow up in an environment where drug usage is common, we think it is normal, and it's easy to begin experimenting with them.
@@ -122,7 +122,7 @@
 
                 <h4 class="mtb0px blog_desc">
                   The
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/conditioning">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/conditioning"  aria-label="conditioning">
                     conditioning module
                   </a>
                   in the HappierMe app helps users understand their own conditioning and avoid the pitfalls of it.
@@ -145,7 +145,7 @@
                     By understanding why we get hurt, we can avoid much of the hurt we experience. 
                   </span>
                   Our mind assumes others, or external events are responsible for our pain, but in most cases our pain is caused by how our mind automatically reacts to people and situations. For example, our expectations (of ourselves and others) begin in our own thinking. When they are not met we suffer, and blame others for our suffering. Unless others change, our suffering continues. If we can see this clearly, examine our own expectations, and let most of them go, most of our suffering can end. This is explored in more detail in this discussion on -
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/youtubelink/Wy8wQlxNGwU=vncbxdfchgvxd">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/youtubelink/Wy8wQlxNGwU=vncbxdfchgvxd" aria-label="why do we get hurt">
                     Why do we get hurt?
                   </a>
                 </h4>
@@ -156,7 +156,7 @@
                     better ways to deal with emotional pain once it rises in us.
                   </span>
                   It involves a mix of accepting things as they are, being grateful for what we already have, being positive, and meeting the discomfort we feel with a deep breathing exercise. This can help us stay with the discomfort till it dissolves, rather than escape from it. The escapes often cause more problems than the original pain. This is explored in more detail in this discussion on
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/youtubelink/b5PZ6fFCL3g=vncbxdfchgvxd">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/youtubelink/b5PZ6fFCL3g=vncbxdfchgvxd" aria-label="dealing with emotional pain">
                     Dealing with Emotional Pain.
                   </a>
                 </h4>
@@ -166,7 +166,7 @@
                     The third hidden driver that pushes us to addiction is our unconscious need for stimulation and pleasure.
                   </span>
                   Hidden from our awareness is a sense of emptiness or a void from which our mind is constantly trying to escape. This explains why we always need to be occupied, or are never satisfied with what we have, or keep chasing something. Recreational drugs and alcohol are one way of feeling good about ourselves and distracting ourselves. The nature of pleasure is such that we need more and more stimulation to get the same effect, and that means our usage of drugs or alcohol gradually rises till it becomes a habit that’s difficult to break and that can damage our health. This is explored in more depth in this 
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/pleasure">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/pleasure" aria-label="pleasure">
                     Module on Pleasure
                   </a>
                   in the HappierMe app.
@@ -177,7 +177,7 @@
                     Prevention is so much easier than trying to break a habit or an addiction once it is established.
                   </span>
                   This is why it is so important to introduce this understanding of the unconscious drivers in our thinking that lead to addiction to young people at an early age. This understanding may still help someone caught in the vice of addiction but they probably need professional help as well. Once they get better, this deeper self-understanding can help them stay off drugs. This is explored in more depth in the
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/habit-addiction">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/habit-addiction" aria-label="addiction">
                     Module on Addiction
                   </a>
                   in the HappierMe app.
@@ -188,11 +188,11 @@
                     In summary,
                   </span>
                   the roots of all 
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/habit-addiction">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/habit-addiction" aria-label="addiction">
                     addictions
                   </a>
                   lie in the hidden drivers in our thinking that shape our thoughts and actions. Learning about ourselves and how our minds function makes the unconscious conscious, and helps us take charge of our own life and flourish in the world. 
-                  <a class="blog_highlight_peach" href="https://happierme.app">
+                  <a class="blog_highlight_peach" href="https://happierme.app" aria-label="happier">
                     The HappierMe app
                   </a>
                   has all the tools you may need to begin your own journey to freedom, to live a happier life.
