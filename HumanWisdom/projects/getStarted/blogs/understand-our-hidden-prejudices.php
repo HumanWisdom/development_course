@@ -203,7 +203,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  To find out more, explore the module on <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/diversity-and-inclusion">Diversity and Inclusion</a> in the <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">HappierMe app</a>.
+                  To find out more, explore the module on <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/diversity-and-inclusion" aria-label="diversity and inclusion">Diversity and Inclusion</a> in the <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">HappierMe app</a>.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
