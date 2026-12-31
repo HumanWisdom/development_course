@@ -77,7 +77,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">#2.</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/curated/manage-your-emotions" arialabel="manage your emotions">Understand and manage their emotions</a>
+                  <span class="blog_highlight_black">#2.</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/curated/manage-your-emotions" aria-label="manage your emotions">Understand and manage their emotions</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -161,19 +161,19 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/teenagers.php">Website</a>
+                  • <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/teenagers.php" aria-label="Teenagers">Website</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • <a class="blog_highlight_peach td_underline" href="https://youtu.be/VxgN-L36z2w" target="_blank">Teen app intro video (1 min)</a>
+                  • <a class="blog_highlight_peach td_underline" href="https://youtu.be/VxgN-L36z2w"  aria-label="youtube"target="_blank">Teen app intro video (1 min)</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/teen-talk">Teen Talk — conversation with teens</a>
+                  • <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/teen-talk" aria-label="teentalk">Teen Talk — conversation with teens</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/testimonials">User feedback</a>
+                  • <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/testimonials" aria-label="userfeedback">User feedback</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">

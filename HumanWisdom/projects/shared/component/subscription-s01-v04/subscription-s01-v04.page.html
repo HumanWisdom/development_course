@@ -26,7 +26,7 @@
         <div class="">
           <img [src]="isAdults 
               ? 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/tn_cart.svg'
-              : 'https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/tn_cart.svg'" class="p0">
+              : 'https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/tn_cart.svg'" alt="Cart" class="p0">
 
         </div>
       </a>
@@ -49,6 +49,7 @@
                 <div class="col-lg-2 col-md-2 col-sm-2 col-xs-2 p0 tcenter">
                   <img
                     src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/subscription_discount.svg"
+                    alt=""
                     class="p0">
                 </div>
 
@@ -114,9 +115,11 @@
 
 
                   </div>
-                  <div class="col-md-1 col-sm-1 col-xs-1 p0" (click)="removeFromCart(data['CartId'])">
+                  <div class="col-md-1 col-sm-1 col-xs-1 p0" (click)="removeFromCart(data['CartId'])"
+                    (keydown.enter)="removeFromCart(data['CartId'])" tabindex="0" role="button">
                     <img
                       src="{{ isAdults ? 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/cart_delete_cross.svg' : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/v3_close_modal.svg' }}"
+                      alt="Remove from cart"
                       class="img-responsive img_close_delete1">
 
                   </div>
@@ -180,6 +183,7 @@
 
                 <div class="row">
                   <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
+                    <label for="email" class="sr-only">Friend email</label>
                     <input type="text" id="email" [(ngModel)]="learnermail" class="sp_fc"
                       [ngClass]="isAdults ? 'sp_fc_1' : ''" placeholder="Friend email">
 

@@ -136,29 +136,29 @@
                   <span class="blog_highlight_black">
                     Explore these modules in the HappierMe app for more information:
                   </span>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/anger">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/anger" aria-label="anger">
                     Anger,
                   </a>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/youtubelink/-A-SgQ5PAMY%3Dvncbxdfchgvxd">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/youtubelink/-A-SgQ5PAMY%3Dvncbxdfchgvxd" aria-label="expection">
                     Expectations,
                   </a>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/relationships">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/relationships" aria-label="relationship">
                     Relationships,
                   </a>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/stress">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/stress" aria-label="stress">
                     Stress,
                   </a>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/fear-anxiety">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/fear-anxiety" aria-label="anxiety">
                     Anxiety,
                   </a>
-                  <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/manage-your-emotions">
+                  <a class="blog_highlight_peach" href="https://happierme.app/adults/curated/manage-your-emotions" aria-label="manage your emotions">
                     Manage your emotions.
                   </a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
                   To find out more about how you can understand yourself more deeply and begin your own journey to wisdom, download and browse the
-                  <a class="blog_highlight_peach" href="https://happierme.app">
+                  <a class="blog_highlight_peach" href="https://happierme.app" aria-label="happierme">
                     HappierMe app
                   </a>
                   for free.
