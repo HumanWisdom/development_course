@@ -66,12 +66,12 @@
 
                 <h4 class="mtb0px blog_desc">
                   A recent review found that up to 40% of cabin crew were at risk for depression, with 36.6% suffering from depression and/or anxiety
-                  <a class="blog_highlight_peach td_underline" href="https://safetystanddown.com/sites/ssd/files/2025-08/Richard_Gomez_Building_Mental_Health_Resilience_to_Prepare_for_the_Unexpected.pdf">(Safetystanddown)</a>.
+                  <a class="blog_highlight_peach td_underline" href="https://safetystanddown.com/sites/ssd/files/2025-08/Richard_Gomez_Building_Mental_Health_Resilience_to_Prepare_for_the_Unexpected.pdf" aria-label="safety">(Safetystanddown)</a>.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
                   40% of pilots experience burnout, according to
-                  <a class="blog_highlight_peach td_underline" href="https://pubmed.ncbi.nlm.nih.gov/29648499/#:~:text=Job%20demands%20were%20detrimental%2C%20whereas,performance%20at%20pilots'%20simulator%20training">
+                  <a class="blog_highlight_peach td_underline" href="https://pubmed.ncbi.nlm.nih.gov/29648499/#:~:text=Job%20demands%20were%20detrimental%2C%20whereas,performance%20at%20pilots'%20simulator%20training" aria-label="">
                     this article</a>. These figures highlight the urgent need to address the mental wellbeing of those tasked with ensuring our safety in the skies.
                 </h4>
 
