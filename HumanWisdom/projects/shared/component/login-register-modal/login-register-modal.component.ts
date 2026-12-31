@@ -1685,4 +1685,11 @@ export class LoginRegisterModalComponent implements OnInit, AfterViewInit {
       this.confirmpasswordhide = !this.confirmpasswordhide;
     }
   }
+
+  onPasswordToggleKeydown(event: KeyboardEvent, type: string) {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      this.hideFunction(type);
+    }
+  }
 }
