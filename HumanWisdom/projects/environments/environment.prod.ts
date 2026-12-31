@@ -1,6 +1,11 @@
 export const environment = {
   production: true,
   gaMeasurementId: "G-BHP8TVFETM",
+  pushwoosh: {
+    applicationCode: '6163A-63CB0',
+    apiToken: 'F56TTot58d80m30bMZe9uAwz9KcRz3KrLa1pkE1YZAM81l1odVLIplLHNGQAfGmqHXehLDla8YmH8dUhw3yl',
+    defaultNotificationTitle: 'HappierMe'
+  },
   apiURL: "https://www.humanwisdom.info/api",
   clientUrl: "https://happierme.app/",
   appleSignInAPIAdults: "https://www.humanwisdom.info/api/verifyAppleToken_htmlAdults",
