@@ -55,11 +55,15 @@
                           Anonymous
                         </h4>
 
-                        <h4 class="mtb0px fs_18px fw_600 lh_24px " [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'"
-                          (click)="gotToProfile(posttread.UserId)" (keydown.enter)="gotToProfile(posttread.UserId)"
-                          tabindex="0" role="button" *ngIf="posttread.Anonymous=='0'">
-                          <!-- Jennifer Hitchner -->
-                          {{posttread.UserName}}
+                        <h4 class="mtb0px fs_18px fw_600 lh_24px " [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'"                        
+                           *ngIf="posttread.Anonymous=='0'">
+                          <button type="button"  tabindex="0" 
+                                  class="btn-link-reset" 
+                                  (click)="gotToProfile(posttread.UserId)" 
+                                  (keydown.enter)="gotToProfile(posttread.UserId)">
+                                  {{posttread.UserName}}
+                          </button>
+                     
                         </h4>
                       </div>
 
@@ -108,9 +112,9 @@
                             (click)="toggleDropdown(0, $event)" aria-haspopup="true"
                             [attr.aria-expanded]="openDropdownIndex===0">
                             <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/forum_v3_more.svg"
-                              class="img-responsive" *ngIf="!isAdults">
+                              class="img-responsive" *ngIf="!isAdults" alt="moreTeens">
                             <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/forum_v4_more.svg"
-                              class="img-responsive" *ngIf="isAdults">
+                              class="img-responsive" *ngIf="isAdults" alt="more">
                           </button>
                           <div class="dropdown-menu cfdm" [attr.aria-labelledby]="'dropdownMenuButton0'"
                             [class.show]="openDropdownIndex===0"
@@ -127,7 +131,7 @@
                                     <div class="col-lg-2 col-md-2 col-sm-2 col-xs-2 p0 tright">
                                       <img
                                         src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dropdown_edit.svg"
-                                        class="img-responsive">
+                                        class="img-responsive" alt="Edit">
                                     </div>
                                   </div>
                                 </div>
@@ -150,7 +154,7 @@
                                     <div class="col-lg-2 col-md-2 col-sm-2 col-xs-2 p0 tright">
                                       <img
                                         src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v_1_4/dropdown_trash.svg"
-                                        class="img-responsive">
+                                        class="img-responsive" alt="Delete">
                                     </div>
                                   </div>
                                 </div>
@@ -200,6 +204,7 @@
                         <!-- Freedom from active addiction they say addicts are addicted because we have had childhood trauma... which can be a number of different things that have happened... question is., what's the solution!??? can't find book or video that's helpful! please help -->
                         {{posttread.POST}}
                       </h4>
+                      <label for="Post" class="sr-only">Edit Post</label>
                       <textarea *ngIf="posttread.isEditPost" (focusout)="editPost()" type="text" name="Post" id="Post"
                         [(ngModel)]="posttread.POST" required="required" class="txtarea_fl_comment"
                         placeholder="Edit Post" rows="5"></textarea>
@@ -279,6 +284,7 @@
 
                   <div class="row" *ngIf="isEditComment">
                     <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 ">
+                      <label for="PostComment" class="sr-only">Comment here</label>
                       <textarea type="text" rows="5" placeholder="Comment here" class="ta_forum_comment"
                         id="PostComment" name="PostComment" [(ngModel)]="PostComment"></textarea>
                     </div>
@@ -286,6 +292,7 @@
 
                   <div class="row" *ngIf="isReportPost">
                     <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
+                      <label for="commenttext" class="sr-only">Let us know what’s wrong</label>
                       <input type="text" name="commenttext" id="commenttext" [(ngModel)]="commenttext"
                         required="required" class="form-control fc_comment" placeholder="Let us know what’s wrong">
                     </div>
@@ -396,6 +403,7 @@
                   <div class="row forum_pt20px" *ngIf="replyflag && activereply.ReplyPostID === item.ReplyPostID">
                     <div class="col-md-12 col-sm-12 col-xs-12">
                       <div class="col-md-12 col-sm-12 col-xs-12 p0">
+                        <label for="comment" class="sr-only">Let us know what’s wrong</label>
                         <input type="text" name="posttext" id="comment" [(ngModel)]="reportText" required="required"
                           class="form-control fc_comment" placeholder="Let us know what’s wrong">
                       </div>
@@ -489,7 +497,7 @@
               data-bs-dismiss="modal">
               <img
                 src="{{ isAdults ? 'https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/close.svg' : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/v3_close_modal.svg' }}"
-                class="img-responsive fright">
+                class="img-responsive fright" alt="close">
             </button>
           </div>
         </div>
@@ -497,7 +505,8 @@
 
       <div class="row mb10px">
         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-          <textarea [(ngModel)]="editingPostText" class="mtb0px ta_new_thread" maxlength="256" rows="5"
+          <label for="EditPost" class="sr-only">Edit Post</label>
+          <textarea [(ngModel)]="editingPostText" id="EditPost" class="mtb0px ta_new_thread" maxlength="256" rows="5"
             placeholder="Edit Post"></textarea>
         </div>
       </div>
