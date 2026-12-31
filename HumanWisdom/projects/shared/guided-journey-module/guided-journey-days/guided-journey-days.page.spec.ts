@@ -178,4 +178,29 @@ describe('GuidedJourneyDaysPage', () => {
     component.getGuidedJourneyDays();
     expect(component.isLoading).toBeFalse();
   });
+
+  it('parses quote and session titles', () => {
+    expect(component.parseQuoteTitle('').quoteText).toBe('');
+    expect(component.parseQuoteTitle('Stay present.- Author').quoteAuthor).toContain('Author');
+    expect(component.parseQuoteTitle('Stay present. - Author').quoteAuthor).toContain('Author');
+    expect(component.parseQuoteTitle('Stay present - Author').quoteAuthor).toContain('Author');
+    expect(component.parseQuoteTitle('Stay present—Author').quoteAuthor).toContain('Author');
+    expect(component.parseQuoteTitle('Stay present–Author').quoteAuthor).toContain('Author');
+    expect(component.parseQuoteTitle('Stay present-Author').quoteAuthor).toContain('Author');
+    expect(component.parseTitle('Breathing (SESSION #1, Calm, 5 mins)').sessionLabel).toContain('Session');
+    expect(component.parseTitle('Calm (MEDITATION #2 • Sit • 4 mins)').sessionLabel).toContain('Meditation');
+    expect(component.parseTitle('Breathe (Breathing exercise - 3 mins)').sessionLabel).toContain('BREATHING');
+    expect(component.parseTitle('Plain title').mainTitle).toBe('Plain title');
+  });
+
+  it('tracks horizontal swipes and ignores form fields', () => {
+    const input = document.createElement('input');
+    component.handleTouchStart({ target: input, type: 'mousedown', clientX: 10, clientY: 10 });
+    expect((component as any).touchTracking).toBeFalse();
+    const card = document.createElement('div');
+    component.handleTouchStart({ target: card, type: 'mousedown', clientX: 10, clientY: 10 });
+    component.handleTouchMove({ target: card, type: 'mousemove', clientX: 40, clientY: 12 });
+    component.handleTouchMove({ target: input, type: 'mousemove', clientX: 50, clientY: 12 });
+    expect((component as any).touchTracking).toBeDefined();
+  });
 });

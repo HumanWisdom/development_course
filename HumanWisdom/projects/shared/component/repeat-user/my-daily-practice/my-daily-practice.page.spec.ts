@@ -1351,6 +1351,59 @@ describe('MyDailyPracticePage - ngOnInit', () => {
       expect(mockRouter.navigate).toHaveBeenCalledWith(['/teenagers/refer-friend']);
       (navigator as any).share = originalShare;
     });
+
+    it('should expose adult and teen popup artwork urls', () => {
+      component.isAdults = true;
+      expect(component.spreadHappinessImgUrl).toContain('spreadadu');
+      expect(component.spreadCalendarIconUrl).toContain('caladu');
+      expect(component.spreadCreditCardIconUrl).toContain('creditadu');
+      expect(component.freeTrialEndedImgUrl).toContain('freetrialadu');
+      component.isAdults = false;
+      expect(component.spreadHappinessImgUrl).toContain('spreadteen');
+      expect(component.spreadCalendarIconUrl).toContain('callteenn');
+      expect(component.spreadCreditCardIconUrl).toContain('creditteenn');
+      expect(component.freeTrialEndedImgUrl).toContain('freeteen');
+    });
+
+    it('should map today practice items for adults and teenagers', () => {
+      mockCommonService.getTodayDailyPractise.and.returnValue(of([
+        { dailyPractTypeID: '5', title: 'Short A', Text_URL: 'https://cdn/a.mp4', imgPath: 'a.jpg', timing: '1' },
+        { dailyPractTypeID: '6', title: 'Short B', Text_URL: 'https://cdn/b.mp4', imgPath: 'b.jpg', timing: '1' },
+        { dailyPractTypeID: '2', title: 'Author', Text_URL: 'Quote' },
+        { dailyPractTypeID: '4', Text_URL: 'Try this' },
+        { dailyPractTypeID: '10', Text_URL: 'Question?', id: 4 },
+        { dailyPractTypeID: '1', title: 'Breathe', Text_URL: 'https://cdn/br.mp4', timing: '2', imgPath: 'br.jpg' },
+        { dailyPractTypeID: '3', title: 'Meditate', Text_URL: 'https://cdn/md.mp3', timing: '3', imgPath: 'md.jpg' },
+        { dailyPractTypeID: '8', title: 'Teen talk', Text_URL: 'https://cdn/tt.mp4', imgPath: 'tt.jpg' },
+        { dailyPractTypeID: '9', title: 'Podcast', Text_URL: 'https://cdn/pc.mp3', imgPath: 'pc.jpg' }
+      ]));
+      component.isAdults = true;
+      component.getdailyquestion();
+      expect(component.dailyInspirationTitle).toBeTruthy();
+      expect(component.dailyqus).toBe('Question?');
+      component.isAdults = false;
+      component.getdailyquestion();
+      expect(component.selectedExerciseType).toBeTruthy();
+    });
+
+    it('should apply an auth token from query params', () => {
+      mockCommonService.verifytoken.and.returnValue(of({
+        Email: 'pat@example.com', Name: 'pat lee', UserId: 9, Subscriber: '1', Streak: 3
+      }));
+      spyOn(component as any, 'getLastvisitedScr');
+      (component as any).route.queryParams = of({ authtoken: 'tok' });
+      component.ngOnInit();
+      expect(mockCommonService.loginadult).toHaveBeenCalled();
+      expect(component.userId).toBe(9);
+    });
+
+    it('should open the tour and trial plan pages', () => {
+      component.isAdults = true;
+      component.goToTour();
+      expect(mockRouter.navigate).toHaveBeenCalledWith(['/adults/intro-happierme']);
+      component.viewPlansFreeTrialEnded();
+      expect(mockRouter.navigate).toHaveBeenCalled();
+    });
   });
 });
 

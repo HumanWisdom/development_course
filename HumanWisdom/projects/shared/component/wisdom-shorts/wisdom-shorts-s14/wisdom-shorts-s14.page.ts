@@ -1,7 +1,7 @@
 import { Location } from '@angular/common';
 import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
-import { AdultsService } from "../../adults.service";
+import { CommonService } from  '../../../services/common.service';
 
 @Component({
   selector: 'HumanWisdom-wisdom-shorts-s14',
@@ -35,7 +35,7 @@ export class WisdomShortsS14Page implements OnInit {
 
   constructor(
     private router: Router,
-    private service: AdultsService,
+    private service: CommonService,
     private location: Location
   ) { }
 

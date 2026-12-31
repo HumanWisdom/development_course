@@ -842,6 +842,20 @@ describe('S3VideoComponent', () => {
       component.onPopState();
       component.onUnload();
     });
+
+    it('should stop and reset tracked videos', () => {
+      const video = document.createElement('video');
+      spyOn(video, 'pause');
+      spyOn(video, 'load');
+      component.stopAndResetVideo(null);
+      component.stopAndResetVideo(video);
+      expect(video.pause).toHaveBeenCalled();
+      (component as any).activeVideoElement = video;
+      (component as any).trackedVideos.add(video);
+      component.stopAllVideos(true);
+      component.stopAllVideos(false);
+      expect((component as any).activeVideoElement).toBeNull();
+    });
   });
 });
 

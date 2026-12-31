@@ -1437,6 +1437,33 @@ describe('ChatBotComponent', () => {
       expect(component.onSendMessage).toHaveBeenCalled();
     }));
   });
+
+  describe('session helpers', () => {
+    it('should apply a preloaded query from navigation state', () => {
+      mockRouter.getCurrentNavigation.and.returnValue({
+        extras: { state: { query: 'hello', startWithChat: true } }
+      } as any);
+      const nextFixture = TestBed.createComponent(ChatBotComponent);
+      const next = nextFixture.componentInstance;
+      expect((next as any).preloadedQuery).toBe('hello');
+      expect(next.showLanding).toBeFalse();
+    });
+
+    it('should clear errors, redirect to login, and handle unauthorized guests', () => {
+      component.errorMessage = 'x';
+      component.isTokenExpired = true;
+      component.clearError();
+      expect(component.errorMessage).toBe('');
+      component.redirectToLogin();
+      expect(mockRouter.navigate).toHaveBeenCalled();
+      spyOn(component, 'isGuestUser').and.returnValue(true);
+      (component as any).handleUnauthorizedError();
+      expect(mockRouter.navigateByUrl).toHaveBeenCalled();
+      (component.isGuestUser as jasmine.Spy).and.returnValue(false);
+      (component as any).handleUnauthorizedError();
+      expect(component.isTokenExpired).toBeTrue();
+    });
+  });
 });
 
 
