@@ -120,7 +120,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  Our prejudices come from our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/opinions-beliefs">beliefs and opinions</a>, which in turn come from our many unconscious <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning">conditioning</a> influences we are not aware of. Our beliefs become part of our identity, and we become attached to them. The reason we need to be aware of our beliefs is because we can feel threatened when we meet people who are different to what we regard as normal. This creates an automatic negative reaction in our thinking, and this expresses itself in various ways. We must just stew internally, or be overtly critical, or even violent.
+                  Our prejudices come from our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/opinions-beliefs" aria-label="opinions-belifs">beliefs and opinions</a>, which in turn come from our many unconscious <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/conditioning" aria-label="conditioning">conditioning</a> influences we are not aware of. Our beliefs become part of our identity, and we become attached to them. The reason we need to be aware of our beliefs is because we can feel threatened when we meet people who are different to what we regard as normal. This creates an automatic negative reaction in our thinking, and this expresses itself in various ways. We must just stew internally, or be overtly critical, or even violent.
                 </h4>
 
                 <h4 class="mtb0px  blog_desc">
@@ -203,11 +203,11 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  To find out more, explore the module on <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/diversity-and-inclusion">Diversity and Inclusion</a> in the <a class="blog_highlight_peach td_underline" href="https://happierme.app">HappierMe app</a>.
+                  To find out more, explore the module on <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/diversity-and-inclusion">Diversity and Inclusion</a> in the <a class="blog_highlight_peach td_underline" href="https://happierme.app" aria-label="happierme">HappierMe app</a>.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  Choose to be brave and free yourself from the burden of your own prejudices, with <a class="blog_highlight_peach td_underline" href="https://happierme.app/">HappierMe</a>. Follow us on social media here: <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank">https://linktr.ee/HappierMe.app</a>.
+                  Choose to be brave and free yourself from the burden of your own prejudices, with <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happier me">HappierMe</a>. Follow us on social media here: <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank" aria-label="happierme">https://linktr.ee/HappierMe.app</a>.
                 </h4>
               </div>
             </div>
