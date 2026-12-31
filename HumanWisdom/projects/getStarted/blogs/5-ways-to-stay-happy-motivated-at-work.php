@@ -119,15 +119,15 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  The <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php">HappierMe</a> app offers a platform where you can learn more about developing a healthy relationship with work. In addition, a deeper self-awareness helps create a positive attitude<span class="blog_highlight_black">. To stay happy and motivated at work, acceptance and self-awareness are essential.</span>
+                  The <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php" aria-label="work">HappierMe</a> app offers a platform where you can learn more about developing a healthy relationship with work. In addition, a deeper self-awareness helps create a positive attitude<span class="blog_highlight_black">. To stay happy and motivated at work, acceptance and self-awareness are essential.</span>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">The HappierMe app can help you to manage your</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety">mental health</a><span class="blog_highlight_black">, have happier</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Relationships">relationships</a> <span class="blog_highlight_black">with colleagues, deal with challenges without getting anxious or</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress">stressed</a><span class="blog_highlight_black">, and work with a positive attitude.</span>
+                  <span class="blog_highlight_black">The HappierMe app can help you to manage your</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/curated/overcome-stress-anxiety" aria-label="anxiety">mental health</a><span class="blog_highlight_black">, have happier</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Relationships" arial-label="relationship">relationships</a> <span class="blog_highlight_black">with colleagues, deal with challenges without getting anxious or</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Stress" aria-label="stress">stressed</a><span class="blog_highlight_black">, and work with a positive attitude.</span>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  Download and explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/">HappierMe</a> app for free. In addition, we have curated a separate section called Wisdom for the workplace. Here you will find modules on stress, anxiety, communication, leadership, relationships, and more.
+                  Download and explore the <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">HappierMe</a> app for free. In addition, we have curated a separate section called Wisdom for the workplace. Here you will find modules on stress, anxiety, communication, leadership, relationships, and more.
                 </h4>
 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
@@ -135,19 +135,19 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/">Website</a>
+                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="website">Website</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter" aria-label="newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank">social media</a>
+                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" aria-label="social" target="_blank">social media</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank">LinkedIn Group</a>
+                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" aria-label="facebook" target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" aria-label="linkdin" target="_blank">LinkedIn Group</a>
                 </h4>
               </div>
             </div>
