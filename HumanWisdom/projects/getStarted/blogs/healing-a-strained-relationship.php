@@ -58,7 +58,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  Like all siblings who fall out, you must both be hurting and your father perhaps even more so, to see his sons unhappy and not on talking terms. This letter is for you, but also for people everywhere whose <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Relationships">relationships</a> sour and end up in conflict. Your suffering is not unique — the same patterns are repeated everywhere.
+                  Like all siblings who fall out, you must both be hurting and your father perhaps even more so, to see his sons unhappy and not on talking terms. This letter is for you, but also for people everywhere whose <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Relationships" aria-label="relationship"> relationships</a> sour and end up in conflict. Your suffering is not unique — the same patterns are repeated everywhere.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -66,31 +66,31 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">Our mind assumes that others are responsible for the hurt we feel</span>, but if we look carefully, our pain comes from <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Reactive%20Mind">how our mind reacts to situations</a>, because another person may react very differently and not be hurt in the same way. Join me as we go on a journey to understand why our mind automatically reacts in the way that it does, and how that deeper understanding can bring illumination, freedom, compassion, and peace.
+                  <span class="blog_highlight_black">Our mind assumes that others are responsible for the hurt we feel</span>, but if we look carefully, our pain comes from <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Reactive%20Mind" aria-label="reactive mind">how our mind reacts to situations</a>, because another person may react very differently and not be hurt in the same way. Join me as we go on a journey to understand why our mind automatically reacts in the way that it does, and how that deeper understanding can bring illumination, freedom, compassion, and peace.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">All of us are</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Conditioning">conditioned</a> <span class="blog_highlight_black">by our many experiences</span> and influences which are stored in our memory and become the ‘me’, including our old traumas. We are not aware we are conditioned and yet become attached to our conditioning. All our opinions, beliefs and narratives of how we see the world come from this pool of conditioning, which is ever changing as we gather new experiences. We assume we are right, and those who see things differently are wrong. We try to convince others of our point of view and if they do not agree, we can withdraw or get upset. Conflict follows.
+                  <span class="blog_highlight_black">All of us are</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Conditioning" aria-label="conditioned">conditioned</a> <span class="blog_highlight_black">by our many experiences</span> and influences which are stored in our memory and become the ‘me’, including our old traumas. We are not aware we are conditioned and yet become attached to our conditioning. All our opinions, beliefs and narratives of how we see the world come from this pool of conditioning, which is ever changing as we gather new experiences. We assume we are right, and those who see things differently are wrong. We try to convince others of our point of view and if they do not agree, we can withdraw or get upset. Conflict follows.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">Unknown to us,</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Comparison%20&amp;%20Envy">our minds compare</a> <span class="blog_highlight_black">all the time</span> — it’s an essential function and how we make sense of the world. But it can also cause envy and feelings of being less than, and we can blame the hurt we feel on how others are behaving, even if they had no intention of hurting us. We do not see that our hurt is caused by the hidden process of comparison in our own thinking. It does not help that others may compare us to our siblings, and this reinforces our narrative.
+                  <span class="blog_highlight_black">Unknown to us,</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Comparison%20&amp;%20Envy" aria-label="minds compare">our minds compare</a> <span class="blog_highlight_black">all the time</span> — it’s an essential function and how we make sense of the world. But it can also cause envy and feelings of being less than, and we can blame the hurt we feel on how others are behaving, even if they had no intention of hurting us. We do not see that our hurt is caused by the hidden process of comparison in our own thinking. It does not help that others may compare us to our siblings, and this reinforces our narrative.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">We all have</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Emotional%20Needs">emotional needs</a> <span class="blog_highlight_black">we expect others to meet</span> and when these needs are not met, we can get hurt and blame them for how we feel. This may be for love, or recognition, or to feel important, or to be listened to and understood. The closer our relationship the greater our expectations of others. We are not aware that these expectations come from our own thinking process and always regard them as reasonable. These needs are not wrong, but we are usually not aware of them. It is not easy to accept that our feeling of being hurt comes from our own unmet expectations.
+                  <span class="blog_highlight_black">We all have</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Emotional%20Needs" aria-label="emotional needs">emotional needs</a> <span class="blog_highlight_black">we expect others to meet</span> and when these needs are not met, we can get hurt and blame them for how we feel. This may be for love, or recognition, or to feel important, or to be listened to and understood. The closer our relationship the greater our expectations of others. We are not aware that these expectations come from our own thinking process and always regard them as reasonable. These needs are not wrong, but we are usually not aware of them. It is not easy to accept that our feeling of being hurt comes from our own unmet expectations.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">We rarely</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Communication">communicate</a> <span class="blog_highlight_black">with wisdom</span>. We often do not listen deeply enough to what is not being said or pause before speaking to ask how it is going to be received. When we are criticised, our hurt and anger can make us lash out, saying things we may not mean and without a regard to the consequences.
+                  <span class="blog_highlight_black">We rarely</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Communication" aria-label="conmmunication">communicate</a> <span class="blog_highlight_black">with wisdom</span>. We often do not listen deeply enough to what is not being said or pause before speaking to ask how it is going to be received. When we are criticised, our hurt and anger can make us lash out, saying things we may not mean and without a regard to the consequences.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">When any</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Relationships">relationship</a> <span class="blog_highlight_black">breaks down, we blame each other</span> and are able to cite situations where the other person behaved badly. We recruit others to agree with us, to justify our narrative of what happened. We have an urge to be right and believe we have been wronged. If we zoom out of the situation and look at the entire timeline of the relationship, we can see it is just a series of and reactions in a domino fashion. Each person picks the episodes in the timeline that justify their narrative, overlooking their own role in the breakdown of the relationship. This is not unique to you. We all do it.
+                  <span class="blog_highlight_black">When any</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Relationships" aria-label="relationship">relationship</a> <span class="blog_highlight_black">breaks down, we blame each other</span> and are able to cite situations where the other person behaved badly. We recruit others to agree with us, to justify our narrative of what happened. We have an urge to be right and believe we have been wronged. If we zoom out of the situation and look at the entire timeline of the relationship, we can see it is just a series of and reactions in a domino fashion. Each person picks the episodes in the timeline that justify their narrative, overlooking their own role in the breakdown of the relationship. This is not unique to you. We all do it.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">One more factor that plays out in the background is our inherent</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Self%20Interest">self-interest</a>. It is wired into the way our mind functions. We are usually not aware of it and don’t want to admit it because we don’t want to feel we are selfish. If we look carefully though, it plays a role in most of the decisions we make, including in our relationships.
+                  <span class="blog_highlight_black">One more factor that plays out in the background is our inherent</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Self%20Interest" aria-label="self-interest">self-interest</a>. It is wired into the way our mind functions. We are usually not aware of it and don’t want to admit it because we don’t want to feel we are selfish. If we look carefully though, it plays a role in most of the decisions we make, including in our relationships.
                 </h4>
 
                 <div class="row mt20px rmb80px">
@@ -104,7 +104,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">Begin gently. Let your</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Anger">anger</a> <span class="blog_highlight_black">go for starters.</span> Realise you are brothers, and deep down are the same human being. Your anger harms you and the people you love, and no one in the family can be happy as a result.
+                  <span class="blog_highlight_black">Begin gently. Let your</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Anger" aria-label="anger">anger</a> <span class="blog_highlight_black">go for starters.</span> Realise you are brothers, and deep down are the same human being. Your anger harms you and the people you love, and no one in the family can be happy as a result.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -121,19 +121,19 @@
 
                 </div>
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/three-steps-enquiry/s37000" target="_blank">To heal ourselves, there is a simple 3-step process of enquiry we can all follow.</a> The first step is to be aware of what we are feeling, for example we may be feeling hurt, or envious. The second step is to take ownership of how we are feeling and accept that the feeling comes from within us, without blaming ourselves or others. This is not easy. The last step is to ask a simple question — <span class="blog_highlight_black">What is going on in our mind to make us feel this way?</span> Doing the work of looking and learning about ourselves translates what we may have read, for example in this article, into a living reality in ourselves. This is like <span class="blog_highlight_black">switching a light on in our own mind</span>, and with this understanding we can see that deep down we are all the same human being — others also act from their conditioning, self-interest, and feeling of being hurt — as we do. Their mind is also comparing, and they are not aware of it. They have expectations they are not aware of which they expect others to meet — just as we do. This understanding brings compassion because we see others are not aware of what is going on in the deeper layers of their own thinking, and that leads to compassion. With compassion we can forgive ourselves and others, and this can heal the most intractable problems in relationships. This wisdom can prevent these problems from occurring in the first place. This leads to peace.
+                  <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/three-steps-enquiry/s37000" target="_blank" aria-label="enquiry">To heal ourselves, there is a simple 3-step process of enquiry we can all follow.</a> The first step is to be aware of what we are feeling, for example we may be feeling hurt, or envious. The second step is to take ownership of how we are feeling and accept that the feeling comes from within us, without blaming ourselves or others. This is not easy. The last step is to ask a simple question — <span class="blog_highlight_black">What is going on in our mind to make us feel this way?</span> Doing the work of looking and learning about ourselves translates what we may have read, for example in this article, into a living reality in ourselves. This is like <span class="blog_highlight_black">switching a light on in our own mind</span>, and with this understanding we can see that deep down we are all the same human being — others also act from their conditioning, self-interest, and feeling of being hurt — as we do. Their mind is also comparing, and they are not aware of it. They have expectations they are not aware of which they expect others to meet — just as we do. This understanding brings compassion because we see others are not aware of what is going on in the deeper layers of their own thinking, and that leads to compassion. With compassion we can forgive ourselves and others, and this can heal the most intractable problems in relationships. This wisdom can prevent these problems from occurring in the first place. This leads to peace.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  May you both find the courage to pursue this <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/living-with-peace/s63001" target="_blank">peace</a> for yourselves. It will ease so much suffering all round, especially for your father, whom you both love in your own way.
+                  May you both find the courage to pursue this <a class="blog_highlight_peach td_underline" href="https://humanwisdom.me/adults/living-with-peace/s63001" aria-label="peace" target="_blank">peace</a> for yourselves. It will ease so much suffering all round, especially for your father, whom you both love in your own way.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">To find out more, explore the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Relationships">Relationship section</a> <span class="blog_highlight_black">in the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/adult-dashboard">HappierMe</a> <span class="blog_highlight_black">app, or visit</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/">happierme.app</a>
+                  <span class="blog_highlight_black">To find out more, explore the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Relationships" aria-label="relationship">Relationship section</a> <span class="blog_highlight_black">in the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/adult-dashboard" aria-label="happier">HappierMe</a> <span class="blog_highlight_black">app, or visit</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">happierme.app</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://linkedin.com/in/humanwisdom" target="_blank">Dr Manoj Krishna</a> is a former surgeon and founder of the HumanWisdom Project, which aims to help people connect with their own wisdom so they can live their best lives and make the world a better place.
+                  <a class="blog_highlight_peach td_underline" href="https://linkedin.com/in/humanwisdom"  aria-label="manoj krishna"target="_blank">Dr Manoj Krishna</a> is a former surgeon and founder of the HumanWisdom Project, which aims to help people connect with their own wisdom so they can live their best lives and make the world a better place.
                 </h4>
 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
@@ -141,19 +141,19 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/">Website</a>
+                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="website">Website</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter" aria-label="newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank">social media</a>
+                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app"  aria-label="social"target="_blank">social media</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank">LinkedIn Group</a>
+                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/"  aria-label="facebook"target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/"  aria-label="linkdin"target="_blank">LinkedIn Group</a>
                 </h4>
               </div>
             </div>

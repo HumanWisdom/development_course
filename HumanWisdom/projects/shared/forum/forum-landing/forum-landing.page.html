@@ -87,6 +87,7 @@
               <!-- search -->
               <div class="row mt30px mb20px prelative">
                 <div class="col-md-12 col-sm-12 col-xs-12 form-group has-feedback zi0 p0 mb0px">
+                  <label for="inputSuccess2" class="sr-only">Search forum</label>
                   <input type="search" autocomplete="off" (keydown.enter)="onEnterKey($event)" [(ngModel)]="searchInput"
                     (focusout)="onFocusOutEvent()" class="form-control has-feedback-left pfy_search hide_search"
                     #threadsearch id="inputSuccess2" name="searchEn" placeholder="Search forum">
@@ -323,7 +324,7 @@
                     </div>
                   </div>
 
-                  <div (click)="postnavigate(item)" class="row mb10px" *ngIf="item.ImagePath!=''">
+                  <div (click)="postnavigate(item)" (keydown.enter)="postnavigate(item)" class="row mb10px" *ngIf="item.ImagePath!=''">
                     <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 tcenter">
                       <img src="https://d1tenzemoxuh75.cloudfront.net{{item.ImagePath}}"
                         class="img-responsive h-250 img-forum" alt="">
@@ -336,7 +337,7 @@
                         class="mtb0px fs_15px fw_400 lh_150p " [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
                         {{item.POST}}
                       </h4>
-                     <label for="Post" class="sr-only"></label>
+                     <label for="Post" class="sr-only">Edit Post</label>
                       <textarea *ngIf="item.isEditPost" (focusout)="editPost(item,index)" type="text" name="Post"
                         id="Post" [(ngModel)]="item.POST" required="required" class="txtarea_fl_comment"
                         placeholder="Edit Post" rows="5"></textarea>
@@ -349,10 +350,10 @@
                         <div class="col-lg-3 col-md-2 col-sm-2 col-xs-2 p0" *ngIf="!isAdults">
                           <button type="button" class="btn fs_12px fw_400 lh_140p "
                             [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'">
-                            <img *ngIf="item.Liked=='0'" (click)="like(item,index)"
+                            <img *ngIf="item.Liked=='0'" (click)="like(item,index)" (keydown.enter)="like(item,index)"
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/like_teen.svg"
                               class="img-responsive mr5px" alt="Like Post">
-                            <img *ngIf="item.Liked=='1'" (click)="like(item,index)"
+                            <img *ngIf="item.Liked=='1'" (click)="like(item,index)" (keydown.enter)="like(item,index)"
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/like_filledteen.svg"
                               class="img-responsive mr5px" alt="Unlike Post">
                             {{item.PostLikeCount}}
@@ -416,12 +417,12 @@
                       <div class="col-md-12 col-sm-12 col-xs-12"> -->
 
                     <div class="col-md-12 col-sm-12 col-xs-12 p0 " *ngIf="actionType=='report'">
-                                       <label for="commenttext1" class="sr-only"></label>
+                                       <label for="commenttext1" class="sr-only">Let us know what’s wrong</label>
                       <input type="text" name="commenttext1" id="commenttext1" [(ngModel)]="commenttext"
                         required="required" class="form-control fc_comment" placeholder="Let us know what’s wrong">
                     </div>
                     <div class="col-md-12 col-sm-12 col-xs-12 p0" *ngIf="isLoggedIn && actionType=='comment'">
-                      <label for="PostComment" class="sr-only"></label>
+                      <label for="PostComment" class="sr-only">Comment</label>
                       <textarea type="text" name="PostComment" id="PostComment" [(ngModel)]="PostComment"
                         required="required" class="txtarea_fl_comment" placeholder="Comment here" rows="5"></textarea>
                     </div>
@@ -496,7 +497,7 @@
           </div>
 
           <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6 p0 tright dflex_01">
-            <div class="" *ngIf="item.UserName != userName" (click)="follow(item,index)">
+            <div class="" *ngIf="item.UserName != userName" (click)="follow(item,index)" (keydown.enter)="follow(item,index)">
               <button type="button" class="btn fs_12px fw_600 lh_140p " [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'"
                 *ngIf="item.Followed=='0'">
                 <i class="fa fa-plus fa-xs mr3px"></i>
@@ -514,7 +515,7 @@
               </button>
             </div>
 
-            <div class="" *ngIf="item.UserName == userName" (click)="follow(item,index)">
+            <div class="" *ngIf="item.UserName == userName" (click)="follow(item,index)" (keydown.enter)="follow(item,index)">
               <button type="button" class="btn fs_12px fw_600 lh_140p " [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'"
                 *ngIf="item.Followed=='0'">
                 <i class="fa fa-plus fa-xs mr3px"></i>
@@ -601,9 +602,9 @@
         </div>
       </div>
 
-      <div (click)="postnavigate(item)" class="row mb10px" *ngIf="item.ImagePath!=''">
+      <div (click)="postnavigate(item)" (keydown.enter)="postnavigate(item)" class="row mb10px" *ngIf="item.ImagePath!=''">
         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 tcenter">
-          <img src="https://d1tenzemoxuh75.cloudfront.net{{item.ImagePath}}" class="img-responsive h-250 img-forum" alt="Post Image">
+          <img src="https://d1tenzemoxuh75.cloudfront.net{{item.ImagePath}}" class="img-responsive h-250 img-forum" alt="PostImg">
         </div>
       </div>
 
@@ -613,7 +614,7 @@
             class="mtb0px fs_15px fw_400 lh_150p " [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
             {{item.POST}}
           </h4>
-          <label for="Post1" class="sr-only"></label>
+          <label for="Post1" class="sr-only">Edit Post</label>
           <textarea *ngIf="item.isEditPost" (focusout)="editPost(item,index)" type="text" name="Post1" id="Post1"
             [(ngModel)]="item.POST" required="required" class="mtb0px ta_new_thread " maxlength="256"
             placeholder="Edit Post" rows="5"></textarea>
@@ -626,10 +627,10 @@
             <div class="col-lg-3 col-md-3 col-sm-3 col-xs-3 p0" *ngIf="!isAdults">
               <button type="button" class="btn fs_12px fw_400 lh_140p "
                 [ngClass]="isAdults ? 'fc_000000' : 'fc_EE9596'">
-                <img *ngIf="item.Liked=='0'" (click)="like(item,index)"
+                <img *ngIf="item.Liked=='0'" (click)="like(item,index)" (keydown.enter)="like(item,index)"
                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/like_teen.svg"
                   class="img-responsive mr5px" alt="LikeTeens">
-                <img *ngIf="item.Liked=='1'" (click)="like(item,index)"
+                <img *ngIf="item.Liked=='1'" (click)="like(item,index)" (keydown.enter)="like(item,index)"
                   src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/like_filledteen.svg"
                   class="img-responsive mr5px" alt="LikedTeens">
                 {{item.PostLikeCount}}
@@ -691,12 +692,12 @@
           <div class="col-md-12 col-sm-12 col-xs-12 "> -->
 
         <div class="col-md-12 col-sm-12 col-xs-12 p0" *ngIf="actionType=='report'">
-          <label for="commenttext" class="sr-only"></label>
+          <label for="commenttext" class="sr-only">Let us know what’s wrong</label>
           <input type="text" name="commenttext" id="commenttext" [(ngModel)]="commenttext" required="required"
             class="form-control fc_comment" placeholder="Let us know what’s wrong">
         </div>
         <div class="col-md-12 col-sm-12 col-xs-12 " *ngIf="isLoggedIn && actionType=='comment'">
-          <label for="PostComment1" class="sr-only"></label>
+          <label for="PostComment1" class="sr-only">Comment</label>
           <textarea type="text" name="PostComment1" id="PostComment1" [(ngModel)]="PostComment1" required="required"
             class="mtb0px ta_new_thread " maxlength="256" placeholder="Comment Here" rows="5"></textarea>
         </div>
@@ -1311,7 +1312,7 @@
             <button type="button" class="btn_popup_close m0px" (click)="closeEditPostModal()" aria-label="close">
               <img
                 src="{{ isAdults ? 'https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/close.svg' : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/v3_close_modal.svg' }}"
-                class="img-responsive fright">
+                class="img-responsive fright" alt="Close">
             </button>
           </div>
         </div>
@@ -1319,7 +1320,7 @@
 
       <div class="row mb10px">
         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-          <label for="editPosttext" class="sr-only"></label>
+          <label for="editPosttext" class="sr-only">Edit Post</label>
           <textarea [(ngModel)]="editingPostText" class="mtb0px ta_new_thread" maxlength="256" rows="5"
             placeholder="Edit Post" id="editPosttext"></textarea>
         </div>
@@ -1338,8 +1339,8 @@
 </div>
 
 <!-- Forum Popup -->
-<div class="forum-popup-overlay" *ngIf="showForumPopup" (click)="closeForumPopup()" (onkeydown.enter)="closeForumPopup()">
-  <div class="forum-popup-container col-lg-4 col-md-6 col-sm-6 col-xs-12 col_cw" (click)="$event.stopPropagation()">
+<div class="forum-popup-overlay" *ngIf="showForumPopup" (click)="closeForumPopup()" (keydown.enter)="closeForumPopup()">
+  <div class="forum-popup-container col-lg-4 col-md-6 col-sm-6 col-xs-12 col_cw" (click)="$event.stopPropagation()" (keydown.enter)="$event.stopPropagation()">
     <div class="forum-popup-card" [ngClass]="{'popup-teens': !isAdults}">
       <div class="forum-popup-header">
         <h2 class="forum-popup-title">Forum</h2>

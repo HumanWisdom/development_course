@@ -56,7 +56,7 @@
             <div class="row">
               <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                 <h4 class="mtb0px blog_desc">
-                  By Manoj Krishna, Founder, <a class="blog_highlight_peach td_underline" href="https://happierme.app/">HappierMe</a>
+                  By Manoj Krishna, Founder, <a class="blog_highlight_peach td_underline" href="https://happierme.app/ " aria-label="happierme">HappierMe</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -64,7 +64,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">There are many hidden drivers in our thinking that contribute to conflict.</span> In this article I explore one of them — the process of <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Conditioning">conditioning</a>, and how a deeper understanding of it could lead to peace. Our mind is a reactive organ, unaware and not in control of its reactions, which comes from its many past influences, which you can call our conditioning.
+                  <span class="blog_highlight_black">There are many hidden drivers in our thinking that contribute to conflict.</span> In this article I explore one of them — the process of <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Conditioning" aria-label="conditioning">conditioning</a>, and how a deeper understanding of it could lead to peace. Our mind is a reactive organ, unaware and not in control of its reactions, which comes from its many past influences, which you can call our conditioning.
                 </h4>
 <!-- 
                 <div class="row mt20px rmb80px">
@@ -75,11 +75,11 @@
                   <?php require_once __DIR__ . '/../includes/video-catalog.php'; hw_render_inline_youtube_facade('Fthu7yVCgP4', 'Finding Inner Peace: Harnessing the Power of Wisdom', 'https://i.ytimg.com/vi/Fthu7yVCgP4/hqdefault.jpg', 'youtube-player hw-yt-facade cvideo_b yt-embed', 'max-width:854px;margin:16px auto;border-radius:12px;'); ?>
 
                 <h4 class="mtb20px blog_desc">
-                  All our experiences from childhood are stored in our memory. These form the basis of our opinions, beliefs, and our many <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Identity">identities</a>, to which we become attached. The combination of our physical appearance and our unique memories combine to create the sense of the ‘me’. Our mind seeks to strengthen this sense of ‘me’ through all of its activities — the accumulation of possessions, the need for importance and power, and the pursuit of pleasure, which we equate with happiness. <span class="blog_highlight_black">We join groups out of a shared interest, like chess, or based on our identities (National, religious, political, based on skin colour, or our sexual orientation) to feel more comfortable and safer.</span> The group becomes part of the ‘me’ — if it is criticised I feel personally criticised, and if it is praised I feel I am being personally praised. <span class="blog_highlight_black">As soon as a group forms it seeks to grow in influence and power, and a competition starts with other groups. This sows the seeds of conflict which can ultimately lead to war. All this happens without our awareness. Conditioning is not right or wrong, just a fact that needs to be understood.</span> If we understand what is going on, we can be in control and make rational choices for our lives.
+                  All our experiences from childhood are stored in our memory. These form the basis of our opinions, beliefs, and our many <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Identity" aria-label="identities">identities</a>, to which we become attached. The combination of our physical appearance and our unique memories combine to create the sense of the ‘me’. Our mind seeks to strengthen this sense of ‘me’ through all of its activities — the accumulation of possessions, the need for importance and power, and the pursuit of pleasure, which we equate with happiness. <span class="blog_highlight_black">We join groups out of a shared interest, like chess, or based on our identities (National, religious, political, based on skin colour, or our sexual orientation) to feel more comfortable and safer.</span> The group becomes part of the ‘me’ — if it is criticised I feel personally criticised, and if it is praised I feel I am being personally praised. <span class="blog_highlight_black">As soon as a group forms it seeks to grow in influence and power, and a competition starts with other groups. This sows the seeds of conflict which can ultimately lead to war. All this happens without our awareness. Conditioning is not right or wrong, just a fact that needs to be understood.</span> If we understand what is going on, we can be in control and make rational choices for our lives.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">If I am attached to a particular</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Identity">identity</a> <span class="blog_highlight_black">based on an opinion, or a political view, or religious belief, I unconsciously start thinking that people who are different are ‘wrong’.</span> I begin to avoid them or try and persuade them to think like me, and further conflict follows — in relationships, between groups, and between countries.
+                  <span class="blog_highlight_black">If I am attached to a particular</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Identity" aria-label="identity">identity</a> <span class="blog_highlight_black">based on an opinion, or a political view, or religious belief, I unconsciously start thinking that people who are different are ‘wrong’.</span> I begin to avoid them or try and persuade them to think like me, and further conflict follows — in relationships, between groups, and between countries.
                 </h4>
 
                 <div class="row mt20px rmb80px">
@@ -104,7 +104,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  At first this feels strange and I feel a resistance to explore my conditioning. As I continue my journey of learning about myself and my <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Conditioning">conditioning</a> influences, without judging myself as right or wrong, <span class="blog_highlight_black">I realise that deep down I am the same human being as everyone else. My attachment to my</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Identity">identities</a> <span class="blog_highlight_black">falls away and I feel an amazing sense of freedom</span>. This journey of learning about myself also leads to a sense of peace, and the need to belong to a group and be controlled by its norms also reduces. I still maintain all my relationships, and my cultural links — to food, poetry and music, for example — but am also open to exploring other points of view. I am curious when I meet people who are different to me — differences enrich my life. I have more empathy and compassion for others, because I understand why they think and act in the way they do.
+                  At first this feels strange and I feel a resistance to explore my conditioning. As I continue my journey of learning about myself and my <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Conditioning" aria-label="conditioning">conditioning</a> influences, without judging myself as right or wrong, <span class="blog_highlight_black">I realise that deep down I am the same human being as everyone else. My attachment to my</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Identity" aria-label="identity">identities</a> <span class="blog_highlight_black">falls away and I feel an amazing sense of freedom</span>. This journey of learning about myself also leads to a sense of peace, and the need to belong to a group and be controlled by its norms also reduces. I still maintain all my relationships, and my cultural links — to food, poetry and music, for example — but am also open to exploring other points of view. I am curious when I meet people who are different to me — differences enrich my life. I have more empathy and compassion for others, because I understand why they think and act in the way they do.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -124,19 +124,19 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/">Website</a>
+                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="website">Website</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/newsletter-signup">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/newsletter-signup" aria-label="newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank">social media</a>
+                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank" aria-label="social">social media</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank">LinkedIn Group</a>
+                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" target="_blank" aria-label="facebook">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/"  aria-label="linkdin"target="_blank">LinkedIn Group</a>
                 </h4>
               </div>
             </div>

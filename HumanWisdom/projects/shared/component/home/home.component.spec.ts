@@ -1923,5 +1923,36 @@ describe('HomeComponent', () => {
       expect(mockCommonService.verifytoken).not.toHaveBeenCalled();
     });
   });
+
+  describe('search destinations', () => {
+    it('should route known search terms to their listing pages', () => {
+      (SharedService.getprogramName as jasmine.Spy).and.returnValue('adults');
+      const cases: Array<[string, string]> = [
+        ['events', '/adults/events'],
+        ['blogs', '/adults/blogs'],
+        ['podcast', '/adults/podcast'],
+        ['microlearning', '/adults/micro-learning'],
+        ['guided journeys', '/adults/guided-journeys'],
+        ['audio meditations', '/adults/audio-meditation'],
+        ['soundscapes', '/adults/soundscapes'],
+        ['short videos', '/adults/wisdom-shorts'],
+        ['journal', '/adults/journal'],
+        ['forum', '/adults/forum'],
+        ['mental health', '/adults/curated/overcome-stress-anxiety'],
+        ['stories', '/adults/wisdom-stories'],
+        ['videos', '/adults/wisdom-shorts'],
+        ['develop a calm mind', '/adults/pathway/develop-a-calm-mind'],
+        ['understand yourself', '/adults/pathway/understand-yourself'],
+        ['manage your emotions', '/adults/pathway/manage-your-emotions'],
+        ['unknown topic', '/adults/site-search/unknown topic']
+      ];
+      cases.forEach(([term, url]) => {
+        mockRouter.navigate.calls.reset();
+        component.executeGetInp(term);
+        expect(mockRouter.navigate).toHaveBeenCalledWith([url], { fragment: undefined });
+      });
+    });
+  });
 });
+
 

@@ -715,11 +715,11 @@ export class LoginRegisterModalComponent implements OnInit, AfterViewInit {
   private decodeJwt(token: string): any {
     try {
       const base64Url = token.split('.')[1];
-      const base64 = base64Url.replace(/-/g, '+').replace(/_/g, '/');
+      const base64 = base64Url.replaceAll('-', '+').replaceAll('_', '/');
       const jsonPayload = decodeURIComponent(
         atob(base64)
           .split('')
-          .map((c) => '%' + ('00' + c.charCodeAt(0).toString(16)).slice(-2))
+          .map((c) => '%' + ('00' + (c.codePointAt(0) ?? 0).toString(16)).slice(-2))
           .join('')
       );
       return JSON.parse(jsonPayload);
@@ -978,7 +978,7 @@ export class LoginRegisterModalComponent implements OnInit, AfterViewInit {
             this.modaldata['email'] = localStorage.getItem('email');
             this.modaldata['firstname'] = namedata[0];
             this.modaldata['lastname'] = namedata[1] ? namedata[1] : '';
-            if (parseInt(this.loginResponse.UserId) == 0) {
+            if (Number.parseInt(this.loginResponse.UserId) == 0) {
 
             }
             else {
@@ -1276,7 +1276,7 @@ export class LoginRegisterModalComponent implements OnInit, AfterViewInit {
       localStorage.setItem("name", this.loginResponse.Name);
       localStorage.setItem("first", "T");
       
-      if (parseInt(this.loginResponse.UserId) == 0) {
+      if (Number.parseInt(this.loginResponse.UserId) == 0) {
         this.content = "You have entered wrong credentials. Please try again.";
         this.enableAlert = true;
         this.email = "";
@@ -1367,7 +1367,7 @@ export class LoginRegisterModalComponent implements OnInit, AfterViewInit {
       let arr;
       result = result.forEach((element) => {
         if (element && element.length !== 0) {
-          x.push(element.map((a) => parseInt(a.ScrNo)));
+          x.push(element.map((a) => Number.parseInt(a.ScrNo)));
           arr = Array.prototype.concat.apply([], x);
         }
       });
@@ -1683,6 +1683,13 @@ export class LoginRegisterModalComponent implements OnInit, AfterViewInit {
       this.passwordhide = !this.passwordhide;
     } else {
       this.confirmpasswordhide = !this.confirmpasswordhide;
+    }
+  }
+
+  onPasswordToggleKeydown(event: KeyboardEvent, type: string) {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      this.hideFunction(type);
     }
   }
 }

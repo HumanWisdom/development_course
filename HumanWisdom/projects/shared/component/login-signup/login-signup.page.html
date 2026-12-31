@@ -13,7 +13,7 @@
           <div class="x_content p0">
             <div class="container">
               <ul class="nav nav-tabs login_signup_tab flex_ai m0px">
-                <li id="LoginTab" #enabletab [ngClass]="{'active' : !isSignUp }" (click)="getLoginTab()">
+                <li id="LoginTab" #enabletab [ngClass]="{'active' : !isSignUp }" (click)="getLoginTab()" (keydown.enter)="getLoginTab()">
                   <a data-toggle="tab">
                     Login
                   </a>
@@ -69,7 +69,7 @@
                             <div id="googleBtnSignup" class="tcenter google-button-hidden"></div>
                             <div class="google-custom-icon">
                               <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                                 <path
                                   d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
                                   fill="#4285F4" />
@@ -107,13 +107,13 @@
                     <div class="mtb30px mregister">
                       <div class="row mb10px">
                         <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                          <input type="text" class="sp_fc" placeholder="Full Name" formControlName="fullname"
+                          <input type="text" class="sp_fc" placeholder="Full Name" aria-label="Full Name" formControlName="fullname"
                             id="fullname" maxlength="20">
                           <div class="fc_img">
                             <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/svg_user.svg"
-                              class="img-responsive" *ngIf="!isAdults">
+                              alt="" class="img-responsive" *ngIf="!isAdults">
                             <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/svg_user.svg"
-                              class="img-responsive" *ngIf="isAdults">
+                              alt="" class="img-responsive" *ngIf="isAdults">
 
                           </div>
                         </div>
@@ -134,13 +134,13 @@
 
                       <div class="row mb10px">
                         <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                          <input type="text" class="sp_fc" placeholder="Email Address" id="email"
+                          <input type="text" class="sp_fc" placeholder="Email Address" aria-label="Email Address" id="email"
                             formControlName="email" maxlength="50" autocomplete="new-password" required>
                           <div class="fc_img">
                             <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/svg_email.svg"
-                              class="img-responsive" *ngIf="!isAdults">
+                              alt="" class="img-responsive" *ngIf="!isAdults">
                             <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/svg_email.svg"
-                              class="img-responsive" *ngIf="isAdults">
+                              alt="" class="img-responsive" *ngIf="isAdults">
 
                           </div>
                         </div>
@@ -154,27 +154,27 @@
 
                       <div class="row mb10px">
                         <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                          <input [type]="passwordhide ? 'password' : 'text'" class="sp_fc" placeholder="Password"
+                          <input [type]="passwordhide ? 'password' : 'text'" class="sp_fc" placeholder="Password" aria-label="Password"
                             id="password" formControlName="ogpassword" (keydown.space)="$event.preventDefault()"
                             (keypress)="onKeyPress($event)" autocomplete="current-password" maxlength="15" required>
 
-                          <div class="fc_img" (click)="hideFunction('password')">
+                          <div class="fc_img" (click)="hideFunction('password')" (keydown.enter)="hideFunction('password')">
 
                             <img
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/password_hide.svg"
-                              class="img-responsive opacity-50" *ngIf="passwordhide && isAdults">
+                              alt="Show password" class="img-responsive opacity-50" *ngIf="passwordhide && isAdults">
                             <img
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/password_show.svg"
-                              class="img-responsive" *ngIf="!passwordhide && isAdults">
+                              alt="Hide password" class="img-responsive" *ngIf="!passwordhide && isAdults">
 
 
 
                             <img
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/password_hide.svg"
-                              class="img-responsive" *ngIf="passwordhide && !isAdults">
+                              alt="Show password" class="img-responsive" *ngIf="passwordhide && !isAdults">
                             <img
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/password_show.svg"
-                              class="img-responsive" *ngIf="!passwordhide && !isAdults">
+                              alt="Hide password" class="img-responsive" *ngIf="!passwordhide && !isAdults">
                           </div>
                         </div>
                         <div *ngIf="passwordvalid.invalid && passwordvalid.touched">
@@ -193,25 +193,25 @@
                         <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
                           <input maxlength="50" (keydown.space)="$event.preventDefault()"
                             [type]="confirmpasswordhide ? 'password' : 'text'" class="sp_fc"
-                            autocomplete="current-password" placeholder="Confirm Password" id="repeatpassowrd"
+                            autocomplete="current-password" placeholder="Confirm Password" aria-label="Confirm Password" id="repeatpassowrd"
                             formControlName="confirmPassword" maxlength="15" (keydown.space)="$event.preventDefault();">
 
-                          <div class="fc_img" (click)="hideFunction('')">
+                          <div class="fc_img" (click)="hideFunction('')" (keydown.enter)="hideFunction('')">
                             <img *ngIf="confirmpasswordhide && isAdults"
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/password_hide.svg"
-                              class="img-responsive  opacity-50">
+                              alt="Show confirm password" class="img-responsive  opacity-50">
 
                             <img *ngIf="confirmpasswordhide && !isAdults"
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/password_hide.svg"
-                              class="img-responsive">
+                              alt="Show confirm password" class="img-responsive">
 
                             <img *ngIf="!confirmpasswordhide && isAdults"
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/password_show.svg"
-                              class="img-responsive">
+                              alt="Hide confirm password" class="img-responsive">
 
                             <img *ngIf="!confirmpasswordhide && !isAdults"
                               src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/password_show.svg"
-                              class="img-responsive">
+                              alt="Hide confirm password" class="img-responsive">
                           </div>
                         </div>
                         <div *ngIf="confirmpasswordvalid.invalid && confirmpasswordvalid.touched">
@@ -283,7 +283,7 @@
                       <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
                         <div class="col-lg-7 col-md-7 col-sm-7 col-xs-7 p0 tleft">
                           <h4 class="mtb0px fs_15px fw_400 lh_21px " (click)="getLoginTab()"
-                            (keydown.enter)="getLoginTab()" tabindex="0"
+                            (keydown.enter)="getLoginTab()" role="button" tabindex="0"
                             [ngClass]="isAdults ? 'fc_000000' : 'fc_ffffff'">
                             <span class="">
                               Already a user?
@@ -351,7 +351,7 @@
                           <div id="googleBtnLogin" class="tcenter google-button-hidden"></div>
                           <div class="google-custom-icon">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
-                              xmlns="http://www.w3.org/2000/svg">
+                              xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                               <path
                                 d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
                                 fill="#4285F4" />
@@ -398,13 +398,13 @@
                       </p>
                       <div class="row mb10px">
                         <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                          <input type="email" class="sp_fc" placeholder="Work email (you@company.com)"
+                          <input type="email" class="sp_fc" placeholder="Work email (you@company.com)" aria-label="Work email"
                             [(ngModel)]="orgWorkEmail" id="orgWorkEmail" autocomplete="email">
                           <div class="fc_img">
                             <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/svg_email.svg"
-                              class="img-responsive" *ngIf="!isAdults">
+                              alt="" class="img-responsive" *ngIf="!isAdults">
                             <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/svg_email.svg"
-                              class="img-responsive" *ngIf="isAdults">
+                              alt="" class="img-responsive" *ngIf="isAdults">
                           </div>
                         </div>
                       </div>
@@ -436,13 +436,13 @@
                   <div class="mt30px mregister">
                     <div class="row mb10px">
                       <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
-                        <input type="text" class="sp_fc" placeholder="Email Address" id="email2"
+                        <input type="text" class="sp_fc" placeholder="Email Address" aria-label="Email Address" id="email2"
                           [(ngModel)]="this.email" autocomplete="new-password" required>
                         <div class="fc_img">
                           <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/svg_email.svg"
-                            class="img-responsive" *ngIf="!isAdults">
+                            alt="" class="img-responsive" *ngIf="!isAdults">
                           <img src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/svg_email.svg"
-                            class="img-responsive" *ngIf="isAdults">
+                            alt="" class="img-responsive" *ngIf="isAdults">
 
                         </div>
                       </div>
@@ -451,25 +451,25 @@
                     <div class="row mb10px">
                       <div class="col-md-12 col-sm-12 col-xs-12 p0 prelative">
                         <input maxlength="50" (keydown.space)="$event.preventDefault()"
-                          [type]="passwordhide ? 'password' : 'text'" class="sp_fc" placeholder="Password"
+                          [type]="passwordhide ? 'password' : 'text'" class="sp_fc" placeholder="Password" aria-label="Password"
                           id="password2" [(ngModel)]="this.password" autocomplete="new-password" required>
 
-                        <div class="fc_img" (click)="hideFunction('password')">
+                        <div class="fc_img" (click)="hideFunction('password')" (keydown.enter)="hideFunction('password')">
                           <img *ngIf="passwordhide && !isAdults"
                             src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/password_hide.svg"
-                            class="img-responsive">
+                            alt="Show password" class="img-responsive">
 
                           <img *ngIf="passwordhide && isAdults"
                             src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/password_hide.svg"
-                            class="img-responsive opacity-50">
+                            alt="Show password" class="img-responsive opacity-50">
 
                           <img *ngIf="!passwordhide && isAdults"
                             src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/password_show.svg"
-                            class="img-responsive">
+                            alt="Hide password" class="img-responsive">
 
                           <img *ngIf="!passwordhide && !isAdults"
                             src="https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v1_3/password_show.svg"
-                            class="img-responsive">
+                            alt="Hide password" class="img-responsive">
                         </div>
 
                         <!-- <div class="fc_img">
@@ -630,7 +630,7 @@
 
       <div class="row mt10px">
         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
-          <input type="text" class="form-control sp_fc" [(ngModel)]="verificationCode" id="recipient-name">
+          <input type="text" class="form-control sp_fc" [(ngModel)]="verificationCode" id="recipient-name" aria-label="One-time password verification code">
         </div>
       </div>
 
