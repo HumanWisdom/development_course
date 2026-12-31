@@ -1,9 +1,9 @@
 <nav class="lh0">
   <input type="checkbox" id="menu" name="menu" class="m-menu__checkbox mc_main">
-  <label class="m-menu__toggle m0px ihamburger" for="menu" (click)="disableClick ? $event.preventDefault() : null">
-    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/tn_hamburger.svg" class="" alt="" (click)="getmenuevent()">
+  <label class="m-menu__toggle m0px ihamburger" for="menu" aria-label="Open menu" (click)="disableClick ? $event.preventDefault() : null" (keydown.enter)="disableClick ? $event.preventDefault() : getmenuevent()">
+    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/tn_hamburger.svg" class="" alt="" (click)="getmenuevent()" (keydown.enter)="getmenuevent()">
   </label>
-  <label class="m-menu__overlay" #closemodal for="menu"></label>
+  <label class="m-menu__overlay" #closemodal for="menu" aria-label="Close menu"></label>
   <!-- submenu -->
   <div class="m-menu menu_parent">
     <div class="m-menu__header">
@@ -39,7 +39,7 @@
           <div class="row">
             <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai">
               <div class="col-md-1 col-sm-1 col-xs-1 p0 mr10px">
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/hb_stp.svg" class="img-responsive">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/hb_stp.svg" alt="" class="img-responsive">
               </div>
               <div class="col-md-11 col-sm-11 col-xs-11 p0">
                 <h4 class="fw_500 fs_14px lh_16px fc_ffffff mtb0px">
@@ -56,7 +56,7 @@
           <div class="row">
             <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai">
               <div class="col-md-1 col-sm-1 col-xs-1 p0 mr10px">
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/06.svg" class="img-responsive">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/06.svg" alt="" class="img-responsive">
               </div>
               <div class="col-md-11 col-sm-11 col-xs-11 p0">
                 <h4 class="fw_500 fs_14px lh_16px fc_ffffff mtb0px">
@@ -90,7 +90,7 @@
           <div class="row">
             <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai">
               <div class="col-md-1 col-sm-1 col-xs-1 p0 mr10px">
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/03.svg" class="img-responsive">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/03.svg" alt="" class="img-responsive">
               </div>
               <div class="col-md-11 col-sm-11 col-xs-11 p0">
                 <h4 class="fw_500 fs_14px lh_16px fc_ffffff mtb0px">
@@ -106,10 +106,10 @@
       <li>
         <label class="a-label__chevron title_p" for="item-partnership">
           <!-- Item 2 -->
-          <div class="row" (click)="setLogevent('click_Partnership_Program')">
+          <div class="row" (click)="setLogevent('click_Partnership_Program')" (keydown.enter)="setLogevent('click_Partnership_Program')">
             <div class="col-md-12 col-sm-12 col-xs-12 p0 flex_ai">
               <div class="col-md-1 col-sm-1 col-xs-1 p0 mr10px">
-                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/17.svg" class="img-responsive">
+                <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/icons/dhamburger/17.svg" alt="" class="img-responsive">
               </div>
               <div class="col-md-10 col-sm-10 col-xs-10 p0">
                 <h4 class="fw_500 fs_14px lh_16px fc_ffffff mtb0px">
@@ -232,7 +232,7 @@
                   class="img-responsive">
               </div>
               <div class="col-md-11 col-sm-11 col-xs-11 p0">
-                <h4 class="fw_500 fs_14px lh_16px fc_ffffff mtb0px" (click)="giftwisdom()">
+                <h4 class="fw_500 fs_14px lh_16px fc_ffffff mtb0px" (click)="giftwisdom()" (keydown.enter)="giftwisdom()">
                   Give the gift of Happiness
                 </h4>
               </div>
@@ -644,7 +644,7 @@
       <div class="row" *ngIf="isloggedIn">
         <div class="col-md-12 col-sm-12 col-xs-12">
           <button type="submit" class="btn btn_ctd center_flex" data-toggle="modal" (click)="logout()" data-target="#modal_logout">
-            <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/btn_logout.svg" class="img-responsive mr5px">
+            <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/btn_logout.svg" alt="" class="img-responsive mr5px">
             Logout
           </button>
         </div>
