@@ -108,7 +108,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  It is this hidden ‘operating system’ that determines how we think and act and contributes to our lack of intelligence. It follows that a deeper understanding of how our minds work can bring illumination, and transformation. Here are a few examples, but for a more in depth understanding read my book <em>Understanding Me Understanding You — an enquiry into being human</em>, or refer to the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/understand-how-your-mind-works"><em>How the mind works</em> section</a> of the <a class="blog_highlight_peach td_underline" href="https://happierme.app">HappierMe app</a>.
+                  It is this hidden ‘operating system’ that determines how we think and act and contributes to our lack of intelligence. It follows that a deeper understanding of how our minds work can bring illumination, and transformation. Here are a few examples, but for a more in depth understanding read my book <em>Understanding Me Understanding You — an enquiry into being human</em>, or refer to the <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/pathway/understand-how-your-mind-works" aria-label="works"><em>How the mind works</em> section</a> of the <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">HappierMe app</a>.
                 </h4>
 
                 <!-- <div class="row mt20px rmb80px">
@@ -162,7 +162,7 @@
 
 
                 <h4 class="mtb0px blog_desc">
-                  To begin your journey of self-understanding so you can discover this inner intelligence or wisdom for yourself, have a look at the <a class="blog_highlight_peach td_underline" href="https://happierme.app">HappierMe self-awareness app</a>. No one can give you this wisdom — you have to find it for yourself, and when you do, you will see that it transforms your whole life, so you can live with joy, without suffering, and in peace with yourself and others.
+                  To begin your journey of self-understanding so you can discover this inner intelligence or wisdom for yourself, have a look at the <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">HappierMe self-awareness app</a>. No one can give you this wisdom — you have to find it for yourself, and when you do, you will see that it transforms your whole life, so you can live with joy, without suffering, and in peace with yourself and others.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -174,19 +174,19 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/">Website</a>
+                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">Website</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter" aria-label="newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank">social media</a>
+                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank" aria-label="social media">social media</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank">LinkedIn Group</a>
+                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/"  aria-label="facebook"target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/"  aria-label="linkdin"target="_blank">LinkedIn Group</a>
                 </h4>
               </div>
             </div>

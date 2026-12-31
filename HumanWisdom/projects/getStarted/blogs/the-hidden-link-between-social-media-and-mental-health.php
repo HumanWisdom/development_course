@@ -151,7 +151,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  By prioritizing emotional intelligence and self-awareness, <a class="blog_highlight_peach td_underline" href="https://www.happierme.app/">HappierMe</a> transforms social media into a tool for connection and growth rather than a source of stress.
+                  By prioritizing emotional intelligence and self-awareness, <a class="blog_highlight_peach td_underline" href="https://www.happierme.app/" aria-label="happierme">HappierMe</a> transforms social media into a tool for connection and growth rather than a source of stress.
                 </h4>
 
                 <h4 class="mtb0px blog_sub_title">
