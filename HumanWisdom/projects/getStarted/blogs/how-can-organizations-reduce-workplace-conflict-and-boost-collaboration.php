@@ -77,19 +77,19 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Conditioning">Conditioning</a><span class="blog_highlight_black">: We are all conditioned by our environment and past influences</span>. We are not aware of this, and yet become attached to our conditioning. This becomes our ‘normal’ and shapes our opinions and beliefs. Anyone we meet who is different is ‘wrong’ and we either avoid them or try and convince them of our point of view. Conflict follows.
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Conditioning" aria-label="conditioning">Conditioning</a><span class="blog_highlight_black">: We are all conditioned by our environment and past influences</span>. We are not aware of this, and yet become attached to our conditioning. This becomes our ‘normal’ and shapes our opinions and beliefs. Anyone we meet who is different is ‘wrong’ and we either avoid them or try and convince them of our point of view. Conflict follows.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Identity">Identity</a><span class="blog_highlight_black">: This is also an unconscious process.</span> If I belong to ‘Department A’ that becomes my identity, and I am at odds with ‘Department B’. We compete for influence and resources in the organization. We are part of the same organization but there is a turf war going on, which does not serve the larger whole.
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Identity" aria-label="identity ">Identity</a><span class="blog_highlight_black">: This is also an unconscious process.</span> If I belong to ‘Department A’ that becomes my identity, and I am at odds with ‘Department B’. We compete for influence and resources in the organization. We are part of the same organization but there is a turf war going on, which does not serve the larger whole.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Self%20Interest">Self-interest</a><span class="blog_highlight_black">: Our hidden self-interest operates in the background</span>, shaping our thoughts and actions. In any meeting I am always looking out for myself and resist anyone else gaining in influence, even though they may not be interfering in our work in any way. Our self-interest stops us living with integrity and collaborating with each other for the common good.
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Self%20Interest" aria-label="self interest>Self-interest</a><span class="blog_highlight_black">: Our hidden self-interest operates in the background</span>, shaping our thoughts and actions. In any meeting I am always looking out for myself and resist anyone else gaining in influence, even though they may not be interfering in our work in any way. Our self-interest stops us living with integrity and collaborating with each other for the common good.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Comparison%20&amp;%20Envy">Comparison</a><span class="blog_highlight_black">: The unconscious process of comparison operates in the background</span> in all of us. If others are better in some way it generates a feeling of envy and resistance, and we blame others for how we are feeling. We often act then to pull the other person down and conflict follows.
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Comparison%20&amp;%20Envy" aria-label="comparison">Comparison</a><span class="blog_highlight_black">: The unconscious process of comparison operates in the background</span> in all of us. If others are better in some way it generates a feeling of envy and resistance, and we blame others for how we are feeling. We often act then to pull the other person down and conflict follows.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -101,7 +101,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">The</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/">HappierMe</a> <span class="blog_highlight_black">app makes this process of self-awareness easy, with more than 60 bite-sized modules</span> and a growing library of content. This awareness is then applied practically to help boost relationship and communication skills, boost collaboration and reduce conflict, and help people meet challenges with much less stress and anxiety.
+                  <span class="blog_highlight_black">The</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happier me">HappierMe</a> <span class="blog_highlight_black">app makes this process of self-awareness easy, with more than 60 bite-sized modules</span> and a growing library of content. This awareness is then applied practically to help boost relationship and communication skills, boost collaboration and reduce conflict, and help people meet challenges with much less stress and anxiety.
                 </h4>
 
                 <!-- <div class="row mt20px rmb80px">
@@ -127,7 +127,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">To find out more download and browse the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php">HappierMe</a> <span class="blog_highlight_black">app for free</span>, or visit <a class="blog_highlight_peach td_underline" href="https://happierme.app/">https://happierme.app/</a>. To talk to us about a bespoke training package for your organization, using the HappierMe app and trained HappierMe coaches, please email — <a class="blog_highlight_peach td_underline" href="mailto:info@humanwisdom.me">info@humanwisdom.me</a>
+                  <span class="blog_highlight_black">To find out more download and browse the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/work.php" aria-label="work">HappierMe</a> <span class="blog_highlight_black">app for free</span>, or visit <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happier">https://happierme.app/</a>. To talk to us about a bespoke training package for your organization, using the HappierMe app and trained HappierMe coaches, please email — <a class="blog_highlight_peach td_underline" href="mailto:info@humanwisdom.me" aria-label="mail">info@humanwisdom.me</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
@@ -135,27 +135,27 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/">Website</a>
+                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="website">Website</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/newsletter">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/newsletter" aria-label="newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank">social media</a>
+                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" aria-label="social " target="_blank">social media</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank">LinkedIn Group</a>
+                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/"  aria-label="facebook"target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/"  aria-label="linkdin"target="_blank">LinkedIn Group</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • <a class="blog_highlight_peach td_underline" href="https://bit.ly/3dp4jEo" target="_blank">15 ways wisdom can transform organizations</a>
+                  • <a class="blog_highlight_peach td_underline" href="https://bit.ly/3dp4jEo" target="_blank" aria-label="organization">15 ways wisdom can transform organizations</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • <a class="blog_highlight_peach td_underline" href="https://bit.ly/3nAKax2" target="_blank">HappierMe for organizations</a>
+                  • <a class="blog_highlight_peach td_underline" href="https://bit.ly/3nAKax2" aria-label="organization" target="_blank">HappierMe for organizations</a>
                 </h4>
               </div>
             </div>

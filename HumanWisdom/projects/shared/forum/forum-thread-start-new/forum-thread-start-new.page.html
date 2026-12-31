@@ -50,22 +50,23 @@
 
               <div class="row mt20px" *ngIf="selectedOption != 0 && imageUrl!=null" >
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 tcenter">
-                  <label for="img-edit" class="tcenter w100 prelative">
+                 
                     <div class="">
-                      <img [src]="imageUrl" class="img-responsive h-250 img-forum">
+                      <img [src]="imageUrl" class="img-responsive h-250 img-forum" alt="UploadedImg">
                     </div>
                     <div class="absolute_edit">
-                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/forum_img_edit.svg" class="img-responsive">
+                      <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/forum_img_edit.svg" class="img-responsive" alt="editImg">
                     </div>
+                     <label for="img-edit" class="tcenter w100 prelative">Change Image</label>
                     <input id="img-edit" (click)="clickEventForProfile()" (change)="getFileUpload($event)" type="file" accept="image/*" class="">
-                  </label>
+                 
                 </div>
               </div>
 
               <div class="row mtb20px"  *ngIf="selectedOption != 0 && imageUrl==null">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex div_ftui">
                   <label for="forum_thread_img" class="tcenter">
-                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/forum_upload_img.svg" clas="img-respsonsive">
+                    <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/forum_upload_img.svg" clas="img-respsonsive" alt="UploadImg">
                     <h4 class="mb0px mt15px fs_12px fw_500 lh_150p fc_e58d82">
                       Upload image (max 2MB)
                     </h4>
@@ -76,6 +77,7 @@
 
               <div class="row mtb20px">
                 <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0">
+                  <label for="Post" class="sr-only">{{getPlaceHolder()}}</label>
                   <textarea type="text" #myTextarea class="mtb0px ta_new_thread" id="Post" name="Post" 
                    rows="10" 
                    placeholder="{{getPlaceHolder()}}"
@@ -140,14 +142,14 @@
           <button type="button" class="btn_popup_close m0px" (click)="closePostedSuccessfullyModal(); closePost()" aria-label="close">
             <img 
   src="{{ isAdults ? 'https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/close.svg' : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/v3_close_modal.svg' }}" 
-  class="img-responsive fright">
+  class="img-responsive fright" alt="close">
           </button>
         </div>
       </div>
       
       <div class="row">
         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 tcenter">
-          <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/v3_tick_successfull.svg" class="img-responsive">
+          <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/v3_tick_successfull.svg" class="img-responsive" alt="tick">
         </div>
       </div>
 
@@ -181,7 +183,7 @@
             <button type="button" class="btn_popup_close m0px" #closeCategory (click)="closeChooseCategoryModal()" aria-label="close">
                 <img 
   src="{{ isAdults ? 'https://humanwisdoms3.s3.eu-west-2.amazonaws.com/assets/svgs/v_1_4/close.svg' : 'https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/v3_close_modal.svg' }}" 
-  class="img-responsive fright">
+  class="img-responsive fright" alt="close">
 
             </button>
           </div>
@@ -700,9 +702,9 @@
 
       <div class="row">
         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 p0 center_flex">
-          <a class="">
-            <!-- <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/modal_logout.svg" alt="" class="p0"> -->
-          </a>
+         <!--   <a class="">
+           <img src="https://d1tenzemoxuh75.cloudfront.net/assets/svgs/v1_3/modal_logout.svg" alt="" class="p0"> 
+          </a>-->
         </div>
       </div>
 
