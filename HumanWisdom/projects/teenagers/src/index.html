@@ -6,16 +6,6 @@
 
   <meta charset="utf-8" />
   <script src="https://cdn.pushwoosh.com/webpush/v3/pushwoosh-web-notifications.js" async></script>
-  <script type="text/javascript">
-    var Pushwoosh = Pushwoosh || [];
-    Pushwoosh.push(['init', {
-      logLevel: 'info',
-      applicationCode: '6163A-63CB0',
-      apiToken: 'F56TTot58d80m30bMZe9uAwz9KcRz3KrLa1pkE1YZAM81l1odVLIplLHNGQAfGmqHXehLDla8YmH8dUhw3yl',
-      defaultNotificationTitle: 'HappierMe',
-      autoSubscribe: true
-    }]);
-  </script>
   <meta name="viewport"
     content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover, user-scalable = no" />
   <meta name="mobile-web-app-capable" content="yes" />
@@ -40,7 +30,7 @@
   <meta property="og:url" content="https://happierme.app/" />
   <meta property="og:description" content="Manage your emotions. Be happy." />
   <meta property="og:image" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
- <meta property="og:image:alt"  content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
+  <meta property="og:image:alt" content="https://d1tenzemoxuh75.cloudfront.net/website/imgs/website_share.jpg" />
 
 
   <meta name="title" property="title" content="HumanWisdom: Mental Well-being">
@@ -48,7 +38,8 @@
     content="Best Mental Health Apps for Stress, Anger & Depression Management|HumanWisdom">
   <meta name="keywords"
     content="Stress,Breathing,Anger,Anxiety,Love,Manage,Meditation,Relaxation,Motivation,Mood,Relief,Mind,Calm">
-    <meta name="google-signin-client_id" content="907009432190-v7bpjvuurie68eakqf5neovb5oj3h0b0.apps.googleusercontent.com">
+  <meta name="google-signin-client_id"
+    content="907009432190-v7bpjvuurie68eakqf5neovb5oj3h0b0.apps.googleusercontent.com">
   <title> HumanWisdom: Mental Well-being </title>
   <meta name="google-site-verification" content="buM8gRBCbgoR1Mzr06i_CWNtSYhwRsmPTow7XhIDCYk" />
   <link rel="apple-touch-startup-image" href="assets/images/splash.jpg" />
@@ -89,7 +80,7 @@
 
 
   <script src="https://cdn.jsdelivr.net/npm/driver.js@1.0.1/dist/driver.js.iife.js"></script>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/driver.js@1.0.1/dist/driver.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/driver.js@1.0.1/dist/driver.css" />
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FKDYH1CRQ"></script>
@@ -232,7 +223,7 @@
       // var ADT = ADT || {};
       // ADT.Tag = ADT.Tag || {};
       let getAt_Gt = localStorage.getItem("adtraction");
-if( getAt_Gt != null && getAt_Gt != undefined && getAt_Gt != ""){
+      if (getAt_Gt != null && getAt_Gt != undefined && getAt_Gt != "") {
         let t = localStorage.getItem('stripeqty');
         let c = localStorage.getItem('stripecountrycode');
         let am = localStorage.getItem('stripeamount');
@@ -240,7 +231,7 @@ if( getAt_Gt != null && getAt_Gt != undefined && getAt_Gt != ""){
         let ti = localStorage.getItem('stripeid');
 
         // window.ADT.Tag.t = t ? t : 0;
-      window.ADT.Tag.t =3;
+        window.ADT.Tag.t = 3;
         window.ADT.Tag.c = "GBP";
         window.ADT.Tag.am = am ? [am] : 0;
         window.ADT.Tag.ti = ti ? ti : "";
@@ -396,7 +387,7 @@ if( getAt_Gt != null && getAt_Gt != undefined && getAt_Gt != ""){
       });
       $(document).on('click', '#btnShare', function () {
         if (window.AndroidHandler) {
-            if(this.rel=="module")
+          if (this.rel == "module")
             window.AndroidHandler.share(window.location.href + "?t=" + JSON.parse(localStorage.getItem("token")));
           else
             window.AndroidHandler.share(window.location.href);
@@ -436,12 +427,12 @@ if( getAt_Gt != null && getAt_Gt != undefined && getAt_Gt != ""){
 
         // if ((localStorage.getItem('isloggedin') == 'T') == false) {
 
-          if (window.AndroidHandler) {
-            window.AndroidHandler.logout();
-          }
-          if (window.webkit) {
-            window.webkit.messageHandlers.nativeActionHandler.postMessage("Logout");
-          }
+        if (window.AndroidHandler) {
+          window.AndroidHandler.logout();
+        }
+        if (window.webkit) {
+          window.webkit.messageHandlers.nativeActionHandler.postMessage("Logout");
+        }
         // }
 
 
