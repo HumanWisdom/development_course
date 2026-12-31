@@ -57,7 +57,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom">self-awareness</a> <span class="blog_highlight_black">is not an easy word to define</span>. Perhaps it includes the ability to understand yourself and others clearly, manage your emotions, make good decisions, have happy relationships, and be at peace with yourself. It is not a fixed state to achieve, but like a river, always flowing. A natural by-product of living with wisdom is compassion.
+                  <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom" aria-label="wisdom">self-awareness</a> <span class="blog_highlight_black">is not an easy word to define</span>. Perhaps it includes the ability to understand yourself and others clearly, manage your emotions, make good decisions, have happy relationships, and be at peace with yourself. It is not a fixed state to achieve, but like a river, always flowing. A natural by-product of living with wisdom is compassion.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -89,7 +89,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">How could Prem have acted differently, with</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom">wisdom</a><span class="blog_highlight_black">?</span> Perhaps he could have understood that it was his unconscious <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Fear%20&amp;%20Anxiety">fears</a> and his own <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Conditioning">conditioning</a> that was behind his desire for his son to become a lawyer. Bullying others into submission, under the guise of loving them is easily done if one is not aware one is doing so. He did not understand the power of constant criticism to hurt others, and the depth of the pain inflicted. Prem had always done what his father had told him, and he expected his son to do the same. If he lived with the wisdom, he would have understood that loving someone means accepting them completely as they are and respecting their opinions and choices.
+                  <span class="blog_highlight_black">How could Prem have acted differently, with</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom" aria-label="wisdom">wisdom</a><span class="blog_highlight_black">?</span> Perhaps he could have understood that it was his unconscious <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Fear%20&amp;%20Anxiety" aria-label="anxiety">fears</a> and his own <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Conditioning" aria-label="conditioning">conditioning</a> that was behind his desire for his son to become a lawyer. Bullying others into submission, under the guise of loving them is easily done if one is not aware one is doing so. He did not understand the power of constant criticism to hurt others, and the depth of the pain inflicted. Prem had always done what his father had told him, and he expected his son to do the same. If he lived with the wisdom, he would have understood that loving someone means accepting them completely as they are and respecting their opinions and choices.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -101,7 +101,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">To find out more about living with</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom">wisdom</a> <span class="blog_highlight_black">and its many benefits, download and explore the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/">HappierMe app</a><span class="blog_highlight_black">. Begin your journey to a deeper understanding of yourself and discover your own innate wisdom.</span>
+                  <span class="blog_highlight_black">To find out more about living with</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/wisdom" aria-label="wisdom">wisdom</a> <span class="blog_highlight_black">and its many benefits, download and explore the</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="happierme">HappierMe app</a><span class="blog_highlight_black">. Begin your journey to a deeper understanding of yourself and discover your own innate wisdom.</span>
                 </h4>
 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
@@ -109,19 +109,19 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/">Website</a>
+                  • HappierMe <a class="blog_highlight_peach td_underline" href="https://happierme.app/" aria-label="website">Website</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter">newsletter</a>
+                  • Subscribe to our <a class="blog_highlight_peach td_underline" href="https://happierme.app/pages/newsletter" aria-label="newsletter">newsletter</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank">social media</a>
+                  • Follow us on <a class="blog_highlight_peach td_underline" href="https://linktr.ee/happierme.app" target="_blank" aria-label="social">social media</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/" target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/" target="_blank">LinkedIn Group</a>
+                  • Join our <a class="blog_highlight_peach td_underline" href="https://www.facebook.com/groups/humanwisdom.me/"  aria-label="facebook"target="_blank">Facebook group</a> and <a class="blog_highlight_peach td_underline" href="https://www.linkedin.com/groups/12541157/"  aria-label="linkdin"target="_blank">LinkedIn Group</a>
                 </h4>
               </div>
             </div>
