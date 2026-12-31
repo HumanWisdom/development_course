@@ -57,7 +57,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">According to a recent study from the WHO, published in</span> <a class="blog_highlight_peach td_underline" href="https://www.thelancet.com/journals/lancet/home" target="_blank">The Lancet</a>, <span class="blog_highlight_black">there are a billion obese people in the world. 75% of people in the US are overweight or obese and diabetes rates are 11%, the vast majority linked to being overweight. The numbers in urban India are similar. Its a global problem.</span>
+                  <span class="blog_highlight_black">According to a recent study from the WHO, published in</span> <a class="blog_highlight_peach td_underline" href="https://www.thelancet.com/journals/lancet/home" target="_blank" aria-label="lancet">The Lancet</a>, <span class="blog_highlight_black">there are a billion obese people in the world. 75% of people in the US are overweight or obese and diabetes rates are 11%, the vast majority linked to being overweight. The numbers in urban India are similar. Its a global problem.</span>
                 </h4>
 
                 <h4 class="mtb0px blog_desc blog_highlight_black">
@@ -69,7 +69,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">What makes the human mind prone to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health">obesity</a>, despite knowing the problems it can cause? Why are we unable to stop ourselves from eating the wrong type of food or too much of it?
+                  <span class="blog_highlight_black">What makes the human mind prone to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Food%20and%20Health" >obesity</a>, despite knowing the problems it can cause? Why are we unable to stop ourselves from eating the wrong type of food or too much of it?
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
