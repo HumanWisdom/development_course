@@ -80,7 +80,8 @@ export class BoredomPage implements OnInit {
     if (type === 'video') {
       this.router.navigate([url, 'F', title]);
     } else if (type === 'audio') {
-      let concat = encodeURIComponent(url.split('/').join('~'));
+      // let concat = encodeURIComponent(url.split('/').join('~'));
+      let concat = encodeURIComponent(url.replaceAll('/', '~'));
       if (SharedService.ProgramId === ProgramType.Teenagers) {
         this.router.navigate(['/teenagers/audiopage/', concat, '1', 'F', title]);
       } else {
