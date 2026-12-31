@@ -90,7 +90,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">One more factor that plays out in the background is our inherent</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Self%20Interest">self-interest</a>. It is wired into the way our mind functions. We are usually not aware of it and don’t want to admit it because we don’t want to feel we are selfish. If we look carefully though, it plays a role in most of the decisions we make, including in our relationships.
+                  <span class="blog_highlight_black">One more factor that plays out in the background is our inherent</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/adults/site-search/Self%20Interest" aria-label="self-interest">self-interest</a>. It is wired into the way our mind functions. We are usually not aware of it and don’t want to admit it because we don’t want to feel we are selfish. If we look carefully though, it plays a role in most of the decisions we make, including in our relationships.
                 </h4>
 
                 <div class="row mt20px rmb80px">

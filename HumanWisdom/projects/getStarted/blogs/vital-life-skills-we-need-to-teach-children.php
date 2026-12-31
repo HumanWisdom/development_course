@@ -69,7 +69,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">#1.</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/breathing">Breathing exercises</a>
+                  <span class="blog_highlight_black">#1.</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/breathing" aria-label="brathing">Breathing exercises</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -77,7 +77,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">#2.</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/curated/manage-your-emotions">Understand and manage their emotions</a>
+                  <span class="blog_highlight_black">#2.</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/curated/manage-your-emotions" arialabel="manage your emotions">Understand and manage their emotions</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -85,7 +85,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">#3. Question their</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/conditioning">conditioning</a> <span class="blog_highlight_black">influences</span>
+                  <span class="blog_highlight_black">#3. Question their</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/conditioning" aria-label="conditioning">conditioning</a> <span class="blog_highlight_black">influences</span>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -97,11 +97,11 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  Hidden from our own awareness, our mind is comparing all the time. Through <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/social-media">social media</a>, children can develop feelings of envy, feeling less than others, a pressure to conform so they can fit in, and this can result in a loss of confidence and a heartache that never goes away. By helping them understand what is going on, they can learn to compare themselves with others only when it serves them, and this can help them relax into being who they are.
+                  Hidden from our own awareness, our mind is comparing all the time. Through <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/social-media" aria-label="social media">social media</a>, children can develop feelings of envy, feeling less than others, a pressure to conform so they can fit in, and this can result in a loss of confidence and a heartache that never goes away. By helping them understand what is going on, they can learn to compare themselves with others only when it serves them, and this can help them relax into being who they are.
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">#5 Learn to manage</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/stress">stress</a> <span class="blog_highlight_black">and</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/fear-anxiety">anxiety</a>
+                  <span class="blog_highlight_black">#5 Learn to manage</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/stress" aria-label="stress">stress</a> <span class="blog_highlight_black">and</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/fear-anxiety" aria-label="anxiety">anxiety</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -109,7 +109,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">#6 Avoid and overcome</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/habit-addiction">addiction</a>
+                  <span class="blog_highlight_black">#6 Avoid and overcome</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/habit-addiction" aria-label="addiction">addiction</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -117,7 +117,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">#7 Have healthy</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/relationships">relationships</a>
+                  <span class="blog_highlight_black">#7 Have healthy</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/relationships" aria-label="relationship">relationships</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -125,7 +125,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">#8</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/communication">Communicate with care</a>
+                  <span class="blog_highlight_black">#8</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/communication" aria-label="communication">Communicate with care</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -133,7 +133,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">#9 Learn to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/kindness">be more kind</a>
+                  <span class="blog_highlight_black">#9 Learn to</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/kindness" aria-label="kindness">be more kind</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -141,7 +141,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">#10</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/criticism">Deal with criticism</a>
+                  <span class="blog_highlight_black">#10</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/criticism" aria-label="deal with cristism">Deal with criticism</a>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
@@ -149,7 +149,7 @@
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
-                  <span class="blog_highlight_black">The</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/teenager-dashboard">HappierMe app for Teenagers</a> <span class="blog_highlight_black">teaches all the skills mentioned above. The relevant sections of the app are hyperlinked in the article. To find out more visit</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/">https://happierme.app</a><span class="blog_highlight_black">, or download the HappierMe app and explore it for free.</span>
+                  <span class="blog_highlight_black">The</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/teenagers/teenager-dashboard" aria-label="teenagers">HappierMe app for Teenagers</a> <span class="blog_highlight_black">teaches all the skills mentioned above. The relevant sections of the app are hyperlinked in the article. To find out more visit</span> <a class="blog_highlight_peach td_underline" href="https://happierme.app/">https://happierme.app</a><span class="blog_highlight_black">, or download the HappierMe app and explore it for free.</span>
                 </h4>
 
                 <h4 class="mtb0px blog_desc">
