@@ -3,7 +3,9 @@ import { Router } from '@angular/router';
 import { environment } from '../../../environments/environment';
 import { SharedService } from '../../services/shared.service';
 import { OnboardingService } from '../../services/onboarding.service';
-import { Location } from '@angular/common'; 
+import { Location } from '@angular/common';
+
+declare var Stripe: any; 
 
 
 @Component({

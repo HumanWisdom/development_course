@@ -21,6 +21,8 @@ import { LogEventService } from '../../services/log-event.service';
 import { ProgramType  } from '../../models/program-model';
 import { SharedService } from '../../services/shared.service';
 
+declare var Stripe: any;
+
 
 
 // var ADT = ADT || {};
