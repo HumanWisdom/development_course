@@ -2,8 +2,8 @@ export const environment = {
     production: false,
     gaMeasurementId: "G-WSR7YLMYXV",
     pushwoosh: {
-        applicationCode: '6163A-63CB0',
-        apiToken: 'F56TTot58d80m30bMZe9uAwz9KcRz3KrLa1pkE1YZAM81l1odVLIplLHNGQAfGmqHXehLDla8YmH8dUhw3yl',
+        applicationCode: 'YOUR_PUSHWOOSH_APP_CODE',
+        apiToken: 'YOUR_PUSHWOOSH_DEVICE_API_TOKEN',
         defaultNotificationTitle: 'HappierMe'
     },
     apiURL: "https://staging.humanwisdom.info/api",

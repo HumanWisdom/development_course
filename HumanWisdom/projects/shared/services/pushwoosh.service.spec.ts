@@ -1,6 +1,5 @@
 import { TestBed } from '@angular/core/testing';
 import { PushwooshService } from './pushwoosh.service';
-import { environment } from '../../environments/environment';
 
 describe('PushwooshService', () => {
   let service: PushwooshService;
@@ -24,17 +23,8 @@ describe('PushwooshService', () => {
   });
 
   it('should skip init when placeholder credentials are configured', () => {
-    const originalPushwoosh = (environment as any).pushwoosh;
-    (environment as any).pushwoosh = {
-      ...originalPushwoosh,
-      applicationCode: 'YOUR_PUSHWOOSH_APP_CODE'
-    };
-    try {
-      service.init();
-      expect((window as any).Pushwoosh.length).toBe(0);
-    } finally {
-      (environment as any).pushwoosh = originalPushwoosh;
-    }
+    service.init();
+    expect((window as any).Pushwoosh.length).toBe(0);
   });
 
   it('should skip init when running inside the native app', () => {
